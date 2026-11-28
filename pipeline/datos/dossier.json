@@ -1,29 +1,29 @@
 {
- "fecha": "2026-11-27",
+ "fecha": "2026-11-28",
  "canales_seguidos": 80,
- "canales_nuevos": 25,
- "revisados": 172,
- "fuera_de_serie": 395,
+ "canales_nuevos": 24,
+ "revisados": 178,
+ "fuera_de_serie": 441,
  "interacciones": {
   "comentar": {
-   "videos": 86,
-   "mediana": 1507472
+   "videos": 84,
+   "mediana": 1493658
   },
   "ninguna": {
-   "videos": 49,
-   "mediana": 1473422
+   "videos": 48,
+   "mediana": 1455722
   },
   "pausar": {
-   "videos": 13,
-   "mediana": 1298361
+   "videos": 14,
+   "mediana": 1277114
   },
   "elegir": {
-   "videos": 11,
-   "mediana": 2235393
+   "videos": 13,
+   "mediana": 1720966
   },
   "adivinar": {
    "videos": 8,
-   "mediana": 2311402
+   "mediana": 1968185
   }
  },
  "ideas": [
@@ -76,30 +76,6 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Crear un marco interactivo 2D donde una estrella busca a su dupla ideal; el usuario debe pausar el video en el milisegundo exacto en que pasa la foto de su compañero perfecto."
-  },
-  {
-   "id": "cw3-O3X77ro",
-   "canal": "Danix",
-   "subs": 6950,
-   "nuevo": false,
-   "vistas": 12984646,
-   "ratio": 116.4,
-   "puntaje": 51.65,
-   "nombre_formato": "Disc Speed Lock Escape Challenge",
-   "mecanica": "Dos personas quitan rápidamente discos coloridos de una cuerda para bajar el contador de cada jugador de fútbol. A medida que el contador llega a cero, la caja del jugador correspondiente cambia de estado y se desbloquea.",
-   "primer_segundo": "Se ven las caricaturas de Haaland, Yamal, Messi y Ronaldo con candados y números en 12, junto a un muñeco en una cabina.",
-   "por_que_engancha": "Genera curiosidad y ritmo acelerado al ver caer el número del contador rápidamente hasta desbloquear cada personaje.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Erling Haaland",
-    "Lamine Yamal",
-    "Lionel Messi",
-    "Cristiano Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Crear un minijuego animado 2D donde varios contadores bajan a distinta velocidad y el espectador debe pausar el video exactamente cuando el contador de su jugador favorito llegue a cero."
   },
   {
    "id": "uvJQQcH5a8s",
@@ -212,30 +188,6 @@
    "replicable_con_codigo": 4,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Hacer un runner de velocidad donde el usuario deba pausar el video exactamente cuando Messi o Mbappé pasen por el portal del 'Balón de Oro' para transformarlos en su versión Prime."
-  },
-  {
-   "id": "M2nAkVqx0G0",
-   "canal": "RyukX",
-   "subs": 20300,
-   "nuevo": true,
-   "vistas": 3004252,
-   "ratio": 58.8,
-   "puntaje": 44.23,
-   "nombre_formato": "Image Spin Match",
-   "mecanica": "Un círculo con varias caras de futbolistas gira en pantalla sobre un fondo de estadio. El espectador debe pausar el video en el momento exacto para que la cabeza del jugador encaje con el cuerpo en el centro.",
-   "primer_segundo": "Se ve la rueda superior girando con múltiples jugadores y la figura central de Lamine Yamal con camiseta de Barcelona.",
-   "por_que_engancha": "Genera el impulso irresistible de intentar pausar en el momento justo para completar el personaje correctamente.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Neymar Jr",
-    "Lamine Yamal",
-    "Gavi",
-    "Vinicius Jr"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Podemos hacer una tragamonedas con tres rodillos independientes donde el usuario deba pausar para formar el tridente ofensivo perfecto de su equipo favorito."
   },
   {
    "id": "Pp9ZQySFyls",
@@ -371,78 +323,122 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Crear una animación 2D de una tanda de penaltis donde una diana móvil cambia entre dos superestrellas y el usuario debe pausar exactamente cuando la diana encaje en el ángulo de su jugador preferido."
+  },
+  {
+   "id": "uF-j0kW2yfw",
+   "canal": "Bro Did It Again ",
+   "subs": 11600,
+   "nuevo": false,
+   "vistas": 721215,
+   "ratio": 354.8,
+   "puntaje": 38.25,
+   "nombre_formato": "celebrity dance challenge",
+   "mecanica": "Tres futbolistas famosos con grandes cabezas flotantes bailan sincronizados en el centro mientras un espectador reacciona abajo. Al final posan juntos.",
+   "primer_segundo": "Tres jugadores de espaldas con cabezas gigantes flotantes y un hombre mirando abajo a la izquierda.",
+   "por_que_engancha": "La sorpresa y el humor absurdo de ver a estrellas de fútbol con cabezas gigantes bailando un trend viral.",
+   "interaccion": "ninguna",
+   "jugadores": [
+    "Haaland",
+    "Mbappé"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 3,
+   "idea_para_nosotros": "Hacer un quiz donde el usuario deba pausar para elegir qué jugador baila mejor entre dos estrellas."
+  },
+  {
+   "id": "2Mq5wdHsUCQ",
+   "canal": "FootyMorph ",
+   "subs": 8060,
+   "nuevo": true,
+   "vistas": 961653,
+   "ratio": 32.3,
+   "puntaje": 37.73,
+   "nombre_formato": "Outfit Battle",
+   "mecanica": "Dos futbolistas famosos compiten probándose distintos conjuntos de ropa que caen desde arriba. El espectador debe pausar el video para ver qué combinación de estilo gana.",
+   "primer_segundo": "Se ve a Yamal y Ronaldo en ropa interior sobre fondo amarillo, mientras caen diferentes prendas de ropa desde la parte superior.",
+   "por_que_engancha": "Combina la curiosidad por la moda estrafalaria con el desafío interactivo de pausar en el momento exacto para armar el mejor conjunto.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Lamine Yamal",
+    "Cristiano Ronaldo"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer un 'Mystery Box Outfit Challenge' donde caigan cajas sorpresa sobre dos jugadores y el usuario tenga que pausar para descubrir qué equipación loca les tocó."
   }
  ],
  "sin_analizar": [
   {
-   "id": "t4S_eqcXMR4",
-   "canal": "Proyecto1mp4",
-   "vistas": 1201770,
-   "ratio": 64.4,
-   "titulo": "Prime Nico Paz 🐐🐐 #shorts #futbol #nicopaz"
+   "id": "BK7o1dPtT8s",
+   "canal": "Mar",
+   "vistas": 16242311,
+   "ratio": 16.4,
+   "titulo": "Cristiano Ronaldo vs Messi vs ucl uefa champions league highlights Haaland Yamal #football #shorts"
   },
   {
-   "id": "mosNoPKj-Ys",
-   "canal": "FutXFiles",
-   "vistas": 952079,
-   "ratio": 25.7,
-   "titulo": "¡LAMINE YAMAL ES DEL MADRID! 😱 PEDRI DESCUBRE SU SECRETO 😂#shorts"
-  },
-  {
-   "id": "lPXO2wJM5_M",
-   "canal": "ROYAL GAMING",
-   "vistas": 623567,
-   "ratio": 76.8,
-   "titulo": "Ronaldo & Messi Running Away From Meteor! #shorts"
-  },
-  {
-   "id": "RYE66lHdRIg",
-   "canal": "Billu X3da",
-   "vistas": 1210745,
-   "ratio": 23.0,
-   "titulo": "Ronaldo vs Naymar Dressing Challenge 😱🔥 #shorts #cr7 #lamineyama"
-  },
-  {
-   "id": "b_xWCK-uYLI",
-   "canal": "Gaol Zynox",
-   "vistas": 729763,
-   "ratio": 25.6,
-   "titulo": "Why Does Lamine Yamal Put His Football Boots in the Freezer? 🤯 #football #soccer #sports #shorts"
-  },
-  {
-   "id": "JvPf7LwQLHs",
-   "canal": "MeroFutbal⚽️ ",
-   "vistas": 658082,
-   "ratio": 68.3,
-   "titulo": "LOS 5 GOLES CON LA MANO MÁS POLÉMICOS#futbol #shorts #messi#ronaldo #sports #lamineyamal #"
-  },
-  {
-   "id": "rMAYT6APxA0",
-   "canal": "WAZEN",
-   "vistas": 1125302,
-   "ratio": 22.4,
-   "titulo": "Find Ronaldo Yamal Neymar #ronaldo #yamal  #neymar"
+   "id": "BCvSjWXD1_4",
+   "canal": "Buka ",
+   "vistas": 2176536,
+   "ratio": 62.0,
+   "titulo": "Survival skills: the usefulness of the Ronaldo Messi#viral#shorts#camping#ronaldo#messi"
   },
   {
    "id": "J3YwZ-yvyNA",
    "canal": "SuNon",
-   "vistas": 2023807,
-   "ratio": 48.0,
+   "vistas": 2285681,
+   "ratio": 56.4,
    "titulo": "The Power of Lamine Yamal and Ronaldo ☘️❤ #shorts #ronaldo"
+  },
+  {
+   "id": "mosNoPKj-Ys",
+   "canal": "FutXFiles",
+   "vistas": 955759,
+   "ratio": 25.8,
+   "titulo": "¡LAMINE YAMAL ES DEL MADRID! 😱 PEDRI DESCUBRE SU SECRETO 😂#shorts"
+  },
+  {
+   "id": "fuzTXpLiUb4",
+   "canal": "PauseMania",
+   "vistas": 889728,
+   "ratio": 26.2,
+   "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😱🔥#viral"
+  },
+  {
+   "id": "VA8-yOU-DFA",
+   "canal": "WAZEN",
+   "vistas": 1229041,
+   "ratio": 24.2,
+   "titulo": "Find Ranaldo Yamal Mbape #ronaldo #yamal #haaland"
+  },
+  {
+   "id": "lPXO2wJM5_M",
+   "canal": "ROYAL GAMING",
+   "vistas": 689651,
+   "ratio": 74.6,
+   "titulo": "Ronaldo & Messi Running Away From Meteor! #shorts"
+  },
+  {
+   "id": "Owfpfs6731k",
+   "canal": "RushBuzz Daily",
+   "vistas": 780004,
+   "ratio": 26.7,
+   "titulo": "Mbappé Couldn’t Pop the Balloon… But Yamal Did a CRAZY HAT-TRICK! 😂🎈🔥 #Mbappe #Yamal #Funny #Shorts"
+  },
+  {
+   "id": "YcANcycy9Aw",
+   "canal": "Messi FC",
+   "vistas": 2181328,
+   "ratio": 52.1,
+   "titulo": "Ronaldo X Yamal X Dembele Skills 🤣🥅"
   },
   {
    "id": "wPKdcASY2D4",
    "canal": "TimeShift AI  ",
-   "vistas": 837747,
-   "ratio": 23.8,
+   "vistas": 904750,
+   "ratio": 25.3,
    "titulo": "SASUKE vs naruto Dressing Challenge 😱🔥#viral"
-  },
-  {
-   "id": "-8_A2D44W0I",
-   "canal": "PitchPeek",
-   "vistas": 1112746,
-   "ratio": 22.3,
-   "titulo": "Can you find Yamal, Bellingham & Ronaldo?  | Football Quiz ⚽️#football #soccer"
   }
  ]
 }
