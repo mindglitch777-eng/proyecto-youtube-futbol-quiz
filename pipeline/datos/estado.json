@@ -1,5 +1,5 @@
 {
- "semana": "2026-11-29",
+ "semana": "2026-11-30",
  "etapas": {
   "radar": {
    "estado": "ok",
@@ -107,24 +107,25 @@
   "plan": {
    "estado": "ok",
    "resumen": {
-    "semana": "2026-11-29 → 2026-11-29",
+    "semana": "2026-11-30 → 2026-11-30",
     "cupos": {
+     "rueda": 1,
      "slot": 1,
-     "favorito": 1,
      "escape": 1,
      "vs": 1,
      "cinta": 1,
-     "rueda": 1
+     "favorito": 1
     },
     "podadas": [
-     "find"
+     "find",
+     "balon"
     ],
     "promovidas": [
      "slot"
     ]
    },
-   "inicio": "2026-11-27T16:39:55+00:00",
-   "fin": "2026-11-27T16:39:55+00:00"
+   "inicio": "2026-11-28T15:31:01+00:00",
+   "fin": "2026-11-28T15:31:01+00:00"
   },
   "produccion": {
    "estado": "ok",
@@ -132,17 +133,17 @@
     "videos": 6,
     "errores": 0
    },
-   "inicio": "2026-11-27T16:39:56+00:00",
-   "fin": "2026-11-27T16:41:27+00:00"
+   "inicio": "2026-11-28T15:31:01+00:00",
+   "fin": "2026-11-28T15:32:12+00:00"
   },
   "control": {
    "estado": "ok",
    "resumen": {
     "pasan": "1 de 6",
-    "rehechos": 10
+    "rehechos": 11
    },
-   "inicio": "2026-11-27T16:41:27+00:00",
-   "fin": "2026-11-27T16:45:15+00:00"
+   "inicio": "2026-11-28T15:32:12+00:00",
+   "fin": "2026-11-28T15:35:33+00:00"
   },
   "publicacion": {
    "estado": "ok",
@@ -198,5 +199,5 @@
  },
  "publicados": [],
  "historial": [],
- "actualizado": "2026-11-28T10:18:34+00:00"
+ "actualizado": "2026-11-28T15:35:33+00:00"
 }
