@@ -1114,6 +1114,11 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             g["texto_fijo"] = "99.9% FAIL ON 1st TRY · " + (f"{ns[0].upper()} OR {ns[1].upper()}?" if len(ns) >= 2 else
                                                              f"{ns[0].upper()}?" if ns else "CAN YOU?")
             titulo = titulo_v2(tipo, ns, rng)
+            ki = f"imp_{tipo}"; V.contadores[ki] = V.contadores.get(ki, 0) + 1
+            if V.contadores[ki] % 3 == 0:                                      # 29/11 CEO: 1 de cada 3 = NIVEL IMPOSIBLE de verdad (se mide)
+                g = endurecer(g); g["imposible"] = True
+                titulo = "IMPOSSIBLE LEVEL 💀 " + titulo
+                g["texto_fijo"] = g["texto_fijo"].replace("99.9% FAIL ON 1st TRY", "IMPOSSIBLE LEVEL")
         elif tipo in LIMPIO_PRUEBA:                                           # 22/11 prueba A/B "versión limpia": alterna por formato
             k = f"limpio_{tipo}"; V.contadores[k] = V.contadores.get(k, 0) + 1
             g["limpio"] = V.contadores[k] % 2 == 1

@@ -26,8 +26,8 @@ from comun import CONFIG, cargar, etapa, guardar
 # días; STOP ON YOUR FAVORITE (17 K) también; WHEEL y HEAD FIT (cansados) se turnan: un día cada uno. 3 lugares de prueba para lo
 # que rinde + estrenos de formatos nuevos (lo nuevo pega más: CONVEYOR, FAVORITE y HEAD FIT hicieron sus mejores números al debut).
 GRILLA = [("13:00", "prueba", None), ("15:00", "favorito", None), ("17:00", "prueba", None),
-          ("20:00", "rueda", None), ("21:30", "cinta", None), ("23:00", "prueba", None)]   # WHEEL aguanta (mediana 7,3 K después del debut); HEAD FIT pasa a prueba   # 07/11: la noche rinde 4-7 veces más   # 06/11: HEAD FIT fijo (23.514 vistas en su 1.er video)
-FIJOS = {"rueda", "cinta", "favorito"}                                         # 18/11: lugar fijo todos los días
+          ("20:00", "prueba", None), ("21:30", "cinta", None), ("23:00", "prueba", None)]   # 29/11 CEO: WHEEL deja de ser fijo (1,24x, se cansó); el cerebro elige   # WHEEL aguanta (mediana 7,3 K después del debut); HEAD FIT pasa a prueba   # 07/11: la noche rinde 4-7 veces más   # 06/11: HEAD FIT fijo (23.514 vistas en su 1.er video)
+FIJOS = {"cinta", "favorito"}                                                 # 29/11: WHEEL pasa a rotación                                         # 18/11: lugar fijo todos los días
 VARIANTES = {"cinta", "piernas", "slot"}
 # 15/11 (auditoría B2): FAMILIAS. El público se cansa de la MECÁNICA, no solo del formato: máximo 2 por familia por día.
 FAMILIAS = {"rueda": "WHEEL", "piernas": "WHEEL", "cinta": "WHEEL",
