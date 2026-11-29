@@ -120,7 +120,7 @@ def cuadro(g, A, t, enc):
     im.alpha_composite(A["piernas"], (int(cx - A["leg_cx"]), int(A["cint_y"])))
     q = quieto_t(g, A)
     tras = min(((t - e + q / 2) % g["dur"]) for e in enc)                       # desde que el correcto se frena sobre las piernas
-    verde = tras < q + 0.06
+    verde = tras < q + 0.06 and not RT.activo()                               # 29/11 v2: la cinta no avisa el acierto
     d = ImageDraw.Draw(im)
     riel(d, A, g, t, verde)
     capas, cerca = [], (99, 10 ** 9)
@@ -145,11 +145,12 @@ def cuadro(g, A, t, enc):
     d = ImageDraw.Draw(im)
     P.texto(d, (110, A["riel_y"] - 110), f"{cerca[0] + 1}.", 150, (255, 255, 255), 13, (230, 30, 30))
     if verde:
-        if tras < 0.15:
+        if tras < 0.15 and not RT.activo():                                   # 29/11 v2: sin aviso visual del acierto (hay que pausar)
             im.alpha_composite(Image.new("RGBA", (W, H), (60, 230, 90, int(55 * (1 - tras / 0.15)))))
         chispas(im, tras * 0.55 / (q + 0.06), cx, A["cint_y"])
         d = ImageDraw.Draw(im)
-        P.texto(d, (W / 2, 1860), "PERFECT!", int(110 * min(1, 0.6 + tras * 4)) + 1, (255, 230, 40), 12)
+        if not RT.activo():
+            P.texto(d, (W / 2, 1860), "PERFECT!", int(110 * min(1, 0.6 + tras * 4)) + 1, (255, 230, 40), 12)
     else:
         P.texto(d, (W / 2, 1860), g["nombre"].upper(), 66, (255, 255, 255), 10, (20, 20, 30))
     import gancho as G

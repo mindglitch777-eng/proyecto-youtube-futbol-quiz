@@ -116,7 +116,7 @@ def cuadro(g, A, t, ent):
         d.rectangle([x0, J_BOT - 14, x1, J_BOT + 8], fill=(60, 64, 72, 255))
         P.texto(d, (xc, J_BOT + 52), g["nombres"][i].upper(), 54 if len(g["nombres"][i]) <= 8 else 42, (255, 255, 255), 8)
     llave(d, x_llave(g, t), RIEL_Y - 110)
-    if gana is not None:
+    if gana is not None and not RT.activo():                                  # 29/11 v2: sin cartel (la jaula abierta es la prueba)
         txt = f"{g['nombres'][gana].upper()} ESCAPED!"
         tam = 84                                                                # 19/11: "RONALDINHO ESCAPED!" se cortaba: achicar hasta que entre
         while tam > 48 and P.fuente(tam).getlength(txt) > W - 80:

@@ -19,7 +19,7 @@ Leé solo lo que la tarea necesita:
 - **CEO**: leé el Issue entero. Si aprobó: ponelo en marcha (config, estreno_hasta +7 días, familia en e4_plan.FAMILIAS), anotalo en
   la bitácora y cerralo. Si pidió cambios: hacelos. Si preguntó: respondé con números (vistas a 48 h, % visto, subs cada 1.000,
   confianza) y una recomendación. Nunca ejecutes algo grande sin su "sí".
-- **OLA** o **RECAMBIO**: construí UN formato nuevo con nuestra lógica (elegir entre superestrellas + parar en el momento justo),
+- **OLA** o **RECAMBIO** (cumpliendo las REGLAS V2 de estrategia.md sección 0, 29/11): construí UN formato nuevo con nuestra lógica (elegir entre superestrellas + parar en el momento justo),
   con vuelta propia, solo jugadores MUY famosos (fabrica.SUPERESTRELLAS y LEYENDAS), 6-9 s, superestrella grande en el cuadro 0,
   CTA "HOW MANY TRIES?". Al estilo de `produccion/render_cinta.py` / `render_escape.py`. Sumalo a fabrica.py y config.json con
   `"listo": false`. Presentalo como PROPUESTA con muestra: Issue con etiqueta "propuesta" + `pipeline/propuestas/<id>.json`

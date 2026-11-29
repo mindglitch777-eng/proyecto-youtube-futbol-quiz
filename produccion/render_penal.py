@@ -127,7 +127,7 @@ def main(guion):
             if tras < 0.12:
                 im.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(90 * (1 - tras / 0.12)))))
                 d = ImageDraw.Draw(im)
-            P.texto(d, (W / 2, 470), "GOLAZO!", int(130 * min(1, 0.6 + tras * 3)), (255, 230, 40), 12)
+            if __import__("os").environ.get("RITMO_V2") != "1": P.texto(d, (W / 2, 470), "GOLAZO!", int(130 * min(1, 0.6 + tras * 3)), (255, 230, 40), 12)
         im = G.capa(im, t, dur, tx, 120, sin_fin=True)
         p.stdin.write(np.asarray(im.convert("RGB"), np.uint8).tobytes())
     p.stdin.close(); p.wait()

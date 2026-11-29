@@ -13,6 +13,20 @@ El CEO tiene poco tiempo y a veces se le pasa revisar. Las decisiones siguen sie
 
 ## 0. VIGENTE DESDE EL 15/11 (decisiones del CEO + auditoría). Leelo primero: manda sobre lo que diga más abajo.
 
+**29/11 · REGLAS V2 OBLIGATORIAS PARA TODO FORMATO (CEO + auditoría cuadro por cuadro de la IA de YouTube + 50 outliers de 5x-100x del nicho).**
+Un formato nuevo que no cumpla TODAS no se presenta. Las implementa `produccion/ritmo.py` + `fabrica.V2_FORMATOS` (sumá tu formato ahí):
+1. **6,0 s exactos** (promedio de los outliers: 6,06 s).
+2. **Cuadro 0 sin resolver**: nunca "PERFECT!/JACKPOT!/ESCAPED!" ni el objeto ya calzado; arranca en pleno movimiento (`ritmo.tau` elige solo el punto del ciclo más lejos de un acierto si le pasás los eventos).
+3. **Loop sin costura**: el último cuadro empalma con el primero (posición y velocidad); vueltas/idas ENTERAS en los 6 s.
+4. **Acelera**: 1x → 2,2x → vuelve suave (`ritmo.tau`); el sonido de cada acierto con `ritmo.a_real`.
+5. **SIN aviso visual del acierto** (ni cartel, ni destello, ni color): el espectador tiene que PAUSAR y comprobar él mismo. Solo el sonido marca el paso por el centro.
+6. **DIFÍCIL DE VERDAD**: que casi nadie lo logre al primer intento (los comentarios "first try" = fallamos). 1 de cada 3 sale como "IMPOSSIBLE LEVEL".
+7. **Base instrumental propia en loop** (`P.musica` con RITMO_V2 usa `musica_epica.bucle`); nada de voces ni audios de otros.
+8. **Una sola línea fija arriba** (`TEXTO_FIJO`: "99.9% FAIL ON 1st TRY · X OR Y?"); nada de "FOLLOW FOR PART 2" ni carteles grandes.
+9. **Título corto de reto** con 1 jugador y solo "#football #shorts" (`fabrica.TIT_V2`).
+10. **Caras y cuerpos GRANDES** (que ocupen 60-80 % de la pantalla), solo jugadores MUY famosos.
+Mostrá en la propuesta el cuadro 0, un cuadro en el acierto (sin aviso) y el último (igual al 0).
+
 **21/11 · INGENIERO: DE DÓNDE SALEN LOS FORMATOS (y ahorro de créditos).** Antes de investigar por tu cuenta, leé SOLO el informe más
 nuevo de `reports/dossier/` (investigación diaria sin Claude): ideas ordenadas por puntaje, **olas confirmadas** (misma mecánica en
 ≥3 canales), **jugadores del momento**, **por qué no explota** un formato nuestro (mejor vs peor) y **lo que pide el público**.

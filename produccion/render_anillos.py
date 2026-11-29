@@ -91,7 +91,7 @@ def cuadro(g, A, t):
     im.alpha_composite(b, (int(cx - b.width / 2), int(CY - b.height / 2)))
     d = ImageDraw.Draw(im)
     P.texto(d, (W / 2, CY + D / 2 + 110), g["nombre"].upper(), 92, (255, 255, 255), 11, (20, 20, 30))
-    if ok:
+    if ok and __import__("os").environ.get("RITMO_V2") != "1":                 # 29/11 v2: sin aviso visual del acierto
         im.alpha_composite(Image.new("RGBA", (W, H), (60, 230, 90, 30)))
         d = ImageDraw.Draw(im)
         P.texto(d, (W / 2, CY + D / 2 + 250), "PERFECT FACE!", 120, (255, 230, 40), 13)

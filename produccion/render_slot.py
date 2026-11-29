@@ -104,7 +104,7 @@ def cuadro(g, A, t, enc, MON):
     top, bot = A["win_top"], A["win_bot"]
     # el gabinete: cartel arriba, columnas a los costados, fondo oscuro del rodillo
     d.rounded_rectangle([x0 - 70, top - 120, x1 + 70, top - 10], 30, fill=(150, 20, 30), outline=DORADO, width=8)
-    P.texto(d, (W / 2, top - 66), "JACKPOT!" if luces_on else "HEAD SLOT", 64, (255, 235, 90) if luces_on else (255, 255, 255), 6, (60, 0, 0))
+    P.texto(d, (W / 2, top - 66), "JACKPOT!" if (luces_on and not RT.activo()) else "HEAD SLOT", 64, (255, 235, 90) if luces_on else (255, 255, 255), 6, (60, 0, 0))
     d.rectangle([x0 - 56, top - 10, x0 - 12, bot], fill=(150, 20, 30), outline=DORADO, width=6)
     d.rectangle([x1 + 12, top - 10, x1 + 56, bot], fill=(150, 20, 30), outline=DORADO, width=6)
     d.rectangle([x0, top, x1, bot], fill=(14, 14, 22, 215))
@@ -151,7 +151,7 @@ def cuadro(g, A, t, enc, MON):
             y = top + 60 + (vy + 300) * tras + 2600 * tras * tras
             ancho = abs(math.cos(fa + tras * 14)) * r + 4
             d.ellipse([x - ancho, y - r, x + ancho, y + r], fill=DORADO, outline=(150, 100, 0), width=3)
-    if premio:
+    if premio and not RT.activo():
         P.texto(d, (W / 2, 1760), "PERFECT FIT!", int(110 * min(1, 0.6 + tras * 3)), (255, 230, 40), 12)
     else:
         P.texto(d, (W / 2, 1860), g["nombre"].upper(), 62, (255, 255, 255), 9, (20, 20, 30))
