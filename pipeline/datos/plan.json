@@ -1,24 +1,20 @@
 {
  "inicio": "2026-12-01",
  "grilla": [
-  "13:00 prueba",
-  "15:00 favorito",
-  "17:00 prueba",
+  "14:00 cinta",
+  "16:30 prueba",
+  "18:30 escape",
   "20:00 prueba",
   "21:30 cinta",
-  "23:00 prueba"
+  "23:30 prueba"
  ],
  "pruebas_activas": [
-  "penal",
   "cabezas",
   "rueda",
   "cinta",
   "slot",
-  "favorito",
-  "vs",
   "escape",
-  "goles",
-  "anillos"
+  "goles"
  ],
  "podadas": {
   "find": {
@@ -79,23 +75,19 @@
  "slots": [
   {
    "fecha": "2026-12-01",
-   "hora": "13:00",
+   "hora": "14:00",
+   "tipo": "cinta",
+   "serie_titulo": "Mbappé on the conveyor 😱 Only one body fits: Neymar or Yamal? #mbappe #neymar #yamal"
+  },
+  {
+   "fecha": "2026-12-01",
+   "hora": "16:30",
    "tipo": "slot"
   },
   {
    "fecha": "2026-12-01",
-   "hora": "15:00",
+   "hora": "18:30",
    "tipo": "escape"
-  },
-  {
-   "fecha": "2026-12-01",
-   "hora": "17:00",
-   "tipo": "favorito",
-   "leyendas": true,
-   "exp": {
-    "id": "e4_favorito_leyendas",
-    "brazo": true
-   }
   },
   {
    "fecha": "2026-12-01",
@@ -110,8 +102,13 @@
   },
   {
    "fecha": "2026-12-01",
-   "hora": "23:00",
-   "tipo": "anillos"
+   "hora": "23:30",
+   "tipo": "cabezas",
+   "dur": 6.4,
+   "exp": {
+    "id": "e5_cabezas_duracion",
+    "brazo": 6.4
+   }
   }
  ]
 }
