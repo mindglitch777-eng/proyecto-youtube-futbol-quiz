@@ -1,5 +1,5 @@
 {
- "inicio": "2026-11-30",
+ "inicio": "2026-12-01",
  "grilla": [
   "13:00 prueba",
   "15:00 favorito",
@@ -18,7 +18,6 @@
   "favorito",
   "vs",
   "escape",
-  "cano",
   "goles",
   "anillos"
  ],
@@ -32,6 +31,11 @@
    "fecha": "2026-11-28",
    "rinde": "últimos 3: 680, 31, 1,057 vs canal 2,272",
    "videos": 11
+  },
+  "cano": {
+   "fecha": "2026-11-29",
+   "rinde": "últimos 3: 1,033, 822, 1,289 vs canal 2,741",
+   "videos": 3
   }
  },
  "promovidas": {
@@ -42,19 +46,19 @@
   }
  },
  "puntaje": {
-  "cinta": 253.8,
-  "rueda": 290.5,
+  "cinta": 256.8,
+  "rueda": 288.2,
   "stop": 89.7,
   "cabezas": 156.0,
-  "slot": 125.2,
-  "dress": 167.6,
-  "escape": 281.7,
+  "slot": 89.6,
+  "dress": 166.6,
+  "escape": 285.0,
   "fitall": 87.5,
-  "favorito": 96.8,
-  "balon": 63.0,
-  "circulo": 70.0,
-  "goles": 82.5,
-  "vs": 133.7,
+  "favorito": 92.8,
+  "balon": 63.3,
+  "goles": 176.5,
+  "circulo": 70.1,
+  "vs": 132.4,
   "penal": 74.5,
   "find": 37.6,
   "piernas": 84.5,
@@ -62,7 +66,8 @@
   "otros": 54.3,
   "ring": 73.1,
   "carrera": 29.3,
-  "cano": 72.6,
+  "cano": 79.3,
+  "anillos": 33.5,
   "cabeza": 136.5,
   "tridente": 73.2,
   "plinko": 41.2,
@@ -74,8 +79,23 @@
  "motor": "cerebro",
  "slots": [
   {
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-01",
    "hora": "13:00",
+   "tipo": "favorito",
+   "leyendas": true,
+   "exp": {
+    "id": "e4_favorito_leyendas",
+    "brazo": true
+   }
+  },
+  {
+   "fecha": "2026-12-01",
+   "hora": "15:00",
+   "tipo": "slot"
+  },
+  {
+   "fecha": "2026-12-01",
+   "hora": "17:00",
    "tipo": "rueda",
    "titulo_estilo": "vs",
    "exp": {
@@ -84,35 +104,20 @@
    }
   },
   {
-   "fecha": "2026-11-30",
-   "hora": "15:00",
-   "tipo": "slot"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "17:00",
-   "tipo": "escape"
-  },
-  {
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-01",
    "hora": "20:00",
-   "tipo": "vs"
+   "tipo": "goles"
   },
   {
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-01",
    "hora": "21:30",
    "tipo": "cinta",
    "serie_titulo": "Mbappé on the conveyor 😱 Only one body fits: Neymar or Yamal? #mbappe #neymar #yamal"
   },
   {
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-01",
    "hora": "23:00",
-   "tipo": "favorito",
-   "leyendas": true,
-   "exp": {
-    "id": "e4_favorito_leyendas",
-    "brazo": true
-   }
+   "tipo": "escape"
   }
  ]
 }
