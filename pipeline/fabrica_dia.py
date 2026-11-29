@@ -18,7 +18,8 @@ ART = timezone(timedelta(hours=-3))
 
 
 def ocupado(fecha):
-    if any(p["fecha"] == fecha and p.get("video_id") and not p.get("reemplazado") and not __import__("re").match(r"o\d{4,8}_", p["id"]) for p in cargar("publicados.json", [])):
+    if any(p["fecha"] == fecha and p.get("video_id") and not p.get("reemplazado") and not p.get("cancelado")
+           and not __import__("re").match(r"o\d{4,8}_", p["id"]) for p in cargar("publicados.json", [])):
         return True                                                            # algo de ese día ya está en YouTube: NUNCA se rehace
     import os
     if os.environ.get("REHACER", "").strip() == fecha:                         # 22/11 (CEO): rehacer un día fabricado que todavía no se subió
@@ -46,6 +47,9 @@ def ocupado(fecha):
 def main():
     dias = int(sys.argv[1]) if len(sys.argv) > 1 else 2
     objetivo = (datetime.now(ART).date() + timedelta(days=dias))
+    import os
+    if os.environ.get("REHACER", "").strip():                                  # 29/11: rehacer cualquier día pedido (no solo el de +2)
+        objetivo = datetime.strptime(os.environ["REHACER"].strip(), "%Y-%m-%d").date()
     if ocupado(objetivo.isoformat()):
         print("nada"); return
     import e4_plan

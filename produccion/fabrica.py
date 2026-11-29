@@ -842,11 +842,39 @@ def endurecer(g):
     return g
 
 
+# 29/11 RITMO V2 (CEO + auditoría cuadro por cuadro de la IA de YouTube + 50 outliers de 5x-100x del nicho):
+# 6,0 s · cuadro 0 sin el reto resuelto · acelera 1x→2,2x y vuelve suave (loop sin costura) · base instrumental propia en loop
+# (sin la voz en español cortada) · UNA línea fija arriba que provoca al hincha · título corto de reto + #football #shorts.
+V2_FORMATOS = LIMPIO_PRUEBA | {"anillos"}
+TIT_V2 = {
+    "rueda": ["99.9% CAN'T find {n}'s body!! 🛑💀", "Can you find {n}'s real body?! 🛑⚽️"],
+    "cinta": ["99.9% CAN'T stop {n}'s body!! 🛑💀", "Can you stop the real {n}?! 🛑⚽️"],
+    "cabezas": ["99.9% CAN'T fit {n}'s head!! ⚽️🐐", "Can you fit {n}'s head?! 🎯⚽️"],
+    "fitall": ["Can Anyone Solve This? Fit All {n} Stars 🎯⚽", "This Is Almost Impossible! Fit {n} 🎯⚽"],
+    "slot": ["99.9% CAN'T hit the {n} jackpot!! 🎰💀", "Can you hit the {n} jackpot?! 🎰⚽️"],
+    "favorito": ["99.9% CAN'T stop on {n}!! 🐐💀", "Can you stop on your GOAT?! 🐐⚽️"],
+    "escape": ["This Is Almost Impossible! Free {n} 🔑💀", "99.9% CAN'T free {n}!! 🔑⚽️"],
+    "vs": ["{n} or {m}? 99.9% CAN'T stop it 👑💀", "Can you stop on {n}?! 👑⚽️"],
+    "cano": ["99.9% CAN'T nutmeg {m}!! ⚽️💀", "Can you nutmeg {m}?! ⚽️🔥"],
+    "balon": ["99.9% CAN'T give {n} the Ballon d'Or!! 🏆", "Can you freeze it at 100%?! 🏆⚽️"],
+    "penal": ["99.9% CAN'T score with {n}!! ⚽️💀", "Can you hit the top corner?! ⚽️🎯"],
+    "anillos": ["Can you fit every FOOTBALL star?! ⭐️⚽️", "99.9% CAN'T fit {n}!! ⚽️🐐"],
+}
+
+
+def titulo_v2(tipo, ns, rng):
+    """Título corto de reto universal (los outliers de 10-22 M): porcentaje de fracaso + 1 jugador, y solo #football #shorts."""
+    ops = TIT_V2.get(tipo) or ["99.9% CAN'T do this!! ⚽️💀", "Can you stop it?! ⚽️🛑"]
+    n = ns[0] if ns else "Messi"; m = ns[1] if len(ns) > 1 else n
+    return rng.choice(ops).format(n=n, m=m) + " #football #shorts"
+
+
 def render(args):
     tipo, ruta = args
     import os
-    limpio = json.loads(Path(ruta).read_text()).get("limpio")
-    env = dict(os.environ, GANCHO_LIMPIO="1" if limpio else "0")
+    gj = json.loads(Path(ruta).read_text())
+    limpio = gj.get("limpio")
+    env = dict(os.environ, GANCHO_LIMPIO="1" if limpio else "0", RITMO_V2="1" if gj.get("v2") else "0", TEXTO_FIJO=gj.get("texto_fijo", ""))
     r = subprocess.run([sys.executable, str(ROOT / SCRIPT[tipo]), str(ruta)], capture_output=True, text=True, cwd=ROOT, env=env)
     return ruta, r.returncode, r.stderr[-400:]
 
@@ -1077,11 +1105,20 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             g["dur"] = sl["dur"]
         desc = _cuatro_hashtags(desc)                                          # 15/11 (IA de YouTube): 3-4 hashtags, no más
         ruta = sem / "guiones" / f"{gid}.json"
-        if promete_imposible(titulo, g):                                       # 22/11 (CEO): si promete "imposible", ES imposible
-            g = endurecer(g); g["imposible"] = True
-        if tipo in LIMPIO_PRUEBA:                                             # 22/11 prueba A/B "versión limpia": alterna por formato
+        v2 = tipo in V2_FORMATOS
+        if v2:                                                                # 29/11 RITMO V2 en TODOS los retos (IA de YouTube + 50 outliers)
+            ns = [x for x in nombres if isinstance(x, str)]
+            g["limpio"] = True; g["v2"] = True
+            if "dur" in g:
+                g["dur"] = 6.0                                                # promedio de los outliers del nicho: 6,06 s
+            g["texto_fijo"] = "99.9% FAIL ON 1st TRY · " + (f"{ns[0].upper()} OR {ns[1].upper()}?" if len(ns) >= 2 else
+                                                             f"{ns[0].upper()}?" if ns else "CAN YOU?")
+            titulo = titulo_v2(tipo, ns, rng)
+        elif tipo in LIMPIO_PRUEBA:                                           # 22/11 prueba A/B "versión limpia": alterna por formato
             k = f"limpio_{tipo}"; V.contadores[k] = V.contadores.get(k, 0) + 1
             g["limpio"] = V.contadores[k] % 2 == 1
+        if not v2 and promete_imposible(titulo, g):                            # 22/11 (CEO): si promete "imposible", ES imposible
+            g = endurecer(g); g["imposible"] = True                           # (29/11: en v2 no: los "imposibles" rindieron 1,6 K vs 13 K)
             if tipo == "fitall" and g["limpio"]:                               # 23/11 (CEO): FIT ALL limpio = estilo RyukX (12,6 M):
                 g.update(estilo="ryukx", escala=1.7, n_cabezas=6,              # caras ~70 % más grandes, 6 cabezas, giro más rápido,
                          vueltas=g.get("vueltas", 4) + 1, pos_correcto=min(g.get("pos_correcto", 3), 5))   # sin contador ni PERFECT!
@@ -1091,7 +1128,9 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
         (sem / f"{gid}.txt").write_text(
             f"=== PROGRAMAR ===\n{dia.isoformat()} a las {hora} (hora de Argentina)\n\n=== TÍTULO ===\n{titulo}\n\n=== DESCRIPCIÓN ===\n{desc_completa}\n\n"
             f"=== COMENTARIO PARA FIJAR ===\n{fijado}\n\n=== AL SUBIR ===\n- Idioma del video: Inglés. Solo hashtags en inglés.\n")
-        if sl.get("serie_titulo"):                                            # 22/11 MODO SERIE: mismo título base, jugadores nuevos
+        if v2:
+            pass                                                              # 29/11: título corto de reto (ya armado), sin reemplazos
+        elif sl.get("serie_titulo"):                                          # 22/11 MODO SERIE: mismo título base, jugadores nuevos
             import serie as SERIE
             titulo = SERIE.titulo_serie(sl["serie_titulo"], nombres, tag)
         else:

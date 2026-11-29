@@ -24,6 +24,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 
 import gancho as G
 import motor as M
+import ritmo as RT
 import render_plinko as P
 import render_rueda as R
 
@@ -180,9 +181,9 @@ def main(guion):
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                           "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", str(mudo)], stdin=subprocess.PIPE)
     for f in range(int(round(dur * FPS))):
-        p.stdin.write(np.asarray(cuadro(g, A, f / FPS, ent), np.uint8).tobytes())
+        p.stdin.write(np.asarray(cuadro(g, A, RT.tau(f / FPS, dur, ent), ent), np.uint8).tobytes())
     p.stdin.close(); p.wait()
-    con, solo = audio(g, ent, dur)
+    con, solo = audio(g, RT.a_real(ent, dur), dur)
     M.mezclar(out, mudo, {"short.mp4": con, "short_solo_efectos.mp4": solo})
     print(out / "short.mp4", dur, "s", "entradas", [(round(a, 2), b) for a, b in ent])
 

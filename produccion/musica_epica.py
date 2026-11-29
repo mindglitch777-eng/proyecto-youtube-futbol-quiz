@@ -33,9 +33,9 @@ def _saw(f, t):
     return 2 * ((f * t) % 1.0) - 1
 
 
-def pista(dur, semilla=0, golpes=()):
+def pista(dur, semilla=0, golpes=(), bpm=None, bucle=False):
     rng = np.random.default_rng(semilla)
-    bpm = [140, 136, 144, 132][semilla % 4]
+    bpm = bpm or [140, 136, 144, 132][semilla % 4]
     tonica = 45 + [0, 2, -2, 3, 5][semilla % 5]                                 # A2 y vecinas
     prog = PROGRESIONES[semilla % len(PROGRESIONES)]
     n = int(dur * SR); t = np.arange(n) / SR
@@ -108,7 +108,7 @@ def pista(dur, semilla=0, golpes=()):
             campana[a:a + L] += (np.sin(2 * np.pi * hz(raiz + m) * tt) + 0.3 * np.sin(2 * np.pi * hz(raiz + m) * 3 * tt)) * np.exp(-tt * 6) * 0.07
 
     # --- intro: primeros 2 compases solo pad + campana (entra la base después)
-    entrada = np.clip((t - 2 * compas) / 0.05, 0, 1).astype(np.float32)
+    entrada = np.ones(n, np.float32) if bucle else np.clip((t - 2 * compas) / 0.05, 0, 1).astype(np.float32)
     # --- ducking del pad con el bombo (sidechain)
     duck = 1 - 0.45 * np.clip(_lp_rapido(np.abs(bajo), 30) * 3, 0, 1)
     out = pad * duck * 0.9 + campana + (bajo + perc) * entrada
@@ -127,9 +127,22 @@ def pista(dur, semilla=0, golpes=()):
             tt = np.arange(L2) / SR
             f = 55 * (1 + 2 * np.exp(-tt * 25))
             out[a1:a1 + L2] += np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tt * 3) * 0.7
-    fin = np.clip((dur - t) / 1.2, 0, 1)
-    out *= fin
+    if not bucle:
+        fin = np.clip((dur - t) / 1.2, 0, 1)
+        out *= fin
     return (np.tanh(out * 1.3) * 0.85).astype(np.float32)
+
+
+def bucle(dur, semilla=0):
+    """29/11 (IA de YouTube: 'base instrumental de tensión en bucle perfecto', sin voces): pista que encaja EXACTO en el video
+    (120 BPM → 6 s = 3 compases) y cuyas colas se pliegan al principio, así el loop no tiene costura."""
+    extra = 1.5
+    x = pista(dur + extra, semilla, bpm=120, bucle=True)
+    n = int(dur * SR)
+    out = x[:n].copy()
+    cola = x[n:]
+    out[:len(cola)] += cola * np.linspace(1, 0, len(cola)).astype(np.float32)
+    return (np.tanh(out * 1.05) * 0.85).astype(np.float32)
 
 
 if __name__ == "__main__":

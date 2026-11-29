@@ -16,6 +16,7 @@ from pathlib import Path
 
 import cv2
 import numpy as np
+import ritmo as RT
 from PIL import Image, ImageDraw, ImageFilter
 
 import caras_find as CF
@@ -90,7 +91,7 @@ def main(guion):
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                           "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", str(mudo)], stdin=subprocess.PIPE)
     for f in range(int(round(dur * FPS))):
-        t = f / FPS
+        t = RT.tau(f / FPS, dur, encajes)                                      # 29/11 ritmo v2: arranca lejos del acierto y acelera
         im = fondo.copy()
         a0 = base + vel * t
         capas = []
@@ -120,7 +121,7 @@ def main(guion):
     k = 0.0
     while k < dur:
         add(k, M.golpe(0.05), 0.3); k += paso / abs(vel)
-    for e in encajes:
+    for e in RT.a_real(encajes, dur):
         add(e, M.ding(0.6), 0.6); add(e, M.boom(0.5), 0.4)
     add(0, G.silbato(sr), 1.0)
     mu = P.musica(g, dur)

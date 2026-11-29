@@ -170,9 +170,20 @@ def cartel_gancho(im, txt, cy, pop=1.0):
 
 
 def capa(im, t, dur, tx, cy, ancho_max=1000, tam=88, sin_fin=False, grande=True):
+    if os.environ.get("TEXTO_FIJO"):                                           # 29/11 ritmo v2 (IA de YouTube): UNA línea fija los 6 s
+        return capa_fija(im, os.environ["TEXTO_FIJO"], cy, ancho_max)
     if os.environ.get("GANCHO_LIMPIO") == "1":                                 # 22/11 prueba A/B "versión limpia" (CEO + IA de YouTube)
         return capa_limpia(im, t, tx, cy, ancho_max)
     return _capa(im, t, dur, tx, cy, ancho_max, tam, sin_fin, grande)
+
+
+def capa_fija(im, txt, cy, ancho_max=1000):
+    """29/11: una sola línea arriba, fija todo el video (provoca al hincha → comentarios); no tapa el juego, sin CTA ni cartel final."""
+    capa_ = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    cartel(capa_, txt, cy, min(ancho_max, 980), 58, 1.0)
+    if im.mode == "RGBA":
+        im.alpha_composite(capa_); return im
+    base = im.convert("RGBA"); base.alpha_composite(capa_); im.paste(base.convert(im.mode)); return im
 
 
 def capa_limpia(im, t, tx, cy, ancho_max=1000):

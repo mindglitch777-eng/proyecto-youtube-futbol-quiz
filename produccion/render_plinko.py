@@ -521,6 +521,11 @@ def cargar(nombre, vol=1.0):
 
 
 def musica(g, dur):
+    import os
+    if os.environ.get("RITMO_V2") == "1" or g.get("musica") == "propia":     # 29/11: sin la voz en español cortada; base propia en loop
+        import musica_epica as ME
+        import zlib
+        return ME.bucle(dur, zlib.crc32(str(g.get("id", "")).encode()) % 997)
     import render_stop as RS
     nom = g.get("musica", "trallallero_2")
     m = cargar(nom if nom[-1].isdigit() else nom + "_0", 0.55)

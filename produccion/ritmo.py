@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""
+RITMO V2 (29/11, auditoría cuadro por cuadro de la IA de YouTube + 50 outliers de 5x-100x del nicho "fit / stop challenge").
+Se activa con la variable RITMO_V2=1 (la pone la fábrica). Tres reglas para TODOS los retos de parar:
+1. El cuadro 0 NUNCA muestra el reto resuelto ("PERFECT!", "JACKPOT!", "ESCAPED!"): el video arranca en el punto del ciclo más
+   lejos de cualquier acierto, con todo en movimiento.
+2. ACELERA dentro del video: arranca a 1x, sube hasta 2,2x y en el último 20 % vuelve suave a 1x, así la costura del loop no se
+   nota (misma posición y misma velocidad en el último y el primer cuadro → lo repiten 2-3 veces sin darse cuenta).
+3. Todo dura 6,0 s (lo fija la fábrica: el promedio de los outliers del nicho es 6,06 s).
+Uso en un renderer: t_video = ritmo.tau(t_real, dur, eventos) para dibujar; eventos_audio = ritmo.a_real(eventos, dur) para el sonido.
+"""
+import bisect
+import os
+
+N = 2000
+
+
+def activo():
+    return os.environ.get("RITMO_V2") == "1"
+
+
+def _vel(u):
+    """Velocidad relativa en la fracción u del video: 1x → 2,2x (0-80 %) → vuelve a 1x (80-100 %), sin saltos."""
+    def suave(x):
+        x = min(max(x, 0.0), 1.0); return x * x * (3 - 2 * x)
+    return 1.0 + 1.2 * suave(u / 0.8) if u < 0.8 else 2.2 - 1.2 * suave((u - 0.8) / 0.2)
+
+
+_TABLA = [0.0]
+for i in range(1, N + 1):
+    _TABLA.append(_TABLA[-1] + (_vel((i - 0.5) / N)) / N)
+_TOT = _TABLA[-1]
+_TABLA = [x / _TOT for x in _TABLA]                                          # W(u): fracción real → fracción del ciclo (0→0, 1→1)
+
+
+def _W(u):
+    u = min(max(u, 0.0), 1.0); i = min(int(u * N), N - 1); f = u * N - i
+    return _TABLA[i] + (_TABLA[i + 1] - _TABLA[i]) * f
+
+
+def _Winv(y):
+    y = min(max(y, 0.0), 1.0); i = max(1, bisect.bisect_left(_TABLA, y)); i = min(i, N)
+    a, b = _TABLA[i - 1], _TABLA[i]
+    return ((i - 1) + ((y - a) / (b - a) if b > a else 0)) / N
+
+
+def _tiempo(e):
+    return e[0] if isinstance(e, (list, tuple)) else e
+
+
+def offset(dur, eventos):
+    """El punto del ciclo más lejos de cualquier acierto (ahí arranca el cuadro 0)."""
+    ts = sorted({_tiempo(e) % dur for e in eventos})
+    if not ts:
+        return 0.0
+    if len(ts) == 1:
+        return (ts[0] + dur / 2) % dur
+    gaps = [((ts[(i + 1) % len(ts)] - ts[i]) % dur or dur, ts[i]) for i in range(len(ts))]
+    g, a = max(gaps)
+    return (a + g / 2) % dur
+
+
+def tau(t, dur, eventos):
+    """Tiempo 'del ciclo' que hay que dibujar en el segundo real t."""
+    if not activo():
+        return t
+    return (offset(dur, eventos) + dur * _W(t / dur)) % dur
+
+
+def a_real(eventos, dur):
+    """Pasa los eventos (aciertos, en tiempo del ciclo) a segundos reales del video, para que el sonido caiga donde se ve."""
+    if not activo():
+        return eventos
+    o = offset(dur, eventos)
+    out = []
+    for e in eventos:
+        tr = dur * _Winv(((_tiempo(e) - o) % dur) / dur)
+        out.append((tr,) + tuple(e[1:]) if isinstance(e, (list, tuple)) else tr)
+    return sorted(out, key=_tiempo)
