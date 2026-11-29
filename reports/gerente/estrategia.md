@@ -26,6 +26,7 @@ Un formato nuevo que no cumpla TODAS no se presenta. Las implementa `produccion/
 9. **Título corto de reto** con 1 jugador y solo "#football #shorts" (`fabrica.TIT_V2`).
 10. **Caras y cuerpos GRANDES** (que ocupen 60-80 % de la pantalla), solo jugadores MUY famosos.
 Mostrá en la propuesta el cuadro 0, un cuadro en el acierto (sin aviso) y el último (igual al 0).
+**Actualización 29/11 noche (2.ª respuesta de la IA de YouTube, medidas exactas):** el objetivo pasa **3 veces** en 6 s (lenta ~180 ms, media ~140 ms, rápida ~110 ms); **marco objetivo** rojo neón #FF1E38 fijo desde el cuadro 0 que se pone **verde #00FF66 solo en los 4-5 cuadros del acierto** (`ritmo.marco`); texto en **2 líneas blancas con borde negro en Y 230-420**, margen 90 px; **nada importante debajo de Y=1450** (lo tapa la interfaz); objetivo centrado en X=540, Y 460-1420; piezas vecinas al 30 %; fondo desenfocado 10 px + viñeta 30 %; ding solo en el objetivo correcto. Plan: 6 por día (14:00, 16:30, 18:30, 20:00, 21:30, 23:30), CONVEYOR 2 por día, ESCAPE 1 por día, GOALS BY AGE 3 por semana (45 s), máximo 4 del mismo formato por día y variando colores/escenarios (riesgo de "contenido repetitivo" para monetizar).
 
 **21/11 · INGENIERO: DE DÓNDE SALEN LOS FORMATOS (y ahorro de créditos).** Antes de investigar por tu cuenta, leé SOLO el informe más
 nuevo de `reports/dossier/` (investigación diaria sin Claude): ideas ordenadas por puntaje, **olas confirmadas** (misma mecánica en

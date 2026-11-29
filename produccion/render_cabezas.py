@@ -104,7 +104,8 @@ def main(guion):
             im.alpha_composite(rot, (int(px - rot.width / 2), int(py - rot.height / 2)))
         d = ImageDraw.Draw(im)
         num = int(((a0 - base) % 360) // paso) % n + 1
-        P.texto(d, (110, 300), f"{num}.", 150, (255, 255, 255), 13, (230, 30, 30))
+        if not RT.activo():
+            P.texto(d, (110, 300), f"{num}.", 150, (255, 255, 255), 13, (230, 30, 30))
         tras = min(((t - e) % dur) for e in encajes)
         if tras < 0.1 and not RT.activo():                                                    # 15/11: PERFECT FIT! solo mientras calza (antes 0,5 s)
             if tras < 0.12:

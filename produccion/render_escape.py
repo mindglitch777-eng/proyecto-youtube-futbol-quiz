@@ -28,8 +28,10 @@ import render_rueda as R
 ROOT = Path(__file__).resolve().parent
 W, H, FPS = R.W, R.H, R.FPS
 JAULAS = [200, 540, 880]               # centro de cada jaula
-J_TOP, J_BOT, J_W = 900, 1640, 300
-RIEL_Y, RIEL_X0, RIEL_X1 = 720, 110, 970
+import os as _os
+_V2 = _os.environ.get("RITMO_V2") == "1"                                       # 29/11: nada debajo de Y=1450 (lo tapa la interfaz)
+J_TOP, J_BOT, J_W = (740, 1380, 300) if _V2 else (900, 1640, 300)
+RIEL_Y, RIEL_X0, RIEL_X1 = (560 if _V2 else 720), 110, 970
 
 
 def x_llave(g, t):

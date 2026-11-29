@@ -592,6 +592,7 @@ def guion_goles(gid, rng, V, fecha):
     pal = V.contadores.setdefault("goles_paleta", [])
     paleta = min(range(6), key=lambda k: (pal[-4:].count(k), rng.random())); pal.append(paleta); del pal[:-12]
     return dict(id=gid, jugadores=e["jugadores"], estadistica=e["estadistica"], desde=e["desde"], **({"hasta": e["hasta"]} if e.get("hasta") else {}),
+                duracion_objetivo=45,                                         # 29/11 IA de YouTube: 42-48 s (antes 60-70)
                 seg_por_edad=round(rng.uniform(2.25, 2.55), 2), semilla=rng.randint(0, 999), paleta=paleta,
                 titulo=e["titulo"], subtitulo=e["subtitulo"], yt=e["yt"], clave=e["clave"])
 
@@ -1113,8 +1114,13 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
                 g["dur"] = 6.0                                                # promedio de los outliers del nicho: 6,06 s
             g["texto_fijo"] = "99.9% FAIL ON 1st TRY · " + (f"{ns[0].upper()} OR {ns[1].upper()}?" if len(ns) >= 2 else
                                                              f"{ns[0].upper()}?" if ns else "CAN YOU?")
+            fijado = rng.choice(["Be honest: how many tries did it take you? 👀 (1st try = 🐐)",
+                                 f"{ns[0] if ns else 'Yamal'} or {ns[1] if len(ns) > 1 else 'Mbappé'} — who is better right now? Reply below 👇",
+                                 "Only 1% can pause on the green frame 🟢 Comment your tries!",
+                                 "Next player? Most liked comment gets the next challenge ⚽🔥"])
             titulo = titulo_v2(tipo, ns, rng)
-            g = endurecer(g)                                                  # 29/11 CEO: TODOS un nivel más difíciles ("en los virales se intenta más")
+            if isinstance(g.get("vueltas"), int) and tipo in ("rueda", "cinta", "cabezas", "slot"):
+                g["vueltas"] = 3                                              # 29/11 IA de YouTube: el objetivo pasa 3 veces en 6 s (lenta, media, rápida)
             # 29/11 CEO: 1 de cada 3 = NIVEL IMPOSIBLE (se mide). Fijo por día y lugar (no depende de la memoria): 2 de 6 por día.
             if (dia.toordinal() + sum(1 for m_ in manifiesto if m_["fecha"] == dia.isoformat())) % 3 == 0:
                 g = endurecer(g); g["imposible"] = True

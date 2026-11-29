@@ -25,9 +25,9 @@ from comun import CONFIG, cargar, etapa, guardar
 # 18/11 DECISIÓN DEL CEO: volvemos a 6 por día SOLO con lo que rinde muy bien. CONVEYOR (2 de 2 videos de 19-23 K) sale todos los
 # días; STOP ON YOUR FAVORITE (17 K) también; WHEEL y HEAD FIT (cansados) se turnan: un día cada uno. 3 lugares de prueba para lo
 # que rinde + estrenos de formatos nuevos (lo nuevo pega más: CONVEYOR, FAVORITE y HEAD FIT hicieron sus mejores números al debut).
-GRILLA = [("13:00", "prueba", None), ("15:00", "favorito", None), ("17:00", "prueba", None),
-          ("20:00", "prueba", None), ("21:30", "cinta", None), ("23:00", "prueba", None)]   # 29/11 CEO: WHEEL deja de ser fijo (1,24x, se cansó); el cerebro elige   # WHEEL aguanta (mediana 7,3 K después del debut); HEAD FIT pasa a prueba   # 07/11: la noche rinde 4-7 veces más   # 06/11: HEAD FIT fijo (23.514 vistas en su 1.er video)
-FIJOS = {"cinta", "favorito"}                                                 # 29/11: WHEEL pasa a rotación                                         # 18/11: lugar fijo todos los días
+GRILLA = [("14:00", "cinta", None), ("16:30", "prueba", None), ("18:30", "escape", None),
+          ("20:00", "prueba", None), ("21:30", "cinta", None), ("23:30", "prueba", None)]   # 29/11 IA de YouTube: horarios EE. UU. (14-20 h) + Indonesia (21:30 y 23:30); CONVEYOR 2 por día, ESCAPE 1 por día   # 29/11 CEO: WHEEL deja de ser fijo (1,24x, se cansó); el cerebro elige   # WHEEL aguanta (mediana 7,3 K después del debut); HEAD FIT pasa a prueba   # 07/11: la noche rinde 4-7 veces más   # 06/11: HEAD FIT fijo (23.514 vistas en su 1.er video)
+FIJOS = {"cinta", "escape"}                                                 # 29/11: WHEEL pasa a rotación                                         # 18/11: lugar fijo todos los días
 VARIANTES = {"cinta", "piernas", "slot"}
 # 15/11 (auditoría B2): FAMILIAS. El público se cansa de la MECÁNICA, no solo del formato: máximo 2 por familia por día.
 FAMILIAS = {"rueda": "WHEEL", "piernas": "WHEEL", "cinta": "WHEEL",
@@ -177,7 +177,7 @@ def main(inicio=None, dias=7):
     for h_ in horas_orden[len(fijos):]:
         nueva.append((h_, "prueba", None))
     con_datos = sum(1 for g in grilla if (hrs.get(g[0][:2]) or {}).get("videos", 0) >= 2 or (M and (M["horas"].get(g[0][:5]) or {}).get("videos", 0) >= 2))
-    GRILLA_SEMANA = sorted(nueva) if con_datos >= 4 else grilla                 # sin datos suficientes: la grilla de noche fija
+    GRILLA_SEMANA = grilla                                                     # 29/11: horarios fijos de la IA de YouTube (CONVEYOR separados: 14:00 y 21:30)
     try:                                                                       # 22/11 MODO SERIE (serie.py): lo que pegó se repite 5 días
         import serie as SERIE
         SERIE.actualizar()

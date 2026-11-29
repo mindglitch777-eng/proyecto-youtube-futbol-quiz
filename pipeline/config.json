@@ -217,9 +217,9 @@
    "nota": "18/11 CEO: solo formatos que rinden muy bien (SIUUU 664-1.305). En pausa; puede volver rehecho más difícil."
   },
   "penal": {
-   "listo": true,
+   "listo": false,
    "max_semana": 2,
-   "nota": "16/11 Gerente: máx. 2 por semana hasta que tenga variantes visuales (originalidad 68: sus videos salen casi idénticos entre sí, distancia 0-6). Revisar 23/11.",
+   "nota": "16/11 Gerente: máx. 2 por semana hasta que tenga variantes visuales (originalidad 68: sus videos salen casi idénticos entre sí, distancia 0-6). Revisar 23/11. 29/11: SALE (ranking de la IA de YouTube, últimos 14 días: puesto 7).",
    "tope_duro": true
   },
   "balon": {
@@ -287,17 +287,18 @@
    "listo": true,
    "max_semana": 3,
    "nota": "13/11 variante de HEAD FIT: tragamonedas de cabezas de 6 superestrellas que desemboca en el cuello de una estrella; JACKPOT + monedas. Propuesta p002; entra cuando el CEO apruebe. 13/11: APROBADO por el CEO (Issue #7); en rotación, máx. 1 variante por día.",
-   "estreno_hasta": "2026-11-22"
+   "estreno_hasta": "2026-11-22",
+   "tope_duro": true
   },
   "favorito": {
-   "listo": true,
+   "listo": false,
    "estreno_hasta": "2026-11-24",
-   "nota": "15/11 idea aprobada por el CEO (mercado 1,3 M). Estreno: 3 lugares asegurados la 1.ª semana."
+   "nota": "15/11 idea aprobada por el CEO (mercado 1,3 M). Estreno: 3 lugares asegurados la 1.ª semana. 29/11: SALE (ranking de la IA de YouTube, últimos 14 días: 61 % eligió verlo, 9,4 K (puesto 6))."
   },
   "vs": {
-   "listo": true,
+   "listo": false,
    "max_semana": 4,
-   "nota": "18/11: el CEO pidió 'más difícil, más rápido' (#14): 4 idas en 7 s y zona dorada 0,94. Estreno: 3 lugares asegurados la 1.ª semana.",
+   "nota": "18/11: el CEO pidió 'más difícil, más rápido' (#14): 4 idas en 7 s y zona dorada 0,94. Estreno: 3 lugares asegurados la 1.ª semana. 29/11: SALE (ranking de la IA de YouTube, últimos 14 días: 'gold zone' 6,7 K (puesto 7)).",
    "estreno_hasta": "2026-11-25"
   },
   "escape": {
@@ -314,14 +315,14 @@
   },
   "goles": {
    "listo": true,
-   "max_semana": 4,
-   "estreno_hasta": "2026-11-26",
-   "nota": "19/11 pedido del CEO (idea de la investigación 2.0: un video así hizo 6,45 M). Carrera de goles REALES por edad (Wikipedia) con la línea del año y burbujas +N. Sistema dinámico: goles_catalogo.py (60 escenarios: grupos × estadísticas × 'a la misma edad'), nunca repite hasta agotar el catálogo; varía paleta, música original y ritmo. ~60-70 s."
+   "max_semana": 3,
+   "nota": "19/11 pedido del CEO (idea de la investigación 2.0: un video así hizo 6,45 M). Carrera de goles REALES por edad (Wikipedia) con la línea del año y burbujas +N. Sistema dinámico: goles_catalogo.py (60 escenarios: grupos × estadísticas × 'a la misma edad'), nunca repite hasta agotar el catálogo; varía paleta, música original y ritmo. ~60-70 s.",
+   "tope_duro": true
   },
   "anillos": {
-   "listo": true,
+   "listo": false,
    "max_semana": 4,
-   "nota": "23/11 idea n.º 1 (caras que giran y encajan) con vuelta propia: la cara gigante de una estrella en 3 anillos que giran; pausar cuando queda armada (PERFECT FACE! solo mientras está armada). Propuesta con prototipo; entra cuando el CEO apruebe. 24/11: APROBADO por el CEO (#17); estreno hasta el 01/12.",
+   "nota": "23/11 idea n.º 1 (caras que giran y encajan) con vuelta propia: la cara gigante de una estrella en 3 anillos que giran; pausar cuando queda armada (PERFECT FACE! solo mientras está armada). Propuesta con prototipo; entra cuando el CEO apruebe. 24/11: APROBADO por el CEO (#17); estreno hasta el 01/12. 29/11: SALE (ranking de la IA de YouTube, últimos 14 días: 'spinning face' puesto 7).",
    "estreno_hasta": "2026-12-01"
   }
  }

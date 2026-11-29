@@ -133,7 +133,9 @@ def cuadro(g, A, t, enc):
         if abs(dx) < abs(cerca[1]):
             cerca = (k, dx)
         foco = max(0.0, 1 - abs(dx) / PASO)
-        if foco < 0.9:                                                         # los que no están sobre las piernas, apagados
+        if foco < 0.9 and RT.activo():                                        # 29/11 v2 (IA de YouTube): los de los costados al 30 %
+            img = img.copy(); img.putalpha(img.split()[3].point(lambda v: int(v * 0.3)))
+        elif foco < 0.9:                                                       # los que no están sobre las piernas, apagados
             osc = 0.55 + 0.45 * foco
             r_, g_, b_, a_ = img.split()
             img = Image.merge("RGBA", [c.point(lambda v, o=osc: int(v * o)) for c in (r_, g_, b_)] + [a_])
@@ -142,8 +144,13 @@ def cuadro(g, A, t, enc):
         d.line([(hx, A["riel_y"] + 20), (hx, top + 14)], fill=(200, 205, 215), width=6)       # el gancho
         d.arc([hx - 22, A["riel_y"] + 4, hx + 22, A["riel_y"] + 40], 200, 340, fill=(200, 205, 215), width=6)
         im.alpha_composite(img, (x, top))
+    if RT.activo():                                                            # marco objetivo rojo → verde solo en el acierto
+        alto = max(p.height for p, _ in A["piezas"]); ancho = max(p.width for p, _ in A["piezas"])
+        RT.marco(im, (cx - min(ancho, 560) / 2 - 14, A["cint_y"] + 8 - alto - 14, cx + min(ancho, 560) / 2 + 14, A["cint_y"] + 30),
+                 tras < q + 0.06)
     d = ImageDraw.Draw(im)
-    P.texto(d, (110, A["riel_y"] - 110), f"{cerca[0] + 1}.", 150, (255, 255, 255), 13, (230, 30, 30))
+    if not RT.activo():
+        P.texto(d, (110, A["riel_y"] - 110), f"{cerca[0] + 1}.", 150, (255, 255, 255), 13, (230, 30, 30))
     if verde:
         if tras < 0.15 and not RT.activo():                                   # 29/11 v2: sin aviso visual del acierto (hay que pausar)
             im.alpha_composite(Image.new("RGBA", (W, H), (60, 230, 90, int(55 * (1 - tras / 0.15)))))
@@ -151,7 +158,7 @@ def cuadro(g, A, t, enc):
         d = ImageDraw.Draw(im)
         if not RT.activo():
             P.texto(d, (W / 2, 1860), "PERFECT!", int(110 * min(1, 0.6 + tras * 4)) + 1, (255, 230, 40), 12)
-    else:
+    elif not RT.activo():                                                      # v2: nada debajo de Y=1450 (lo tapa la interfaz)
         P.texto(d, (W / 2, 1860), g["nombre"].upper(), 66, (255, 255, 255), 10, (20, 20, 30))
     import gancho as G
     im = G.capa(im, t, g["dur"], A["textos"], 120, sin_fin=True) or im

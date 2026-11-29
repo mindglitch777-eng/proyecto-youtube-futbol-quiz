@@ -98,6 +98,15 @@ def fondo(nombre=None):
                 rr, gg, bb, aa = im.split()
                 im = Image.merge("RGBA", [rr.point(lambda x, k=r_: min(255, int(x * k))), gg.point(lambda x, k=g_: min(255, int(x * k))),
                                           bb.point(lambda x, k=b_: min(255, int(x * k))), aa])
+        import os
+        if os.environ.get("RITMO_V2") == "1":                                  # 29/11 (IA de YouTube): fondo desenfocado 10 px + viñeta 30 %
+            from PIL import ImageFilter
+            im = im.filter(ImageFilter.GaussianBlur(10))
+            yy, xx = np.mgrid[0:H, 0:W]
+            dist = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
+            vin = Image.fromarray((np.clip((dist - 0.55) / 0.6, 0, 1) * 0.32 * 255).astype(np.uint8))
+            negro = Image.new("RGBA", (W, H), (0, 0, 0, 255)); negro.putalpha(vin)
+            im.alpha_composite(negro)
         return im
     import render_rueda_fondo as RF
     return RF.dibujado()
@@ -149,6 +158,10 @@ def encajes(g, A):
     return out
 
 
+def dur_ciclo(g):
+    return g["dur"]
+
+
 def cuadro(g, A, t, enc):
     im = A["fondo"].copy()
     cx, cy = A["centro"]
@@ -165,9 +178,14 @@ def cuadro(g, A, t, enc):
         capas.append((abajo, rot, px, py))
     for _, rot, px, py in sorted(capas, key=lambda c: c[0]):
         im.alpha_composite(rot, (int(px - rot.width / 2), int(py - rot.height / 2)))
+    if RT.activo():                                                            # 29/11 v2: marco objetivo en la zona de encaje (abajo)
+        hmax = max(p.height for p, _ in A["piezas"]); wmax = min(560, max(p.width for p, _ in A["piezas"]))
+        ok = any(-0.03 <= ((t - te + dur_ciclo(g) / 2) % dur_ciclo(g)) - dur_ciclo(g) / 2 < 0.12 for te in enc)
+        RT.marco(im, (cx - wmax / 2 - 14, cy + A["r"] - hmax / 2 - 14, cx + wmax / 2 + 14, cy + A["r"] + hmax / 2 + 14), ok)
     d = ImageDraw.Draw(im)
     num = int(((a0 - angulo(g, A, 0)) % 360) // paso) % n + 1
-    P.texto(d, (110, 260), f"{num}.", 150, (255, 255, 255), 13, (230, 30, 30))
+    if not RT.activo():                                                        # v2: el número chocaba con el texto fijo
+        P.texto(d, (110, 260), f"{num}.", 150, (255, 255, 255), 13, (230, 30, 30))
     for te in enc:
         e = t - te
         if -0.03 <= e < 0.1 and not RT.activo():                                              # 15/11: PERFECT! solo mientras calza (antes 0,55 s: salía con otro jugador)

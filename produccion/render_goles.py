@@ -140,6 +140,8 @@ class Video:
         self.hasta = min(g.get("hasta", 99), max(j["edad_max"] for j in self.js))
         self.seleccion = g.get("estadistica") == "seleccion"
         self.spe = g.get("seg_por_edad", 2.3)
+        if g.get("duracion_objetivo"):                                         # 29/11: que entre en ~45 s
+            self.spe = max(1.2, min(self.spe, (g["duracion_objetivo"] - INTRO - OUTRO) / (self.hasta - self.desde + 1)))
         self.dur = round(INTRO + (self.hasta - self.desde + 1) * self.spe + OUTRO, 2)
         self.fondo = self.armar_fondo()
         self.y0 = Y0 + (4 - len(self.js)) * FILA / 2                          # con 2-3 jugadores las barras quedan centradas

@@ -178,9 +178,17 @@ def capa(im, t, dur, tx, cy, ancho_max=1000, tam=88, sin_fin=False, grande=True)
 
 
 def capa_fija(im, txt, cy, ancho_max=1000):
-    """29/11: una sola línea arriba, fija todo el video (provoca al hincha → comentarios); no tapa el juego, sin CTA ni cartel final."""
+    """29/11 (IA de YouTube): texto fijo todo el video en 2 líneas cortas, blanco con borde negro, en la zona segura (Y 230-420,
+    margen 90 px), sin caja amarilla que le robe espacio al jugador; sin CTA ni cartel final."""
     capa_ = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    cartel(capa_, txt, cy, min(ancho_max, 980), 58, 1.0)
+    d = ImageDraw.Draw(capa_)
+    lineas = [x.strip() for x in sin_emojis(txt).split("·")][:2]
+    for i, l in enumerate(lineas):
+        tam = 70
+        while tam > 34 and _fuente(tam).getlength(l) > 900:
+            tam -= 2
+        y = 285 + i * 95
+        d.text((im.size[0] / 2, y), l, font=_fuente(tam), fill=(255, 255, 255), anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0))
     if im.mode == "RGBA":
         im.alpha_composite(capa_); return im
     base = im.convert("RGBA"); base.alpha_composite(capa_); im.paste(base.convert(im.mode)); return im

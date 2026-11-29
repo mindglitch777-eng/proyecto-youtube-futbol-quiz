@@ -31,9 +31,9 @@ import render_rueda as R
 
 ROOT = Path(__file__).resolve().parent
 W, H, FPS = 1080, 1920, 30
-PASO = 370 if os.environ.get("GANCHO_LIMPIO") == "1" else 300   # 22/11 versión limpia: rodillo más grande
+PASO = 300 if os.environ.get("RITMO_V2") == "1" else (370 if os.environ.get("GANCHO_LIMPIO") == "1" else 300)   # 22/11 versión limpia: rodillo más grande
 _PASO_VIEJO = 300                      # alto de cada casilla del rodillo
-VENT = 280 if os.environ.get("GANCHO_LIMPIO") == "1" else 230                      # medio ancho de la ventana
+VENT = 280 if (os.environ.get("GANCHO_LIMPIO") == "1" or os.environ.get("RITMO_V2") == "1") else 230                      # medio ancho de la ventana
 DORADO = (255, 196, 30)
 QUIETO = 0.4                    # fracción de cada casilla en que el rodillo se frena (avanza a saltos, como una tragamonedas)
 
@@ -47,6 +47,8 @@ def armar(g):
     k_ok = g.get("pos_correcto", 2); piezas.insert(k_ok, RC.cabeza(g["clave"]))
     y_fit = cuello - max(p[1] for p in piezas)                                 # tope de la casilla de abajo (la que calza)
     win_top = int(y_fit - PASO - 40)
+    if os.environ.get("RITMO_V2") == "1":                                     # 29/11: que el cartel de la máquina no choque con el texto fijo (Y≤420)
+        win_top = max(win_top, 560)
     return dict(fondo=fondo, cuerpo=cu, x_cu=int(W / 2 - cx_cu), y_cu=y_cu, cuello=cuello, piezas=piezas, correcto=k_ok,
                 win_top=win_top, win_bot=int(cuello + 6), luces=luces(win_top, cuello))
 
@@ -140,7 +142,8 @@ def cuadro(g, A, t, enc, MON):
     im.alpha_composite(A["cuerpo"], (A["x_cu"], A["y_cu"]))
     im.alpha_composite(capa)
     d = ImageDraw.Draw(im)
-    P.texto(d, (110, 300), f"{cerca[0] + 1}.", 150, (255, 255, 255), 13, (230, 30, 30))
+    if not RT.activo():
+        P.texto(d, (110, 300), f"{cerca[0] + 1}.", 150, (255, 255, 255), 13, (230, 30, 30))
     if luces_on:                                                               # lluvia de monedas desde los costados del gabinete
         if tras < 0.12:                                                        # (nunca tapan la cara que calzó)
             im.alpha_composite(Image.new("RGBA", (W, H), (255, 220, 60, int(70 * (1 - tras / 0.12)))))
@@ -154,7 +157,8 @@ def cuadro(g, A, t, enc, MON):
     if premio and not RT.activo():
         P.texto(d, (W / 2, 1760), "PERFECT FIT!", int(110 * min(1, 0.6 + tras * 3)), (255, 230, 40), 12)
     else:
-        P.texto(d, (W / 2, 1860), g["nombre"].upper(), 62, (255, 255, 255), 9, (20, 20, 30))
+        if not RT.activo():                                                    # v2: nada debajo de Y=1450
+            P.texto(d, (W / 2, 1860), g["nombre"].upper(), 62, (255, 255, 255), 9, (20, 20, 30))
     im = G.capa(im, t, g["dur"], A["textos"], 120, sin_fin=True) or im
     return im.convert("RGB")
 

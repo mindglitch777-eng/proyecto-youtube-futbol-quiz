@@ -77,3 +77,18 @@ def a_real(eventos, dur):
         tr = dur * _Winv(((_tiempo(e) - o) % dur) / dur)
         out.append((tr,) + tuple(e[1:]) if isinstance(e, (list, tuple)) else tr)
     return sorted(out, key=_tiempo)
+
+
+def marco(im, caja, acierto):
+    """29/11 (IA de YouTube, virales de +10 M): marco objetivo fijo desde el cuadro 0 alrededor de la zona de encaje.
+    Rojo neón (#FF1E38) cuando no calza; VERDE neón (#00FF66) solo en los 4-5 cuadros del acierto (recompensa al pausar).
+    Grosor 9 px con brillo exterior suave; esquinas redondeadas 24 px."""
+    from PIL import Image, ImageDraw, ImageFilter
+    col = (0, 255, 102) if acierto else (255, 30, 56)
+    x0, y0, x1, y1 = [int(v) for v in caja]
+    glow = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(glow).rounded_rectangle([x0, y0, x1, y1], 24, outline=col + (200,), width=22)
+    glow = glow.filter(ImageFilter.GaussianBlur(12))
+    im.alpha_composite(glow)
+    ImageDraw.Draw(im).rounded_rectangle([x0, y0, x1, y1], 24, outline=col + (255,), width=9)
+    return im
