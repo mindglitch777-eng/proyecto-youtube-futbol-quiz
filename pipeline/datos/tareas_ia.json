@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-28 23:23",
+ "fecha": "2026-11-29 00:57",
  "tareas": [
   {
    "id": "ola-X2pLfT-C7AQ",
@@ -21,17 +21,17 @@
    "que": "Construir e implementar el nuevo formato «Photo Frame Silhouette Fit»: un marco con la silueta del Balón de Oro por donde pasan cabezas recortadas de superestrellas a gran velocidad para pausar en el segundo exacto."
   },
   {
-   "id": "recambio-2026-11-28",
+   "id": "recambio-2026-11-29",
    "prioridad": 3,
    "tipo": "RECAMBIO",
-   "que": "Hay 6 formatos fuertes en rotación (cinta, goles, escape, slot, rueda, vs) y se cansan balon. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
+   "que": "Hay 6 formatos fuertes en rotación (cinta, goles, escape, slot, vs, rueda) y se cansan balon. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
    "fuertes": [
     "cinta",
     "goles",
     "escape",
     "slot",
-    "rueda",
-    "vs"
+    "vs",
+    "rueda"
    ],
    "cansados": [
     "balon"
