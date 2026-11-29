@@ -3084,6 +3084,16 @@
    [
     "cristiano_ronaldo_14",
     "3",
+    "lamine_yamal",
+    "neymar",
+    "erling_haaland",
+    "lionel_messi",
+    "vin_cius_j_nior",
+    "kylian_mbapp"
+   ],
+   [
+    "cristiano_ronaldo_14",
+    "3",
     "neymar",
     "lionel_messi",
     "vin_cius_j_nior",
@@ -3217,16 +3227,6 @@
    [
     "lamine_yamal_10",
     "2",
-    "erling_haaland",
-    "kylian_mbapp",
-    "lionel_messi",
-    "cristiano_ronaldo",
-    "vin_cius_j_nior",
-    "neymar"
-   ],
-   [
-    "lamine_yamal_10",
-    "2",
     "kylian_mbapp",
     "vin_cius_j_nior",
     "lionel_messi",
@@ -3304,16 +3304,6 @@
     "lionel_messi_3",
     "3",
     "vin_cius_j_nior",
-    "kylian_mbapp",
-    "cristiano_ronaldo",
-    "lamine_yamal",
-    "neymar",
-    "erling_haaland"
-   ],
-   [
-    "lionel_messi_3",
-    "3",
-    "vin_cius_j_nior",
     "lamine_yamal",
     "cristiano_ronaldo",
     "erling_haaland",
@@ -3328,6 +3318,16 @@
     "lamine_yamal",
     "vin_cius_j_nior",
     "cristiano_ronaldo"
+   ],
+   [
+    "lionel_messi_3",
+    "5",
+    "kylian_mbapp",
+    "vin_cius_j_nior",
+    "cristiano_ronaldo",
+    "neymar",
+    "lamine_yamal",
+    "erling_haaland"
    ],
    [
     "lionel_messi_3",
@@ -3351,6 +3351,16 @@
    ],
    [
     "neymar_3",
+    "3",
+    "cristiano_ronaldo",
+    "lamine_yamal",
+    "vin_cius_j_nior",
+    "lionel_messi",
+    "erling_haaland",
+    "kylian_mbapp"
+   ],
+   [
+    "neymar_3",
     "4",
     "erling_haaland",
     "cristiano_ronaldo",
@@ -3366,16 +3376,6 @@
     "cristiano_ronaldo",
     "erling_haaland",
     "lamine_yamal",
-    "kylian_mbapp",
-    "vin_cius_j_nior"
-   ],
-   [
-    "neymar_3",
-    "4",
-    "lionel_messi",
-    "erling_haaland",
-    "lamine_yamal",
-    "cristiano_ronaldo",
     "kylian_mbapp",
     "vin_cius_j_nior"
    ],
@@ -3401,13 +3401,13 @@
   "cinta": [
    [
     "cristiano_ronaldo_14",
-    "2",
+    "1",
+    "kylian_mbapp_0",
+    "lionel_messi_0",
     "erling_haaland_1",
     "neymar_2",
-    "kylian_mbapp_0",
-    "lamine_yamal_0",
-    "lionel_messi_0",
-    "vin_cius_j_nior_3"
+    "vin_cius_j_nior_3",
+    "lamine_yamal_0"
    ],
    [
     "cristiano_ronaldo_14",
@@ -3480,16 +3480,6 @@
     "erling_haaland_3",
     "2",
     "cristiano_ronaldo_0",
-    "lamine_yamal_0",
-    "vin_cius_j_nior_0",
-    "neymar_2",
-    "lionel_messi_0",
-    "kylian_mbapp_0"
-   ],
-   [
-    "erling_haaland_3",
-    "2",
-    "cristiano_ronaldo_0",
     "neymar_2",
     "kylian_mbapp_0",
     "lamine_yamal_0",
@@ -3525,6 +3515,16 @@
     "lionel_messi_0",
     "neymar_2",
     "cristiano_ronaldo_0"
+   ],
+   [
+    "erling_haaland_3",
+    "3",
+    "lionel_messi_0",
+    "vin_cius_j_nior_3",
+    "neymar_2",
+    "kylian_mbapp_0",
+    "cristiano_ronaldo_0",
+    "lamine_yamal_0"
    ],
    [
     "kylian_mbapp_12",
@@ -3682,16 +3682,6 @@
    [
     "lionel_messi_3",
     "1",
-    "erling_haaland_1",
-    "kylian_mbapp_0",
-    "lamine_yamal_0",
-    "neymar_2",
-    "cristiano_ronaldo_0",
-    "vin_cius_j_nior_0"
-   ],
-   [
-    "lionel_messi_3",
-    "1",
     "vin_cius_j_nior_3",
     "neymar_2",
     "kylian_mbapp_0",
@@ -3707,6 +3697,16 @@
     "neymar_2",
     "cristiano_ronaldo_0",
     "lamine_yamal_0"
+   ],
+   [
+    "lionel_messi_3",
+    "3",
+    "lamine_yamal_0",
+    "vin_cius_j_nior_0",
+    "kylian_mbapp_0",
+    "erling_haaland_1",
+    "neymar_2",
+    "cristiano_ronaldo_0"
    ],
    [
     "lionel_messi_3",
@@ -5263,7 +5263,7 @@
    2,
    0,
    2,
-   1,
+   3,
    0
   ],
   "cinta": [
@@ -5316,9 +5316,9 @@
    0,
    1,
    4,
-   5,
-   7,
-   3
+   0,
+   6,
+   7
   ],
   "favorito": [
    3,
@@ -5405,7 +5405,7 @@
    2,
    0,
    1,
-   3
+   2
   ],
   "cano": [
    1,
@@ -5439,8 +5439,8 @@
    0,
    1,
    4,
-   1,
-   4
+   0,
+   2
   ],
   "anillos": [
    1,
@@ -5636,7 +5636,7 @@
    "cristiano_ronaldo",
    "kylian_mbapp",
    "lionel_messi",
-   "lamine_yamal",
+   "cristiano_ronaldo",
    "neymar"
   ],
   "vs_ult": [
@@ -5661,11 +5661,11 @@
    "kylian_mbapp",
    "cristiano_ronaldo",
    "vin_cius_j_nior",
-   "lionel_messi",
    "lamine_yamal",
+   "lionel_messi",
+   "kylian_mbapp",
    "erling_haaland",
-   "neymar",
-   "cristiano_ronaldo"
+   "neymar"
   ],
   "balon_fondo": [
    "estadio_0~espejo~calido",
@@ -5734,9 +5734,9 @@
    "premier|europa|full",
    "madrid|total|full",
    "leyendas|seleccion|full",
-   "yamal|club|edad19",
-   "vinicius|seleccion|edad26",
-   "psg|total|full"
+   "goat|club|full",
+   "big4|liga|full",
+   "barca|europa|full"
   ],
   "goles_paleta": [
    0,
@@ -5750,7 +5750,7 @@
    2,
    1,
    3,
-   0
+   4
   ],
   "vs_fondo": [
    "estadio_0~calido",
@@ -5784,15 +5784,15 @@
    "estadio_6~calido",
    "estadio_6~espejo~calido",
    "estadio_0~espejo",
-   "estadio_6",
-   "estadio_0~frio"
+   "estadio_6~calido",
+   "estadio_0~calido"
   ],
   "limpio_slot": 18,
   "anillos_ult": [
    "erling_haaland",
    "zinedine_zidane",
    "lamine_yamal",
-   "david_beckham"
+   "kylian_mbapp"
   ],
   "anillos_fondo": [
    "estadio_6~espejo",
