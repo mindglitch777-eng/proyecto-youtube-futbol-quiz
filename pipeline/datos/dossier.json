@@ -1,25 +1,25 @@
 {
- "fecha": "2026-11-28",
+ "fecha": "2026-11-29",
  "canales_seguidos": 80,
- "canales_nuevos": 20,
- "revisados": 170,
- "fuera_de_serie": 423,
+ "canales_nuevos": 26,
+ "revisados": 169,
+ "fuera_de_serie": 471,
  "interacciones": {
   "comentar": {
-   "videos": 85,
-   "mediana": 1482151
+   "videos": 77,
+   "mediana": 1442179
   },
   "ninguna": {
-   "videos": 49,
-   "mediana": 1438023
-  },
-  "pausar": {
-   "videos": 14,
-   "mediana": 1277114
+   "videos": 46,
+   "mediana": 1406969
   },
   "elegir": {
    "videos": 13,
-   "mediana": 1720966
+   "mediana": 1315656
+  },
+  "pausar": {
+   "videos": 13,
+   "mediana": 1255867
   },
   "adivinar": {
    "videos": 9,
@@ -27,56 +27,6 @@
   }
  },
  "ideas": [
-  {
-   "id": "X2pLfT-C7AQ",
-   "canal": "pro Rider",
-   "subs": 3650,
-   "nuevo": false,
-   "vistas": 1757700,
-   "ratio": 583.8,
-   "puntaje": 69.16,
-   "nombre_formato": "Photo Frame Silhouette Fit",
-   "mecanica": "Se intentan encajar distintas figuras de futbolistas en la silueta vacía de un portarretratos junto a Georgina. Cada intento fallido se tachará arriba hasta colocar el recorte de Ronaldo que encaja a la perfección.",
-   "primer_segundo": "Se ve la figura de Messi acercándose a un portarretratos con Georgina y una silueta blanca.",
-   "por_que_engancha": "Genera expectativa y satisfacción al ver el encaje perfecto de las piezas junto a la pareja real.",
-   "interaccion": "comentar",
-   "jugadores": [
-    "Lionel Messi",
-    "Erling Haaland",
-    "Lamine Yamal",
-    "Cristiano Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Crear un marco con la silueta del Balón de Oro donde varias cabezas recortadas de superestrellas pasan velozmente y el usuario debe pausar en el momento justo en que la cabeza correcta encaja sobre el trofeo."
-  },
-  {
-   "id": "Fm7lYIYTc4Y",
-   "canal": "pro Rider",
-   "subs": 3650,
-   "nuevo": false,
-   "vistas": 1594556,
-   "ratio": 529.6,
-   "puntaje": 68.1,
-   "nombre_formato": "Keychain Matching",
-   "mecanica": "Se presenta a Cristiano Jr. en un marco con un espacio libre al lado. Se prueban y descartan sucesivamente las figuras de Messi, Mbappé y Georgina hasta colocar la de Cristiano Ronaldo.",
-   "primer_segundo": "Se descarta la figura de Messi con una X roja mientras aparece una silueta vacía al lado de Cristiano Jr.",
-   "por_que_engancha": "Genera expectativa y empatía al buscar la pareja o acompañante perfecto para una figura conocida.",
-   "interaccion": "comentar",
-   "jugadores": [
-    "Lionel Messi",
-    "Kylian Mbappé",
-    "Georgina Rodríguez",
-    "Cristiano Ronaldo",
-    "Erling Haaland",
-    "Cristiano Jr."
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Crear un marco interactivo 2D donde una estrella busca a su dupla ideal; el usuario debe pausar el video en el milisegundo exacto en que pasa la foto de su compañero perfecto."
-  },
   {
    "id": "uvJQQcH5a8s",
    "canal": "Varsha Plays",
@@ -212,28 +162,6 @@
    "idea_para_nosotros": "Hacer un 'Pausa para armar tu outfit legendario' donde camisetas y trajes históricos pasan a alta velocidad y el espectador debe pausar para vestir a su estrella preferida."
   },
   {
-   "id": "R5rZVJDTAtQ",
-   "canal": "funny people",
-   "subs": 14200,
-   "nuevo": false,
-   "vistas": 4237417,
-   "ratio": 120.2,
-   "puntaje": 41.6,
-   "nombre_formato": "Dressing Challenge",
-   "mecanica": "Dos personajes mudan su aspecto y equipamiento a medida que pasan las opciones numeradas del 1 al 4. Al final, se visten con camisetas de fútbol y peinados, cambiando su actitud de enojados a felices.",
-   "primer_segundo": "Se ven dos duchas numeradas arriba a la izquierda y dos hombres sucios y enojados abajo esperando el cambio.",
-   "por_que_engancha": "Genera curiosidad y anticipación por ver cómo quedarán los jugadores tras vestirse y cambiar de expresión.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Lamine Yamal",
-    "Cristiano Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer un quiz de vestimenta donde el espectador deba pausar para adivinar qué camiseta histórica le corresponde a cada estrella."
-  },
-  {
    "id": "pbYOyftPqcM",
    "canal": "FootyMorph ",
    "subs": 2770,
@@ -304,27 +232,6 @@
    "idea_para_nosotros": "Hacer una ruleta animada en 2D con fotos reales de Ronaldo, Messi, Neymar y Mbappé donde el espectador deba pausar para elegir al ganador definitivo de un Balón de Oro."
   },
   {
-   "id": "ejdBRLrQy6A",
-   "canal": "ᴘᴇɴᴀʟᴛʏ ᴛɪᴍᴇ ",
-   "subs": 95200,
-   "nuevo": true,
-   "vistas": 3432259,
-   "ratio": 84.0,
-   "puntaje": 38.49,
-   "nombre_formato": "Interactive Penalty Pick",
-   "mecanica": "Un jugador se prepara para patear un penal con la portería dividida en dos opciones con botones animados. El usuario debe elegir un lado y pausar antes de que el temporizador venza.",
-   "primer_segundo": "Un jugador de fútbol parado frente al balón listo para ejecutar un penal.",
-   "por_que_engancha": "Genera urgencia e interactividad inmediata al combinar la tensión del penal con un temporizador dinámico.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Eduardo Camavinga"
-   ],
-   "usa_clips_reales": true,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Crear una animación 2D de una tanda de penaltis donde una diana móvil cambia entre dos superestrellas y el usuario debe pausar exactamente cuando la diana encaje en el ángulo de su jugador preferido."
-  },
-  {
    "id": "uF-j0kW2yfw",
    "canal": "Bro Did It Again ",
    "subs": 11600,
@@ -367,78 +274,173 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer un 'Mystery Box Outfit Challenge' donde caigan cajas sorpresa sobre dos jugadores y el usuario tenga que pausar para descubrir qué equipación loca les tocó."
+  },
+  {
+   "id": "xKKMqLvW-VU",
+   "canal": "Trivia Pitch",
+   "subs": 964,
+   "nuevo": true,
+   "vistas": 1080579,
+   "ratio": 32.0,
+   "puntaje": 37.63,
+   "nombre_formato": "Find the Real Player",
+   "mecanica": "Aparece una grilla de 16 fotos de caras editadas con filtros donde solo una es real, y hay que pausar el video en el segundo exacto para adivinar cuál es el jugador correcto antes de que termine la cuenta regresiva.",
+   "primer_segundo": "Se ve el título 'FIND HOLAND' junto a una animación de un hombre confuso y una cuadrícula de 16 rostros con una cuenta regresiva de 3 segundos.",
+   "por_que_engancha": "Genera curiosidad visual y desafía la velocidad de reacción del espectador al obligarlo a detener el video en el momento justo para acertar.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Haaland",
+    "Yamal",
+    "Ronaldo"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Podríamos hacer un '¿Cuál es el verdadero?' usando fotos de la infancia de los jugadores mezcladas con caras deformadas con IA, desafiando a pausar en el correcto."
+  },
+  {
+   "id": "tL8IflhtbH4",
+   "canal": "Endform TV",
+   "subs": 18700,
+   "nuevo": true,
+   "vistas": 1150811,
+   "ratio": 31.0,
+   "puntaje": 37.28,
+   "nombre_formato": "Legend Evolution Drop",
+   "mecanica": "Las caras de varios futbolistas caen repetidamente por un tubo hacia un círculo luminoso y se fusionan al chocar. Al final del video, el bucle converge en la revelación de la forma final de una superestrella.",
+   "primer_segundo": "Se ve una estructura vertical con un círculo brillante de colores y varias fotos superpuestas de jugadores de fútbol cayendo, mientras suena una voz repetitiva.",
+   "por_que_engancha": "Genera curiosidad constante e invita a pausar el video en el momento exacto para descubrir qué leyenda aparecerá.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Henry",
+    "Kaká",
+    "Zidane",
+    "Ronaldinho",
+    "Ronaldo",
+    "Maradona",
+    "Pelé"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Podríamos hacer una ruleta temática de leyendas donde el usuario deba pausar para adivinar qué dorsal o bota legendaria formará al jugador definitivo."
+  },
+  {
+   "id": "sYywP0i0URw",
+   "canal": "FootyFace",
+   "subs": 11600,
+   "nuevo": true,
+   "vistas": 1298361,
+   "ratio": 30.7,
+   "puntaje": 37.18,
+   "nombre_formato": "Stop-the-Frame Challenge",
+   "mecanica": "Varios Ronaldinhos flotan alrededor girando como una ruleta sobre un estadio digital. El usuario debe pausar el video justo cuando un Ronaldinho cae dentro de la marca circular de la esquina.",
+   "primer_segundo": "Se ve a Ronaldinho vestido de amarillo en el centro y arriba múltiples versiones suyas flotando en círculo.",
+   "por_que_engancha": "Genera el deseo irreprimible de competir y acertar el momento exacto mediante la pausa.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Ronaldinho"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer una ruleta con tres leyendas del Barcelona y que el espectador tenga que pausar para elegir al mejor gambeteador."
+  },
+  {
+   "id": "ZD9-f1-LQg0",
+   "canal": "Cris07",
+   "subs": 4810,
+   "nuevo": true,
+   "vistas": 2561784,
+   "ratio": 69.3,
+   "puntaje": 36.81,
+   "nombre_formato": "Toy Drop Player Race",
+   "mecanica": "Cuatro participantes vestidos de comida lanzan pelotas saltarinas sobre una mesa para competir en representación de 4 futbolistas. La pelota ganadora define el duelo final entre Ronaldo y Messi pidiendo la interacción del público.",
+   "primer_segundo": "Aparece la pregunta 'Who is your fav player? GUESS WHO WON' junto a recortes de Neymar, Ronaldo, Speed y Messi.",
+   "por_que_engancha": "Genera curiosidad inmediata por descubrir qué jugador ganará el reto físico en solo 9 segundos.",
+   "interaccion": "comentar",
+   "jugadores": [
+    "Neymar",
+    "Cristiano Ronaldo",
+    "IShowSpeed",
+    "Lionel Messi"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Reemplazar el juego físico por una carrera 2D estilo pinball animada por código donde 4 fichas de jugadores caen al azar, pidiéndole al usuario que pause en el frame exacto donde su jugador favorito gana."
   }
  ],
  "sin_analizar": [
   {
+   "id": "f430Sm1A6Z0",
+   "canal": "Sakshishorts",
+   "vistas": 794284,
+   "ratio": 49.3,
+   "titulo": "Best football ⚽️ roll win cake 🎂 funny challenge ✅ #game #shorts"
+  },
+  {
    "id": "BK7o1dPtT8s",
    "canal": "Mar",
-   "vistas": 16305258,
-   "ratio": 29.1,
+   "vistas": 16423303,
+   "ratio": 23.7,
    "titulo": "Cristiano Ronaldo vs Messi vs ucl uefa champions league highlights Haaland Yamal #football #shorts"
   },
   {
    "id": "8zXg0rmYt3A",
    "canal": "ROLADO",
-   "vistas": 38301179,
-   "ratio": 49.2,
+   "vistas": 39736762,
+   "ratio": 49.1,
    "titulo": "Respect Neymar and Haaland - Always help the people around you.  #neymar #haaland #kindness #shorts"
   },
   {
-   "id": "u6ARgu8ilPg",
-   "canal": "Aiko shorts ",
-   "vistas": 2612645,
-   "ratio": 69.0,
-   "titulo": "Match player sleep 😴 iq #player #football #footballshorts"
+   "id": "MlgzsURO0L4",
+   "canal": "Nk Facto Boi",
+   "vistas": 16091827,
+   "ratio": 53.0,
+   "titulo": "A White Like for Chewing Gum! 😂😱 #RM💙#jimin#V💚#jungkook💜#viralshorts #trdendingshorts#shorts 💌"
+  },
+  {
+   "id": "MLx_Xrs11s4",
+   "canal": "famii facts",
+   "vistas": 10877262,
+   "ratio": 57.1,
+   "titulo": "He saved this animal life 😭...#shorts"
   },
   {
    "id": "BCvSjWXD1_4",
    "canal": "Buka ",
-   "vistas": 2376854,
-   "ratio": 67.6,
+   "vistas": 2873702,
+   "ratio": 81.3,
    "titulo": "Survival skills: the usefulness of the Ronaldo Messi#viral#shorts#camping#ronaldo#messi"
-  },
-  {
-   "id": "xfuOmZlU6Jo",
-   "canal": "VEXFC",
-   "vistas": 848104,
-   "ratio": 32.6,
-   "titulo": "Ronaldo vs Neymar | dressing challenge #ronaldo #neymar"
-  },
-  {
-   "id": "QbeOoBHj5FQ",
-   "canal": "AIWRLD",
-   "vistas": 1916920,
-   "ratio": 68.5,
-   "titulo": "Mbappé vs Vini in training 👀‼️#ai #mbappe #football #worldcup #shorts"
   },
   {
    "id": "VA8-yOU-DFA",
    "canal": "WAZEN",
-   "vistas": 1367296,
-   "ratio": 26.8,
+   "vistas": 1718580,
+   "ratio": 32.2,
    "titulo": "Find Ranaldo Yamal Mbape #ronaldo #yamal #haaland"
   },
   {
-   "id": "9Y2SN1XvVmU",
-   "canal": "BambilYT",
-   "vistas": 520191,
-   "ratio": 33.9,
-   "titulo": "Who is better? 🐐 #football #footballedits #edit"
+   "id": "u6ARgu8ilPg",
+   "canal": "Aiko shorts ",
+   "vistas": 3579308,
+   "ratio": 72.8,
+   "titulo": "Match player sleep 😴 iq #player #football #footballshorts"
   },
   {
-   "id": "fuzTXpLiUb4",
-   "canal": "PauseMania",
-   "vistas": 981031,
-   "ratio": 28.8,
-   "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😱🔥#viral"
+   "id": "318k-_h0vlM",
+   "canal": "TrollScrolls",
+   "vistas": 566379,
+   "ratio": 39.6,
+   "titulo": "Ref I didn’t even touch him 😭✌️ #football #funny #meme #memes"
   },
   {
-   "id": "J3YwZ-yvyNA",
-   "canal": "SuNon",
-   "vistas": 2399621,
-   "ratio": 59.2,
-   "titulo": "The Power of Lamine Yamal and Ronaldo ☘️❤ #shorts #ronaldo"
+   "id": "Mbtnns1naA8",
+   "canal": "FootyMorph ",
+   "vistas": 1060833,
+   "ratio": 33.3,
+   "titulo": "Ronaldo vs Yamal 🔥 4 OUTFITS – WHO WINS? 👑⚽#viral #football #footballchallenge"
   }
  ]
 }
