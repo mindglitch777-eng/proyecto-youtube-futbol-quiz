@@ -64,12 +64,13 @@
   "nombre": "Dressing Challenge",
   "estado": "idea",
   "desde": "2026-11-21",
-  "puntaje": 41.6,
+  "puntaje": 54.03,
   "senales": [
-   "R5rZVJDTAtQ"
+   "R5rZVJDTAtQ",
+   "2fOSVz-LGuQ"
   ],
-  "como": "Hacer un quiz de vestimenta donde el espectador deba pausar para adivinar qué camiseta histórica le corresponde a cada estrella.",
-  "ejemplo": "https://www.youtube.com/shorts/R5rZVJDTAtQ",
+  "como": "Hacer una ruleta rápida donde el usuario deba pausar para elegir qué equipación retro se pone cada estrella.",
+  "ejemplo": "https://www.youtube.com/shorts/2fOSVz-LGuQ",
   "ola_canales": 4,
   "ola_confirmada": true
  },
@@ -3698,8 +3699,8 @@
   "desde": "2026-11-29",
   "puntaje": 24.0,
   "senales": [],
-  "ola_canales": 3,
-  "ola_confirmada": true,
+  "ola_canales": 1,
+  "ola_confirmada": false,
   "como": "Animaciones donde los iconos o rostros de los futbolistas se fusionan al chocar para evolucionar hacia un jugador de mayor rango."
  },
  "obstacle_gate_upgrade_runner": {
@@ -4085,5 +4086,355 @@
   "ola_canales": 1,
   "ola_confirmada": false,
   "como": "Simula una conversación de chat donde una persona responde usando exclusivamente fotos divertidas o memes de un futbolista."
+ },
+ "challenge_mini_game_edits": {
+  "nombre": "Challenge & Mini-Game Edits",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 52.8,
+  "senales": [],
+  "ola_canales": 12,
+  "ola_confirmada": true,
+  "como": "Creadores o futbolistas realizando desafíos físicos, acrobacias o minijuegos interactivos de destreza."
+ },
+ "ai_comedy_skits": {
+  "nombre": "AI Comedy Skits",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 23.8,
+  "senales": [],
+  "ola_canales": 7,
+  "ola_confirmada": true,
+  "como": "Sketch cómico generado con inteligencia artificial o animación 3D protagonizado por futbolistas en situaciones absurdas o bromas."
+ },
+ "player_edits": {
+  "nombre": "Player Edits",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 26.6,
+  "senales": [],
+  "ola_canales": 7,
+  "ola_confirmada": true,
+  "como": "Compilación estética de jugadas, goles, regates y celebraciones de un futbolista con música y cortes rápidos."
+ },
+ "football_skits_humor": {
+  "nombre": "Football Skits & Humor",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 18.0,
+  "senales": [],
+  "ola_canales": 5,
+  "ola_confirmada": true,
+  "como": "Sketches de humor con actores o imitadores recreando situaciones cotidianas o bromas sobre fichajes y vestuarios."
+ },
+ "football_storytelling": {
+  "nombre": "Football Storytelling",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 10.0,
+  "senales": [],
+  "ola_canales": 5,
+  "ola_confirmada": true,
+  "como": "Narración rápida o dramática de anécdotas, historias insólitas o curiosidades del fútbol con apoyo visual de clips y memes."
+ },
+ "stat_race_comparison": {
+  "nombre": "Stat Race & Comparison",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 19.2,
+  "senales": [],
+  "ola_canales": 4,
+  "ola_confirmada": true,
+  "como": "Gráficos animados y contadores que comparan año a año estadísticas de goles, récords o trofeos entre leyendas."
+ },
+ "dressing_outfit_challenge": {
+  "nombre": "Dressing / Outfit Challenge",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 34.4,
+  "senales": [],
+  "ola_canales": 4,
+  "ola_confirmada": true,
+  "como": "Desafío de cambio de ropa, accesorios o disfraces que caen desde la parte superior sobre avatares de futbolistas."
+ },
+ "player_card_tackle_memes": {
+  "nombre": "Player Card & Tackle Memes",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 24.0,
+  "senales": [],
+  "ola_canales": 4,
+  "ola_confirmada": true,
+  "como": "Edición de meme donde un jugador es sorprendido por una carta de videojuego o una entrada agresiva repentina."
+ },
+ "stop_the_moment_pause_challenges": {
+  "nombre": "Stop-the-Moment / Pause Challenges",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 33.6,
+  "senales": [],
+  "ola_canales": 4,
+  "ola_confirmada": true,
+  "como": "Desafío visual donde el espectador debe pausar el video en el fotograma exacto para ganar o completar una acción."
+ },
+ "rivalry_choice_memes": {
+  "nombre": "Rivalry & Choice Memes",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 17.6,
+  "senales": [],
+  "ola_canales": 4,
+  "ola_confirmada": true,
+  "como": "Sketches o ediciones cómicas sobre la histórica rivalidad entre Messi y Ronaldo o la elección entre ambos."
+ },
+ "find_the_normal_face_quiz": {
+  "nombre": "Find the Normal Face Quiz",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 24.0,
+  "senales": [],
+  "ola_canales": 3,
+  "ola_confirmada": true,
+  "como": "Juego visual de agilidad donde se debe identificar la única cara real y no deformada dentro de una cuadrícula con límite de tiempo."
+ },
+ "3d_survival_escape_animation": {
+  "nombre": "3D Survival & Escape Animation",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 12.0,
+  "senales": [],
+  "ola_canales": 3,
+  "ola_confirmada": true,
+  "como": "Animaciones 3D donde futbolistas intentan escapar de peligros inminentes como lava o desastres en plataformas."
+ },
+ "vs_elimination_grids": {
+  "nombre": "Vs Elimination Grids",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 16.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Cuadrículas o listas de futbolistas que se van eliminando progresivamente al ritmo de la música según un criterio establecido."
+ },
+ "optical_illusions_magic": {
+  "nombre": "Optical Illusions & Magic",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 12.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Trucos de magia visual, ilusiones ópticas o juegos de manos con objetos relacionados al fútbol."
+ },
+ "player_choice_runners": {
+  "nombre": "Player Choice Runners",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 16.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Juegos interactivos de estilo 'runner' donde el personaje elige puertas o elementos para evolucionar o mejorar estadísticas."
+ },
+ "legend_rankings": {
+  "nombre": "Legend Rankings",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 10.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Listas numeradas que ordenan y reordenan a futbolistas legendarios según su nivel o categoría."
+ },
+ "face_transformation_magic": {
+  "nombre": "Face Transformation Magic",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 8.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Efectos visuales o transformaciones donde una persona muta o adopta la cara de un futbolista mediante trucos de edición."
+ },
+ "humiliating_goals_defending_compilations": {
+  "nombre": "Humiliating Goals & Defending Compilations",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Compilaciones de jugadas defensivas destacadas o goles humillantes donde se burla a los rivales."
+ },
+ "physical_altercations_brawls": {
+  "nombre": "Physical Altercations & Brawls",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 6.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Compilaciones de discusiones intensas, empujones y peleas campales entre futbolistas durante los partidos."
+ },
+ "emotional_retirement_edits": {
+  "nombre": "Emotional Retirement Edits",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 10.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Ediciones nostálgicas y emotivas enfocadas en el inminente retiro, la trayectoria y el legado de futbolistas históricos."
+ },
+ "quiz_showdown_edits": {
+  "nombre": "Quiz & Showdown Edits",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 13.2,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Trivia o comparativa punto por punto para comprobar qué jugadores han ganado determinados trofeos."
+ },
+ "skill_fails_comedies": {
+  "nombre": "Skill Fails & Comedies",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 8.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Compilaciones o clips de regates espectaculares que terminan de forma fallida o cómica."
+ },
+ "respect_medical_moments_compilations": {
+  "nombre": "Respect & Medical Moments Compilations",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 6.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Compilaciones de momentos de deportividad, juego limpio y asistencia médica en situaciones de emergencia en la cancha."
+ },
+ "heroic_doppelg_nger_skits": {
+  "nombre": "Heroic Doppelgänger Skits",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Sketches protagonizados por dobles de futbolistas que ayudan a personas en situaciones cotidianas demostrando humildad."
+ },
+ "interactive_pajama_match_games": {
+  "nombre": "Interactive Pajama & Match Games",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 8.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Filtros interactivos donde el usuario debe encajar avatares con su respectiva indumentaria o pijama."
+ },
+ "absurd_cgi_interuptions": {
+  "nombre": "Absurd CGI Interuptions",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Videos donde creadores reales interactúan con versiones en miniatura o CGI de futbolistas en situaciones insólitas."
+ },
+ "football_technique_tutorials": {
+  "nombre": "Football Technique Tutorials",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Demostraciones prácticas que explican la forma correcta e incorrecta de ejecutar técnicas de golpeo y tiros libres."
+ },
+ "mispronounced_names_memes": {
+  "nombre": "Mispronounced Names Memes",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Humor basado en la lectura y pronunciación graciosa de nombres de futbolistas impresos en camisetas."
+ },
+ "animated_cartoon_skill_montages": {
+  "nombre": "Animated Cartoon Skill Montages",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Montajes que combinan regates reales de futbolistas con recreaciones animadas de personajes famosos ejecutando la misma jugada."
+ },
+ "skill_accuracy_challenges": {
+  "nombre": "Skill Accuracy Challenges",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Demostraciones de puntería y precisión donde se contrasta un intento fallido con la ejecución perfecta."
+ },
+ "fake_chat_text_message_pranks": {
+  "nombre": "Fake Chat & Text Message Pranks",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 3.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Bromas simuladas a través de capturas de chat de mensajería donde se involucra de forma ingeniosa a futbolistas famosos."
+ },
+ "tactical_cinematic_breakdown": {
+  "nombre": "Tactical Cinematic Breakdown",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Análisis narrativo y cinematográfico paso a paso de jugadas históricas con perspectiva táctica."
+ },
+ "red_card_foul_memes": {
+  "nombre": "Red Card & Foul Memes",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Memes de jugadas violentas o expulsiones injustas contrastadas con repeticiones extremas."
+ },
+ "player_rating_stat_meme_edits": {
+  "nombre": "Player Rating & Stat Meme Edits",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Ediciones humorísticas donde calzado, estadísticas o valoraciones de cartas cambian a cifras absurdas según los eventos."
+ },
+ "tournament_draw_edits": {
+  "nombre": "Tournament Draw Edits",
+  "estado": "idea",
+  "desde": "2026-11-30",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Simulación visual de sorteos de torneos o cruces de eliminatorias entre selecciones nacionales."
  }
 }

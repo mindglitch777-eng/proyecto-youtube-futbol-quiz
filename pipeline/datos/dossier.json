@@ -1,32 +1,54 @@
 {
- "fecha": "2026-11-29",
+ "fecha": "2026-11-30",
  "canales_seguidos": 80,
- "canales_nuevos": 30,
- "revisados": 166,
- "fuera_de_serie": 443,
+ "canales_nuevos": 19,
+ "revisados": 168,
+ "fuera_de_serie": 429,
  "interacciones": {
   "comentar": {
-   "videos": 81,
-   "mediana": 1442179
+   "videos": 64,
+   "mediana": 1390405
   },
   "ninguna": {
-   "videos": 49,
-   "mediana": 1438023
+   "videos": 52,
+   "mediana": 1322620
   },
   "elegir": {
    "videos": 15,
    "mediana": 1720966
   },
   "pausar": {
-   "videos": 15,
-   "mediana": 1298361
+   "videos": 14,
+   "mediana": 1560914
   },
   "adivinar": {
-   "videos": 10,
-   "mediana": 1958576
+   "videos": 11,
+   "mediana": 1569304
   }
  },
  "ideas": [
+  {
+   "id": "2fOSVz-LGuQ",
+   "canal": "FootyMorph ",
+   "subs": 14000,
+   "nuevo": true,
+   "vistas": 4797429,
+   "ratio": 145.0,
+   "puntaje": 54.03,
+   "nombre_formato": "Dressing Challenge",
+   "mecanica": "Dos jugadores de fútbol reciben diferentes combinaciones de ropa de forma aleatoria mediante recortes animados. El espectador ve cómo cambian de vestimenta hasta quedar completamente vestidos.",
+   "primer_segundo": "Aparecen Cristiano Ronaldo y Lamine Yamal en ropa interior junto a opciones de pantalones numeradas y el título VS.",
+   "por_que_engancha": "La combinación de caras de futbolistas famosos con ropa extravagante genera curiosidad por ver el resultado final.",
+   "interaccion": "elegir",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Lamine Yamal"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer una ruleta rápida donde el usuario deba pausar para elegir qué equipación retro se pone cada estrella."
+  },
   {
    "id": "uvJQQcH5a8s",
    "canal": "Varsha Plays",
@@ -323,29 +345,6 @@
    "idea_para_nosotros": "Hacer un 'Mystery Box Outfit Challenge' donde caigan cajas sorpresa sobre dos jugadores y el usuario tenga que pausar para descubrir qué equipación loca les tocó."
   },
   {
-   "id": "xKKMqLvW-VU",
-   "canal": "Trivia Pitch",
-   "subs": 964,
-   "nuevo": true,
-   "vistas": 1080579,
-   "ratio": 32.0,
-   "puntaje": 37.63,
-   "nombre_formato": "Find the Real Player",
-   "mecanica": "Aparece una grilla de 16 fotos de caras editadas con filtros donde solo una es real, y hay que pausar el video en el segundo exacto para adivinar cuál es el jugador correcto antes de que termine la cuenta regresiva.",
-   "primer_segundo": "Se ve el título 'FIND HOLAND' junto a una animación de un hombre confuso y una cuadrícula de 16 rostros con una cuenta regresiva de 3 segundos.",
-   "por_que_engancha": "Genera curiosidad visual y desafía la velocidad de reacción del espectador al obligarlo a detener el video en el momento justo para acertar.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Haaland",
-    "Yamal",
-    "Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Podríamos hacer un '¿Cuál es el verdadero?' usando fotos de la infancia de los jugadores mezcladas con caras deformadas con IA, desafiando a pausar en el correcto."
-  },
-  {
    "id": "tL8IflhtbH4",
    "canal": "Endform TV",
    "subs": 18700,
@@ -375,74 +374,74 @@
  ],
  "sin_analizar": [
   {
-   "id": "Mbtnns1naA8",
-   "canal": "FootyMorph ",
-   "vistas": 1089129,
-   "ratio": 34.2,
-   "titulo": "Ronaldo vs Yamal 🔥 4 OUTFITS – WHO WINS? 👑⚽#viral #football #footballchallenge"
+   "id": "pPJVZ-FPEYE",
+   "canal": "souza_edits7",
+   "vistas": 3088130,
+   "ratio": 28.6,
+   "titulo": "The history of pogba👑🇫🇷 #edit # #football #lamineyamal #viralshorts #viral #shorts"
+  },
+  {
+   "id": "6l7yvt0fPQY",
+   "canal": "RIZYTH FM",
+   "vistas": 4585600,
+   "ratio": 67.3,
+   "titulo": "Ronaldo Jr x Messi Jr Skill🔥🤣"
   },
   {
    "id": "9Y2SN1XvVmU",
    "canal": "BambilYT",
-   "vistas": 619537,
-   "ratio": 39.2,
+   "vistas": 638283,
+   "ratio": 40.2,
    "titulo": "Who is better? 🐐 #football #footballedits #edit"
   },
   {
-   "id": "V30nmPfh0vg",
-   "canal": "NexaBall",
-   "vistas": 1162055,
-   "ratio": 32.3,
-   "titulo": "Lamine Pierde a su Hermano😱🤣 #lamineyamal #españa #viral #humor #shorts"
-  },
-  {
-   "id": "fuzTXpLiUb4",
-   "canal": "PauseMania",
-   "vistas": 1155899,
-   "ratio": 32.2,
-   "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😱🔥#viral"
-  },
-  {
-   "id": "rp1WakabNtA",
-   "canal": "Football Tutorial Tekkers",
-   "vistas": 933247,
-   "ratio": 33.7,
-   "titulo": "Harry Kane Shooting Challenge ⚽💥 Football Skills vs Accuracy! #shorts"
+   "id": "Mbtnns1naA8",
+   "canal": "FootyMorph ",
+   "vistas": 1103930,
+   "ratio": 33.4,
+   "titulo": "Ronaldo vs Yamal 🔥 4 OUTFITS – WHO WINS? 👑⚽#viral #football #footballchallenge"
   },
   {
    "id": "4X7dngtyGFQ",
    "canal": "FootyMorph ",
-   "vistas": 1025108,
-   "ratio": 32.2,
+   "vistas": 1096496,
+   "ratio": 33.2,
    "titulo": "Ronaldo and Lamin Yamal dressing chelleng 😱🔥#viral#football"
+  },
+  {
+   "id": "kH6KOyfp9LY",
+   "canal": "Alliance Football Club",
+   "vistas": 1681138,
+   "ratio": 82.0,
+   "titulo": "How to get \"UNBENCHED\" 🦖#footballmemes #dinosaurbehavior"
+  },
+  {
+   "id": "V30nmPfh0vg",
+   "canal": "NexaBall",
+   "vistas": 1167764,
+   "ratio": 32.2,
+   "titulo": "Lamine Pierde a su Hermano😱🤣 #lamineyamal #españa #viral #humor #shorts"
   },
   {
    "id": "ENaKcKqT2Aw",
    "canal": "ALYA",
-   "vistas": 4418916,
-   "ratio": 57.2,
+   "vistas": 4920729,
+   "ratio": 59.2,
    "titulo": "Cheeky Tricks 😝"
   },
   {
-   "id": "NzJwgrxjl-U",
-   "canal": "@FootyVPR7",
-   "vistas": 1366522,
-   "ratio": 74.4,
-   "titulo": "Real madrid vs Barcelona💀🔥 #footballshorts #football #elclasico"
+   "id": "fuzTXpLiUb4",
+   "canal": "PauseMania",
+   "vistas": 1169565,
+   "ratio": 31.7,
+   "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😱🔥#viral"
   },
   {
-   "id": "wPKdcASY2D4",
-   "canal": "TimeShift AI  ",
-   "vistas": 1054083,
-   "ratio": 29.2,
-   "titulo": "SASUKE vs naruto Dressing Challenge 😱🔥#viral"
-  },
-  {
-   "id": "guMdtsxDEgM",
-   "canal": "Nk Facto Boi",
-   "vistas": 12483888,
-   "ratio": 41.0,
-   "titulo": "See How Magicians Fool You! 🎩😱 #RM💙#jimin#V💚#jungkook💜#viralshorts #trdendingshorts#shorts 💌"
+   "id": "lfTq55ZRyF4",
+   "canal": "FCBOX7",
+   "vistas": 475910,
+   "ratio": 39.2,
+   "titulo": "Prime Ronaldo vs Prime Brazil 2007 🔥💀#edit #football #ronaldo #foryou"
   }
  ]
 }
