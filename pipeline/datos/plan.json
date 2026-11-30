@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-01",
+ "inicio": "2026-12-02",
  "grilla": [
   "14:00 cinta",
   "16:30 prueba",
@@ -41,19 +41,19 @@
   }
  },
  "puntaje": {
-  "cinta": 259.8,
-  "goles": 182.5,
+  "cinta": 259.5,
+  "goles": 182.4,
   "rueda": 266.1,
   "stop": 89.7,
   "cabezas": 153.2,
   "slot": 125.2,
   "dress": 166.6,
-  "escape": 283.4,
+  "escape": 285.3,
   "fitall": 87.5,
-  "favorito": 112.0,
+  "favorito": 111.9,
   "balon": 62.7,
   "circulo": 70.1,
-  "vs": 136.5,
+  "vs": 136.4,
   "penal": 74.5,
   "find": 37.6,
   "anillos": 46.8,
@@ -74,41 +74,40 @@
  "motor": "cerebro",
  "slots": [
   {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "hora": "14:00",
-   "tipo": "cinta",
-   "serie_titulo": "Mbappé on the conveyor 😱 Only one body fits: Neymar or Yamal? #mbappe #neymar #yamal"
+   "tipo": "cinta"
   },
   {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "hora": "16:30",
-   "tipo": "slot"
-  },
-  {
-   "fecha": "2026-12-01",
-   "hora": "18:30",
-   "tipo": "escape"
-  },
-  {
-   "fecha": "2026-12-01",
-   "hora": "20:00",
-   "tipo": "goles"
-  },
-  {
-   "fecha": "2026-12-01",
-   "hora": "21:30",
-   "tipo": "cinta",
-   "serie_titulo": "Mbappé on the conveyor 😱 Only one body fits: Neymar or Yamal? #mbappe #neymar #yamal"
-  },
-  {
-   "fecha": "2026-12-01",
-   "hora": "23:30",
    "tipo": "cabezas",
    "dur": 6.4,
    "exp": {
     "id": "e5_cabezas_duracion",
     "brazo": 6.4
-   }
+   },
+   "serie_titulo": "Neymar lost his head 😱 Stop on the right one #neymar #messi #ronaldo"
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "18:30",
+   "tipo": "escape"
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "20:00",
+   "tipo": "goles"
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "21:30",
+   "tipo": "cinta"
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "23:30",
+   "tipo": "slot"
   }
  ]
 }
