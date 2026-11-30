@@ -1,0 +1,143 @@
+#!/usr/bin/env python3
+"""
+SPLIT FACE (30/11 · encargo del CEO, mecánica 1 de reports/gerente/brief_mecanicas_nuevas.md; referencia: Goal Clash, 21 M).
+La pantalla en 4 FILAS. En cada fila, la mitad IZQUIERDA de la cara de un crack queda fija; la mitad DERECHA es un carrusel
+vertical con las mitades derechas de 6 famosos (todas alineadas por los ojos, así empalman en la nariz y las mezclas se ven
+raras y graciosas). Cada fila coincide sola varias veces (de a una, en distintos momentos), pero las 4 juntas UNA sola vez
+por loop: hay que pausar ahí. REGLAS V2: 6 s, loop sin costura (vueltas enteras de cada carrusel), cuadro 0 lejos del
+acierto (ritmo.tau), acelera en la variante A, sin cartel de acierto (solo el ding), marco rojo→verde solo en la variante A,
+nada debajo de Y=1450. Solo superestrellas y leyendas.
+
+Uso: python3 produccion/render_split.py guion.json
+guion: {"id", "filas": [{"clave": "lionel_messi", "carrusel": [6 claves con la de la fila], "giros": 1, "sentido": 1}, ...x4],
+        "dur": 6.0, "t_match": 3.0, "tol": 0.12, "musica", "fondo"}
+"""
+import json
+import math
+import subprocess
+import sys
+from functools import lru_cache
+from pathlib import Path
+
+import cv2
+import numpy as np
+from PIL import Image, ImageDraw
+
+import caras_find as CF
+import gancho as G
+import motor as M
+import render_plinko as P
+import render_rueda as R
+import ritmo as RT
+
+ROOT = Path(__file__).resolve().parent
+W, H, FPS = 1080, 1920, 30
+FOTOS = json.loads((ROOT / "assets" / "fotos" / "frontales.json").read_text())
+BW, BH = 560, 240                     # banda de cara por fila (frente → boca)
+OJOS, EY = 115, 85                    # distancia entre ojos y altura de los ojos dentro de la banda (todas iguales: empalman)
+Y0 = 460                              # primera fila (zona segura Y 460-1420)
+GAP = 0                               # sin espacio entre filas: 4 x 240 = 960 px
+X0 = (W - BW) // 2
+
+
+@lru_cache(maxsize=32)
+def banda(clave):
+    """Banda de la cara alineada por los ojos (mismo tamaño y misma altura de ojos para todos)."""
+    img, p = CF.base(FOTOS.get(clave, clave + "_0"), 1.25)
+    oi, od = p[36:42].mean(0), p[42:48].mean(0)
+    ang = math.degrees(math.atan2(od[1] - oi[1], od[0] - oi[0])); s = OJOS / float(np.linalg.norm(od - oi)); c = (oi + od) / 2
+    Mx = cv2.getRotationMatrix2D((float(c[0]), float(c[1])), ang, s)
+    Mx[0, 2] += BW / 2 - c[0]; Mx[1, 2] += EY - c[1]
+    out = cv2.warpAffine(img, Mx, (BW, BH), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
+    return Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGR2RGB)).convert("RGBA")
+
+
+def offsets(g, t):
+    """Posición de cada carrusel (en ítems) en el tiempo t del ciclo. En t_match cada fila muestra su propia mitad."""
+    out = []
+    for f in g["filas"]:
+        K = len(f["carrusel"]); p = f["carrusel"].index(f["clave"])
+        out.append((p + f.get("sentido", 1) * f["giros"] * K * (t - g["t_match"]) / g["dur"]) % K)
+    return out
+
+
+def coincide_fila(f, o):
+    K = len(f["carrusel"]); p = f["carrusel"].index(f["clave"])
+    d = abs(o - p) % K
+    return min(d, K - d)
+
+
+def acierto(g, t, tol=None):
+    tol = g.get("tol", 0.12) if tol is None else tol
+    return all(coincide_fila(f, o) <= tol for f, o in zip(g["filas"], offsets(g, t)))
+
+
+def cuadro(g, A, t):
+    im = A["fondo"].copy()
+    d = ImageDraw.Draw(im, "RGBA")
+    d.rounded_rectangle([X0 - 16, Y0 - 16, X0 + BW + 16, Y0 + 4 * BH + 16], 26, fill=(10, 10, 16, 150))
+    for i, (f, o) in enumerate(zip(g["filas"], offsets(g, t))):
+        y = Y0 + i * BH
+        izq = banda(f["clave"]).crop((0, 0, BW // 2, BH))
+        im.alpha_composite(izq, (X0, y))
+        K = len(f["carrusel"]); col = Image.new("RGBA", (BW - BW // 2, BH), (0, 0, 0, 0))
+        for j, c in enumerate(f["carrusel"]):                                 # el carrusel: solo se ve dentro de su fila
+            dy = ((j - o + K / 2) % K - K / 2) * BH
+            if abs(dy) < BH:
+                col.alpha_composite(banda(c).crop((BW // 2, 0, BW, BH)), (0, int(round(dy))))
+        im.alpha_composite(col, (X0 + BW // 2, y))
+    d = ImageDraw.Draw(im, "RGBA")
+    for i in range(1, 4):                                                     # separadores de filas y la costura del medio
+        d.line([(X0, Y0 + i * BH), (X0 + BW, Y0 + i * BH)], fill=(10, 10, 16, 255), width=6)
+    d.line([(X0 + BW // 2, Y0), (X0 + BW // 2, Y0 + 4 * BH)], fill=(255, 255, 255, 200), width=4)
+    RT.marco(im, (X0 - 10, Y0 - 10, X0 + BW + 10, Y0 + 4 * BH + 10), acierto(g, t))   # rojo; verde solo en el acierto (B: sin marco)
+    im = G.capa(im, t, g["dur"], A["textos"], 300, sin_fin=True) or im
+    return im.convert("RGB")
+
+
+def eventos(g):
+    """Momentos (tiempo del ciclo) en que cada fila coincide sola, y el único en que coinciden las 4."""
+    filas = []
+    for i, f in enumerate(g["filas"]):
+        for k in range(f["giros"]):
+            filas.append(((g["t_match"] + k * g["dur"] / f["giros"]) % g["dur"], i))
+    return [g["t_match"] % g["dur"]], sorted(filas)
+
+
+def audio(g, todas, filas, dur):
+    sr = M.SR; n = int(dur * sr); fx = np.zeros(n, np.float32)
+
+    def add(t0, sig, v=1.0):
+        a = int(t0 * sr) % n; b = min(n, a + len(sig)); fx[a:b] += sig[: b - a] * v
+    for te, _ in filas:                                                       # clic suave cuando una fila coincide sola
+        add(te, M.golpe(0.04), 0.3)
+    for te in todas:                                                          # ding SOLO cuando coinciden las 4
+        add(te, M.ding(0.6), 0.7); add(te, M.boom(0.5), 0.35)
+    add(0, G.silbato(sr), 1.0)
+    mu = P.musica(g, dur)
+    return np.tanh((mu * 0.75 + fx) * 1.1) * 0.9, np.tanh(fx * 1.1) * 0.85
+
+
+def armar(g):
+    return dict(fondo=R.fondo(g.get("fondo", "estadio_0")).copy())
+
+
+def main(guion):
+    g = json.loads(Path(guion).read_text())
+    out = ROOT / "salida" / g["id"]; out.mkdir(parents=True, exist_ok=True)
+    A = armar(g); dur = g["dur"]
+    A["textos"] = g.get("textos") or G.elegir("split", g["id"], "")
+    todas, filas = eventos(g)
+    mudo = out / "mudo.mp4"
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+                          "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", str(mudo)], stdin=subprocess.PIPE)
+    for f in range(int(round(dur * FPS))):
+        p.stdin.write(np.asarray(cuadro(g, A, RT.tau(f / FPS, dur, todas)), np.uint8).tobytes())
+    p.stdin.close(); p.wait()
+    con, solo = audio(g, RT.a_real(todas, dur), [(t, i) for t, i in RT.a_real(filas, dur)], dur)
+    M.mezclar(out, mudo, {"short.mp4": con, "short_solo_efectos.mp4": solo})
+    print(out / "short.mp4", dur, "s", "acierto (real)", [round(x, 2) for x in RT.a_real(todas, dur)])
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

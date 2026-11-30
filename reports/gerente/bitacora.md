@@ -361,3 +361,12 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
 
 - 30/11 (CEO): **prueba A/B de estilo desde el 02/12.** Mitad A = v2 (texto fijo + marco + aceleración); mitad B = copia de los virales (sin texto, sin marco, velocidad constante y costados a opacidad completa). Se alterna por día y lugar. La mide prueba_limpio.estilo() → datos/prueba_estilo.json → parte diario; decide sola con ≥4 por lado. Encargo al Ingeniero: 3 mecánicas nuevas (reports/gerente/brief_mecanicas_nuevas.md).
 - 30/11 (CEO, "que queden las preguntas nada más"): marco objetivo rojo→verde también en ESCAPE (cada cerradura), HEAD FIT (cuello) y HEAD SLOT (casilla); borde blanco 5 px + sombra en jugadores (cinta, rueda, escape; las cabezas ya lo tenían); HEAD SLOT v2 sin luces/palanca/monedas al acertar; música del loop a 130 BPM + melodía pegadiza que ocupa el loop exacto; ESCAPE: arreglado el cuadro 0 que podía arrancar con la jaula del medio abierta (eventos muestreados 10x más fino). Todo respeta la variante B (sin marco). Sistema de 3 estrellas: NO (ningún viral lo usa y choca con la prueba A/B). Queda solo: las 4 preguntas a la IA de YouTube (CEO, 02/12+).
+
+## 2026-11-30 · Ingeniero
+- **Ingeniero:** mecánica 1 del encargo del CEO (brief_mecanicas_nuevas.md): **SPLIT FACE** (`split`, listo:false). 4 filas; la mitad
+  izquierda de cada cara fija y la derecha en un carrusel de 6 famosos (alineados por los ojos); las 4 coinciden UNA vez por loop.
+  Reglas V2: 6 s, loop sin costura, cuadro 0 lejos del acierto, sin aviso (solo el ding), marco rojo→verde solo en la variante A, B sin
+  marco ni texto, nada debajo de Y=1450. Ventana de acierto 99 ms (3 cuadros); nivel imposible −20 %. Inspector sin defectos en A y B.
+  Propuesta p008 (Issue #20) con lámina de cuadro 0 / acierto / último. Límite: cada cara ≈52 % del ancho (4 filas en 960 px).
+  Próximo turno: ERAS WHEEL (mecánica 2).
+- **Para el CEO:** Issue #20 (SPLIT FACE).

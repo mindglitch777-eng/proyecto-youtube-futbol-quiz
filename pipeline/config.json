@@ -145,6 +145,11 @@
    "nombre": "FACE SPIN",
    "min": 0,
    "max": 7
+  },
+  "split": {
+   "nombre": "SPLIT FACE",
+   "min": 0,
+   "max": 7
   }
  },
  "radar": {
@@ -324,6 +329,11 @@
    "max_semana": 4,
    "nota": "23/11 idea n.º 1 (caras que giran y encajan) con vuelta propia: la cara gigante de una estrella en 3 anillos que giran; pausar cuando queda armada (PERFECT FACE! solo mientras está armada). Propuesta con prototipo; entra cuando el CEO apruebe. 24/11: APROBADO por el CEO (#17); estreno hasta el 01/12. 29/11: SALE (ranking de la IA de YouTube, últimos 14 días: 'spinning face' puesto 7).",
    "estreno_hasta": "2026-12-01"
+  },
+  "split": {
+   "listo": false,
+   "max_semana": 3,
+   "nota": "30/11 encargo del CEO (brief_mecanicas_nuevas.md, mecánica 1; Goal Clash 21 M): 4 filas, mitad izquierda de la cara fija y la derecha en un carrusel; las 4 coinciden una vez por loop. Reglas V2. Propuesta con prototipo; entra cuando el CEO apruebe."
   }
  }
 }
