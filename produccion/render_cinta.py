@@ -48,6 +48,8 @@ def armar(g):
     pz.insert(k, (escalar(t, S), cx * S))
     leg, leg_cx = RR.piernas(g["cuerpo"])
     leg = escalar(leg, S); leg_cx *= S
+    pz = [(b, cx + dx) for (b, dx, _), cx in ((RT.borde(im_), cx) for im_, cx in pz)]      # 30/11 borde blanco + sombra
+    leg, dxl, _ = RT.borde(leg, arriba=False); leg_cx += dxl
     cint_y = PIE_Y - leg.height
     alto = max(p[0].height for p in pz)
     riel_y = int(cint_y + 8 - alto - 60)

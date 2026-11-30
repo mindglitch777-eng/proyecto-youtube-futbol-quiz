@@ -49,11 +49,14 @@ def libre(g, t):
 
 
 def entradas(g):
-    out, prev = [], None
-    for f in range(int(round(g["dur"] * FPS))):
-        w = libre(g, f / FPS)
+    """Momentos en que la llave entra en una cerradura. 30/11: se muestrea 10x más fino que el video; antes el paso por la
+    jaula del medio (el más rápido) se perdía entre cuadros y el cuadro 0 caía justo con esa jaula abierta."""
+    out, prev, n = [], None, int(round(g["dur"] * FPS * 10))
+    for f in range(n):
+        t = f * g["dur"] / n
+        w = libre(g, t)
         if w is not None and w != prev:
-            out.append((f / FPS, w))
+            out.append((t, w))
         prev = w
     return out
 
@@ -71,7 +74,9 @@ def armar(g):
         if t.width > J_W - 6:                                                  # se recortan los costados (brazos), no se achica la cara
             x0 = int(max(0, min(t.width - (J_W - 6), cx - (J_W - 6) / 2)))
             t = t.crop((x0, 0, x0 + J_W - 6, t.height)); cx -= x0
-        presos.append((t, cx, ImageEnhance.Brightness(ImageEnhance.Color(t).enhance(0.6)).enhance(0.75)))
+        gris = ImageEnhance.Brightness(ImageEnhance.Color(t).enhance(0.6)).enhance(0.75)
+        t, dx, _ = RT.borde(t); gris, _, _ = RT.borde(gris)                   # 30/11 borde blanco + sombra
+        presos.append((t, cx + dx, gris))
     return dict(fondo=fondo, presos=presos)
 
 
@@ -118,6 +123,11 @@ def cuadro(g, A, t, ent):
         d.rectangle([x0, J_BOT - 14, x1, J_BOT + 8], fill=(60, 64, 72, 255))
         P.texto(d, (xc, J_BOT + 52), g["nombres"][i].upper(), 54 if len(g["nombres"][i]) <= 8 else 42, (255, 255, 255), 8)
     llave(d, x_llave(g, t), RIEL_Y - 110)
+    if RT.activo():                                                            # 30/11: marco objetivo en cada cerradura (verde al abrir)
+        z = g.get("zona", 26)
+        for i, xc in enumerate(JAULAS):
+            RT.marco(im, (xc - z - 34, RIEL_Y + 16, xc + z + 34, RIEL_Y + 134), gana == i)
+        d = ImageDraw.Draw(im, "RGBA")
     if gana is not None and not RT.activo():                                  # 29/11 v2: sin cartel (la jaula abierta es la prueba)
         txt = f"{g['nombres'][gana].upper()} ESCAPED!"
         tam = 84                                                                # 19/11: "RONALDINHO ESCAPED!" se cortaba: achicar hasta que entre

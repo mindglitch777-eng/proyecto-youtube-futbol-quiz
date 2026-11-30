@@ -118,6 +118,8 @@ def armar(g):
     k = g.get("pos_correcto", 3)
     pz.insert(k, correcto)
     leg, leg_cx = piernas(g["cuerpo"])
+    pz = [(b, cx + dx) for (b, dx, _), cx in ((RT.borde(im_), cx) for im_, cx in pz)]      # 30/11 borde blanco + sombra
+    leg, dxl, _ = RT.borde(leg, arriba=False); leg_cx += dxl
     alto = max(p[0].height for p in pz)
     r = HUECO + alto / 2                                                       # radio hasta el centro de cada torso
     cint_y = PIE_Y - leg.height                                                # cintura de las piernas

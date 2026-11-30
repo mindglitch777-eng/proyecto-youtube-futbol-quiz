@@ -133,16 +133,39 @@ def pista(dur, semilla=0, golpes=(), bpm=None, bucle=False):
     return (np.tanh(out * 1.3) * 0.85).astype(np.float32)
 
 
-def bucle(dur, semilla=0):
-    """29/11 (IA de YouTube: 'base instrumental de tensión en bucle perfecto', sin voces): pista que encaja EXACTO en el video
-    (120 BPM → 6 s = 3 compases) y cuyas colas se pliegan al principio, así el loop no tiene costura."""
+def bucle(dur, semilla=0, bpm=130):
+    """29/11 (IA de YouTube: 'base instrumental de tensión en bucle perfecto', sin voces): pista que encaja en el video y cuyas
+    colas se pliegan al principio, así el loop no tiene costura. 30/11: 130 BPM (la IA pidió 125-135; 6 s = 13 tiempos justos)
+    + melodía pegadiza de 26 corcheas que ocupa EXACTO el loop (el gancho se repite igual en cada vuelta)."""
     extra = 1.5
-    x = pista(dur + extra, semilla, bpm=120, bucle=True)
+    x = pista(dur + extra, semilla, bpm=bpm, bucle=True)
     n = int(dur * SR)
     out = x[:n].copy()
     cola = x[n:]
     out[:len(cola)] += cola * np.linspace(1, 0, len(cola)).astype(np.float32)
+    out += _melodia(dur, semilla)
     return (np.tanh(out * 1.05) * 0.85).astype(np.float32)
+
+
+MOTIVOS = [[0, 3, 7, 10, 7, 3, 5, 3], [0, 7, 3, 7, 5, 3, 0, -2], [7, 5, 3, 0, 3, 5, 7, 10], [0, 0, 3, 5, 7, 5, 3, 5]]
+
+
+def _melodia(dur, semilla):
+    """Pluck brillante (pentatónica menor) en corcheas, repartidas parejo en el loop: suena igual en el último y el primer cuadro."""
+    tonica = 45 + [0, 2, -2, 3, 5][semilla % 5] + 24
+    mot = MOTIVOS[semilla % len(MOTIVOS)]
+    n = int(dur * SR); out = np.zeros(n + int(0.5 * SR), np.float32)
+    pasos = max(8, int(round(dur * 130 / 60)) * 2)
+    for i in range(pasos):
+        if i % 8 in (2, 6) and i % 16 >= 8:                                   # respiración: deja huecos para que no canse
+            continue
+        m = tonica + mot[i % 8] + (12 if (i // 8) % 4 == 3 and i % 8 < 2 else 0)
+        f = 440 * 2 ** ((m - 69) / 12)
+        a = int(i * dur / pasos * SR); L = int(0.32 * SR); tt = np.arange(L) / SR
+        nota = (np.sign(np.sin(2 * np.pi * f * tt)) * 0.35 + np.sin(2 * np.pi * f * tt)) * np.exp(-tt * 11) * 0.11
+        out[a:a + L] += nota.astype(np.float32)
+    res = out[:n].copy(); res[:len(out) - n] += out[n:]                       # la cola de la última nota cae al principio
+    return res
 
 
 if __name__ == "__main__":

@@ -102,6 +102,10 @@ def main(guion):
             capas.append((math.sin(th), rot, px, py))
         for _, rot, px, py in sorted(capas, key=lambda c: c[0]):
             im.alpha_composite(rot, (int(px - rot.width / 2), int(py - rot.height / 2)))
+        tras = min(((t - e) % dur) for e in encajes)
+        if RT.activo():                                                        # 30/11: marco objetivo en el cuello (verde solo al calzar)
+            yc = centro[1] + r
+            RT.marco(im, (W / 2 - ALTO_CABEZA * 0.55, yc - ALTO_CABEZA / 2 - 20, W / 2 + ALTO_CABEZA * 0.55, yc + ALTO_CABEZA / 2 + 20), tras < 0.1)
         d = ImageDraw.Draw(im)
         num = int(((a0 - base) % 360) // paso) % n + 1
         if not RT.activo():

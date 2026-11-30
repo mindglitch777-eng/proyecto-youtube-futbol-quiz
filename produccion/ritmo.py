@@ -96,9 +96,30 @@ def marco(im, caja, acierto):
     from PIL import Image, ImageDraw, ImageFilter
     col = (0, 255, 102) if acierto else (255, 30, 56)
     x0, y0, x1, y1 = [int(v) for v in caja]
-    glow = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(glow).rounded_rectangle([x0, y0, x1, y1], 24, outline=col + (200,), width=22)
-    glow = glow.filter(ImageFilter.GaussianBlur(12))
-    im.alpha_composite(glow)
+    m = 40                                                                    # el brillo se calcula solo alrededor del marco (rápido)
+    bx0, by0 = max(0, x0 - m), max(0, y0 - m)
+    bx1, by1 = min(im.width, x1 + m), min(im.height, y1 + m)
+    glow = Image.new("RGBA", (bx1 - bx0, by1 - by0), (0, 0, 0, 0))
+    ImageDraw.Draw(glow).rounded_rectangle([x0 - bx0, y0 - by0, x1 - bx0, y1 - by0], 24, outline=col + (200,), width=22)
+    im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(12)), (bx0, by0))
     ImageDraw.Draw(im).rounded_rectangle([x0, y0, x1, y1], 24, outline=col + (255,), width=9)
     return im
+
+
+def borde(img, px=5, arriba=True):
+    """30/11 (IA de YouTube): borde blanco de 4-5 px + sombra suave alrededor de cada jugador recortado (se despega del fondo).
+    Agrega margen a los costados (y arriba si arriba=True), nunca abajo (las piezas se apoyan por abajo).
+    Devuelve (imagen, corrimiento_x, corrimiento_y)."""
+    if not activo():
+        return img, 0, 0
+    from PIL import Image, ImageFilter
+    pad = px + 10; py = pad if arriba else 0
+    w, h = img.width + 2 * pad, img.height + py
+    a = Image.new("L", (w, h), 0); a.paste(img.split()[3], (pad, py))
+    dil = a.filter(ImageFilter.MaxFilter(2 * px + 1))
+    som = Image.new("L", (w, h), 0); som.paste(dil.filter(ImageFilter.GaussianBlur(7)), (4, 7))
+    out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    capa = Image.new("RGBA", (w, h), (0, 0, 0, 0)); capa.putalpha(som.point(lambda v: int(v * 0.55))); out.alpha_composite(capa)
+    capa = Image.new("RGBA", (w, h), (255, 255, 255, 0)); capa.putalpha(dil); out.alpha_composite(capa)
+    out.alpha_composite(img, (pad, py))
+    return out, pad, py

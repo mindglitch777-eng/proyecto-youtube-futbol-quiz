@@ -100,7 +100,8 @@ def cuadro(g, A, t, enc, MON):
     q = quieto_t(g, A)
     tras = min(((t - e + q / 2) % g["dur"]) for e in enc)                       # desde que la cabeza correcta se frena en el cuello
     premio = tras < q + 0.06
-    luces_on = tras < q + 0.12                                                # se apaga antes de que llegue la cabeza siguiente
+    luces_on = tras < q + 0.12 and not RT.activo()                            # se apaga antes de que llegue la cabeza siguiente
+                                                                              # (30/11 v2: sin luces, palanca ni monedas al acertar)
     d = ImageDraw.Draw(im, "RGBA")
     x0, x1 = W / 2 - VENT, W / 2 + VENT
     top, bot = A["win_top"], A["win_bot"]
@@ -141,6 +142,9 @@ def cuadro(g, A, t, enc, MON):
     capa.putalpha(Image.fromarray(np.minimum(np.asarray(capa.split()[3]), np.asarray(mask))))
     im.alpha_composite(A["cuerpo"], (A["x_cu"], A["y_cu"]))
     im.alpha_composite(capa)
+    if RT.activo():                                                            # 30/11: marco objetivo en la casilla que calza
+        hmax = max(p[0].height for p in A["piezas"])
+        RT.marco(im, (x0 + 8, max(top + 6, y_fit - 16), x1 - 8, min(bot + 10, y_fit + hmax + 16)), premio)
     d = ImageDraw.Draw(im)
     if not RT.activo():
         P.texto(d, (110, 300), f"{cerca[0] + 1}.", 150, (255, 255, 255), 13, (230, 30, 30))
