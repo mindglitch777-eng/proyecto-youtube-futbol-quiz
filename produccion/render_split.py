@@ -49,7 +49,13 @@ def banda(clave):
     Mx = cv2.getRotationMatrix2D((float(c[0]), float(c[1])), ang, s)
     Mx[0, 2] += BW / 2 - c[0]; Mx[1, 2] += EY - c[1]
     out = cv2.warpAffine(img, Mx, (BW, BH), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
-    return Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGR2RGB)).convert("RGBA")
+    rgb = cv2.cvtColor(out, cv2.COLOR_BGR2RGB).astype(np.float32)
+    # 30/11: óvalo de la cara + costados oscuros parejos (el fondo de cada foto —escenario violeta, pared blanca— se colaba como un bloque)
+    yy, xx = np.mgrid[0:BH, 0:BW].astype(np.float32)
+    d = ((xx - BW / 2) / (OJOS * 1.72)) ** 2 + ((yy - (EY + OJOS * 0.35)) / (OJOS * 2.3)) ** 2
+    m = np.clip((1.0 - d) / 0.22, 0, 1)[..., None]
+    fondo = np.array([18, 22, 34], np.float32)
+    return Image.fromarray((rgb * m + fondo * (1 - m)).astype(np.uint8)).convert("RGBA")
 
 
 def offsets(g, t):
