@@ -1,6 +1,6 @@
 {
  "fecha": "2026-11-30",
- "hora": "08:30",
+ "hora": "15:41",
  "canal": {
   "mediana_48h_semana": 6196,
   "mediana_48h_semana_anterior": 1718,
@@ -61,7 +61,7 @@
   "meta": 14,
   "reserva": 11,
   "vigilancia": {
-   "hora": "2026-11-30T07:32-03:00",
+   "hora": "2026-11-30T14:27-03:00",
    "problemas": [
     "2026-11-30: 4 videos subidos de 6"
    ],
@@ -82,10 +82,12 @@
    "2026-11-26": 3,
    "2026-11-27": 3,
    "2026-11-28": 0
-  }
+  },
+  "vistas_por_dia": 76101,
+  "subs_por_dia": 30.2
  },
  "cerebro": {
-  "fecha": "2026-11-30T08:30-03:00",
+  "fecha": "2026-11-30T15:41-03:00",
   "videos_medidos": 177,
   "formatos": {
    "cinta": {
@@ -398,11 +400,11 @@
     "favorito": "17%",
     "cinta": "16%",
     "slot": "12%",
-    "escape": "7%",
     "vs": "7%",
     "goles": "7%",
-    "anillos": "5%",
+    "escape": "7%",
     "balon": "5%",
+    "anillos": "5%",
     "cabezas": "3%",
     "cano": "3%"
    }
@@ -1312,7 +1314,7 @@
   "alerta_problemas": [],
   "en_cola": 0,
   "etapas_con_error": {},
-  "olas_hace_h": 20,
+  "olas_hace_h": 27,
   "investigacion": "2026-11-29",
   "poda": {
    "podadas": {
@@ -1398,30 +1400,23 @@
  },
  "parte": {
   "fecha": "2026-11-30",
-  "autor": "máquina (sin IA)",
-  "titular": "1340 de 1.000 suscriptores ✅",
+  "titular": "Mejor semana del canal: +505 K vistas y +250 suscriptores (la anterior +313 K y +192). 1.350 suscriptores y 1,66 M de vistas en 90 días (17 %); 21 semanas para los 10 M. Videos de 10 K por día: 1,86 (25-27/11: 3 por día, la meta).",
   "funciona": [
-   "CONVEYOR STOP del 28/11 21:30: 15.763 vistas en 35 h",
-   "HEAD FIT del 27/11 15:00: 23.090 vistas en 66 h",
-   "HEAD SLOT del 27/11 20:00: 18.346 vistas en 61 h",
-   "Los más firmes (cerebro): CONVEYOR STOP mediana 12.003 (11 videos) · HEAD SLOT mediana 7.801 (7 videos)",
-   "Prueba VERSIÓN LIMPIA: gana LIMPIA · limpia 7 videos (x1.62 su formato, 162.2 % visto) vs normal 8 (x1.15, 172.3 %)",
-   "MODO SERIE: WHEEL STOP pegó (25.751 vistas. 12.6x el canal) → sale 1 por día hasta el 29/11 con el título «Ronaldo vs Vinícius or Mbappé stop challenge 💀🔥 #ronaldo #mb»",
-   "MODO SERIE: CONVEYOR STOP pegó (33.182 vistas. 16.6x el canal) → sale 1 por día hasta el 01/12 con el título «Mbappé on the conveyor 😱 Only one body fits: Neymar or Yamal»"
+   "GOALS BY AGE: mediana 22.097 (2 medidos), con un video de 50.871. CONVEYOR: 12.555 (2,0x, 10 medidos, alta). ESCAPE 9.477, HEAD SLOT 9.036.",
+   "Mediana de la semana 6.196 (+261 %). Originalidad 87 (la más alta). Inspector: 0 defectos."
   ],
   "no_funciona": [
-   "BALLON D'OR 100% se cansa: sus últimos 4 rinden el 52 % de los 4 anteriores",
-   "WHEEL STOP del 27/11: 2.217 vistas en 67 h",
-   "FACE SPIN del 28/11: 1.542 vistas en 39 h",
-   "Videos de 10 K o más por día: 1,86 (meta 3)"
+   "URGENTE: los 12 videos de estilo viejo del 30/11 y el 01/12 se subieron programados y después se cancelaron. Si nadie los borró de YouTube, salen duplicados. Además agotaron el cupo de subidas, y por eso hoy faltan 2 videos y el 01/12 está en 0 (se resuelve solo esta tarde).",
+   "Formatos flojos (ya los sacaste el 29/11 casi todos): BALLON D'OR 861, SKILL STOP 963, FIT ALL 554. WHEEL bajó a 3.098 (0,5x) y FACE SPIN 3.609 (0,6x)."
   ],
   "hice": [
-   "Fábrica, publicación, medición, cerebro, poda y vigilancia trabajaron solos."
+   "Diagnostiqué la alerta #19 (cupo agotado por los videos viejos) y te dejé la lista exacta de los 12 para borrar.",
+   "Revisé SPLIT FACE (#20): sí, con caras más grandes (ya se lo pedí al Ingeniero). DRESS (#4): con los números nuevos (0,3x) ya no lo recomiendo."
   ],
   "para_el_ceo": [
-   "2026-11-30: 4 videos subidos de 6",
-   "Alarma abierta: #19 ALERTA del sistema: hay algo que revisar",
-   "Mañana hay 0 videos subidos (deberían ser 6); la publicación completa con la reserva."
+   "URGENTE · ¿Borraste los 12 videos viejos programados? Si no, respondé 'sí, borralos' en https://github.com/mindglitch777-eng/proyecto-youtube-futbol-quiz/issues/19 (o borralos en YouTube Studio).",
+   "SPLIT FACE: sí o no en https://github.com/mindglitch777-eng/proyecto-youtube-futbol-quiz/issues/20 (recomiendo sí, con caras más grandes).",
+   "Pregunta para la IA de YouTube Studio: \"¿Cuáles de mis Shorts de los últimos 7 días tuvieron el mayor y el menor porcentaje de 'vistos vs. deslizados'?\""
   ]
  },
  "prueba_limpio": {

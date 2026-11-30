@@ -371,3 +371,14 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
   Revisando la hoja: el fondo de algunas fotos (Henry violeta, Zidane blanco) se colaba como bloques → óvalo de cara + costados oscuros; hoja regenerada.
   Próximo turno: ERAS WHEEL (mecánica 2).
 - **Para el CEO:** Issue #20 (SPLIT FACE).
+
+## 2026-11-30 · Gerente IA · REVISIÓN SEMANAL (lunes; primer turno después de la pausa 25-29/11)
+- **La semana (22 → 29/11):** +505 K vistas y +250 suscriptores (la anterior +313 K y +192). 1.350 suscriptores; 1,66 M en 90 días (17 %, 21 semanas). 10 K por día 1,86 (3 por día el 25, 26 y 27/11). Mediana 6.196 (+261 %). Originalidad 87.
+  Formatos: GOALS 22.097 (2), CONVEYOR 12.555 (10, alta), ESCAPE 9.477, HEAD SLOT 9.036; WHEEL 3.098, FACE SPIN 3.609; ya fuera (CEO 29/11): BALLON D'OR, SKILL STOP, FIT ALL, FAVORITE, VS, PENALTY y FACE SPIN.
+- **ALERTA #19:** el 30/11 tiene 4 de 6 videos y el 01/12, 0 de 6. Causa: los 12 videos viejos se subieron el 28 y el 29/11 y se cancelaron el 29/11 (V2), y agotaron el cupo (10 en 24 h, se libera hoy a las ~15:47). Los nuevos se suben solos en las próximas corridas.
+  Riesgo: no hay registro de que los 12 viejos se hayan borrado de YouTube → posibles duplicados. Es decisión del CEO (borrar videos del canal): le dejé los IDs en #19 y le avisé al celular. No lancé reemplazar.yml sin su sí.
+- **Decidí e hice:** diagnóstico de #19; revisión de SPLIT FACE (#20: sí, con caras más grandes, pedido al Ingeniero); DRESS (#4): ya no lo recomiendo (0,3x).
+- **No toqué:** la grilla V2 y la prueba A/B de estilo (decisiones del CEO del 29-30/11).
+- **PLAN DE LA SEMANA (30/11-06/12):** 6 por día V2 (CONVEYOR x2, ESCAPE y rotación); prueba A/B de estilo desde el 02/12; nivel imposible medido el 04/12; Ingeniero: SPLIT FACE arreglado, ERAS WHEEL y % QUADRANTS.
+- **Revisar el 2026-12-01:** que el 01/12 salga con 6 y no con 12 (respuesta del CEO en #19) y que se hayan subido los nuevos. **02/12:** arranca la prueba de estilo. **04/12:** nivel imposible.
+- **Para el CEO:** URGENTE #19; #20 (SPLIT FACE).
