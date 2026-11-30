@@ -369,6 +369,8 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
   marco ni texto, nada debajo de Y=1450. Ventana de acierto 99 ms (3 cuadros); nivel imposible −20 %. Inspector sin defectos en A y B.
   Propuesta p008 (Issue #20) con lámina de cuadro 0 / acierto / último. Límite: cada cara ≈52 % del ancho (4 filas en 960 px).
   Revisando la hoja: el fondo de algunas fotos (Henry violeta, Zidane blanco) se colaba como bloques → óvalo de cara + costados oscuros; hoja regenerada.
+  Pedido del Gerente (bloque chico): ahora 3 filas de 320 px, bloque al 90 % del ancho y caras ≈70 % (cejas → boca); Henry afuera de este formato
+  (fondo violeta). Acierto sigue en 99 ms sin aviso en A y B. Lámina y hoja regeneradas.
   Próximo turno: ERAS WHEEL (mecánica 2).
 - **Para el CEO:** Issue #20 (SPLIT FACE).
 

@@ -554,14 +554,15 @@ def guion_anillos(gid, rng, V, fecha):
 # cada cara fija y la derecha en un carrusel de 6 famosos; las 4 coinciden UNA vez por loop (cada fila sola, varias veces).
 def guion_split(gid, rng, V, fecha):
     ult = V.contadores.setdefault("split_ult", [])
-    est = [c for c in SUPERESTRELLAS if c in FOTOS]; pool = [c for c in FAMOSOS if c in FOTOS]
-    cand = [c for c in est if c not in ult[-4:]]
-    claves = rng.sample(cand, 4) if len(cand) >= 4 else rng.sample(est, 4)   # las 4 filas: superestrellas (la de arriba, de las menos usadas)
-    ult.extend(claves); del ult[:-16]
+    # 30/11 (Gerente): 3 filas para que las caras sean grandes (bloque ≈90 % del ancho). Henry afuera: el fondo violeta de su foto se ve.
+    est = [c for c in SUPERESTRELLAS if c in FOTOS]; pool = [c for c in FAMOSOS if c in FOTOS and c != "thierry_henry"]
+    cand = [c for c in est if c not in ult[-3:]]
+    claves = rng.sample(cand, 3) if len(cand) >= 3 else rng.sample(est, 3)   # las 3 filas: superestrellas (de las menos usadas)
+    ult.extend(claves); del ult[:-12]
     filas = []
     for i, c in enumerate(claves):
         car = [c] + rng.sample([x for x in pool if x != c], 5); rng.shuffle(car)
-        filas.append(dict(clave=c, carrusel=car, giros=[1, 2, 1, 2][i], sentido=rng.choice([1, -1])))
+        filas.append(dict(clave=c, carrusel=car, giros=[1, 2, 1][i], sentido=rng.choice([1, -1])))
     rng.shuffle(filas)
     return dict(id=gid, filas=filas, nombre=nombre_de(filas[0]["clave"]), dur=6.0, t_match=round(rng.uniform(2.0, 4.0), 2), tol=0.12,
                 musica=f"rueda_original_{rng.randint(0, 2)}", fondo=fondo_variado(V, "split", rng),
@@ -989,7 +990,7 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             g = guion_split(gid, rng, V, sl["fecha"])
             ns = [nombre_de(f["clave"]) for f in g["filas"]]
             titulo = f"Stop when the faces match! {ns[0]} 🧩 " + tag(ns[0])
-            desc = ("Pause when ALL 4 faces match 🧩 Only once per loop! How many tries? Comment 👇\n"
+            desc = ("Pause when ALL the faces match 🧩 Only once per loop! How many tries? Comment 👇\n"
                     + " ".join(tag(x) for x in ns[:3]) + " #football #shorts")
             fijado = ""; fotos = []; nombres = ns
         elif tipo == "anillos":

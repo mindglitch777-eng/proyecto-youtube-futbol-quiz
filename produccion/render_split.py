@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
 SPLIT FACE (30/11 · encargo del CEO, mecánica 1 de reports/gerente/brief_mecanicas_nuevas.md; referencia: Goal Clash, 21 M).
-La pantalla en 4 FILAS. En cada fila, la mitad IZQUIERDA de la cara de un crack queda fija; la mitad DERECHA es un carrusel
+La pantalla en 3 FILAS (30/11: eran 4; con 3 las caras ocupan ≈80 % del ancho). En cada fila, la mitad IZQUIERDA de la cara de un crack queda fija; la mitad DERECHA es un carrusel
 vertical con las mitades derechas de 6 famosos (todas alineadas por los ojos, así empalman en la nariz y las mezclas se ven
-raras y graciosas). Cada fila coincide sola varias veces (de a una, en distintos momentos), pero las 4 juntas UNA sola vez
+raras y graciosas). Cada fila coincide sola varias veces (de a una, en distintos momentos), pero todas juntas UNA sola vez
 por loop: hay que pausar ahí. REGLAS V2: 6 s, loop sin costura (vueltas enteras de cada carrusel), cuadro 0 lejos del
 acierto (ritmo.tau), acelera en la variante A, sin cartel de acierto (solo el ding), marco rojo→verde solo en la variante A,
 nada debajo de Y=1450. Solo superestrellas y leyendas.
@@ -33,17 +33,22 @@ import ritmo as RT
 ROOT = Path(__file__).resolve().parent
 W, H, FPS = 1080, 1920, 30
 FOTOS = json.loads((ROOT / "assets" / "fotos" / "frontales.json").read_text())
-BW, BH = 560, 240                     # banda de cara por fila (frente → boca)
-OJOS, EY = 115, 85                    # distancia entre ojos y altura de los ojos dentro de la banda (todas iguales: empalman)
-Y0 = 460                              # primera fila (zona segura Y 460-1420)
-GAP = 0                               # sin espacio entre filas: 4 x 240 = 960 px
+Y0, ALTO = 460, 960                   # zona segura Y 460-1420, entera para las filas
+BW = 980                              # 30/11 (Gerente): bloque ≈90 % del ancho
 X0 = (W - BW) // 2
 
 
+def geo(n):
+    """Medidas de cada fila según la cantidad de filas: alto, distancia entre ojos y altura de los ojos (todas iguales: empalman)."""
+    bh = ALTO // n
+    return bh, int(bh * 0.68), int(bh * 0.33)                                 # 30/11: cara más cerca (cejas → boca), más grande
+
+
 @lru_cache(maxsize=32)
-def banda(clave):
+def banda(clave, n=4):
     """Banda de la cara alineada por los ojos (mismo tamaño y misma altura de ojos para todos)."""
-    img, p = CF.base(FOTOS.get(clave, clave + "_0"), 1.25)
+    BH, OJOS, EY = geo(n)
+    img, p = CF.base(FOTOS.get(clave, clave + "_0"), 1.6)
     oi, od = p[36:42].mean(0), p[42:48].mean(0)
     ang = math.degrees(math.atan2(od[1] - oi[1], od[0] - oi[0])); s = OJOS / float(np.linalg.norm(od - oi)); c = (oi + od) / 2
     Mx = cv2.getRotationMatrix2D((float(c[0]), float(c[1])), ang, s)
@@ -52,7 +57,7 @@ def banda(clave):
     rgb = cv2.cvtColor(out, cv2.COLOR_BGR2RGB).astype(np.float32)
     # 30/11: óvalo de la cara + costados oscuros parejos (el fondo de cada foto —escenario violeta, pared blanca— se colaba como un bloque)
     yy, xx = np.mgrid[0:BH, 0:BW].astype(np.float32)
-    d = ((xx - BW / 2) / (OJOS * 1.72)) ** 2 + ((yy - (EY + OJOS * 0.35)) / (OJOS * 2.3)) ** 2
+    d = ((xx - BW / 2) / (OJOS * 1.95)) ** 2 + ((yy - (EY + OJOS * 0.35)) / (OJOS * 2.3)) ** 2
     m = np.clip((1.0 - d) / 0.22, 0, 1)[..., None]
     fondo = np.array([18, 22, 34], np.float32)
     return Image.fromarray((rgb * m + fondo * (1 - m)).astype(np.uint8)).convert("RGBA")
@@ -80,23 +85,24 @@ def acierto(g, t, tol=None):
 
 def cuadro(g, A, t):
     im = A["fondo"].copy()
+    n = len(g["filas"]); BH = geo(n)[0]
     d = ImageDraw.Draw(im, "RGBA")
-    d.rounded_rectangle([X0 - 16, Y0 - 16, X0 + BW + 16, Y0 + 4 * BH + 16], 26, fill=(10, 10, 16, 150))
+    d.rounded_rectangle([X0 - 16, Y0 - 16, X0 + BW + 16, Y0 + n * BH + 16], 26, fill=(10, 10, 16, 150))
     for i, (f, o) in enumerate(zip(g["filas"], offsets(g, t))):
         y = Y0 + i * BH
-        izq = banda(f["clave"]).crop((0, 0, BW // 2, BH))
+        izq = banda(f["clave"], n).crop((0, 0, BW // 2, BH))
         im.alpha_composite(izq, (X0, y))
         K = len(f["carrusel"]); col = Image.new("RGBA", (BW - BW // 2, BH), (0, 0, 0, 0))
         for j, c in enumerate(f["carrusel"]):                                 # el carrusel: solo se ve dentro de su fila
             dy = ((j - o + K / 2) % K - K / 2) * BH
             if abs(dy) < BH:
-                col.alpha_composite(banda(c).crop((BW // 2, 0, BW, BH)), (0, int(round(dy))))
+                col.alpha_composite(banda(c, n).crop((BW // 2, 0, BW, BH)), (0, int(round(dy))))
         im.alpha_composite(col, (X0 + BW // 2, y))
     d = ImageDraw.Draw(im, "RGBA")
-    for i in range(1, 4):                                                     # separadores de filas y la costura del medio
+    for i in range(1, n):                                                     # separadores de filas y la costura del medio
         d.line([(X0, Y0 + i * BH), (X0 + BW, Y0 + i * BH)], fill=(10, 10, 16, 255), width=6)
-    d.line([(X0 + BW // 2, Y0), (X0 + BW // 2, Y0 + 4 * BH)], fill=(255, 255, 255, 200), width=4)
-    RT.marco(im, (X0 - 10, Y0 - 10, X0 + BW + 10, Y0 + 4 * BH + 10), acierto(g, t))   # rojo; verde solo en el acierto (B: sin marco)
+    d.line([(X0 + BW // 2, Y0), (X0 + BW // 2, Y0 + n * BH)], fill=(255, 255, 255, 200), width=4)
+    RT.marco(im, (X0 - 10, Y0 - 10, X0 + BW + 10, Y0 + n * BH + 10), acierto(g, t))   # rojo; verde solo en el acierto (B: sin marco)
     im = G.capa(im, t, g["dur"], A["textos"], 300, sin_fin=True) or im
     return im.convert("RGB")
 

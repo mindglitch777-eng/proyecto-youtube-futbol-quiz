@@ -1,8 +1,8 @@
 {
  "id": "p008",
  "issue": 20,
- "titulo": "SPLIT FACE (4 filas de medias caras)",
- "que_mostrar": "4 filas: mitad izquierda fija y la derecha en carrusel; las 4 coinciden una vez por loop. Reglas V2, sin aviso de acierto.",
+ "titulo": "SPLIT FACE (3 filas de medias caras grandes)",
+ "que_mostrar": "3 filas: mitad izquierda fija y la derecha en carrusel; coinciden todas una vez por loop. Bloque al 90 % del ancho. Reglas V2.",
  "slots": [
   {
    "tipo": "split",
@@ -19,14 +19,5 @@
    "fecha": "2026-12-04",
    "hora": "16:00"
   }
- ],
- "prototipo": {
-  "hoja": "reports/propuestas/p008/hoja.jpg",
-  "videos": [
-   "produccion/prototipos/p008/p008_01_jue03_1400_split.mp4",
-   "produccion/prototipos/p008/p008_02_jue03_1500_split.mp4",
-   "produccion/prototipos/p008/p008_03_vie04_1600_split.mp4"
-  ],
-  "release": "propuesta-p008"
- }
+ ]
 }
