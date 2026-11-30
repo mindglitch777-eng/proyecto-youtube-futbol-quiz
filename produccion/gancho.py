@@ -170,6 +170,8 @@ def cartel_gancho(im, txt, cy, pop=1.0):
 
 
 def capa(im, t, dur, tx, cy, ancho_max=1000, tam=88, sin_fin=False, grande=True):
+    if os.environ.get("ESTILO_B") == "1" and os.environ.get("RITMO_V2") == "1":
+        return im                                                              # 30/11 prueba A/B: B = sin texto en pantalla
     if os.environ.get("TEXTO_FIJO"):                                           # 29/11 ritmo v2 (IA de YouTube): UNA línea fija los 6 s
         return capa_fija(im, os.environ["TEXTO_FIJO"], cy, ancho_max)
     if os.environ.get("GANCHO_LIMPIO") == "1":                                 # 22/11 prueba A/B "versión limpia" (CEO + IA de YouTube)

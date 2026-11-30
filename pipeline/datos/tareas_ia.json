@@ -1,6 +1,12 @@
 {
- "fecha": "2026-11-29 20:04",
+ "fecha": "2026-11-29 21:08",
  "tareas": [
+  {
+   "id": "ceo_mecanicas_3011",
+   "prioridad": 1,
+   "tipo": "GERENTE",
+   "que": "CEO 30/11: construir 3 mecánicas nuevas (SPLIT FACE, ERAS WHEEL, % QUADRANTS) como propuestas con muestra. Leé reports/gerente/brief_mecanicas_nuevas.md. Una por turno, empezá por SPLIT FACE."
+  },
   {
    "id": "ola-uvJQQcH5a8s",
    "prioridad": 2,
@@ -24,14 +30,12 @@
    "id": "recambio-2026-11-29",
    "prioridad": 3,
    "tipo": "RECAMBIO",
-   "que": "Hay 6 formatos fuertes en rotación (cinta, goles, slot, escape, vs, anillos) y se cansan balon. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
+   "que": "Hay 4 formatos fuertes en rotación (cinta, goles, slot, escape) y se cansan balon. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
    "fuertes": [
     "cinta",
     "goles",
     "slot",
-    "escape",
-    "vs",
-    "anillos"
+    "escape"
    ],
    "cansados": [
     "balon"

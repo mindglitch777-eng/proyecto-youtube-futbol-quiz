@@ -875,7 +875,8 @@ def render(args):
     import os
     gj = json.loads(Path(ruta).read_text())
     limpio = gj.get("limpio")
-    env = dict(os.environ, GANCHO_LIMPIO="1" if limpio else "0", RITMO_V2="1" if gj.get("v2") else "0", TEXTO_FIJO=gj.get("texto_fijo", ""))
+    env = dict(os.environ, GANCHO_LIMPIO="1" if limpio else "0", RITMO_V2="1" if gj.get("v2") else "0", TEXTO_FIJO=gj.get("texto_fijo", ""),
+               ESTILO_B="1" if gj.get("estilo") == "B" else "0")
     r = subprocess.run([sys.executable, str(ROOT / SCRIPT[tipo]), str(ruta)], capture_output=True, text=True, cwd=ROOT, env=env)
     return ruta, r.returncode, r.stderr[-400:]
 
@@ -1122,10 +1123,15 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             if isinstance(g.get("vueltas"), int) and tipo in ("rueda", "cinta", "cabezas", "slot"):
                 g["vueltas"] = 3                                              # 29/11 IA de YouTube: el objetivo pasa 3 veces en 6 s (lenta, media, rápida)
             # 29/11 CEO: 1 de cada 3 = NIVEL IMPOSIBLE (se mide). Fijo por día y lugar (no depende de la memoria): 2 de 6 por día.
-            if (dia.toordinal() + sum(1 for m_ in manifiesto if m_["fecha"] == dia.isoformat())) % 3 == 0:
+            lugar = sum(1 for m_ in manifiesto if m_["fecha"] == dia.isoformat())
+            if (dia.toordinal() + lugar) % 3 == 0:
                 g = endurecer(g); g["imposible"] = True
                 titulo = titulo if "mpossible" in titulo else "IMPOSSIBLE LEVEL 💀 " + titulo
                 g["texto_fijo"] = g["texto_fijo"].replace("99.9% FAIL ON 1st TRY", "IMPOSSIBLE LEVEL")
+            if dia.isoformat() >= "2026-12-02":                               # 30/11 CEO: prueba A/B, mitad y mitad por día y lugar
+                g["estilo"] = "B" if (dia.toordinal() + lugar) % 2 else "A"   # A = v2 (texto fijo, marco, aceleración)
+                if g["estilo"] == "B":                                        # B = copia de los virales (sin texto, sin marco,
+                    g["texto_fijo"] = ""                                      #     velocidad constante, costados a opacidad completa)
         elif tipo in LIMPIO_PRUEBA:                                           # 22/11 prueba A/B "versión limpia": alterna por formato
             k = f"limpio_{tipo}"; V.contadores[k] = V.contadores.get(k, 0) + 1
             g["limpio"] = V.contadores[k] % 2 == 1
@@ -1154,7 +1160,8 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
                                **({"variante": g["arranque"]} if g.get("arranque") else {}),
                                **({"exp": sl["exp"]} if sl.get("exp") else {}),
                                **({"limpio": g["limpio"]} if "limpio" in g else {}),
-                               **({"imposible": True} if g.get("imposible") else {})))      # Fase 2: prueba A/B del cerebro (se mide sola)
+                               **({"imposible": True} if g.get("imposible") else {}),
+                               **({"estilo": g["estilo"]} if g.get("estilo") else {})))      # Fase 2: prueba A/B del cerebro (se mide sola)
         trabajos.append((tipo, ruta))
         filas.append(f"| {n} | {dia.isoformat()} ({DIAS[dia.weekday()]}) | {hora} | {FORMATO[tipo]} | {titulo} | `{gid}` |")
     if not renderizar:                                                          # prueba de humo: solo guiones y títulos (sin video ni memoria)

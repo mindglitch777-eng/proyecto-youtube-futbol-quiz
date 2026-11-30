@@ -19,6 +19,12 @@ def activo():
     return os.environ.get("RITMO_V2") == "1"
 
 
+def estilo_b():
+    """30/11 prueba A/B (CEO): B = "copia de los virales" medidos (6 de 7 sin texto, sin marco, velocidad constante,
+    todo a opacidad completa). Mismo arranque lejos del acierto, mismos 6 s, sin carteles de acierto."""
+    return activo() and os.environ.get("ESTILO_B") == "1"
+
+
 def _vel(u):
     """Velocidad relativa en la fracción u del video: 1x → 2,2x (0-80 %) → vuelve a 1x (80-100 %), sin saltos."""
     def suave(x):
@@ -64,6 +70,8 @@ def tau(t, dur, eventos):
     """Tiempo 'del ciclo' que hay que dibujar en el segundo real t."""
     if not activo():
         return t
+    if estilo_b():
+        return (offset(dur, eventos) + t) % dur                               # B: velocidad constante
     return (offset(dur, eventos) + dur * _W(t / dur)) % dur
 
 
@@ -74,7 +82,7 @@ def a_real(eventos, dur):
     o = offset(dur, eventos)
     out = []
     for e in eventos:
-        tr = dur * _Winv(((_tiempo(e) - o) % dur) / dur)
+        tr = ((_tiempo(e) - o) % dur) if estilo_b() else dur * _Winv(((_tiempo(e) - o) % dur) / dur)
         out.append((tr,) + tuple(e[1:]) if isinstance(e, (list, tuple)) else tr)
     return sorted(out, key=_tiempo)
 
@@ -83,6 +91,8 @@ def marco(im, caja, acierto):
     """29/11 (IA de YouTube, virales de +10 M): marco objetivo fijo desde el cuadro 0 alrededor de la zona de encaje.
     Rojo neón (#FF1E38) cuando no calza; VERDE neón (#00FF66) solo en los 4-5 cuadros del acierto (recompensa al pausar).
     Grosor 9 px con brillo exterior suave; esquinas redondeadas 24 px."""
+    if estilo_b():
+        return im                                                             # B: sin marco (como los virales)
     from PIL import Image, ImageDraw, ImageFilter
     col = (0, 255, 102) if acierto else (255, 30, 56)
     x0, y0, x1, y1 = [int(v) for v in caja]

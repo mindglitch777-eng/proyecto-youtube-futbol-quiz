@@ -62,6 +62,11 @@ def armar(G):
         L_, N_ = pl.get("limpia", {}), pl.get("normal", {})
         funciona.append(f"Prueba VERSIÓN LIMPIA: {pl.get('veredicto')} · limpia {L_.get('videos', 0)} videos (x{L_.get('relativo', '-')} su formato, "
                         f"{L_.get('pct_visto', '-')} % visto) vs normal {N_.get('videos', 0)} (x{N_.get('relativo', '-')}, {N_.get('pct_visto', '-')} %)")
+    pe = pl.get("estilo") or {}
+    if pe.get("A", {}).get("videos") or pe.get("B", {}).get("videos"):
+        A_, B_ = pe.get("A", {}), pe.get("B", {})
+        funciona.append(f"Prueba ESTILO (A v2 vs B copia de virales): {pe.get('veredicto')} · A {A_.get('videos', 0)} videos (x{A_.get('relativo', '-')}, "
+                        f"{A_.get('pct_visto', '-')} % visto) vs B {B_.get('videos', 0)} (x{B_.get('relativo', '-')}, {B_.get('pct_visto', '-')} %)")
     try:
         sers = cargar("series.json", {})
         for k, s in sers.items():

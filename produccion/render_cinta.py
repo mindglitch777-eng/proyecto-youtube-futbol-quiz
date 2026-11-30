@@ -133,7 +133,7 @@ def cuadro(g, A, t, enc):
         if abs(dx) < abs(cerca[1]):
             cerca = (k, dx)
         foco = max(0.0, 1 - abs(dx) / PASO)
-        if foco < 0.9 and RT.activo():                                        # 29/11 v2 (IA de YouTube): los de los costados al 30 %
+        if foco < 0.9 and RT.activo() and not RT.estilo_b():                                        # 29/11 v2 (IA de YouTube): los de los costados al 30 %
             img = img.copy(); img.putalpha(img.split()[3].point(lambda v: int(v * 0.3)))
         elif foco < 0.9:                                                       # los que no están sobre las piernas, apagados
             osc = 0.55 + 0.45 * foco
