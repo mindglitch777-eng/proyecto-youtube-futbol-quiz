@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-01 15:04",
+ "fecha": "2026-12-01 18:48",
  "tareas": [
   {
    "id": "ceo_mecanicas_3011",
@@ -36,12 +36,12 @@
    "id": "recambio-2026-12-01",
    "prioridad": 3,
    "tipo": "RECAMBIO",
-   "que": "Hay 4 formatos fuertes en rotación (cinta, goles, slot, escape) y se cansan balon. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
+   "que": "Hay 4 formatos fuertes en rotación (cinta, goles, escape, slot) y se cansan balon. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
    "fuertes": [
     "cinta",
     "goles",
-    "slot",
-    "escape"
+    "escape",
+    "slot"
    ],
    "cansados": [
     "balon"
