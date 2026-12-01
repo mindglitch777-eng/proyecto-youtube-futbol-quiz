@@ -922,12 +922,17 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
     usados = V.grupos.setdefault("stop_find", set())
     usados_look, usados_cab, trabajos, filas, manifiesto = set(), set(), [], [], []
     pub_p = ROOT.parent / "pipeline" / "datos" / "publicados.json"                  # títulos ya usados en el canal (regla: nunca parecidos)
-    previos_titulos = [x["titulo"] for x in (json.loads(pub_p.read_text()) if pub_p.exists() else []) if x.get("video_id")][-150:]
+    _pub = json.loads(pub_p.read_text()) if pub_p.exists() else []
+    previos_titulos = [x["titulo"] for x in _pub if x.get("video_id") and x.get("titulo")][-150:]
+    ids_usados = {x["id"] for x in _pub}                                       # 01/12: un id ya usado (aunque esté cancelado) no se repite
     voces_pendientes = []
     for n, sl in enumerate(slots, 1):
         dia = date.fromisoformat(sl["fecha"]); tipo = sl["tipo"]; hora = sl["hora"]
         et = f"{DIAS[dia.weekday()]}{dia.day:02d}"
         gid = f"{prefijo}_{n:02d}_{et}_{hora.replace(':', '')}_{tipo}"
+        base_gid, k_ = gid, 2
+        while gid in ids_usados:                                              # 01/12: al rehacer un día, el V2 tenía el MISMO id que el viejo
+            gid = f"{base_gid}_v{k_}"; k_ += 1                                 # cancelado y la publicación lo daba por hecho (nunca se subía)
         if tipo == "dress":
             g = guion_dress(gid, rng, V, sl["fecha"])
             ns = g["nombres"]

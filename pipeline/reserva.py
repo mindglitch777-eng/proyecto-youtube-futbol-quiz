@@ -20,11 +20,22 @@ ART = timezone(timedelta(hours=-3))
 OBJETIVO = 12
 POR_CORRIDA = 4
 TIPOS = ["rueda", "cabezas", "cinta"]                                         # 15/11: sin STOP clásico (decisión del CEO)
-HORAS = ["13:00", "15:00", "17:00", "20:00", "21:30", "23:00"]        # la grilla del día (misma que e4_plan.GRILLA)
+def _horas():
+    """01/12: las horas salen de la grilla VIVA de e4_plan (antes estaban copiadas a mano: quedaron las viejas 13:00/15:00 y la
+    reserva 'llenaba huecos' que no existían → 8 videos por día, 2 de estilo viejo)."""
+    try:
+        import e4_plan
+        return sorted(h for h, _, _ in e4_plan.GRILLA)
+    except Exception:
+        return ["14:00", "16:30", "18:30", "20:00", "21:30", "23:30"]
+
+
+HORAS = _horas()
+VIGENTE_DESDE = "2026-11-29"                                                     # 01/12: la reserva solo usa videos hechos con las reglas V2
 
 
 def stock():
-    return [v for v in cargar("reserva.json", {"videos": []})["videos"] if not v.get("usado")]
+    return [v for v in cargar("reserva.json", {"videos": []})["videos"] if not v.get("usado") and (v.get("creado") or "") >= VIGENTE_DESDE]
 
 
 def producir():
@@ -74,7 +85,7 @@ def huecos(ocupados, ahora=None):
 def tomar(fecha, hora):
     """Saca el video más viejo de la reserva y lo deja listo para ese horario (o None si no hay)."""
     datos = cargar("reserva.json", {"videos": []})
-    libres = [v for v in datos["videos"] if not v.get("usado")]
+    libres = [v for v in datos["videos"] if not v.get("usado") and (v.get("creado") or "") >= VIGENTE_DESDE]
     if not libres:
         return None
     v = libres[0]
