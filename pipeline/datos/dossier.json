@@ -1,29 +1,29 @@
 {
- "fecha": "2026-11-30",
+ "fecha": "2026-12-01",
  "canales_seguidos": 80,
- "canales_nuevos": 19,
- "revisados": 168,
- "fuera_de_serie": 429,
+ "canales_nuevos": 27,
+ "revisados": 161,
+ "fuera_de_serie": 405,
  "interacciones": {
   "comentar": {
-   "videos": 64,
-   "mediana": 1390405
+   "videos": 55,
+   "mediana": 1482151
   },
   "ninguna": {
-   "videos": 52,
-   "mediana": 1322620
+   "videos": 53,
+   "mediana": 1353007
   },
   "elegir": {
-   "videos": 15,
+   "videos": 17,
    "mediana": 1720966
   },
   "pausar": {
-   "videos": 14,
-   "mediana": 1560914
+   "videos": 16,
+   "mediana": 1233511
   },
   "adivinar": {
-   "videos": 11,
-   "mediana": 1569304
+   "videos": 10,
+   "mediana": 1403355
   }
  },
  "ideas": [
@@ -206,6 +206,32 @@
    "idea_para_nosotros": "Hacer un desafío de 'botines misteriosos' cayendo desde arriba donde el espectador deba pausar para vestir a los jugadores con los botines correctos de su marca."
   },
   {
+   "id": "9Y2SN1XvVmU",
+   "canal": "BambilYT",
+   "subs": 13300,
+   "nuevo": true,
+   "vistas": 650997,
+   "ratio": 38.5,
+   "puntaje": 39.64,
+   "nombre_formato": "Player Grid Puzzle",
+   "mecanica": "La pantalla muestra rápidamente grillas con recortes de distintos jugadores famosos en loop. El espectador debe pausar en el momento exacto para elegir a su favorito o completar la formación.",
+   "primer_segundo": "Aparece una grilla de 3x3 con recortes repetidos del jugador Vinícius Jr sobre fondo blanco.",
+   "por_que_engancha": "Genera un desafío visual y de reflejos inmediato al intentar pausar justo en la superestrella preferida.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Vinícius Jr",
+    "Jude Bellingham",
+    "Erling Haaland",
+    "Neymar",
+    "Lionel Messi",
+    "Cristiano Ronaldo"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer una ruleta rápida de 3 jugadores donde se deba pausar para formar el tridente de ataque ideal y dejar el resultado en comentarios."
+  },
+  {
    "id": "iJ8qMk1knN0",
    "canal": "TIFOO",
    "subs": 7940,
@@ -228,30 +254,6 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Hacer un juego interactivo de 'Crea tu Palmarés': una cinta veloz de trofeos donde el espectador debe pausar para asignarle un trofeo al azar a Messi o Ronaldo y ver quién junta más puntos."
-  },
-  {
-   "id": "QgzsGeXoPKY",
-   "canal": "Cris07",
-   "subs": 6570,
-   "nuevo": true,
-   "vistas": 2743605,
-   "ratio": 91.1,
-   "puntaje": 39.19,
-   "nombre_formato": "Guess Who Won",
-   "mecanica": "Cuatro personas disfrazadas lanzan pelotas de baloncesto hacia un aro central. Se revela una competencia final entre Ronaldo y Messi pidiendo like o comentario.",
-   "primer_segundo": "Se ven las caricaturas de Ronaldo, Ishowspeed, Messi y Neymar arriba con el texto 'GUESS WHO WON'.",
-   "por_que_engancha": "Combina la curiosidad de adivinar el ganador con la rivalidad clásica entre Ronaldo y Messi.",
-   "interaccion": "adivinar",
-   "jugadores": [
-    "Ronaldo",
-    "Messi",
-    "Neymar",
-    "Ishowspeed"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer una ruleta animada en 2D con fotos reales de Ronaldo, Messi, Neymar y Mbappé donde el espectador deba pausar para elegir al ganador definitivo de un Balón de Oro."
   },
   {
    "id": "VA8-yOU-DFA",
@@ -301,6 +303,28 @@
    "idea_para_nosotros": "Crear un juego visual animado en 2D donde 4 habitaciones de futbolistas (Messi, Ronaldo, Haaland, Mbappé) giran en pantalla y el espectador debe pausar el video en el momento exacto en que la pijama o accesorio coincide con su jugador correcto."
   },
   {
+   "id": "4X7dngtyGFQ",
+   "canal": "FootyMorph ",
+   "subs": 15100,
+   "nuevo": true,
+   "vistas": 1152573,
+   "ratio": 34.2,
+   "puntaje": 38.35,
+   "nombre_formato": "dressing challenge outfit matching",
+   "mecanica": "Las ropas pasan rápidamente sobre los cuerpos de Cristiano Ronaldo y Lamine Yamal. El espectador debe pausar el video para vestir a los jugadores con un conjunto completo.",
+   "primer_segundo": "Se ve a Cristiano Ronaldo y Lamine Yamal en ropa interior junto a diferentes conjuntos de ropa militar flotando, con números del 1 al 4 a la izquierda.",
+   "por_que_engancha": "Genera el impulso de pausar en el momento exacto para armar el mejor conjunto posible y ver qué combinación toca.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Lamine Yamal"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer una ruleta de botines legendarios donde el espectador tenga que pausar para elegir los botines con los que marcarían un gol decisivo."
+  },
+  {
    "id": "uF-j0kW2yfw",
    "canal": "Bro Did It Again ",
    "subs": 11600,
@@ -343,105 +367,78 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer un 'Mystery Box Outfit Challenge' donde caigan cajas sorpresa sobre dos jugadores y el usuario tenga que pausar para descubrir qué equipación loca les tocó."
-  },
-  {
-   "id": "tL8IflhtbH4",
-   "canal": "Endform TV",
-   "subs": 18700,
-   "nuevo": true,
-   "vistas": 1150811,
-   "ratio": 31.0,
-   "puntaje": 37.28,
-   "nombre_formato": "Legend Evolution Drop",
-   "mecanica": "Las caras de varios futbolistas caen repetidamente por un tubo hacia un círculo luminoso y se fusionan al chocar. Al final del video, el bucle converge en la revelación de la forma final de una superestrella.",
-   "primer_segundo": "Se ve una estructura vertical con un círculo brillante de colores y varias fotos superpuestas de jugadores de fútbol cayendo, mientras suena una voz repetitiva.",
-   "por_que_engancha": "Genera curiosidad constante e invita a pausar el video en el momento exacto para descubrir qué leyenda aparecerá.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Henry",
-    "Kaká",
-    "Zidane",
-    "Ronaldinho",
-    "Ronaldo",
-    "Maradona",
-    "Pelé"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Podríamos hacer una ruleta temática de leyendas donde el usuario deba pausar para adivinar qué dorsal o bota legendaria formará al jugador definitivo."
   }
  ],
  "sin_analizar": [
   {
-   "id": "pPJVZ-FPEYE",
-   "canal": "souza_edits7",
-   "vistas": 3088130,
-   "ratio": 28.6,
-   "titulo": "The history of pogba👑🇫🇷 #edit # #football #lamineyamal #viralshorts #viral #shorts"
+   "id": "YhzGxGSBDg8",
+   "canal": "TheKing_id",
+   "vistas": 1075400,
+   "ratio": 31.5,
+   "titulo": "Ternyata Tiang Sudut Sepak Bola Punya Teknologi Khusus!"
   },
   {
-   "id": "6l7yvt0fPQY",
-   "canal": "RIZYTH FM",
-   "vistas": 4585600,
-   "ratio": 67.3,
-   "titulo": "Ronaldo Jr x Messi Jr Skill🔥🤣"
-  },
-  {
-   "id": "9Y2SN1XvVmU",
-   "canal": "BambilYT",
-   "vistas": 638283,
-   "ratio": 40.2,
-   "titulo": "Who is better? 🐐 #football #footballedits #edit"
-  },
-  {
-   "id": "Mbtnns1naA8",
+   "id": "EbnhWK36WBA",
    "canal": "FootyMorph ",
-   "vistas": 1103930,
-   "ratio": 33.4,
-   "titulo": "Ronaldo vs Yamal 🔥 4 OUTFITS – WHO WINS? 👑⚽#viral #football #footballchallenge"
+   "vistas": 1004618,
+   "ratio": 29.8,
+   "titulo": "Ronaldo vs Yamal 😱 The Ultimate Outfit Battle!#viral #football #footballchallenge#dressingchallenge"
   },
   {
-   "id": "4X7dngtyGFQ",
-   "canal": "FootyMorph ",
-   "vistas": 1096496,
-   "ratio": 33.2,
-   "titulo": "Ronaldo and Lamin Yamal dressing chelleng 😱🔥#viral#football"
+   "id": "2XV7gYkpouE",
+   "canal": "Neymar 69",
+   "vistas": 2098753,
+   "ratio": 24.9,
+   "titulo": "Raphinha & Lamine Yamal Celebration 🏹 🥶 | #shorts #fcmobile"
   },
   {
-   "id": "kH6KOyfp9LY",
-   "canal": "Alliance Football Club",
-   "vistas": 1681138,
-   "ratio": 82.0,
-   "titulo": "How to get \"UNBENCHED\" 🦖#footballmemes #dinosaurbehavior"
+   "id": "YNXvgPDSddU",
+   "canal": "CA_CICU ",
+   "vistas": 817589,
+   "ratio": 31.1,
+   "titulo": "Gila! Mainan messi ronaldo tiba tiba hidup"
   },
   {
-   "id": "V30nmPfh0vg",
-   "canal": "NexaBall",
-   "vistas": 1167764,
-   "ratio": 32.2,
-   "titulo": "Lamine Pierde a su Hermano😱🤣 #lamineyamal #españa #viral #humor #shorts"
+   "id": "FlRxTSE7_Vs",
+   "canal": "waddle",
+   "vistas": 764636,
+   "ratio": 85.6,
+   "titulo": "Ronaldo vs Messi. 🇵🇹🇦🇷 #football #edit #funny #viral #fyp #shorts #trending #ronaldo #messi"
   },
   {
-   "id": "ENaKcKqT2Aw",
-   "canal": "ALYA",
-   "vistas": 4920729,
+   "id": "J3YwZ-yvyNA",
+   "canal": "SuNon",
+   "vistas": 2594805,
    "ratio": 59.2,
-   "titulo": "Cheeky Tricks 😝"
+   "titulo": "The Power of Lamine Yamal and Ronaldo ☘️❤ #shorts #ronaldo"
   },
   {
-   "id": "fuzTXpLiUb4",
-   "canal": "PauseMania",
-   "vistas": 1169565,
-   "ratio": 31.7,
-   "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😱🔥#viral"
+   "id": "alfdb3fdGlg",
+   "canal": "FootyMorph ",
+   "vistas": 957649,
+   "ratio": 28.4,
+   "titulo": "🔥 RONALDO vs YAMAL – MONSTER TRANSFORMATION! 😈💪 WHO IS STRONGER? ⚽#viral #footballchallenge"
   },
   {
-   "id": "lfTq55ZRyF4",
-   "canal": "FCBOX7",
-   "vistas": 475910,
-   "ratio": 39.2,
-   "titulo": "Prime Ronaldo vs Prime Brazil 2007 🔥💀#edit #football #ronaldo #foryou"
+   "id": "aMkYtHN2fJo",
+   "canal": "RoboTales",
+   "vistas": 577826,
+   "ratio": 32.0,
+   "titulo": "Ronaldo entered his goat arc 🐐😭"
+  },
+  {
+   "id": "g3xdjfNW4fs",
+   "canal": "Football shoot tutorial ",
+   "vistas": 1748908,
+   "ratio": 60.7,
+   "titulo": "How Roberto Carlos Shot With 99 Power 😱⚽ #shorts"
+  },
+  {
+   "id": "spyLsLbS2zQ",
+   "canal": "Md Azim",
+   "vistas": 1867422,
+   "ratio": 58.3,
+   "titulo": "How Roberto Carlos Hit That Impossible Curve! ⚽🔥 #Shorts"
   }
  ]
 }
