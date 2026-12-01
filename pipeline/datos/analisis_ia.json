@@ -1,41 +1,26 @@
 {
- "fecha": "2026-11-30",
- "autor": "Gerente Gemini (semanal, sin Claude)",
+ "fecha": "2026-12-01",
+ "autor": "Parte automático (sin IA) · hallazgos del último turno del agente",
  "veredicto": {
-  "color": "amber",
-  "titulo": "1.684.145 vistas acumuladas",
-  "frase": "Ya cumplimos los 1.350 suscriptores y venimos a un ritmo de 420.161 vistas semanales. Todavía faltan 19,8 semanas para llegar a la meta de los 10 millones de vistas."
+  "color": "red",
+  "titulo": "1350 de 1.000 suscriptores ✅",
+  "frase": "Algo necesita atención: 2026-11-30: 5 videos subidos de 6; 2026-12-01: 5 videos subidos de 6"
  },
  "numeros_clave": [
   {
    "label": "Suscriptores",
-   "valor": "1.350",
-   "nota": "+250 en la semana"
-  },
-  {
-   "label": "Vistas Shorts 90 días",
-   "valor": "1,66 M / 10 M",
-   "nota": "17 % · 21 semanas"
-  },
-  {
-   "label": "Vistas en la semana",
-   "valor": "+505 K",
-   "nota": "la anterior +313 K"
+   "valor": "1350 / 1.000",
+   "nota": "faltan 0"
   },
   {
    "label": "Videos de 10 K por día",
    "valor": "1,86",
-   "nota": "meta 3 (25-27/11: 3)"
+   "nota": "meta 3"
   },
   {
-   "label": "Mediana de la semana",
-   "valor": "6.196",
-   "nota": "+261 %"
-  },
-  {
-   "label": "Originalidad",
-   "valor": "87/100",
-   "nota": "la más alta"
+   "label": "Vistas de Shorts 90 días",
+   "valor": "1,69 M",
+   "nota": "22.0 semanas a 10 M"
   }
  ],
  "hallazgos": [
