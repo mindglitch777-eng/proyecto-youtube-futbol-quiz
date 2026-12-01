@@ -1,10 +1,10 @@
 {
  "fecha": "2026-12-01",
- "autor": "Parte automático (sin IA) · hallazgos del último turno del agente",
+ "autor": "Gerente IA · parte diario (01/12)",
  "veredicto": {
-  "color": "red",
-  "titulo": "1350 de 1.000 suscriptores ✅",
-  "frase": "Algo necesita atención: Mañana hay 3 videos subidos (deberían ser 6); la publicación completa con la reserva."
+  "color": "amber",
+  "titulo": "Bajan las vistas por día; la reserva metía videos viejos (arreglado)",
+  "frase": "1.360 suscriptores. Vistas por día +57 K y +29 K (parcial) contra 65-88 K la semana pasada. Parte es el cambio a V2 (recién se mide) y parte que 2 de cada 8 videos salían de la reserva vieja con jugadores secundarios."
  },
  "numeros_clave": [
   {
@@ -13,9 +13,14 @@
    "nota": "faltan 0"
   },
   {
-   "label": "Videos de 10 K por día",
-   "valor": "1,71",
-   "nota": "meta 3"
+   "label": "Vistas del canal por día",
+   "valor": "53 K",
+   "nota": "promedio de 3 días"
+  },
+  {
+   "label": "Vistas del canal por día",
+   "valor": "+57 K · +29 K",
+   "nota": "30/11 y 01/12 (parcial)"
   },
   {
    "label": "Vistas de Shorts 90 días",
@@ -24,6 +29,14 @@
   }
  ],
  "hallazgos": [
+  {
+   "tipo": "no",
+   "titulo": "La reserva metía 2 videos viejos por día",
+   "dato": "La reserva tenía copiada la grilla vieja (13:00, 15:00…) y la V2 es 14:00, 16:30…: tomaba las 13:00 y las 15:00 como huecos y las llenaba con videos del 11-15/11 (STOP clásico, Ramos, Pedri, Salah). El 01/12 salió un WHEEL con Salah.",
+   "por_que": "Las horas estaban copiadas a mano en reserva.py y nadie las actualizó al cambiar la grilla.",
+   "confianza": "alta",
+   "accion": "Arreglado el 01/12: la reserva lee la grilla real y solo usa videos V2 (desde el 29/11); repone sola de a 4."
+  },
   {
    "tipo": "funciona",
    "titulo": "CONVEYOR STOP",
@@ -67,8 +80,12 @@
  ],
  "acciones": [
   {
-   "quien": "Ingeniero (lunes)",
-   "que": "Construir nuestra versión del formato ganador detectado: «Dressing Challenge» (ruleta rápida donde el usuario debe pausar para elegir la equipación retro de cada estrella)."
+   "quien": "CEO",
+   "que": "#20 SPLIT FACE."
+  },
+  {
+   "quien": "Gerente IA",
+   "que": "02/12: verificar 6 por día exactos y primeras mediciones V2; 04/12 nivel imposible."
   }
  ]
 }

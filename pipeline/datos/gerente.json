@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-01",
- "hora": "08:18",
+ "hora": "15:43",
  "canal": {
   "mediana_48h_semana": 6027,
   "mediana_48h_semana_anterior": 1975,
@@ -65,7 +65,7 @@
   "meta": 14,
   "reserva": 11,
   "vigilancia": {
-   "hora": "2026-12-01T07:01-03:00",
+   "hora": "2026-12-01T15:04-03:00",
    "problemas": [],
    "acciones": [],
    "avisos": []
@@ -84,10 +84,12 @@
    "2026-11-27": 3,
    "2026-11-28": 1,
    "2026-11-29": 1
-  }
+  },
+  "vistas_por_dia": 53028,
+  "subs_por_dia": 23.4
  },
  "cerebro": {
-  "fecha": "2026-12-01T08:18-03:00",
+  "fecha": "2026-12-01T15:43-03:00",
   "videos_medidos": 183,
   "formatos": {
    "cinta": {
@@ -396,14 +398,14 @@
   "originalidad": {
    "tope": "35%",
    "ultimos_7_dias": {
-    "rueda": "16%",
     "cinta": "16%",
+    "rueda": "16%",
     "favorito": "15%",
     "slot": "13%",
     "escape": "10%",
     "cabezas": "8%",
-    "anillos": "6%",
     "goles": "6%",
+    "anillos": "6%",
     "vs": "5%",
     "balon": "3%",
     "cano": "2%"
@@ -1310,7 +1312,7 @@
   "alerta_problemas": [],
   "en_cola": 0,
   "etapas_con_error": {},
-  "olas_hace_h": 16,
+  "olas_hace_h": 24,
   "investigacion": "2026-11-29",
   "poda": {
    "podadas": {
@@ -1396,29 +1398,21 @@
  },
  "parte": {
   "fecha": "2026-12-01",
-  "autor": "máquina (sin IA)",
-  "titular": "1350 de 1.000 suscriptores ✅",
+  "titular": "1.360 suscriptores y 1,69 M de vistas en 90 días (17 %). Las vistas por día bajaron: +57 K el 30/11 y +29 K hoy hasta las 15:05 (la semana pasada 65-88 K). Coincide con el cambio a V2 y con los días incompletos por el lío de los videos viejos.",
   "funciona": [
-   "CONVEYOR STOP del 29/11 21:30: 13.657 vistas en 35 h",
-   "CONVEYOR STOP del 28/11 21:30: 19.354 vistas en 59 h",
-   "STOP ON YOUR FAVORITE del 28/11 13:00: 14.141 vistas en 67 h",
-   "Los más firmes (cerebro): CONVEYOR STOP mediana 12.059 (12 videos) · HEAD SLOT mediana 7.491 (8 videos)",
-   "Prueba VERSIÓN LIMPIA: gana LIMPIA · limpia 11 videos (x1.45 su formato, 156.6 % visto) vs normal 9 (x1.0, 178.3 %)",
-   "MODO SERIE: CONVEYOR STOP pegó (33.182 vistas. 16.6x el canal) → sale 1 por día hasta el 01/12 con el título «Mbappé on the conveyor 😱 Only one body fits: Neymar or Yamal»",
-   "MODO SERIE: HEAD FIT pegó (23.090 vistas. 7.8x el canal) → sale 1 por día hasta el 05/12 con el título «Neymar lost his head 😱 Stop on the right one #neymar #messi »"
+   "No hubo duplicados: los 12 videos viejos no salieron (los del 01/12 de las 13:00 y las 15:00 no aparecen publicados).",
+   "GOALS BY AGE: mediana 20.297 (51.398 el mejor). CONVEYOR: 12.086 (2,0x, 10 medidos)."
   ],
   "no_funciona": [
-   "BALLON D'OR 100% se cansa: sus últimos 4 rinden el 50 % de los 4 anteriores",
-   "FACE SPIN del 28/11: 1.653 vistas en 63 h",
-   "HEAD SLOT del 29/11: 1.927 vistas en 43 h",
-   "Videos de 10 K o más por día: 1,71 (meta 3)"
+   "Encontré 2 fallas de la máquina: (1) la reserva seguía con la grilla vieja (13:00 y 15:00), 'llenaba' huecos que no existen con videos de estilo viejo y con jugadores secundarios (hoy salió un WHEEL con Salah) y daba 8 por día; (2) al rehacer un día, 3 videos V2 tenían el mismo identificador que un viejo cancelado y no se iban a subir nunca.",
+   "WHEEL (0,5x) y HEAD FIT (0,3x) siguen debajo del canal. Hoy HEAD FIT sale 2 veces (13:00 de la reserva y 23:30)."
   ],
   "hice": [
-   "Fábrica, publicación, medición, cerebro, poda y vigilancia trabajaron solos."
+   "Arreglé las 2 fallas: la reserva usa la grilla real y solo videos V2 (retiré los viejos: STOP clásico, Ramos, Pedri, Salah); los identificadores nuevos nunca repiten uno usado.",
+   "SPLIT FACE (#20): el Ingeniero agrandó las caras; recomiendo que sí."
   ],
   "para_el_ceo": [
-   "Mañana hay 3 videos subidos (deberían ser 6); la publicación completa con la reserva.",
-   "Propuesta para decidir: #20 Propuesta p008: SPLIT FACE (3 filas de medias caras: pausá cuando coinciden todas) (respondé sí o no en el Issue)"
+   "SPLIT FACE: sí o no en https://github.com/mindglitch777-eng/proyecto-youtube-futbol-quiz/issues/20."
   ]
  },
  "prueba_limpio": {

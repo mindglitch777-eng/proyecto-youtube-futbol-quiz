@@ -384,3 +384,12 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
 - **PLAN DE LA SEMANA (30/11-06/12):** 6 por día V2 (CONVEYOR x2, ESCAPE y rotación); prueba A/B de estilo desde el 02/12; nivel imposible medido el 04/12; Ingeniero: SPLIT FACE arreglado, ERAS WHEEL y % QUADRANTS.
 - **Revisar el 2026-12-01:** que el 01/12 salga con 6 y no con 12 (respuesta del CEO en #19) y que se hayan subido los nuevos. **02/12:** arranca la prueba de estilo. **04/12:** nivel imposible.
 - **Para el CEO:** URGENTE #19; #20 (SPLIT FACE).
+
+## 2026-12-01 · Gerente IA (turno diario)
+- **Vi:** 1.360 suscriptores; 1,69 M en 90 días. Vistas por día +57 K (30/11) y +29 K (01/12 parcial), contra 65-88 K la semana pasada. Sin duplicados: los 12 viejos no salieron. El CEO no respondió #19 (la vigilancia lo cerró sola).
+  El técnico de guardia vio que 3 videos V2 tenían el mismo id que un viejo cancelado. Yo encontré que la reserva usaba la grilla vieja y metía 2 videos viejos por día (01/12: WHEEL con Salah a las 15:00 y HEAD FIT a las 13:00).
+- **Decidí e hice:** (1) reserva.py lee la grilla viva y solo usa videos V2 (desde el 29/11; quedan 3, la fábrica repone). (2) fabrica.py: si el id ya existe, agrega _v2.
+  6 preguntas: n = 2 días con huecos falsos / dato sano (publicados + vivo.json) / otra explicación: no, el código lo muestra / peor caso: un hueco real sin reserva (quedan 3 V2 y se repone de a 4) / se mide: 02-03/12 con 6 exactos y sin videos viejos / mío (arreglar fallas).
+- **No toqué:** los 2 V2 del 01/12 (20:00 y 21:30) que no se suben: el día ya tiene 6. HEAD FIT 2 veces hoy (ya programado).
+- **Revisar el 2026-12-02:** 6 exactos, nada de la reserva vieja, primeras mediciones de V2 y la prueba de estilo. **04/12:** nivel imposible.
+- **Para el CEO:** #20 (SPLIT FACE).
