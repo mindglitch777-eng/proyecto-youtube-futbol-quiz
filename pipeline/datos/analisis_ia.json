@@ -1,10 +1,10 @@
 {
  "fecha": "2026-11-30",
- "autor": "Gerente IA · revisión semanal (lunes 30/11)",
+ "autor": "Gerente Gemini (semanal, sin Claude)",
  "veredicto": {
   "color": "amber",
-  "titulo": "La mejor semana del canal, con una alarma de duplicados por resolver",
-  "frase": "+505 K vistas y +250 suscriptores en la semana; 3 videos de 10 K por día del 25 al 27/11. Ojo: 12 videos viejos cancelados pueden seguir programados en YouTube y salir duplicados el 30/11 y el 01/12."
+  "titulo": "1.684.145 vistas acumuladas",
+  "frase": "Ya cumplimos los 1.350 suscriptores y venimos a un ritmo de 420.161 vistas semanales. Todavía faltan 19,8 semanas para llegar a la meta de los 10 millones de vistas."
  },
  "numeros_clave": [
   {
@@ -40,52 +40,36 @@
  ],
  "hallazgos": [
   {
-   "tipo": "ojo",
-   "titulo": "12 videos viejos pueden salir duplicados",
-   "dato": "El 28 y el 29/11 se subieron (programados) los 6 videos del 30/11 y los 6 del 01/12 en estilo viejo; el 29/11 se cancelaron para rehacerlos en V2. No hay registro de que se hayan borrado de YouTube. Además agotaron el cupo (10 subidas en 24 h).",
-   "por_que": "Cancelar en el repo solo frena que se vuelvan a subir; lo que ya está en YouTube hay que borrarlo (en Studio o con reemplazar.yml).",
-   "confianza": "alta (publicados.json + ninguna corrida de reemplazar)",
-   "accion": "El CEO decide en #19: borrarlos en Studio o dar el 'sí' para que la máquina borre solo los que sigan privados y programados."
+   "tipo": "funciona",
+   "titulo": "CONVEYOR STOP",
+   "dato": "11.621 de mediana a 48 h (11 videos, alta confianza)",
+   "por_que": "Es el formato que mejor rinde actualmente en el canal.",
+   "confianza": "alta",
+   "accion": "Mantenerlo activo en la rotación diaria."
   },
   {
    "tipo": "funciona",
-   "titulo": "El ritmo V2 y los formatos fuertes dieron la mejor semana",
-   "dato": "+505 K vistas y +250 suscriptores; mediana 6.196 (+261 %); 3 videos de 10 K por día del 25 al 27/11. GOALS BY AGE 22.097 de mediana (50.871 el mejor), CONVEYOR 12.555, ESCAPE 9.477, HEAD SLOT 9.036.",
-   "por_que": "Menos formatos flojos (salieron 7 el 29/11), versión limpia (13,3 K contra 4,4 K) y retos más difíciles.",
-   "confianza": "media (1 semana)",
-   "accion": "Seguir; el 02/12 arranca la prueba A/B de estilo (V2 contra copia de virales)."
+   "titulo": "HEAD SLOT",
+   "dato": "7.640 de mediana a 48 h (8 videos, confianza media)",
+   "por_que": "Buen rendimiento sostenido con superestrellas.",
+   "confianza": "media",
+   "accion": "Seguir testeando con variantes de jugadores famosos."
   },
   {
-   "tipo": "funciona",
-   "titulo": "CONVEYOR STOP es el nuevo rey del canal",
-   "dato": "CONVEYOR: mediana 13.786 (4,3x) con 6 medidos. ESCAPE 16.020 (2 videos), VS 5.949, HEAD SLOT 5.447. SKILL STOP 1.619 (1 medido).",
-   "por_que": "Estrenó el 22/11 y la mecánica de la cinta transportadora enganchó directo a la audiencia (un video metió 17.188 vistas en 22 h).",
-   "confianza": "media (con 4 videos)",
-   "accion": "El cerebro estadístico le dará máxima prioridad en la fábrica diaria."
-  },
-  {
-   "tipo": "funciona",
-   "titulo": "HEAD SLOT rinde muy por encima del promedio",
-   "dato": "mediana a 48 h de 6.379 vistas (esperadas: 4.290)",
-   "por_que": "Fue promovido el 22/11 tras marcar una mediana de 8.460 frente al promedio del canal.",
-   "confianza": "media (con 5 videos)",
-   "accion": "Mantenerlo firme en la rotación combinando con Messi y Mbappé."
-  },
-  {
-   "tipo": "funciona",
-   "titulo": "WHEEL STOP se consolida como pilar indestructible",
-   "dato": "mediana a 48 h de 5.850 vistas (esperadas: 4.193)",
-   "por_que": "Con 22 videos producidos mantiene un rendimiento sólido y constante (un video de Ronaldo vs Vini metió 25.735 vistas).",
-   "confianza": "alta (con 22 videos)",
-   "accion": "Seguir usando como base segura de vistas diarias."
+   "tipo": "no",
+   "titulo": "balon",
+   "dato": "Mediana de sus últimos 4 contra 4 anteriores: 0.51 (podado el 2026-11-28)",
+   "por_que": "El formato se cansó y bajó drásticamente las vistas.",
+   "confianza": "alta",
+   "accion": "El sistema ya lo podó automáticamente."
   },
   {
    "tipo": "ojo",
-   "titulo": "Ritmo de videos fuertes por debajo del objetivo",
-   "dato": "1,14 videos fuertes por día frente a la meta de 3",
-   "por_que": "Aunque el total diario subió a 73.054 vistas, nos faltan más pegadas individuales masivas para achicar las 21,9 semanas.",
-   "confianza": "alta (con 7 dias)",
-   "accion": "Aprobar el estreno inmediato de los nuevos formatos investigados."
+   "titulo": "Ritmo de fuertes por día",
+   "dato": "1.86 fuertes por día (la meta es 3)",
+   "por_que": "Estamos por debajo del norte establecido de videos fuertes diarios.",
+   "confianza": "alta",
+   "accion": "El ingeniero debe acelerar la salida de formatos nuevos."
   }
  ],
  "reglas_matematicas": [
@@ -98,16 +82,8 @@
  ],
  "acciones": [
   {
-   "quien": "CEO",
-   "que": "URGENTE #19 (borrar los 12 videos viejos); #20 SPLIT FACE."
-  },
-  {
-   "quien": "Ingeniero",
-   "que": "SPLIT FACE con caras más grandes; después ERAS WHEEL y % QUADRANTS."
-  },
-  {
-   "quien": "Gerente IA",
-   "que": "Verificar el 01/12 que el día tenga 6 y no 12; medir la prueba de estilo desde el 02/12; nivel imposible el 04/12."
+   "quien": "Ingeniero (lunes)",
+   "que": "Construir nuestra versión del formato ganador detectado: «Dressing Challenge» (ruleta rápida donde el usuario debe pausar para elegir la equipación retro de cada estrella)."
   }
  ]
 }
