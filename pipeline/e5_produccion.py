@@ -22,8 +22,9 @@ def controlar(ruta, det):
     fallas = [txt for clave, txt, ok, _ in REGLAS if r is None or r.get(clave) is None or not ok(r.get(clave))]
     try:                                                                       # inspector visual (sin IA): defectos que ve un humano
         import inspector_visual as IV
-        defectos = IV.inspeccionar(ruta)
-        IV.anotar(Path(ruta).stem, None, defectos)
+        tipo = Path(ruta).stem.rsplit("_", 1)[-1]                              # 02/12: el id termina en el formato (…_2330_slot)
+        defectos = IV.inspeccionar(ruta, tipo)
+        IV.anotar(Path(ruta).stem, tipo, defectos)
         fallas += [f"inspector: {x}" for x in defectos]
     except Exception as e:
         print("inspector no corrió:", e)

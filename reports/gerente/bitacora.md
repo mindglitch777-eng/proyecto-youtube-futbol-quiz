@@ -402,3 +402,9 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
 - **Revisar el 2026-12-03:** respuesta a #25; vistas por día; CONVEYOR V2 con más videos. **04/12:** nivel imposible y prueba de estilo.
 - **Para el CEO:** #25 (urgente), #20.
 - 02/12 · PARA EL INGENIERO (jueves 03/12, antes de ERAS WHEEL): que el inspector ignore la ventana negra de la tragamonedas en `slot` (falsa alarma de "rectángulo negro" que rehace HEAD SLOT 2 veces). Si el CEO dice sí en #25: parámetro de estilo por lugar para CONVEYOR (viejo / V2).
+
+## 2026-12-02 · Ingeniero (pedido del Gerente, confirmado por el dueño)
+- **Ingeniero:** el inspector ya no marca como "rectángulo negro" la ventana oscura de HEAD SLOT (ni los 2 pedazos en que la parte el marco
+  objetivo): solo en `slot` y solo dentro de la ventana (franja central, arriba del cuello). Probado con 3 HEAD SLOT V2 (A y B): pasan; sin el
+  tipo, el mismo video sigue marcado (los demás formatos quedan igual de estrictos). La fábrica (e5_produccion) ahora le pasa el formato al
+  inspector (sale del id) y lo anota en inspeccion.json.
