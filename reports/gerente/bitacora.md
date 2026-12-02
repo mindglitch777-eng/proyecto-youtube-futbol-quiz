@@ -393,3 +393,11 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
 - **No toqué:** los 2 V2 del 01/12 (20:00 y 21:30) que no se suben: el día ya tiene 6. HEAD FIT 2 veces hoy (ya programado).
 - **Revisar el 2026-12-02:** 6 exactos, nada de la reserva vieja, primeras mediciones de V2 y la prueba de estilo. **04/12:** nivel imposible.
 - **Para el CEO:** #20 (SPLIT FACE).
+
+## 2026-12-02 · Gerente IA (turno diario) · ALERTA de vistas
+- **Vi:** vistas por día 86 K (28/11) → 73 K → 57 K → 30 K (01/12) → 14 K (02/12 parcial). 1.390 suscriptores. A las 20 h: CONVEYOR V2 3.088 contra 10-21 K del estilo viejo; ESCAPE V2 8.520 contra 3-6 K; HEAD SLOT V2 2.023.
+  Los 4 V2 del 30/11 (13-20 h) no figuran publicados en vivo.json (¿borrados con los viejos?). 02 y 03/12: 6 exactos, todo V2, reserva V2 12 (los arreglos de ayer andan). Inspector: falsa alarma en HEAD SLOT (ventana negra de diseño).
+- **Decidí e hice:** abrí #25 (consulta) con la comparación y la propuesta de un CONVEYOR de estilo viejo por día como A/B; aviso al celular. Al Ingeniero: que el inspector ignore la ventana de HEAD SLOT.
+  No revertí V2 por mi cuenta: es un cambio de estilo y es decisión del CEO (n chico, pero la caída es grande).
+- **Revisar el 2026-12-03:** respuesta a #25; vistas por día; CONVEYOR V2 con más videos. **04/12:** nivel imposible y prueba de estilo.
+- **Para el CEO:** #25 (urgente), #20.

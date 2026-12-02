@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-02",
- "hora": "14:56",
+ "hora": "15:42",
  "canal": {
   "mediana_48h_semana": 5172,
   "mediana_48h_semana_anterior": 2086,
@@ -67,7 +67,7 @@
   "meta": 14,
   "reserva": 20,
   "vigilancia": {
-   "hora": "2026-12-02T13:55-03:00",
+   "hora": "2026-12-02T15:41-03:00",
    "problemas": [],
    "acciones": [],
    "avisos": []
@@ -86,10 +86,12 @@
    "2026-11-28": 1,
    "2026-11-29": 1,
    "2026-11-30": 1
-  }
+  },
+  "vistas_por_dia": 53028,
+  "subs_por_dia": 23.4
  },
  "cerebro": {
-  "fecha": "2026-12-02T14:56-03:00",
+  "fecha": "2026-12-02T15:42-03:00",
   "videos_medidos": 189,
   "formatos": {
    "cinta": {
@@ -402,13 +404,13 @@
     "slot": "15%",
     "rueda": "14%",
     "favorito": "12%",
-    "escape": "9%",
     "cabezas": "9%",
+    "escape": "9%",
     "goles": "8%",
     "anillos": "6%",
     "vs": "5%",
-    "cano": "2%",
-    "balon": "2%"
+    "balon": "2%",
+    "cano": "2%"
    }
   },
   "experimentos": {
@@ -1398,30 +1400,23 @@
  },
  "parte": {
   "fecha": "2026-12-02",
-  "autor": "máquina (sin IA)",
-  "titular": "1390 de 1.000 suscriptores ✅",
+  "titular": "ALERTA: las vistas por día cayeron a la mitad desde V2: 28/11 +86 K → 30/11 +57 K → 01/12 +30 K → 02/12 +14 K (parcial). 1.390 suscriptores; 1,74 M en 90 días (17 %).",
   "funciona": [
-   "HEAD FIT del 01/12 13:00: 15.752 vistas en 26 h",
-   "STOP TO ESCAPE del 01/12 18:30: 9.459 vistas en 20 h",
-   "HEAD FIT del 01/12 23:30: 3.507 vistas en 15 h",
-   "Los más firmes (cerebro): CONVEYOR STOP mediana 10.904 (13 videos) · HEAD SLOT mediana 5.609 (9 videos)",
-   "Prueba VERSIÓN LIMPIA: gana LIMPIA · limpia 11 videos (x1.38 su formato, 161.6 % visto) vs normal 15 (x1.0, 163.3 %)",
-   "MODO SERIE: HEAD FIT pegó (23.090 vistas. 7.8x el canal) → sale 1 por día hasta el 05/12 con el título «Neymar lost his head 😱 Stop on the right one #neymar #messi »",
-   "MODO SERIE: CONVEYOR STOP pegó (19.604 vistas. 5.8x el canal) → sale 1 por día hasta el 07/12 con el título «Messi vs Neymar or Ronaldo conveyor challenge 😱🛑 #messi #ney»"
+   "ESCAPE mejoró con V2: 8.520 a las 20 h (antes 3-6 K).",
+   "Los arreglos de ayer funcionan: el 02 y el 03/12 tienen 6 videos exactos, todos V2, sin videos viejos de la reserva; reserva V2 llena (12)."
   ],
   "no_funciona": [
-   "BALLON D'OR 100% se cansa: sus últimos 4 rinden el 48 % de los 4 anteriores",
-   "WHEEL STOP se cansa: sus últimos 4 rinden el 59 % de los 4 anteriores",
-   "HEAD SLOT del 29/11: 2.012 vistas en 74 h",
-   "WHEEL STOP del 29/11: 2.335 vistas en 64 h",
-   "Videos de 10 K o más por día: 1,57 (meta 3)"
+   "CONVEYOR (2 por día, el motor) en V2: 3.088 a las 20 h, contra 10-21 K del estilo viejo. Confianza baja-media (pocos videos), pero la caída de las vistas por día es grande y lleva 4 días.",
+   "Los 4 videos V2 del 30/11 (13:00-20:00) no aparecen publicados: ese día salieron solo 2.",
+   "La grilla se repite igual todos los días (CONVEYOR x2, HEAD FIT, ESCAPE, GOALS y HEAD SLOT a la misma hora)."
   ],
   "hice": [
-   "Fábrica, publicación, medición, cerebro, poda y vigilancia trabajaron solos."
+   "Comparé V2 contra el estilo viejo a la misma edad y te abrí la decisión en #25 (propuesta: uno de los 2 CONVEYOR del día vuelve al estilo viejo como prueba A/B).",
+   "El inspector marcaba una falsa alarma en HEAD SLOT (la ventana negra es de diseño): se lo pasé al Ingeniero."
   ],
   "para_el_ceo": [
-   "Alarma abierta: #24 ALERTA del sistema: hay algo que revisar",
-   "Propuesta para decidir: #20 Propuesta p008: SPLIT FACE (3 filas de medias caras: pausá cuando coinciden todas) (respondé sí o no en el Issue)"
+   "URGENTE: https://github.com/mindglitch777-eng/proyecto-youtube-futbol-quiz/issues/25 (CONVEYOR viejo vs V2) y si borraste los videos V2 del 30/11.",
+   "SPLIT FACE: sí o no en https://github.com/mindglitch777-eng/proyecto-youtube-futbol-quiz/issues/20."
   ]
  },
  "prueba_limpio": {

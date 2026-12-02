@@ -1,36 +1,51 @@
 {
  "fecha": "2026-12-02",
- "autor": "Parte automático (sin IA) · hallazgos del último turno del agente",
+ "autor": "Gerente IA · parte diario (02/12)",
  "veredicto": {
   "color": "red",
-  "titulo": "1390 de 1.000 suscriptores ✅",
-  "frase": "Algo necesita atención: Alarma abierta: #24 ALERTA del sistema: hay algo que revisar"
+  "titulo": "Las vistas por día cayeron a la mitad desde V2",
+  "frase": "+86 K el 28/11, +30 K el 01/12 y +14 K hoy (parcial). CONVEYOR, el motor, rinde un cuarto en V2. ESCAPE mejoró. El CEO decide en #25 si vuelve un CONVEYOR de estilo viejo por día."
  },
  "numeros_clave": [
   {
+   "label": "Vistas del canal por día",
+   "valor": "86 K → 30 K",
+   "nota": "28/11 → 01/12"
+  },
+  {
+   "label": "CONVEYOR a 20 h",
+   "valor": "3 K (V2)",
+   "nota": "antes 10-21 K"
+  },
+  {
+   "label": "ESCAPE a 20 h",
+   "valor": "8,5 K (V2)",
+   "nota": "antes 3-6 K"
+  },
+  {
    "label": "Suscriptores",
-   "valor": "1390 / 1.000",
-   "nota": "faltan 0"
+   "valor": "1.390",
+   "nota": "✅"
   },
   {
-   "label": "Videos de 10 K por día",
-   "valor": "1,57",
-   "nota": "meta 3"
+   "label": "Vistas Shorts 90 días",
+   "valor": "1,74 M / 10 M",
+   "nota": "17 %"
   },
   {
-   "label": "Vistas de Shorts 90 días",
-   "valor": "1,74 M",
-   "nota": "22.6 semanas a 10 M"
+   "label": "Originalidad",
+   "valor": "89/100",
+   "nota": "bien"
   }
  ],
  "hallazgos": [
   {
    "tipo": "no",
-   "titulo": "La reserva metía 2 videos viejos por día",
-   "dato": "La reserva tenía copiada la grilla vieja (13:00, 15:00…) y la V2 es 14:00, 16:30…: tomaba las 13:00 y las 15:00 como huecos y las llenaba con videos del 11-15/11 (STOP clásico, Ramos, Pedri, Salah). El 01/12 salió un WHEEL con Salah.",
-   "por_que": "Las horas estaban copiadas a mano en reserva.py y nadie las actualizó al cambiar la grilla.",
-   "confianza": "alta",
-   "accion": "Arreglado el 01/12: la reserva lee la grilla real y solo usa videos V2 (desde el 29/11); repone sola de a 4."
+   "titulo": "V2 bajó a CONVEYOR, el motor del canal",
+   "dato": "Vistas a las 20 h: CONVEYOR V2 3.088 contra 10-21 K del estilo viejo (6 de 7). ESCAPE V2 8.520 contra 3-6 K. Vistas del canal por día: 86 K (28/11) → 57 K → 30 K → 14 K parcial (02/12).",
+   "por_que": "Hipótesis: CONVEYOR perdió lo que lo hacía pegar (el título 'Find X's real body', la decisión entre 3 estrellas visible y el festejo); ESCAPE ganó con el reto más difícil. Además el 30/11 salieron solo 2 videos.",
+   "confianza": "baja-media (1-2 videos V2 por formato; la caída del canal sí es clara)",
+   "accion": "Decisión del CEO en #25: un CONVEYOR viejo por día como prueba A/B contra V2."
   },
   {
    "tipo": "funciona",
@@ -76,11 +91,15 @@
  "acciones": [
   {
    "quien": "CEO",
-   "que": "#20 SPLIT FACE."
+   "que": "#25 (urgente) y #20."
+  },
+  {
+   "quien": "Ingeniero",
+   "que": "Inspector: ignorar la ventana negra de HEAD SLOT; ERAS WHEEL."
   },
   {
    "quien": "Gerente IA",
-   "que": "02/12: verificar 6 por día exactos y primeras mediciones V2; 04/12 nivel imposible."
+   "que": "03/12: seguir la caída; 04/12 nivel imposible y primeras mediciones de la prueba de estilo."
   }
  ]
 }
