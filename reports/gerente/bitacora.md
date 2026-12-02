@@ -401,3 +401,4 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
   No revertí V2 por mi cuenta: es un cambio de estilo y es decisión del CEO (n chico, pero la caída es grande).
 - **Revisar el 2026-12-03:** respuesta a #25; vistas por día; CONVEYOR V2 con más videos. **04/12:** nivel imposible y prueba de estilo.
 - **Para el CEO:** #25 (urgente), #20.
+- 02/12 · PARA EL INGENIERO (jueves 03/12, antes de ERAS WHEEL): que el inspector ignore la ventana negra de la tragamonedas en `slot` (falsa alarma de "rectángulo negro" que rehace HEAD SLOT 2 veces). Si el CEO dice sí en #25: parámetro de estilo por lugar para CONVEYOR (viejo / V2).
