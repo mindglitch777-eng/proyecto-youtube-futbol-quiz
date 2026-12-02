@@ -1,131 +1,152 @@
 {
+ "anillos": {
+  "videos": 4,
+  "mediana_48h": 1534,
+  "factores": [
+   {
+    "campo": "hora",
+    "valor": "17 h",
+    "videos": 2,
+    "rinde": "179% de la mediana",
+    "accion": "REPETIR"
+   }
+  ],
+  "flojos": []
+ },
  "balon": {
   "videos": 11,
-  "mediana_48h": 880,
+  "mediana_48h": 778,
   "factores": [
    {
     "campo": "hora",
     "valor": "18 h",
     "videos": 2,
-    "rinde": "153% de la mediana",
+    "rinde": "156% de la mediana",
     "accion": "REPETIR"
    },
    {
     "campo": "estrella",
     "valor": "Mbappé",
     "videos": 4,
-    "rinde": "179% de la mediana",
+    "rinde": "180% de la mediana",
     "accion": "REPETIR"
    },
    {
     "campo": "estrella",
     "valor": "Messi",
     "videos": 2,
-    "rinde": "345% de la mediana",
+    "rinde": "366% de la mediana",
     "accion": "REPETIR"
    },
    {
     "campo": "plantilla",
     "valor": "give {x} the ballon d'or only 1%",
     "videos": 3,
-    "rinde": "207% de la mediana",
+    "rinde": "211% de la mediana",
     "accion": "REPETIR"
    }
   ],
   "flojos": [
    {
     "titulo": "Freeze the Ballon d'Or in Mbappé's hands  Stop at 100% 😱💀 #mbappe #bal",
-    "v48": 34,
+    "v48": 32,
     "hora": "15 h",
-    "pct": 100.93
+    "pct": 100.53
    }
   ]
  },
  "cabezas": {
-  "videos": 15,
-  "mediana_48h": 1995,
+  "videos": 16,
+  "mediana_48h": 1879,
   "factores": [
    {
     "campo": "hora",
     "valor": "15 h",
     "videos": 3,
-    "rinde": "204% de la mediana",
+    "rinde": "161% de la mediana",
     "accion": "REPETIR"
    },
    {
     "campo": "estrella",
     "valor": "Yamal",
     "videos": 2,
-    "rinde": "208% de la mediana",
+    "rinde": "206% de la mediana",
     "accion": "REPETIR"
    },
    {
     "campo": "plantilla",
     "valor": "can you fit {x}'s head perfectly",
     "videos": 2,
-    "rinde": "216% de la mediana",
+    "rinde": "214% de la mediana",
     "accion": "REPETIR"
    },
    {
     "campo": "plantilla",
     "valor": "{x} head fit challenge pause it",
-    "videos": 2,
-    "rinde": "219% de la mediana",
+    "videos": 3,
+    "rinde": "349% de la mediana",
     "accion": "REPETIR"
    }
   ],
   "flojos": [
    {
     "titulo": "Can you fit Neymar's head perfectly? 🤯 #neymar #messi #ronaldo",
-    "v48": 754,
+    "v48": 684,
     "hora": "21 h",
     "pct": 197.72
    }
   ]
  },
  "cinta": {
-  "videos": 12,
-  "mediana_48h": 12648,
+  "videos": 13,
+  "mediana_48h": 10980,
   "factores": [],
   "flojos": []
  },
  "circulo": {
   "videos": 6,
-  "mediana_48h": 1320,
+  "mediana_48h": 1187,
   "factores": [
    {
     "campo": "estrella",
     "valor": "Messi",
     "videos": 2,
-    "rinde": "300% de la mediana",
+    "rinde": "296% de la mediana",
     "accion": "REPETIR"
    },
    {
     "campo": "plantilla",
     "valor": "pause on your goat {x} {x} or",
     "videos": 2,
-    "rinde": "262% de la mediana",
+    "rinde": "258% de la mediana",
+    "accion": "REPETIR"
+   },
+   {
+    "campo": "plantilla",
+    "valor": "who is the best footballer pause it",
+    "videos": 2,
+    "rinde": "152% de la mediana",
     "accion": "REPETIR"
    }
   ],
   "flojos": [
    {
     "titulo": "Pause on your GOAT 🐐 Neymar, Yamal or Mbappé? #neymar #yamal #mbappe",
-    "v48": 454,
+    "v48": 412,
     "hora": "17 h",
     "pct": 148.81
    },
    {
     "titulo": "Stop the ball on your GOAT 🐐⚽ #gavi #ronaldo #yamal",
-    "v48": 540,
+    "v48": 496,
     "hora": "23 h",
     "pct": 120.5
    }
   ]
  },
  "favorito": {
-  "videos": 13,
-  "mediana_48h": 4377,
+  "videos": 14,
+  "mediana_48h": 3984,
   "factores": [
    {
     "campo": "hora",
@@ -138,147 +159,153 @@
     "campo": "hora",
     "valor": "21 h",
     "videos": 2,
-    "rinde": "225% de la mediana",
+    "rinde": "180% de la mediana",
+    "accion": "REPETIR"
+   },
+   {
+    "campo": "plantilla",
+    "valor": "can you stop on your goat {x}",
+    "videos": 4,
+    "rinde": "157% de la mediana",
     "accion": "REPETIR"
    }
   ],
   "flojos": [
    {
     "titulo": "Pause on your idol ⚽😱 Vinícius or Neymar? #vinicius #neymar #messi",
-    "v48": 1051,
+    "v48": 931,
     "hora": "11 h",
-    "pct": 141.39
+    "pct": 141.31
    },
    {
     "titulo": "Stop the ball on your favorite player ⚽🛑 Mbappé, Vinícius or Henry? #m",
-    "v48": 1321,
+    "v48": 1107,
     "hora": "23 h",
-    "pct": 145.32
+    "pct": 149.08
    },
    {
     "titulo": "Stop the ball on your favorite player ⚽🛑 Messi, Beckham or Ronaldo? #m",
-    "v48": 2125,
+    "v48": 1855,
     "hora": "17 h",
-    "pct": 146.17
+    "pct": 146.37
    }
   ]
  },
  "fitall": {
   "videos": 10,
-  "mediana_48h": 798,
+  "mediana_48h": 749,
   "factores": [
    {
     "campo": "hora",
     "valor": "15 h",
     "videos": 4,
-    "rinde": "206% de la mediana",
+    "rinde": "205% de la mediana",
     "accion": "REPETIR"
    },
    {
     "campo": "estrella",
     "valor": "Mbappé",
     "videos": 3,
-    "rinde": "321% de la mediana",
+    "rinde": "320% de la mediana",
     "accion": "REPETIR"
    }
   ],
   "flojos": []
  },
  "rueda": {
-  "videos": 28,
-  "mediana_48h": 3512,
+  "videos": 30,
+  "mediana_48h": 3026,
   "factores": [
-   {
-    "campo": "hora",
-    "valor": "09 h",
-    "videos": 5,
-    "rinde": "48% de la mediana",
-    "accion": "EVITAR"
-   },
-   {
-    "campo": "hora",
-    "valor": "23 h",
-    "videos": 3,
-    "rinde": "42% de la mediana",
-    "accion": "EVITAR"
-   },
-   {
-    "campo": "plantilla",
-    "valor": "find {x}'s real body {x} or {y}",
-    "videos": 2,
-    "rinde": "50% de la mediana",
-    "accion": "EVITAR"
-   },
    {
     "campo": "plantilla",
     "valor": "find {x}'s real body {y} or {x}",
     "videos": 3,
-    "rinde": "17% de la mediana",
+    "rinde": "19% de la mediana",
     "accion": "EVITAR"
    },
    {
     "campo": "hora",
     "valor": "15 h",
     "videos": 3,
-    "rinde": "280% de la mediana",
+    "rinde": "308% de la mediana",
     "accion": "REPETIR"
    }
   ],
   "flojos": [
    {
     "titulo": "Find Mbappé's real body 🛑🔥 Yamal or Cole? #mbappe #yamal #cole",
-    "v48": 483,
+    "v48": 452,
     "hora": "21 h",
     "pct": 181.19
    },
    {
     "titulo": "Find Mbappé's real body 🛑🔥 Lautaro or Yamal? #mbappe #lautaro #yamal",
-    "v48": 581,
+    "v48": 538,
     "hora": "13 h",
     "pct": 216.46
    },
    {
     "titulo": "Find Yamal's real body 🛑🔥 Salah or Messi? #yamal #messi #salah",
-    "v48": 597,
+    "v48": 560,
     "hora": "09 h",
-    "pct": 194.31
+    "pct": 194.02
    },
    {
     "titulo": "Ronaldo vs Messi or Vinícius stop challenge 🛑🤯 #ronaldo #vinicius #mes",
-    "v48": 653,
+    "v48": 592,
     "hora": "23 h",
     "pct": 280.12
    },
    {
     "titulo": "Yamal vs Vinícius or Neymar stop challenge 🛑🤯 #yamal #vinicius #neymar",
-    "v48": 992,
+    "v48": 932,
     "hora": "09 h",
     "pct": 170.84
    }
   ]
  },
  "slot": {
-  "videos": 8,
-  "mediana_48h": 6634,
+  "videos": 9,
+  "mediana_48h": 5676,
   "factores": [
+   {
+    "campo": "hora",
+    "valor": "13 h",
+    "videos": 2,
+    "rinde": "31% de la mediana",
+    "accion": "EVITAR"
+   },
    {
     "campo": "plantilla",
     "valor": "fit {x}'s head only 1% hit the",
     "videos": 3,
-    "rinde": "30% de la mediana",
+    "rinde": "32% de la mediana",
+    "accion": "EVITAR"
+   },
+   {
+    "campo": "plantilla",
+    "valor": "{x} head fit slot machine {x} or",
+    "videos": 2,
+    "rinde": "45% de la mediana",
     "accion": "EVITAR"
    }
   ],
   "flojos": [
    {
     "titulo": "Fit Yamal's head 🎰 Only 1% hit the jackpot #yamal #ronaldo #messi",
-    "v48": 964,
+    "v48": 875,
     "hora": "20 h",
     "pct": 150.24
    },
    {
+    "titulo": "Yamal head fit slot machine 😱🎰 Neymar or Ronaldo? #yamal #neymar #rona",
+    "v48": 1646,
+    "hora": "13 h",
+    "pct": 163.35
+   },
+   {
     "titulo": "Fit Neymar's head 🎰 Only 1% hit the jackpot #neymar #messi #mbappe",
-    "v48": 1998,
+    "v48": 1839,
     "hora": "13 h",
     "pct": 150.78
    }
@@ -286,7 +313,7 @@
  },
  "stop": {
   "videos": 33,
-  "mediana_48h": 1124,
+  "mediana_48h": 1072,
   "factores": [
    {
     "campo": "estrella",
@@ -313,31 +340,31 @@
   "flojos": [
    {
     "titulo": "Stop Ronaldo at 100% ⚽🛑 Only 1% can do it #ronaldo #zlatan #bellingham",
-    "v48": 391,
+    "v48": 371,
     "hora": "17 h",
     "pct": 169.07
    },
    {
     "titulo": "Football Stop Challenge ⚽🛑 Stop Yamal at 100% if you can #yamal #guler",
-    "v48": 451,
+    "v48": 418,
     "hora": "21 h",
     "pct": 160.68
    },
    {
-    "titulo": "Football Stop Challenge ⚽🛑 Only 1% can stop Mbappé 6️⃣7️⃣ · Level 27 #",
-    "v48": 462,
-    "hora": "20 h",
-    "pct": 151.6
-   },
-   {
     "titulo": "Football Stop Challenge ⚽🛑 Impossible level: Saka vs Yamal #yamal #gul",
-    "v48": 465,
+    "v48": 432,
     "hora": "13 h",
     "pct": 153.19
    },
    {
+    "titulo": "Football Stop Challenge ⚽🛑 Only 1% can stop Mbappé 6️⃣7️⃣ · Level 27 #",
+    "v48": 437,
+    "hora": "20 h",
+    "pct": 151.6
+   },
+   {
     "titulo": "Football Stop Challenge ⚽🛑 Only legends stop Mbappé 💀 #mbappe #pedri #",
-    "v48": 544,
+    "v48": 507,
     "hora": "20 h",
     "pct": 251.39000000000001
    }

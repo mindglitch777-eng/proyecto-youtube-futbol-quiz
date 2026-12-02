@@ -15530,5 +15530,756 @@
     "Añadir efectos de partículas brillantes al acertar con el tilde verde."
    ]
   }
+ },
+ {
+  "id": "2fOSVz-LGuQ",
+  "titulo": "Ronaldo vs Lamine Yamal – DRESSING CHALLENGE! ⚽👕 #viral #football #footballchallenge",
+  "canal": "FootyMorph ",
+  "subs": 16500,
+  "creado": "2026-10-19",
+  "vistas": 9087877,
+  "horas": 65,
+  "vph": 139083,
+  "dur": 11,
+  "likes": 34613,
+  "coment": 171,
+  "familia": "dress",
+  "analisis": {
+   "nombre_formato": "Dressing Challenge Interactivo",
+   "mecanica": "Dos personajes (Cristiano y Lamine Yamal) reciben conjuntos de ropa aleatorios que caen desde arriba de la pantalla al ritmo de la música, y los jugadores se visten automáticamente cuadro a cuadro.",
+   "que_hace_el_espectador": "Mira la combinación de ropa que cae, elige mentalmente su favorito y comenta cuál outfit quedó mejor.",
+   "cuadro_0": "Fondo amarillo brillante vertical. Arriba a la izquierda los números 1, 2, 3, 4 en columna. Al centro un logo rojo 'VS'. Abajo las fotos de cuerpo entero de Cristiano Ronaldo (izq) y Lamine Yamal (der) en ropa interior deportiva.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Outfit 1: Ronaldo con camisa estampada y pantalón ancho gris; Lamine con camisa negra y cargo negro.",
+     "sonido": "Beat trap enérgico con grito 'ran-ki-ti-kan'"
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Caen pantalones anchos negros sobre Ronaldo y cargo negro sobre Lamine.",
+     "sonido": "Efecto de swoosh rápido"
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Se ensamblan los pantalones en ambos avatares.",
+     "sonido": "Golpe seco de percusión"
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Outfit 1 completo visible con caras sonrientes.",
+     "sonido": "Continuación de beat"
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Transición rápida de cambio de ropa.",
+     "sonido": "Efecto mágico / swoosh"
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Outfit 2: Ronaldo polo blanco y pantalón beige; Lamine top rosa y short de lunares blancos.",
+     "sonido": "Beat trap y melodía"
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Ensamblaje completado del Outfit 2.",
+     "sonido": "Golpe seco de percusión"
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Mantiene Outfit 2 estático.",
+     "sonido": "Continuación de beat"
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Transición rápida de cambio de ropa.",
+     "sonido": "Efecto mágico / swoosh"
+    },
+    {
+     "t": "4.5",
+     "pantalla": "Outfit 3: Ronaldo chaqueta de cuero y pantalón marrón; Lamine conjunto caqui estilo explorador.",
+     "sonido": "Beat trap y melodía"
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Ensamblaje completado del Outfit 3.",
+     "sonido": "Golpe seco de percusión"
+    },
+    {
+     "t": "5.5",
+     "pantalla": "Mantiene Outfit 3 estático.",
+     "sonido": "Continuación de beat"
+    },
+    {
+     "t": "6.0",
+     "pantalla": "Transición rápida de cambio de ropa.",
+     "sonido": "Efecto mágico / swoosh"
+    },
+    {
+     "t": "6.5",
+     "pantalla": "Outfit 4: Ambos con tapado gris formal y corbata negra.",
+     "sonido": "Música acelera cierre"
+    },
+    {
+     "t": "7.0",
+     "pantalla": "Ensamblaje final de trajes formales.",
+     "sonido": "Efecto final de campana / cierre de loop"
+    },
+    {
+     "t": "7.5",
+     "pantalla": "Pantalla final con outfit completo listo para repetir.",
+     "sonido": "Fin del loop musical"
+    }
+   ],
+   "duracion_s": 7.5,
+   "loop": "si empalma con el inicio porque el último cuadro de ropa formal se desvanece instantáneamente al cuadro 0 de ropa casual.",
+   "gancho": "La velocidad del cambio de ropa y la presencia de dos figuras futbolísticas muy populares con ropa exagerada o divertida.",
+   "dopamina": [
+    "Efectos de sonido sincronizados exactamente cuando la ropa 'cae' sobre el cuerpo (t=0.5, t=2.0, t=4.0, t=6.0)",
+    "Cambio dinámico de estilo cada 2 segundos"
+   ],
+   "audio": "Remix de trap latino con efectos de sonido de swoosh agudos y golpes de batería contundentes.",
+   "por_que_comentan": "Los usuarios debaten cuál de los dos jugadores lució mejor cada uno de los 4 outfits ('el 1 es de Ronaldo', 'Lamine ganó en el 2').",
+   "assets_necesarios": [
+    "Fondo amarillo sólido",
+    "Fotos base de Ronaldo y Lamine Yamal sin ropa (torso y piernas)",
+    "PNGs recortados de 4 outfits completos (camisas, pantalones, camperas, trajes, zapatos)",
+    "Logo 'VS' estilizado",
+    "Audios: pista de trap con efectos de swoosh"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 3,
+   "receta_para_programarlo": [
+    "1. Configurar un canvas vertical de 1080x1920 con fondo hexadecimal amarillo brillante.",
+    "2. Posicionar las imágenes base de los jugadores en la parte inferior centrados en coordenadas fijas.",
+    "3. Cargar las 4 colecciones de PNGs de ropa en listas ordenadas por índice.",
+    "4. Programar un bucle temporal que cada 2 segundos reemplace los sprites de ropa superior e inferior.",
+    "5. Añadir animaciones de desplazamiento vertical (efecto caída desde y=-500 hasta y_final) para cada prenda al cambiar de outfit.",
+    "6. Sincronizar la reproducción de efectos de audio de impacto en cada frame de cambio."
+   ],
+   "como_lo_hacemos_mejor": [
+    "1. Permitir que la audiencia vote en tiempo real mediante una barra de porcentaje animada en pantalla.",
+    "2. Agregar prendas absurdas o virales (ej: capa de superhéroe, traje inflable) en el último outfit para generar más comentarios.",
+    "3. Incluir un contador de puntos dinámico flotante que sume puntos según qué tan 'estiloso' sea el conjunto."
+   ]
+  }
+ },
+ {
+  "id": "QfVVGwEWq3Q",
+  "titulo": "HAALAND'S SURPRISE LEFT YAMAL & OLISE SPEECHLESS! 🤯⚽ #HAALAND #YAMAL #OLISE #SHORTS",
+  "canal": "Nunu kha",
+  "subs": 139000,
+  "creado": "2026-11-22",
+  "vistas": 5607387,
+  "horas": 50,
+  "vph": 111375,
+  "dur": 15,
+  "likes": 274230,
+  "coment": 2092,
+  "familia": "otros",
+  "analisis": {
+   "nombre_formato": "Haaland Candy Pulldown",
+   "mecanica": "Tres futbolistas intentan sacar tiras de caramelos desde agujeros en una mesa. Dos sacan rápido sus caramelos (Yamal y Olise), pero Haaland saca el suyo muy tarde y se queda desconcertado, generando un meme cómico.",
+   "que_hace_el_espectador": "solo mirar y entretenerse con la reacción cómica de Haaland",
+   "cuadro_0": "Fondo exterior soleado con playa y edificio rosa. Tres jugadores parados detrás de una mesa de cartón con tres tiras de caramelos en agujeros: Yamal a la izquierda (azulgrana), Haaland en el medio (celeste), Olise a la derecha (rojo).",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Haaland y sus compañeros saltan listos para jalar los caramelos.",
+     "sonido": "música pop rápida en loop"
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Yamal y Olise jalan con fuerza sus tiras hacia arriba, Haaland sigue agachado.",
+     "sonido": "pop de caramelo"
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Yamal y Olise ya tienen la tira arriba sorprendidos, Haaland empieza a jalar tarde.",
+     "sonido": "efecto de sonido woosh"
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Haaland se queda con un solo caramelo corto en la mesa, mientras los otros dos se van.",
+     "sonido": "silbido cómico"
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Zoom a Haaland decepcionado frente al único caramelo restante.",
+     "sonido": "risas de fondo"
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Aparece icono de mano roja animada haciendo click en Like y Suscribirse.",
+     "sonido": "clic digital"
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Transición de color líquido magenta oscuro en pantalla completa.",
+     "sonido": "transición smooth bass"
+    }
+   ],
+   "duracion_s": 3,
+   "loop": "si, empalma con el salto inicial de los jugadores",
+   "gancho": "La presencia de futbolistas famosos mundiales (Haaland, Yamal) reaccionando tarde a un reto simple.",
+   "dopamina": [
+    "aparición de caras de sorpresa sincronizadas al beat",
+    "animación de suscripción interactiva"
+   ],
+   "audio": "Música pop viral en loop con efectos de sonido de estiramiento y risas",
+   "por_que_comentan": "Los usuarios comentan sobre la lentitud de Haaland y la cara de Yamal.",
+   "assets_necesarios": [
+    "fondo_playa.png",
+    "mesa_carton.png",
+    "haaland_cuerpo.png",
+    "yamal_cuerpo.png",
+    "olise_cuerpo.png",
+    "caramelo_tira.png",
+    "icono_mano_like.png"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 3,
+   "receta_para_programarlo": [
+    "1. Cargar fondo y superponer mesa de cartón en coordenadas inferiores.",
+    "2. Posicionar PNGs de los tres jugadores detrás de la mesa con anclaje inferior.",
+    "3. Animar la posición Y de las tiras de caramelos de Yamal y Olise para que suban rápido en t=0.5s.",
+    "4. Retardar la subida del caramelo de Haaland hasta t=1.0s.",
+    "5. Agregar animación de mano haciendo click en el segundo 2.5."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Añadir efectos de partículas de confeti cuando los caramelos salen volando.",
+    "Incluir texto flotante con emojis de risa sincronizados con el beat.",
+    "Crear una versión interactiva donde el espectador elija quién gana antes de ver el video."
+   ]
+  }
+ },
+ {
+  "id": "hHPtcu8Taqs",
+  "titulo": "The Power of Lamine Yamal and Ronaldo ☘️❤️ #shorts #ronaldo #trendingshorts",
+  "canal": "SuNon",
+  "subs": 28600,
+  "creado": "2026-04-20",
+  "vistas": 5598877,
+  "horas": 68,
+  "vph": 81918,
+  "dur": 18,
+  "likes": 25543,
+  "coment": 44,
+  "familia": "otros",
+  "analisis": {
+   "nombre_formato": "Ronaldo Trampa y Reacción de Comida Rara",
+   "mecanica": "Un personaje corre hacia latas y cajas en el suelo, sufre un gag visual con una lata de chicles/snacks, luego otro personaje repite la escena de forma grotesca y cómica.",
+   "que_hace_el_espectador": "solo mirar...",
+   "cuadro_0": "Personaje corriendo de fondo con camiseta de fútbol, en primer plano dos envases de snacks/chicles en el suelo de tierra sobre camino rural, colores naturales intensificados con sol brillante.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Ronaldo corriendo hacia la cámara en camino de tierra con dos latas en primer plano.",
+     "sonido": "Música alegre y pasos rápidos"
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Ronaldo tropieza y cae con las piernas metidas en los envases, cara de llanto editada.",
+     "sonido": "Efecto de grito cómico y golpe seco"
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Ronaldo sigue llorando con las piernas atrapadas en las latas.",
+     "sonido": "Llanto exagerado"
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Transición rápida o corte negro hacia otro escenario rural similar.",
+     "sonido": "Efecto de transición swish"
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Otro joven corre hacia las mismas latas en el suelo.",
+     "sonido": "Música sube de volumen"
+    },
+    {
+     "t": "2.5",
+     "pantalla": "El joven se detiene frente a las latas y las levanta.",
+     "sonido": "Sonido de plástico crujiendo"
+    },
+    {
+     "t": "3.0",
+     "pantalla": "El joven abre el envase verde y empieza a vaciar chicles/fideos secos directamente en su boca abierta.",
+     "sonido": "Efecto de cascada crujiente"
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Primer plano del joven tragando con dificultad y ojos bizcos mirando hacia arriba.",
+     "sonido": "Sonido de masticación exagerada"
+    },
+    {
+     "t": "4.0",
+     "pantalla": "El joven sigue masticando y mostrando los ojos blancos con los chicles en la boca.",
+     "sonido": "Música rítmica acelerada"
+    },
+    {
+     "t": "4.5",
+     "pantalla": "El joven levanta el envase verde mientras mantiene la boca llena y los ojos bizcos.",
+     "sonido": "Sonido de agua o tragar pesado"
+    },
+    {
+     "t": "5.0",
+     "pantalla": "El joven tose o expulsa parte de los chicles/snacks con cara de desesperación.",
+     "sonido": "Efecto de arcada u otro grito"
+    },
+    {
+     "t": "5.5",
+     "pantalla": "Efecto especial: la cara de Ronaldo llorando aparece superpuesta y saliendo de la boca del joven.",
+     "sonido": "Grito agudo distorsionado y música final"
+    }
+   ],
+   "duracion_s": 6.0,
+   "loop": "no empalma directamente, termina con un gag sorpresivo que invita a reaccionar",
+   "gancho": "Aparición de una celebridad (Ronaldo) en una situación ridícula seguida de un gag físico bizarro",
+   "dopamina": [
+    {
+     "momento": "0.5",
+     "recompensa": "Caída inesperada con efecto facial exagerado"
+    },
+    {
+     "momento": "3.0",
+     "recompensa": "Acción bizarra de comer de un envase de chicles de forma grotesca"
+    },
+    {
+     "momento": "5.5",
+     "recompensa": "Easter egg de la cara de Ronaldo saliendo de la boca del segundo personaje"
+    }
+   ],
+   "audio": "Música de comedia tipo slapstick con efectos de sonido exagerados (slaps, gritos, masticación aumentada)",
+   "por_que_comentan": "Comentan sobre lo bizarro del video, el meme de Ronaldo y lo gracioso de la reacción final",
+   "assets_necesarios": [
+    "Fondo de camino de tierra rural",
+    "PNG de lata de papas fritas y envase de chicles Xylitol",
+    "Imagen recortada de la cara de Ronaldo llorando",
+    "Efectos de sonido de grito, masticación y transición"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 3,
+   "receta_para_programarlo": [
+    "1. Cargar imagen de fondo de camino rural con escala fija.",
+    "2. Animar personaje 1 (Ronaldo) desde y=100 hasta y=500 con escala creciente simulando acercamiento.",
+    "3. A t=0.5s superponer imagen de la cara llorando de Ronaldo sobre el cuerpo del personaje con rotación de 5 grados.",
+    "4. A t=2.0s limpiar pantalla y mostrar personaje 2 agachándose sobre las latas (sprites estáticos con cambio de posición).",
+    "5. A t=3.0s animar partículas cayendo desde el envase verde hacia la boca abierta del personaje.",
+    "6. A t=5.5s superponer la cara de Ronaldo saliendo de la boca con efecto de zoom in durante 0.5s."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Incluir subtítulos animados estilo karaoke para resaltar los sonidos extraños.",
+    "Agregar un contador de cringe o fallos en la esquina superior para retener la atención.",
+    "Hacer que el loop final conecte con el inicio mostrando a Ronaldo corriendo de nuevo por haber tragado mal."
+   ]
+  }
+ },
+ {
+  "id": "5ZjnCODq4sc",
+  "titulo": "Kebodohan di sepak bola amatir lucu banget #sepakbola #lucu #komedi #shorts",
+  "canal": "Rizal Hidayah",
+  "subs": 1640000,
+  "creado": "2022-10-20",
+  "vistas": 4441490,
+  "horas": 137,
+  "vph": 32456,
+  "dur": 19,
+  "likes": 14154,
+  "coment": 40,
+  "familia": "otros",
+  "analisis": {
+   "nombre_formato": "Slapstick de fútbol trampa",
+   "mecanica": "Jugador intenta patear pelotas modificadas (clavos, agua, peso) sufriendo caídas y dolor cómico de forma progresiva.",
+   "que_hace_el_espectador": "Solo mirar y anticipar el impacto cómico o doloroso.",
+   "cuadro_0": "Plano entero exterior. Arriba: cielo azul y tejado. Centro: hombre en camiseta roja corriendo hacia pelota azul con espinas. Texto 'Power 1%' abajo.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Primer plano de manos pegando cinta y clavos a pelota.",
+     "sonido": "Crujido de cinta"
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Jugador corre hacia pelota azul con clavos.",
+     "sonido": "Pasos sobre grava"
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Texto 'Power 1%'. Toca suavemente la pelota.",
+     "sonido": "Golpe leve"
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Musa de dolor leve al tocar espina.",
+     "sonido": "Quejido suave"
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Texto 'Power 20%'. Intenta patear con más fuerza.",
+     "sonido": "Efecto gracioso / flatulencia"
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Impacto del pie con la pelota con espinas.",
+     "sonido": "Golpe seco"
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Jugador salta sobre un pie mostrando dolor.",
+     "sonido": "Grito de dolor"
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Texto 'Power 80%'. Toma carrera larga.",
+     "sonido": "Pasos rápidos"
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Patea a máxima potencia la pelota azul.",
+     "sonido": "Impacto fuerte"
+    },
+    {
+     "t": "4.5",
+     "pantalla": "Cae de costado al suelo retorciéndose.",
+     "sonido": "Caída en asfalto"
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Transición: Jugador descalzo dominando pelota roja/blanca.",
+     "sonido": "Toques de balón"
+    },
+    {
+     "t": "5.5",
+     "pantalla": "Mantiene la pelota en el aire.",
+     "sonido": "Toque"
+    },
+    {
+     "t": "6.0",
+     "pantalla": "Eleva la pelota para patear de volea.",
+     "sonido": "Silbido de aire"
+    },
+    {
+     "t": "6.5",
+     "pantalla": "Patea fuerte descalzo contra clavo oculto.",
+     "sonido": "Golpe duro"
+    },
+    {
+     "t": "7.0",
+     "pantalla": "Se toma el pie en el aire y cae bruscamente.",
+     "sonido": "Grito agudo"
+    },
+    {
+     "t": "7.5",
+     "pantalla": "Suelo: Se retuerce sosteniendo el dedo del pie.",
+     "sonido": "Lamento cómico"
+    },
+    {
+     "t": "8.0",
+     "pantalla": "Transición: Llenando pelota rota con manguera de agua.",
+     "sonido": "Chorro de agua"
+    },
+    {
+     "t": "8.5",
+     "pantalla": "Pelota llena de agua hasta el borde.",
+     "sonido": "Agua corriendo"
+    },
+    {
+     "t": "9.0",
+     "pantalla": "Jugador con tacos corre hacia la pelota pesada.",
+     "sonido": "Pasos en mojado"
+    },
+    {
+     "t": "9.5",
+     "pantalla": "Intenta patear el balón pesado de agua.",
+     "sonido": "Impacto sordo"
+    },
+    {
+     "t": "10.0",
+     "pantalla": "El balón no se mueve; el jugador pierde el equilibrio.",
+     "sonido": "Chapoteo"
+    },
+    {
+     "t": "10.5",
+     "pantalla": "Resbalón completo y caída de espalda.",
+     "sonido": "Golpe contra suelo"
+    },
+    {
+     "t": "11.0",
+     "pantalla": "Transición: Jugador se prepara para una chilena.",
+     "sonido": "Viento"
+    },
+    {
+     "t": "11.5",
+     "pantalla": "Eleva el balón pesado al aire.",
+     "sonido": "Toque"
+    },
+    {
+     "t": "12.0",
+     "pantalla": "Salta ejecutando la tijera/chilena.",
+     "sonido": "Impulso"
+    },
+    {
+     "t": "12.5",
+     "pantalla": "Conecta el pie con la pelota pesada.",
+     "sonido": "Impacto pesado"
+    },
+    {
+     "t": "13.0",
+     "pantalla": "Cae duramente de espalda contra los adoquines.",
+     "sonido": "Caída seca y grito final"
+    }
+   ],
+   "duracion_s": 13.5,
+   "loop": "No es un loop continuo; concluye con el remate cómico final.",
+   "gancho": "La visualización inicial de una pelota cubierta de espinas genera morbo e intriga inmediata.",
+   "dopamina": [
+    "Escalación de potencia (Power 1% a 80%) en 0:01-0:04",
+    "Gags físicos de dolor continuo cada 3 segundos"
+   ],
+   "audio": "Efectos de sonido Slapstick exagerados (golpes secos, farts, gritos dramáticos y agua).",
+   "por_que_comentan": "Debaten si el dolor es real o actuado, y se ríen de las caídas aparatosas.",
+   "assets_necesarios": [
+    "PNGs de recortes de jugador en varias poses de patada/caída",
+    "Sprites de pelotas (con espinas, con agua)",
+    "SFX de golpes, caídas, agua y gritos de comedia"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 3,
+   "receta_para_programarlo": [
+    "1. Crear escena 1080x1920 con fondo de calle/patio estático.",
+    "2. Animar interpolación de posición (X,Y) del personaje hacia la pelota.",
+    "3. En el frame de contacto, aplicar 'screen shake' y reproducir SFX de golpe.",
+    "4. Rotar y mover el sprite del personaje hacia el suelo simulando caída física."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Agregar barra de vida estilo pelea (Street Fighter) que baje con cada golpe.",
+    "Añadir efecto de rayos X mostrando el 'hueso roto' estilo Mortal Kombat en el impacto.",
+    "Incluir contador de daño en puntos volando en pantalla al patear."
+   ]
+  }
+ },
+ {
+  "id": "6ciw7Ppi3NQ",
+  "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😱🔥#viral",
+  "canal": "Its Tenu",
+  "subs": 5780,
+  "creado": "2026-11-12",
+  "vistas": 3841575,
+  "horas": 50,
+  "vph": 77486,
+  "dur": 12,
+  "likes": 28804,
+  "coment": 27,
+  "familia": "dress",
+  "analisis": {
+   "nombre_formato": "Dressing Challenge Duels",
+   "mecanica": "Dos personajes idénticos (cara de Ronaldo editada) reciben accesorios idénticos y simultáneos al ritmo de la música en tres niveles numerados (1, 2, 3), sumando checks verdes al completar cada uno.",
+   "que_hace_el_espectador": "Mira la transformación absurda y rápida de los personajes al ritmo de la música, generando curiosidad por ver el siguiente accesorio.",
+   "cuadro_0": "Fondo turquesa pleno. Arriba, selector vertical numérico rojo '1 2 3' y dos collares dorados grandes flotando. Abajo, dos hombres idénticos (cara recortada de Cristiano Ronaldo con lengua afuera y ojos bizcos) vestidos de traje, uno celeste y otro beige.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Inicio: dos Cristiano con traje, collares arriba para elegir.",
+     "sonido": "Beat trap latino upbeat comienza."
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Check verde en 1, collares colocados en ambos personajes.",
+     "sonido": "Efecto de acierto (ding)."
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Check verde en 2, anteojos negros puestos automáticamente.",
+     "sonido": "Efecto de acierto (ding) + beat."
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Cabello azul estilo anime en la cabeza de ambos.",
+     "sonido": "Sonido de transformación."
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Cabello negro sobre los ojos (efecto gracioso).",
+     "sonido": "Efecto cómico de resorte o boing."
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Peluca rubia con moño agregado.",
+     "sonido": "Sonido de transición rápida."
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Barba marrón postiza en la barbilla.",
+     "sonido": "Efecto de error o risa."
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Cabello verde puntiagudo.",
+     "sonido": "Beat continuo de trap."
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Cabello morado estilo Gogeta.",
+     "sonido": "Sonido final de cierre y corte de loop."
+    }
+   ],
+   "duracion_s": 4.0,
+   "loop": "si, el video termina abruptamente en el último cambio y reinicia al cuadro 0 de forma fluida con el beat.",
+   "gancho": "La cara extraña de Ronaldo con lengua afuera combinada con ropa elegante y música de trap pegadiza.",
+   "dopamina": [
+    "Checks verdes rápidos",
+    "Cambios estéticos sincrónicos cada medio segundo",
+    "Efectos de sonido gratificantes"
+   ],
+   "audio": "Remix de trap latino con beat constante y efectos de sonido en cada accesorio.",
+   "por_que_comentan": "Comentan sobre lo gracioso de las caras de Ronaldo y debaten qué accesorio quedó mejor.",
+   "assets_necesarios": [
+    "fondo_turquesa.png",
+    "cristiano_cuerpo_celeste.png",
+    "cristiano_cuerpo_beige.png",
+    "collar_oro.png",
+    "anteojos_negros.png",
+    "pelo_azul.png",
+    "pelo_negro_ojos.png",
+    "peluca_rubia.png",
+    "barba.png",
+    "pelo_verde.png",
+    "pelo_morado.png",
+    "check_rojo.png",
+    "audio_trap_beat.mp3",
+    "ding_sound.mp3"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 2,
+   "receta_para_programarlo": [
+    "1. Configurar un canvas vertical de 1080x1920 con fondo turquesa (#00E5E5).",
+    "2. Cargar las dos imágenes base de los personajes en la mitad inferior.",
+    "3. Programar un array con las rutas de las imágenes de accesorios y sus coordenadas relativas (cabeza, cuello).",
+    "4. Usar un bucle temporizado a 120 BPM (cada 0.5s) para superponer el siguiente accesorio en ambos avatares simultáneamente.",
+    "5. Renderizar números 1, 2, 3 en la esquina superior izquierda con un check verde que aparece progresivamente.",
+    "6. Exportar a 30 FPS con compresión optimizada para YouTube Shorts."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Agregar un contador regresivo visual con barra de energía que acelere la tensión.",
+    "Incluir reacciones dinámicas de los ojos (que se muevan o parpadeen) para sumar expresividad.",
+    "Permitir que en el último segundo el espectador deba adivinar qué accesorio raro viene."
+   ]
+  }
+ },
+ {
+  "id": "VZDxcflus7o",
+  "titulo": "DAME HOMBRO 🪩 | Cristiano Jr, Celine Dept, Georgina, MrBeast, Ronaldo & Neymar #shorts  #trending",
+  "canal": "ABD XLR8",
+  "subs": 80400,
+  "creado": "2018-09-10",
+  "vistas": 2817030,
+  "horas": 126,
+  "vph": 22279,
+  "dur": 13,
+  "likes": 0,
+  "coment": 120,
+  "familia": "otros",
+  "analisis": {
+   "nombre_formato": "Transición de Caras con Música Rápida",
+   "mecanica": "Presentación rápida de rostros conocidos de internet y futbolistas bailando o hablando al ritmo del beat de una canción trap remix, cortando cada 1 a 1.5 segundos entre cada personaje.",
+   "que_hace_el_espectador": "solo mirar y reconocer a las figuras públicas",
+   "cuadro_0": "Joven de pelo rizado oscuro con remera negra ajustada frente a una ventana con rascacielos iluminados de fondo a la noche",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Joven de pelo rizado cantando frente a un auto y rascacielos iluminados",
+     "sonido": "Beat de trap latino y voz cantando rápido"
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Joven de pelo rizado sigue cantando",
+     "sonido": "Continúa el verso"
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Mujer joven sonriendo con micrófono en alfombra morada",
+     "sonido": "Sigue la canción"
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Mujer joven hablando emocionada",
+     "sonido": "Sigue la canción"
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Georgina Rodríguez con collar de diamantes en estudio",
+     "sonido": "Sigue la canción"
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Georgina Rodríguez hablando seria",
+     "sonido": "Sigue la canción"
+    },
+    {
+     "t": "3.0",
+     "pantalla": "MrBeast hablando frente a un micrófono con cortina roja",
+     "sonido": "Sigue la canción"
+    },
+    {
+     "t": "3.5",
+     "pantalla": "MrBeast mirando al frente",
+     "sonido": "Sigue la canción"
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Cristiano Ronaldo en campera beige y remera blanca hablando",
+     "sonido": "Sigue la canción"
+    },
+    {
+     "t": "4.5",
+     "pantalla": "Cristiano Ronaldo gesticulando",
+     "sonido": "Sigue la canción"
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Neymar con gorra negra y camisa con diseño bandana conversando",
+     "sonido": "Sigue la canción"
+    },
+    {
+     "t": "5.5",
+     "pantalla": "Neymar riendo y gesticulando",
+     "sonido": "Fin del beat"
+    }
+   ],
+   "duracion_s": 5.8,
+   "loop": "no empalma directamente pero al ser un video corto genera rewatch automático",
+   "gancho": "Aparición instantánea de un rostro muy viral al inicio y ritmo vertiginoso",
+   "dopamina": [
+    "cambio de plano cada segundo",
+    "caras famosas inesperadas",
+    "sincronización exacta con el ritmo de la música"
+   ],
+   "audio": "Trap latino remix con voces de fondo y percusión marcada",
+   "por_que_comentan": "para debatir quién es el mejor personaje del video o señalar parecidos",
+   "assets_necesarios": [
+    "clip_joven_inicial.mp4",
+    "clip_mujer_microfono.mp4",
+    "clip_georgina.mp4",
+    "clip_mrbeast.mp4",
+    "clip_ronaldo.mp4",
+    "clip_neymar.mp4",
+    "audio_trap_remix.mp3"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 2,
+   "receta_para_programarlo": [
+    "1. Cargar la pista de audio principal y calcular los tiempos de corte en los beats.",
+    "2. Importar los 6 videoclips de los personajes.",
+    "3. Recortar y escalar cada video a formato vertical 9:16 (1080x1920).",
+    "4. Concatenar los clips usando transiciones de corte directo (jump cuts) sincronizadas exactamente con los cambios de verso/beat (aprox cada 0.9 segundos).",
+    "5. Renderizar el video final en MP4 a 30 fps."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Agregar efectos de glitch o flash blanco en cada cambio de personaje para aumentar el impacto visual.",
+    "Incluir subtítulos animados estilo karaoke con las letras de la canción en el centro de la pantalla.",
+    "Añadir una barra de progreso inferior que muestre cuánto falta para que termine el short y fomente el loop."
+   ]
+  }
  }
 ]
