@@ -1,31 +1,26 @@
 {
- "fecha": "2026-12-01",
- "autor": "Gerente IA · parte diario (01/12)",
+ "fecha": "2026-12-02",
+ "autor": "Parte automático (sin IA) · hallazgos del último turno del agente",
  "veredicto": {
-  "color": "amber",
-  "titulo": "Bajan las vistas por día; la reserva metía videos viejos (arreglado)",
-  "frase": "1.360 suscriptores. Vistas por día +57 K y +29 K (parcial) contra 65-88 K la semana pasada. Parte es el cambio a V2 (recién se mide) y parte que 2 de cada 8 videos salían de la reserva vieja con jugadores secundarios."
+  "color": "red",
+  "titulo": "1380 de 1.000 suscriptores ✅",
+  "frase": "Algo necesita atención: publicar_diario.yml no termina bien hace 12 h (máximo 12 h); publicar_diario.yml corrió 3 veces en 24 h (mínimo 4): GitHub está salteando sus horarios"
  },
  "numeros_clave": [
   {
    "label": "Suscriptores",
-   "valor": "1350 / 1.000",
+   "valor": "1380 / 1.000",
    "nota": "faltan 0"
   },
   {
-   "label": "Vistas del canal por día",
-   "valor": "53 K",
-   "nota": "promedio de 3 días"
-  },
-  {
-   "label": "Vistas del canal por día",
-   "valor": "+57 K · +29 K",
-   "nota": "30/11 y 01/12 (parcial)"
+   "label": "Videos de 10 K por día",
+   "valor": "1,71",
+   "nota": "meta 3"
   },
   {
    "label": "Vistas de Shorts 90 días",
-   "valor": "1,69 M",
-   "nota": "21.7 semanas a 10 M"
+   "valor": "1,72 M",
+   "nota": "24.2 semanas a 10 M"
   }
  ],
  "hallazgos": [
