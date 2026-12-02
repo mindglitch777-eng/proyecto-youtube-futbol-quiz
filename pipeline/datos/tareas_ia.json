@@ -1,6 +1,13 @@
 {
- "fecha": "2026-12-01 21:23",
+ "fecha": "2026-12-02 01:32",
  "tareas": [
+  {
+   "id": "alarma-22-2026-12-02",
+   "prioridad": 1,
+   "tipo": "ALARMA",
+   "que": "Alarma abierta hace más de 2 h: #22 ALERTA del sistema: hay algo que revisar. Diagnosticar la causa y arreglarla.",
+   "issue": 22
+  },
   {
    "id": "ceo_mecanicas_3011",
    "prioridad": 1,
@@ -33,7 +40,7 @@
    "que": "Construir nuestra versión del formato ganador detectado: «Dressing Challenge» (ruleta rápida donde el usuario debe pausar para elegir la equipación retro de cada estrella)."
   },
   {
-   "id": "recambio-2026-12-01",
+   "id": "recambio-2026-12-02",
    "prioridad": 3,
    "tipo": "RECAMBIO",
    "que": "Hay 4 formatos fuertes en rotación (cinta, goles, escape, slot) y se cansan balon. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
