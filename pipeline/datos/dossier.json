@@ -1,29 +1,29 @@
 {
- "fecha": "2026-12-01",
+ "fecha": "2026-12-02",
  "canales_seguidos": 80,
- "canales_nuevos": 27,
- "revisados": 161,
- "fuera_de_serie": 405,
+ "canales_nuevos": 24,
+ "revisados": 174,
+ "fuera_de_serie": 429,
  "interacciones": {
-  "comentar": {
-   "videos": 55,
-   "mediana": 1482151
-  },
   "ninguna": {
-   "videos": 53,
-   "mediana": 1353007
+   "videos": 51,
+   "mediana": 1375915
+  },
+  "comentar": {
+   "videos": 50,
+   "mediana": 1452960
   },
   "elegir": {
-   "videos": 17,
-   "mediana": 1720966
+   "videos": 18,
+   "mediana": 2109488
   },
   "pausar": {
-   "videos": 16,
-   "mediana": 1233511
+   "videos": 13,
+   "mediana": 1823467
   },
   "adivinar": {
-   "videos": 10,
-   "mediana": 1403355
+   "videos": 7,
+   "mediana": 1362502
   }
  },
  "ideas": [
@@ -117,28 +117,28 @@
    "idea_para_nosotros": "Hacer un Short interactivo de 'Elige y Pausa' donde una cinta transportadora rápida lleva trofeos y camisetas, y el espectador debe pausar en el milisegundo exacto para completar la equipación correcta de cada leyenda."
   },
   {
-   "id": "9SgMU3iTWFY",
-   "canal": "TIFOO",
-   "subs": 6460,
+   "id": "vaQRgjYTP7A",
+   "canal": "Bro Did It Again ",
+   "subs": 15300,
    "nuevo": false,
-   "vistas": 1017147,
-   "ratio": 222.5,
-   "puntaje": 46.95,
-   "nombre_formato": "Player Trophy Quiz Showdown",
-   "mecanica": "Se presenta un trofeo emblemático en pantalla y se verifica uno a uno si cada jugador lo ha ganado. Cada acierto suma un punto a su contador individual mientras aparecen tildes verdes o cruces rojas.",
-   "primer_segundo": "Aparecen los rostros de Haaland, Kane, Cristiano y Messi con contadores en cero y el trofeo del Mundial de la FIFA.",
-   "por_que_engancha": "Explota el constante debate sobre cuál superestrella tiene el mejor palmarés y títulos de la historia.",
-   "interaccion": "adivinar",
+   "vistas": 2690808,
+   "ratio": 237.9,
+   "puntaje": 47.53,
+   "nombre_formato": "Image Reveal Match",
+   "mecanica": "Dos futbolistas rompen un papel pegado a la pared revelando fotos impresas de ellos mismos, mientras otros jugadores y un hombre en carretilla interactúan en la escena. La acción se congela al final.",
+   "primer_segundo": "Dos futbolistas con camisetas de Barcelona y Bayern Múnich bailan frente a una pared turquesa.",
+   "por_que_engancha": "Genera curiosidad visual y sorpresa al ver rostros de jugadores impresos en papel gigante y la aparición inesperada de otros futbolistas.",
+   "interaccion": "pausar",
    "jugadores": [
+    "Lamine Yamal",
+    "Michael Olise",
     "Erling Haaland",
-    "Harry Kane",
-    "Cristiano Ronaldo",
-    "Lionel Messi"
+    "Raphinha"
    ],
    "usa_clips_reales": false,
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Crear una ruleta animada de trofeos donde el espectador deba pausar en el segundo exacto para encajar el trofeo con la estrella correspondiente y descubrir si acertó."
+   "idea_para_nosotros": "Hacer un juego de elegir la figurita correcta recortada antes de que el jugador caiga en la carretilla."
   },
   {
    "id": "a85VDBiAdvo",
@@ -184,26 +184,34 @@
    "idea_para_nosotros": "Hacer un 'Pausa para armar tu outfit legendario' donde camisetas y trajes históricos pasan a alta velocidad y el espectador debe pausar para vestir a su estrella preferida."
   },
   {
-   "id": "pbYOyftPqcM",
-   "canal": "FootyMorph ",
-   "subs": 2770,
-   "nuevo": true,
-   "vistas": 875477,
-   "ratio": 43.2,
-   "puntaje": 40.89,
-   "nombre_formato": "dressing challenge outfit swap",
-   "mecanica": "La ropa de los jugadores desciende rápidamente desde la parte superior de la pantalla. El espectador debe pausar el video en el momento exacto para que la indumentaria encaje perfectamente en el cuerpo de Lamine Yamal y Cristiano Ronaldo.",
-   "primer_segundo": "Se ve a los jugadores con torso desnudo sobre fondo amarillo y, en la parte superior, los pantalones negros bajando.",
-   "por_que_engancha": "Genera un desafío visual y lúdico inmediato que obliga a pausar el video para lograr el encaje perfecto de la ropa.",
-   "interaccion": "pausar",
+   "id": "R4kokfGTjnU",
+   "canal": "gutamiks",
+   "subs": 653,
+   "nuevo": false,
+   "vistas": 599169,
+   "ratio": 478.6,
+   "puntaje": 40.2,
+   "nombre_formato": "Student vs Teacher Pairs",
+   "mecanica": "Aparecen parejas de futbolistas espalda con espalda etiquetados como 'student' y 'teacher'. Al ritmo de la música, se suceden fotos editadas comparando promesas o figuras jóvenes con leyendas que los inspiraron.",
+   "primer_segundo": "Se ve a Pedri y a Iniesta espalda con espalda con los textos 'student' y 'teacher'",
+   "por_que_engancha": "Genera debate y nostalgia al asociar a las nuevas estrellas con sus máximos referentes históricos.",
+   "interaccion": "comentar",
    "jugadores": [
+    "Pedri",
+    "Andrés Iniesta",
+    "Jude Bellingham",
+    "Mesut Özil",
+    "Erling Haaland",
+    "Zlatan Ibrahimović",
     "Lamine Yamal",
-    "Cristiano Ronaldo"
+    "Lionel Messi",
+    "Vinícius Jr.",
+    "Neymar Jr."
    ],
    "usa_clips_reales": false,
    "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer un desafío de 'botines misteriosos' cayendo desde arriba donde el espectador deba pausar para vestir a los jugadores con los botines correctos de su marca."
+   "encaja_con_nuestra_logica": 3,
+   "idea_para_nosotros": "Hacer un minijuego 'Match the Student to the Teacher': la silueta del maestro gira en una ruleta rápida y el usuario debe pausar en el momento exacto para hacer coincidir al alumno con su maestro correcto."
   },
   {
    "id": "9Y2SN1XvVmU",
@@ -371,74 +379,74 @@
  ],
  "sin_analizar": [
   {
+   "id": "0SKTWFH8Gzk",
+   "canal": "RenderedForNoReason",
+   "vistas": 3992458,
+   "ratio": 50.2,
+   "titulo": "Your Lips Never Actually Touch 💋 #shorts"
+  },
+  {
+   "id": "QtZaTHabh9c",
+   "canal": "NeoxxGamingYT",
+   "vistas": 2316027,
+   "ratio": 147.5,
+   "titulo": "Ronaldo helps Messi run away from the lava ball #shorts"
+  },
+  {
+   "id": "RAby4AJib70",
+   "canal": "UFYT786",
+   "vistas": 1385327,
+   "ratio": 163.4,
+   "titulo": "The Day Messi Was Complete 🙌🇦🇷🔥| #shorts #football #edit"
+  },
+  {
+   "id": "OUsBXoYcyXg",
+   "canal": "S P I R I T 神",
+   "vistas": 623602,
+   "ratio": 192.8,
+   "titulo": "The best number 7 in football history| Ferran torres edit | #gtavi #gta6 #shorts #football #fyp#edit"
+  },
+  {
+   "id": "0v71KiV2hho",
+   "canal": "AIWRLD",
+   "vistas": 2849423,
+   "ratio": 95.5,
+   "titulo": "RONALDO VS HIS SON AT TRAINING 👀‼️ #ai #ronaldo #football #worldcup # shorts"
+  },
+  {
+   "id": "B22W5wxPITI",
+   "canal": "Sihax Fc",
+   "vistas": 3345751,
+   "ratio": 89.1,
+   "titulo": "Yamal × Onana × Yamal jr skills 😁☠️ #shorts"
+  },
+  {
    "id": "YhzGxGSBDg8",
    "canal": "TheKing_id",
-   "vistas": 1075400,
-   "ratio": 31.5,
+   "vistas": 1403704,
+   "ratio": 38.5,
    "titulo": "Ternyata Tiang Sudut Sepak Bola Punya Teknologi Khusus!"
   },
   {
-   "id": "EbnhWK36WBA",
-   "canal": "FootyMorph ",
-   "vistas": 1004618,
-   "ratio": 29.8,
-   "titulo": "Ronaldo vs Yamal 😱 The Ultimate Outfit Battle!#viral #football #footballchallenge#dressingchallenge"
+   "id": "yDkLtJAY2PQ",
+   "canal": "sewm",
+   "vistas": 2540359,
+   "ratio": 86.7,
+   "titulo": "This Kid Has a 20-Foot Wingspan 💀"
   },
   {
-   "id": "2XV7gYkpouE",
-   "canal": "Neymar 69",
-   "vistas": 2098753,
-   "ratio": 24.9,
-   "titulo": "Raphinha & Lamine Yamal Celebration 🏹 🥶 | #shorts #fcmobile"
+   "id": "f-s4eibrfU8",
+   "canal": "Bro Did It Again ",
+   "vistas": 1149002,
+   "ratio": 101.6,
+   "titulo": "#football #relatable #funny #comedy #funny #shorts #duet #foryou #fy"
   },
   {
-   "id": "YNXvgPDSddU",
-   "canal": "CA_CICU ",
-   "vistas": 817589,
-   "ratio": 31.1,
-   "titulo": "Gila! Mainan messi ronaldo tiba tiba hidup"
-  },
-  {
-   "id": "FlRxTSE7_Vs",
-   "canal": "waddle",
-   "vistas": 764636,
-   "ratio": 85.6,
-   "titulo": "Ronaldo vs Messi. 🇵🇹🇦🇷 #football #edit #funny #viral #fyp #shorts #trending #ronaldo #messi"
-  },
-  {
-   "id": "J3YwZ-yvyNA",
-   "canal": "SuNon",
-   "vistas": 2594805,
-   "ratio": 59.2,
-   "titulo": "The Power of Lamine Yamal and Ronaldo ☘️❤ #shorts #ronaldo"
-  },
-  {
-   "id": "alfdb3fdGlg",
-   "canal": "FootyMorph ",
-   "vistas": 957649,
-   "ratio": 28.4,
-   "titulo": "🔥 RONALDO vs YAMAL – MONSTER TRANSFORMATION! 😈💪 WHO IS STRONGER? ⚽#viral #footballchallenge"
-  },
-  {
-   "id": "aMkYtHN2fJo",
-   "canal": "RoboTales",
-   "vistas": 577826,
-   "ratio": 32.0,
-   "titulo": "Ronaldo entered his goat arc 🐐😭"
-  },
-  {
-   "id": "g3xdjfNW4fs",
-   "canal": "Football shoot tutorial ",
-   "vistas": 1748908,
-   "ratio": 60.7,
-   "titulo": "How Roberto Carlos Shot With 99 Power 😱⚽ #shorts"
-  },
-  {
-   "id": "spyLsLbS2zQ",
-   "canal": "Md Azim",
-   "vistas": 1867422,
-   "ratio": 58.3,
-   "titulo": "How Roberto Carlos Hit That Impossible Curve! ⚽🔥 #Shorts"
+   "id": "I3PILj60vC4",
+   "canal": "Bro Did It Again ",
+   "vistas": 1041388,
+   "ratio": 92.1,
+   "titulo": "#football #funny #challenge #mbappe #relatable #relatable #fypシ゚viral #fyp #shorts #reels"
   }
  ]
 }
