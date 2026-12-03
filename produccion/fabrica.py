@@ -1142,7 +1142,7 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
         desc = _cuatro_hashtags(desc)                                          # 15/11 (IA de YouTube): 3-4 hashtags, no más
         ruta = sem / "guiones" / f"{gid}.json"
         v2 = tipo in V2_FORMATOS
-        viejo_ok = dia.isoformat() >= "2026-12-06"                            # 03/12 CEO (#25): las vistas cayeron con V2 → vuelve lo que funcionaba
+        viejo_ok = dia.isoformat() >= "2026-12-03"                            # 03/12 CEO (#25): las vistas cayeron con V2 → vuelve lo que funcionaba
         if v2 and viejo_ok:                                                   # V2 queda solo en ESCAPE (mejoró), SPLIT y 1 de los 2 CONVEYOR
             n_cinta = sum(1 for m_ in manifiesto if m_["fecha"] == dia.isoformat() and m_["tipo"] == "cinta")
             v2 = tipo in ("escape", "split") or (tipo == "cinta" and n_cinta == dia.toordinal() % 2)   # alterna 14:00 / 21:30
