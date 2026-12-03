@@ -32,7 +32,7 @@ ROOT = Path(__file__).resolve().parent
 W, H, FPS = 1080, 1920, 30
 CX, CY = 540, 930                     # centro de la rueda (zona segura Y 460-1420)
 RADIO = 340
-D = 250                               # diámetro de cada cara
+D = 270                               # diámetro de cada cara (03/12 Gerente: un poco más grandes, ≈27 % del ancho)
 ARRIBA = -90.0                        # la casilla objetivo: arriba de la rueda
 
 
@@ -75,15 +75,18 @@ def eventos(g):
 def cuadro(g, A, t):
     im = A["fondo"].copy()
     d = ImageDraw.Draw(im, "RGBA")
-    d.ellipse([CX - RADIO - D / 2 - 30, CY - RADIO - D / 2 - 30, CX + RADIO + D / 2 + 30, CY + RADIO + D / 2 + 30], fill=(10, 10, 16, 120))
+    d.ellipse([CX - RADIO - D / 2 - 16, CY - RADIO - D / 2 - 16, CX + RADIO + D / 2 + 16, CY + RADIO + D / 2 + 16], fill=(10, 10, 16, 120))
     P.texto(d, (CX, CY - 40), str(g["objetivo"]), 150, (255, 230, 40), 14)           # el año que hay que parar, grande en el centro
     P.texto(d, (CX, CY + 70), g["nombre"].upper(), 64, (255, 255, 255), 9)
+    pos = []
     for k, (anio, foto) in enumerate(g["fotos"]):
         a = math.radians(angulo(g, k, t))
         x, y = CX + RADIO * math.cos(a), CY + RADIO * math.sin(a)
         c = A["caras"][k]
         im.alpha_composite(c, (int(x - c.width / 2), int(y - c.height / 2)))
-        d = ImageDraw.Draw(im, "RGBA")
+        pos.append((anio, x, y))
+    d = ImageDraw.Draw(im, "RGBA")
+    for anio, x, y in pos:                                                    # los años encima de todas las caras (nunca tapados)
         d.rounded_rectangle([x - 62, y + D / 2 - 34, x + 62, y + D / 2 + 14], 16, fill=(10, 10, 16, 230))
         P.texto(d, (x, y + D / 2 - 10), str(anio), 40, (255, 255, 255), 5)
     s = D / 2 + 22

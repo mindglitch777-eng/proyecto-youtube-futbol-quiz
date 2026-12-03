@@ -1,0 +1,28 @@
+name: Verificar fechas de fotos (ERAS WHEEL)
+
+on:
+  push:
+    paths: [produccion/verificar_fechas.py]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests
+      - run: python3 produccion/verificar_fechas.py
+      - name: Guardar verificación
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add produccion/assets/fotos_epoca/fechas_verificadas.json
+          git commit -m "Fechas verificadas de las fotos de ERAS WHEEL (Wikimedia)" || echo "nada nuevo"
+          for i in 1 2 3 4; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 7; done

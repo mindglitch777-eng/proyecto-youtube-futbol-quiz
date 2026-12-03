@@ -566,10 +566,22 @@ TIT_ERAS = ["Stop on {n} {y}! 🛑 Only 1% can", "{n} {y} — can you stop on it
             "{n} through the years 🕰️ Stop on {y}!"]
 
 
+def eras_verificadas():
+    """03/12 (Gerente, regla de datos): solo fotos cuyo año está confirmado por la fecha real de Wikimedia (EXIF o descripción),
+    según assets/fotos_epoca/fechas_verificadas.json (lo arma verificar_fechas.py en GitHub). Jugador con menos de 6: afuera."""
+    p = ROOT / "assets" / "fotos_epoca" / "fechas_verificadas.json"
+    ok = {k for k, v in json.loads(p.read_text()).items() if v.get("ok")} if p.exists() else set()
+    out = {c: [x for x in fs if x[1] in ok] for c, fs in ERAS.items()}
+    return {c: fs for c, fs in out.items() if len(fs) >= 6}
+
+
 def guion_eras(gid, rng, V, fecha):
     ult = V.contadores.setdefault("eras_ult", [])
-    clave = min(sorted(ERAS), key=lambda c: (ult[-2:].count(c), rng.random()))
-    fotos = list(ERAS[clave]); rng.shuffle(fotos)
+    eras = eras_verificadas()
+    if not eras:
+        raise ValueError("ERAS WHEEL: no hay fotos con la fecha verificada (correr verificar_fechas.yml)")
+    clave = min(sorted(eras), key=lambda c: (ult[-2:].count(c), rng.random()))
+    fotos = list(eras[clave]); rng.shuffle(fotos)
     hechos = V.contadores.setdefault("eras_anios", [])
     objetivo = rng.choice([a for a, _ in fotos if f"{clave}:{a}" not in hechos[-6:]] or [a for a, _ in fotos])
     ult.append(clave); del ult[:-12]; hechos.append(f"{clave}:{objetivo}"); del hechos[:-24]
