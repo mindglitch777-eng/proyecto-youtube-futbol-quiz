@@ -4,8 +4,29 @@
  "titulo": "ERAS WHEEL (el mismo crack en 8 épocas)",
  "que_mostrar": "Rueda con el mismo crack en 8 años; parar cuando la cara del año pedido pasa por la casilla de arriba. Reglas V2, sin aviso de acierto.",
  "slots": [
-  {"tipo": "eras", "fecha": "2026-12-07", "hora": "14:00"},
-  {"tipo": "eras", "fecha": "2026-12-07", "hora": "15:00"},
-  {"tipo": "eras", "fecha": "2026-12-08", "hora": "16:00"}
- ]
+  {
+   "tipo": "eras",
+   "fecha": "2026-12-07",
+   "hora": "14:00"
+  },
+  {
+   "tipo": "eras",
+   "fecha": "2026-12-07",
+   "hora": "15:00"
+  },
+  {
+   "tipo": "eras",
+   "fecha": "2026-12-08",
+   "hora": "16:00"
+  }
+ ],
+ "prototipo": {
+  "hoja": "reports/propuestas/p009/hoja.jpg",
+  "videos": [
+   "produccion/prototipos/p009/p009_01_lun07_1400_eras.mp4",
+   "produccion/prototipos/p009/p009_02_lun07_1500_eras.mp4",
+   "produccion/prototipos/p009/p009_03_mar08_1600_eras.mp4"
+  ],
+  "release": "propuesta-p009"
+ }
 }
