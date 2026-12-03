@@ -1,12 +1,12 @@
 {
- "fecha": "2026-12-03 14:27",
+ "fecha": "2026-12-03 15:44",
  "tareas": [
   {
-   "id": "ceo-20-2026-12-02T23:09:05Z",
+   "id": "alarma-26-2026-12-03",
    "prioridad": 1,
-   "tipo": "CEO",
-   "que": "El CEO respondió/preguntó en #20 (Propuesta p008: SPLIT FACE (3 filas de medias caras: pausá cuando coinciden todas)): ejecutar lo que decidió o responderle.",
-   "issue": 20
+   "tipo": "ALARMA",
+   "que": "Alarma abierta hace más de 2 h: #26 ALERTA del sistema: hay algo que revisar. Diagnosticar la causa y arreglarla.",
+   "issue": 26
   },
   {
    "id": "ceo-4-2026-12-02T23:09:43Z",
@@ -50,15 +50,14 @@
    "id": "recambio-2026-12-03",
    "prioridad": 3,
    "tipo": "RECAMBIO",
-   "que": "Hay 3 formatos fuertes en rotación (cinta, goles, escape) y se cansan balon, rueda. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
+   "que": "Hay 3 formatos fuertes en rotación (cinta, goles, escape) y se cansan balon. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
    "fuertes": [
     "cinta",
     "goles",
     "escape"
    ],
    "cansados": [
-    "balon",
-    "rueda"
+    "balon"
    ]
   }
  ]
