@@ -1,25 +1,25 @@
 {
- "fecha": "2026-12-02",
+ "fecha": "2026-12-03",
  "canales_seguidos": 80,
- "canales_nuevos": 24,
- "revisados": 174,
- "fuera_de_serie": 429,
+ "canales_nuevos": 22,
+ "revisados": 161,
+ "fuera_de_serie": 424,
  "interacciones": {
-  "ninguna": {
-   "videos": 51,
-   "mediana": 1375915
-  },
   "comentar": {
-   "videos": 50,
-   "mediana": 1452960
+   "videos": 45,
+   "mediana": 1482151
+  },
+  "ninguna": {
+   "videos": 44,
+   "mediana": 1593598
   },
   "elegir": {
    "videos": 18,
-   "mediana": 2109488
+   "mediana": 2646387
   },
   "pausar": {
    "videos": 13,
-   "mediana": 1823467
+   "mediana": 1856231
   },
   "adivinar": {
    "videos": 7,
@@ -160,28 +160,6 @@
    "replicable_con_codigo": 4,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Hacer un runner de velocidad donde el usuario deba pausar el video exactamente cuando Messi o Mbappé pasen por el portal del 'Balón de Oro' para transformarlos en su versión Prime."
-  },
-  {
-   "id": "Pp9ZQySFyls",
-   "canal": "FootyMorph ",
-   "subs": 3960,
-   "nuevo": true,
-   "vistas": 1135555,
-   "ratio": 49.9,
-   "puntaje": 42.45,
-   "nombre_formato": "Outfit Swap Challenge",
-   "mecanica": "Ronaldo y Yamal van probándose 4 disfraces/outfits diferentes que se deslizan desde arriba. Cada atuendo dura unos segundos antes de caer el siguiente.",
-   "primer_segundo": "Aparecen Ronaldo y Yamal en shorts con los atuendos cayendo sobre sus cuerpos y una lista numerada del 1 al 4 a la izquierda.",
-   "por_que_engancha": "Genera curiosidad y gracia al ver a futbolistas de élite vestidos con disfraces ridículos o inusuales.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Lamine Yamal"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer un 'Pausa para armar tu outfit legendario' donde camisetas y trajes históricos pasan a alta velocidad y el espectador debe pausar para vestir a su estrella preferida."
   },
   {
    "id": "R4kokfGTjnU",
@@ -333,28 +311,6 @@
    "idea_para_nosotros": "Hacer una ruleta de botines legendarios donde el espectador tenga que pausar para elegir los botines con los que marcarían un gol decisivo."
   },
   {
-   "id": "uF-j0kW2yfw",
-   "canal": "Bro Did It Again ",
-   "subs": 11600,
-   "nuevo": false,
-   "vistas": 721215,
-   "ratio": 354.8,
-   "puntaje": 38.25,
-   "nombre_formato": "celebrity dance challenge",
-   "mecanica": "Tres futbolistas famosos con grandes cabezas flotantes bailan sincronizados en el centro mientras un espectador reacciona abajo. Al final posan juntos.",
-   "primer_segundo": "Tres jugadores de espaldas con cabezas gigantes flotantes y un hombre mirando abajo a la izquierda.",
-   "por_que_engancha": "La sorpresa y el humor absurdo de ver a estrellas de fútbol con cabezas gigantes bailando un trend viral.",
-   "interaccion": "ninguna",
-   "jugadores": [
-    "Haaland",
-    "Mbappé"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 3,
-   "idea_para_nosotros": "Hacer un quiz donde el usuario deba pausar para elegir qué jugador baila mejor entre dos estrellas."
-  },
-  {
    "id": "2Mq5wdHsUCQ",
    "canal": "FootyMorph ",
    "subs": 8060,
@@ -375,78 +331,123 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer un 'Mystery Box Outfit Challenge' donde caigan cajas sorpresa sobre dos jugadores y el usuario tenga que pausar para descubrir qué equipación loca les tocó."
+  },
+  {
+   "id": "fuzTXpLiUb4",
+   "canal": "PauseMania",
+   "subs": 7680,
+   "nuevo": true,
+   "vistas": 1174422,
+   "ratio": 31.7,
+   "puntaje": 37.53,
+   "nombre_formato": "dressing challenge",
+   "mecanica": "Dos futbolistas calvos reciben accesorios aleatorios en tres rondas numeradas. El espectador debe pausar el video en el momento exacto para vestir a los jugadores.",
+   "primer_segundo": "Aparece un texto con números del 1 al 3, dos cadenas de oro colgando arriba y los futbolistas Cristiano Ronaldo y Lamine Yamal abajo.",
+   "por_que_engancha": "El desafío visual y el factor sorpresa de ver cómo quedan los jugadores con accesorios absurdos genera curiosidad y ganas de participar.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Lamine Yamal"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer un duelo de estilos donde aparezcan dos cracks y debamos parar la ruleta para elegir su mejor outfit completo de alfombra roja."
+  },
+  {
+   "id": "yfavrOXCmiI",
+   "canal": "GoalSpot Quiz",
+   "subs": 2080,
+   "nuevo": true,
+   "vistas": 2341849,
+   "ratio": 61.0,
+   "puntaje": 35.71,
+   "nombre_formato": "Find The Real Face Grid",
+   "mecanica": "Se presenta un panel numerado de 16 variantes distorsionadas de un futbolista donde solo 1 es la foto real sin editar. El usuario tiene pocos segundos para identificar la cara correcta antes de que un puntero la marque.",
+   "primer_segundo": "Se ve el título 'FIND RONALDO' con una rejilla de 16 caras distorsionadas de Cristiano Ronaldo y un temporizador en movimiento.",
+   "por_que_engancha": "Genera reto visual instantáneo impulsado por la urgencia del temporizador y la curiosidad de encontrar la cara real.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Arda Güler",
+    "Lamine Yamal"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Mostrar un cuerpo de futbolista en el centro y una ruleta de caras distorsionadas pasando a gran velocidad; el espectador debe pausar justo cuando pase la cara real correcta para completarlo."
   }
  ],
  "sin_analizar": [
   {
-   "id": "0SKTWFH8Gzk",
-   "canal": "RenderedForNoReason",
-   "vistas": 3992458,
-   "ratio": 50.2,
-   "titulo": "Your Lips Never Actually Touch 💋 #shorts"
-  },
-  {
-   "id": "QtZaTHabh9c",
-   "canal": "NeoxxGamingYT",
-   "vistas": 2316027,
-   "ratio": 147.5,
-   "titulo": "Ronaldo helps Messi run away from the lava ball #shorts"
-  },
-  {
    "id": "RAby4AJib70",
    "canal": "UFYT786",
-   "vistas": 1385327,
-   "ratio": 163.4,
+   "vistas": 1793823,
+   "ratio": 200.9,
    "titulo": "The Day Messi Was Complete 🙌🇦🇷🔥| #shorts #football #edit"
   },
   {
-   "id": "OUsBXoYcyXg",
-   "canal": "S P I R I T 神",
-   "vistas": 623602,
-   "ratio": 192.8,
-   "titulo": "The best number 7 in football history| Ferran torres edit | #gtavi #gta6 #shorts #football #fyp#edit"
+   "id": "dteTuv221CA",
+   "canal": "Hidden Football Stars!",
+   "vistas": 1548680,
+   "ratio": 58.7,
+   "titulo": "Find Ronaldo Ardaguler Yamal #ronaldo #yamal #ardagüler"
   },
   {
-   "id": "0v71KiV2hho",
-   "canal": "AIWRLD",
-   "vistas": 2849423,
-   "ratio": 95.5,
-   "titulo": "RONALDO VS HIS SON AT TRAINING 👀‼️ #ai #ronaldo #football #worldcup # shorts"
+   "id": "7PVntvg8Tmg",
+   "canal": "Football Tutorial Tekkers",
+   "vistas": 1678960,
+   "ratio": 53.0,
+   "titulo": "Roberto Carlos Inspired Football Skills ⚽🔥 Amazing Soccer Tricks! #shorts"
   },
   {
-   "id": "B22W5wxPITI",
-   "canal": "Sihax Fc",
-   "vistas": 3345751,
-   "ratio": 89.1,
-   "titulo": "Yamal × Onana × Yamal jr skills 😁☠️ #shorts"
+   "id": "0SKTWFH8Gzk",
+   "canal": "RenderedForNoReason",
+   "vistas": 4123397,
+   "ratio": 40.7,
+   "titulo": "Your Lips Never Actually Touch 💋 #shorts"
+  },
+  {
+   "id": "lLk-G9epgiI",
+   "canal": "Shasha yt ",
+   "vistas": 4953017,
+   "ratio": 114.1,
+   "titulo": "#football #funny #comedy #haaland #shorts #mbappe #explore #youtubeshorts #shortvideo #short #yt"
   },
   {
    "id": "YhzGxGSBDg8",
    "canal": "TheKing_id",
-   "vistas": 1403704,
-   "ratio": 38.5,
+   "vistas": 1743930,
+   "ratio": 47.5,
    "titulo": "Ternyata Tiang Sudut Sepak Bola Punya Teknologi Khusus!"
   },
   {
-   "id": "yDkLtJAY2PQ",
-   "canal": "sewm",
-   "vistas": 2540359,
-   "ratio": 86.7,
-   "titulo": "This Kid Has a 20-Foot Wingspan 💀"
+   "id": "B22W5wxPITI",
+   "canal": "Sihax Fc",
+   "vistas": 4189740,
+   "ratio": 111.2,
+   "titulo": "Yamal × Onana × Yamal jr skills 😁☠️ #shorts"
   },
   {
-   "id": "f-s4eibrfU8",
-   "canal": "Bro Did It Again ",
-   "vistas": 1149002,
-   "ratio": 101.6,
-   "titulo": "#football #relatable #funny #comedy #funny #shorts #duet #foryou #fy"
+   "id": "S26uLaLphLM",
+   "canal": "GoalOrvion",
+   "vistas": 2020854,
+   "ratio": 44.5,
+   "titulo": "Can Anyone Solve This? Fit All CR7 GOAT Stars 🎯⚽ | Football Challenge HQ #viral"
   },
   {
-   "id": "I3PILj60vC4",
-   "canal": "Bro Did It Again ",
-   "vistas": 1041388,
-   "ratio": 92.1,
-   "titulo": "#football #funny #challenge #mbappe #relatable #relatable #fypシ゚viral #fyp #shorts #reels"
+   "id": "O05seTJExBI",
+   "canal": "GoalOrvion",
+   "vistas": 1872718,
+   "ratio": 41.3,
+   "titulo": "Can Anyone Solve This? Fit All CR7 GOAT Stars 🎯⚽ | Football Challenge HQ #viral"
+  },
+  {
+   "id": "0v71KiV2hho",
+   "canal": "AIWRLD",
+   "vistas": 3688993,
+   "ratio": 101.5,
+   "titulo": "RONALDO VS HIS SON AT TRAINING 👀‼️ #ai #ronaldo #football #worldcup # shorts"
   }
  ]
 }
