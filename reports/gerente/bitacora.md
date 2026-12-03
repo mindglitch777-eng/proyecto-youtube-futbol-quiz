@@ -430,3 +430,6 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
 - **Decidí e hice:** cerré #20; comenté #27 (sí con años verificados) y se lo pedí al Ingeniero. Nada en la grilla (el CEO acaba de decidir).
 - **Revisar el 2026-12-04:** el 04/12 con sus 6 y el cierre de #26. **08-09/12:** vistas por día con el estilo viejo; CONVEYOR viejo vs V2.
 - **Para el CEO:** #27.
+- 03/12 (pedido del Gerente en #27): los 24 años de ERAS verificados con la fecha real de Wikimedia (produccion/verificar_fechas.py +
+  verificar_fechas.yml → fotos_epoca/fechas_verificadas.json): 24/24 coinciden (descripción en las 24, EXIF en 17); la fábrica usa solo
+  fotos verificadas. Caras más grandes (270 px) y los años siempre encima. Lámina y hoja de p009 regeneradas.
