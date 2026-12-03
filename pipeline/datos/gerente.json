@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-03",
- "hora": "15:31",
+ "hora": "15:43",
  "canal": {
   "mediana_48h_semana": 4822,
   "mediana_48h_semana_anterior": 1914,
@@ -87,10 +87,12 @@
    "2026-11-29": 1,
    "2026-11-30": 1,
    "2026-12-01": 1
-  }
+  },
+  "vistas_por_dia": 32947,
+  "subs_por_dia": 16.9
  },
  "cerebro": {
-  "fecha": "2026-12-03T15:31-03:00",
+  "fecha": "2026-12-03T15:43-03:00",
   "videos_medidos": 193,
   "formatos": {
    "cinta": {
@@ -401,9 +403,9 @@
    "ultimos_7_dias": {
     "cinta": "21%",
     "slot": "16%",
-    "cabezas": "11%",
-    "rueda": "11%",
     "escape": "11%",
+    "rueda": "11%",
+    "cabezas": "11%",
     "favorito": "10%",
     "goles": "9%",
     "anillos": "6%",
@@ -1284,7 +1286,7 @@
   "alerta_problemas": [],
   "en_cola": 0,
   "etapas_con_error": {},
-  "olas_hace_h": 11,
+  "olas_hace_h": 12,
   "investigacion": "2026-12-02",
   "poda": {
    "podadas": {
@@ -1370,32 +1372,22 @@
  },
  "parte": {
   "fecha": "2026-12-03",
-  "autor": "máquina (sin IA)",
-  "titular": "1400 de 1.000 suscriptores ✅",
+  "titular": "1.400 suscriptores; 1,78 M de vistas en 90 días (18 %). Las vistas por día siguen bajas: +30 K (02/12) y +38 K hoy hasta las 15:33 (la semana pasada 65-88 K). El estilo viejo vuelve en 4 de 6 desde el 06/12 (tu sí en #25).",
   "funciona": [
-   "HEAD FIT del 01/12 13:00: 28.486 vistas en 51 h",
-   "STOP TO ESCAPE del 01/12 18:30: 13.245 vistas en 45 h",
-   "HEAD FIT del 01/12 23:30: 9.739 vistas en 40 h",
-   "Los más firmes (cerebro): CONVEYOR STOP mediana 10.158 (14 videos) · HEAD SLOT mediana 5.010 (9 videos)",
-   "Prueba VERSIÓN LIMPIA: gana LIMPIA · limpia 13 videos (x1.47 su formato, 162.1 % visto) vs normal 15 (x1.0, 164.2 %)",
-   "MODO SERIE: HEAD FIT pegó (28.454 vistas. 8.4x el canal) → sale 1 por día hasta el 08/12 con el título «Ronaldo head fit challenge 😱 Pause it! #ronaldo #messi»",
-   "MODO SERIE: CONVEYOR STOP pegó (19.604 vistas. 5.8x el canal) → sale 1 por día hasta el 07/12 con el título «Messi vs Neymar or Ronaldo conveyor challenge 😱🛑 #messi #ney»"
+   "Tu decisión de #25 ya está aplicada (estilo viejo en 4 de 6 y títulos con nombres desde el 06/12; del 03 al 05/12 se rehacen). SPLIT FACE en estreno hasta el 10/12.",
+   "Los arreglos del 01/12 funcionan: los videos rehechos ya tienen id nuevo (_v2) y la reserva solo tiene videos actuales."
   ],
   "no_funciona": [
-   "BALLON D'OR 100% se cansa: sus últimos 4 rinden el 47 % de los 4 anteriores",
-   "FACE SPIN del 30/11: 1.937 vistas en 65 h",
-   "HEAD SLOT del 01/12: 2.627 vistas en 47 h",
-   "Videos de 10 K o más por día: 1,29 (meta 3)"
+   "Hoy salen 4 de 6: el cupo de YouTube (10 subidas cada 24 h) se gastó en videos que después se cancelaron para rehacerlos. Borrar un video programado no devuelve cupo. Las 21:30 y las 23:30 de hoy no llegan; el 04 y el 05/12 llegan bien.",
+   "Videos de 10 K por día: 1,29 y bajando (meta 3)."
   ],
   "hice": [
-   "Fábrica, publicación, medición, cerebro, poda y vigilancia trabajaron solos."
+   "Cerré SPLIT FACE (#20, en marcha).",
+   "Revisé ERAS WHEEL (#27): sí, pero con los años verificados con la fecha real de cada foto (hoy salen de una búsqueda que se equivoca). Ya se lo pedí al Ingeniero."
   ],
   "para_el_ceo": [
-   "2026-12-03: 4 videos subidos de 6",
-   "Alarma abierta: #26 ALERTA del sistema: hay algo que revisar",
-   "Mañana hay 0 videos subidos (deberían ser 6); la publicación completa con la reserva.",
-   "Propuesta para decidir: #27 Propuesta p009: ERAS WHEEL (el mismo crack en 8 épocas: pausá en el año pedido) (respondé sí o no en el Issue)",
-   "Propuesta para decidir: #20 Propuesta p008: SPLIT FACE (3 filas de medias caras: pausá cuando coinciden todas) (respondé sí o no en el Issue)"
+   "ERAS WHEEL: sí o no en https://github.com/mindglitch777-eng/proyecto-youtube-futbol-quiz/issues/27 (sí, con años verificados).",
+   "Para no perder más videos: cuando se rehace un día, no subir la versión vieja antes (cada subida gasta cupo aunque después se borre)."
   ]
  },
  "prueba_limpio": {

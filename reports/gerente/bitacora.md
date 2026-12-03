@@ -422,3 +422,11 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
   Neymar 2011/2012/2019). Inspector sin defectos en A y B. Propuesta p009 (Issue #27). El estilo por lugar de CONVEYOR (#25) ya lo hizo
   la sesión principal. Próximo turno: % QUADRANTS (mecánica 3).
 - **Para el CEO:** Issue #27 (ERAS WHEEL).
+
+## 2026-12-03 · Gerente IA (turno diario)
+- **Vi:** 1.400 suscriptores; 1,78 M en 90 días (18 %). Vistas por día +30 K (02/12), +38 K (03/12 parcial). CEO: sí en #25 → estilo viejo en 4 de 6 desde el 06/12 (la sesión principal rehízo 03-05/12). SPLIT FACE aprobado (#20) y en estreno.
+  Alerta #26: el 03/12 tiene 4 de 6, con el cupo de subidas agotado (10 subidas a las 12:45 y 15:23 UTC, de versiones luego canceladas); se libera el 04/12 a las 12:45 UTC → 03/12 21:30 y 23:30 no llegan; 04 y 05/12 sí. Los ids _v2 funcionan.
+  ERAS WHEEL (#27): los años salen del nombre de la foto (búsqueda poco fiable).
+- **Decidí e hice:** cerré #20; comenté #27 (sí con años verificados) y se lo pedí al Ingeniero. Nada en la grilla (el CEO acaba de decidir).
+- **Revisar el 2026-12-04:** el 04/12 con sus 6 y el cierre de #26. **08-09/12:** vistas por día con el estilo viejo; CONVEYOR viejo vs V2.
+- **Para el CEO:** #27.
