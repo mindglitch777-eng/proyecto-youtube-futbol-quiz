@@ -1,41 +1,26 @@
 {
- "fecha": "2026-12-02",
- "autor": "Gerente IA · parte diario (02/12)",
+ "fecha": "2026-12-03",
+ "autor": "Parte automático (sin IA) · hallazgos del último turno del agente",
  "veredicto": {
-  "color": "red",
-  "titulo": "Las vistas por día cayeron a la mitad desde V2",
-  "frase": "+86 K el 28/11, +30 K el 01/12 y +14 K hoy (parcial). CONVEYOR, el motor, rinde un cuarto en V2. ESCAPE mejoró. El CEO decide en #25 si vuelve un CONVEYOR de estilo viejo por día."
+  "color": "amber",
+  "titulo": "1400 de 1.000 suscriptores ✅",
+  "frase": "Todo anda. Hay algo para que decidas."
  },
  "numeros_clave": [
   {
-   "label": "Vistas del canal por día",
-   "valor": "86 K → 30 K",
-   "nota": "28/11 → 01/12"
-  },
-  {
-   "label": "CONVEYOR a 20 h",
-   "valor": "3 K (V2)",
-   "nota": "antes 10-21 K"
-  },
-  {
-   "label": "ESCAPE a 20 h",
-   "valor": "8,5 K (V2)",
-   "nota": "antes 3-6 K"
-  },
-  {
    "label": "Suscriptores",
-   "valor": "1.390",
-   "nota": "✅"
+   "valor": "1400 / 1.000",
+   "nota": "faltan 0"
   },
   {
-   "label": "Vistas Shorts 90 días",
-   "valor": "1,74 M / 10 M",
-   "nota": "17 %"
+   "label": "Videos de 10 K por día",
+   "valor": "1,14",
+   "nota": "meta 3"
   },
   {
-   "label": "Originalidad",
-   "valor": "89/100",
-   "nota": "bien"
+   "label": "Vistas de Shorts 90 días",
+   "valor": "1,78 M",
+   "nota": "27.4 semanas a 10 M"
   }
  ],
  "hallazgos": [
