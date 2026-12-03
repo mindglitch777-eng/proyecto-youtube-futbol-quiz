@@ -1,13 +1,6 @@
 {
- "fecha": "2026-12-03 10:17",
+ "fecha": "2026-12-03 13:06",
  "tareas": [
-  {
-   "id": "ceo-25-2026-12-02T18:43:26Z",
-   "prioridad": 1,
-   "tipo": "CEO",
-   "que": "El CEO respondió/preguntó en #25 (Las vistas por día cayeron a la mitad desde V2 (CONVEYOR 3 K vs 10-21 K): decisión): ejecutar lo que decidió o responderle.",
-   "issue": 25
-  },
   {
    "id": "ceo-20-2026-12-02T23:09:05Z",
    "prioridad": 1,
@@ -57,11 +50,11 @@
    "id": "recambio-2026-12-03",
    "prioridad": 3,
    "tipo": "RECAMBIO",
-   "que": "Hay 3 formatos fuertes en rotación (cinta, escape, goles) y se cansan balon, rueda. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
+   "que": "Hay 3 formatos fuertes en rotación (cinta, goles, escape) y se cansan balon, rueda. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
    "fuertes": [
     "cinta",
-    "escape",
-    "goles"
+    "goles",
+    "escape"
    ],
    "cansados": [
     "balon",
