@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-03 15:44",
+ "fecha": "2026-12-03 17:22",
  "tareas": [
   {
    "id": "alarma-26-2026-12-03",
@@ -50,14 +50,15 @@
    "id": "recambio-2026-12-03",
    "prioridad": 3,
    "tipo": "RECAMBIO",
-   "que": "Hay 3 formatos fuertes en rotación (cinta, goles, escape) y se cansan balon. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
+   "que": "Hay 3 formatos fuertes en rotación (cinta, escape, goles) y se cansan balon, slot. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
    "fuertes": [
     "cinta",
-    "goles",
-    "escape"
+    "escape",
+    "goles"
    ],
    "cansados": [
-    "balon"
+    "balon",
+    "slot"
    ]
   }
  ]
