@@ -1142,6 +1142,11 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
         desc = _cuatro_hashtags(desc)                                          # 15/11 (IA de YouTube): 3-4 hashtags, no más
         ruta = sem / "guiones" / f"{gid}.json"
         v2 = tipo in V2_FORMATOS
+        viejo_ok = dia.isoformat() >= "2026-12-06"                            # 03/12 CEO (#25): las vistas cayeron con V2 → vuelve lo que funcionaba
+        if v2 and viejo_ok:                                                   # V2 queda solo en ESCAPE (mejoró), SPLIT y 1 de los 2 CONVEYOR
+            n_cinta = sum(1 for m_ in manifiesto if m_["fecha"] == dia.isoformat() and m_["tipo"] == "cinta")
+            v2 = tipo in ("escape", "split") or (tipo == "cinta" and n_cinta == dia.toordinal() % 2)   # alterna 14:00 / 21:30
+        titulo_viejo = titulo
         if v2:                                                                # 29/11 RITMO V2 en TODOS los retos (IA de YouTube + 50 outliers)
             ns = [x for x in nombres if isinstance(x, str)]
             g["limpio"] = True; g["v2"] = True
@@ -1155,14 +1160,15 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
                                  f"{ns[0] if ns else 'Yamal'} or {ns[1] if len(ns) > 1 else 'Mbappé'} — who is better right now? Reply below 👇",
                                  "Only 1% can pause on the green frame 🟢 Comment your tries!",
                                  "Next player? Most liked comment gets the next challenge ⚽🔥"])
-            titulo = titulo_v2(tipo, ns, rng)
+            titulo = titulo_viejo if viejo_ok else titulo_v2(tipo, ns, rng)   # 03/12: los títulos con nombres y hashtags vuelven
             if isinstance(g.get("vueltas"), int) and tipo in ("rueda", "cinta", "cabezas", "slot"):
                 g["vueltas"] = 3                                              # 29/11 IA de YouTube: el objetivo pasa 3 veces en 6 s (lenta, media, rápida)
             # 29/11 CEO: 1 de cada 3 = NIVEL IMPOSIBLE (se mide). Fijo por día y lugar (no depende de la memoria): 2 de 6 por día.
             lugar = sum(1 for m_ in manifiesto if m_["fecha"] == dia.isoformat())
             if (dia.toordinal() + lugar) % 3 == 0:
                 g = endurecer(g); g["imposible"] = True
-                titulo = titulo if "mpossible" in titulo else "IMPOSSIBLE LEVEL 💀 " + titulo
+                if not viejo_ok:
+                    titulo = titulo if "mpossible" in titulo else "IMPOSSIBLE LEVEL 💀 " + titulo
                 g["texto_fijo"] = g["texto_fijo"].replace("99.9% FAIL ON 1st TRY", "IMPOSSIBLE LEVEL")
             if dia.isoformat() >= "2026-12-02":                               # 30/11 CEO: prueba A/B, mitad y mitad por día y lugar
                 g["estilo"] = "B" if (dia.toordinal() + lugar) % 2 else "A"   # A = v2 (texto fijo, marco, aceleración)
@@ -1170,7 +1176,7 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
                     g["texto_fijo"] = ""                                      #     velocidad constante, costados a opacidad completa)
         elif tipo in LIMPIO_PRUEBA:                                           # 22/11 prueba A/B "versión limpia": alterna por formato
             k = f"limpio_{tipo}"; V.contadores[k] = V.contadores.get(k, 0) + 1
-            g["limpio"] = V.contadores[k] % 2 == 1
+            g["limpio"] = V.contadores[k] % 2 == 1 or viejo_ok                 # 03/12: ganó la versión limpia
         if not v2 and promete_imposible(titulo, g):                            # 22/11 (CEO): si promete "imposible", ES imposible
             g = endurecer(g); g["imposible"] = True                           # (29/11: en v2 no: los "imposibles" rindieron 1,6 K vs 13 K)
             if tipo == "fitall" and g["limpio"]:                               # 23/11 (CEO): FIT ALL limpio = estilo RyukX (12,6 M):
@@ -1182,7 +1188,7 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
         (sem / f"{gid}.txt").write_text(
             f"=== PROGRAMAR ===\n{dia.isoformat()} a las {hora} (hora de Argentina)\n\n=== TÍTULO ===\n{titulo}\n\n=== DESCRIPCIÓN ===\n{desc_completa}\n\n"
             f"=== COMENTARIO PARA FIJAR ===\n{fijado}\n\n=== AL SUBIR ===\n- Idioma del video: Inglés. Solo hashtags en inglés.\n")
-        if v2:
+        if v2 and not viejo_ok:
             pass                                                              # 29/11: título corto de reto (ya armado), sin reemplazos
         elif sl.get("serie_titulo"):                                          # 22/11 MODO SERIE: mismo título base, jugadores nuevos
             import serie as SERIE

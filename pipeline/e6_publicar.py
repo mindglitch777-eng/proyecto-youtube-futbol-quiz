@@ -68,7 +68,10 @@ def main():
     subidos, errores, freno = 0, [], None
     import auditor
     previos = [p["titulo"] for p in publicados if p.get("video_id") and p.get("titulo")][-60:]
+    ovr = cargar("titulos_override.json", {})                                # 03/12 (CEO, #25): títulos de estilo viejo para lo ya fabricado
     for m in cola:
+        if m["id"] in ovr:
+            m = dict(m, titulo=ovr[m["id"]])
         ruta = carpeta / m["archivo"]
         m, avisos = auditor.auditar(m, previos, carpeta)                      # última revisión antes de subir (no se edita después)
         for a in avisos:

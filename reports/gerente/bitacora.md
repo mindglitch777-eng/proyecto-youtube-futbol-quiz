@@ -408,3 +408,7 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
   objetivo): solo en `slot` y solo dentro de la ventana (franja central, arriba del cuello). Probado con 3 HEAD SLOT V2 (A y B): pasan; sin el
   tipo, el mismo video sigue marcado (los demás formatos quedan igual de estrictos). La fábrica (e5_produccion) ahora le pasa el formato al
   inspector (sale del id) y lo anota en inspeccion.json.
+
+## 2026-12-03 · CEO aprueba #25 ("sí")
+- Vistas por día 86 K → 14 K desde V2. Desde el 06/12: 4 de 6 vuelven al ESTILO VIEJO (24-30/11, versión limpia); V2 solo en ESCAPE (mejoró: 13,2 K), SPLIT y 1 de los 2 CONVEYOR (alterna 14:00/21:30) → A/B directo del motor. TODOS los títulos vuelven al formato viejo con nombres + hashtags de jugadores (los V2 "Can you stop the real X?! #football #shorts" rindieron 1,5-6 K). 05/12: los 4 videos que faltan subir salen con título viejo (datos/titulos_override.json). 04/12 ya estaba subido entero (sale V2).
+- Revisar el 08/12 y 09/12: vistas por día (meta volver a 60-80 K) y CONVEYOR viejo vs V2.
