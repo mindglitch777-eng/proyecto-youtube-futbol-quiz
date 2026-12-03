@@ -1,32 +1,54 @@
 {
  "fecha": "2026-12-03",
  "canales_seguidos": 80,
- "canales_nuevos": 22,
- "revisados": 161,
- "fuera_de_serie": 424,
+ "canales_nuevos": 27,
+ "revisados": 150,
+ "fuera_de_serie": 383,
  "interacciones": {
+  "ninguna": {
+   "videos": 49,
+   "mediana": 1745870
+  },
   "comentar": {
    "videos": 45,
    "mediana": 1482151
   },
-  "ninguna": {
-   "videos": 44,
-   "mediana": 1593598
-  },
   "elegir": {
-   "videos": 18,
-   "mediana": 2646387
+   "videos": 21,
+   "mediana": 2498010
   },
   "pausar": {
-   "videos": 13,
+   "videos": 15,
    "mediana": 1856231
   },
   "adivinar": {
-   "videos": 7,
+   "videos": 9,
    "mediana": 1362502
   }
  },
  "ideas": [
+  {
+   "id": "2OQwbSgzCjc",
+   "canal": "Rana Bhai",
+   "subs": 5450,
+   "nuevo": true,
+   "vistas": 3014399,
+   "ratio": 544.0,
+   "puntaje": 68.39,
+   "nombre_formato": "Pickaxe Race Choice",
+   "mecanica": "Messi y Ronaldo minan con picos bloques idénticos en pisos separados. Ronaldo rompe su bloque primero, mientras que Ronaldo inferior rompe su bloque y encuentra un cartel de ayuda pidiendo interacción.",
+   "primer_segundo": "Dos personajes cabezones de Messi y Ronaldo con picos de Minecraft listos para minar en dos estantes.",
+   "por_que_engancha": "Genera tensión competitiva entre los dos máximos rivales viendo quién avanza más rápido.",
+   "interaccion": "elegir",
+   "jugadores": [
+    "Messi",
+    "Ronaldo"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer que Messi y Ronaldo minen bloques sorpresa donde uno libera un poder aleatorio y el espectador deba elegir quién gana la carrera antes de que caiga la lava."
+  },
   {
    "id": "2fOSVz-LGuQ",
    "canal": "FootyMorph ",
@@ -160,6 +182,50 @@
    "replicable_con_codigo": 4,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Hacer un runner de velocidad donde el usuario deba pausar el video exactamente cuando Messi o Mbappé pasen por el portal del 'Balón de Oro' para transformarlos en su versión Prime."
+  },
+  {
+   "id": "dteTuv221CA",
+   "canal": "Hidden Football Stars!",
+   "subs": 1360,
+   "nuevo": true,
+   "vistas": 1585304,
+   "ratio": 60.1,
+   "puntaje": 44.47,
+   "nombre_formato": "Find the Real Player",
+   "mecanica": "Aparece un tablero de 16 caras deformadas de un jugador famoso donde solo una es real, y avanza una barra de progreso hasta que la señala.",
+   "primer_segundo": "Se ve el título 'FIND RONALDO' arriba y una cuadrícula con 16 variantes deformadas del rostro de Cristiano Ronaldo.",
+   "por_que_engancha": "Genera curiosidad visual y desafía la atención del usuario obligándolo a pausar el video para encontrar la imagen correcta.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Arda Güler",
+    "Lamine Yamal"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer una ruleta rápida de 3 jugadores famosos mezclados donde el usuario tenga que pausar justo cuando pasa su ídolo favorito."
+  },
+  {
+   "id": "S26uLaLphLM",
+   "canal": "GoalOrvion",
+   "subs": 4090,
+   "nuevo": true,
+   "vistas": 2021135,
+   "ratio": 43.7,
+   "puntaje": 41.01,
+   "nombre_formato": "GOAT Wheel Stop",
+   "mecanica": "Múltiples fotos de Cristiano Ronaldo giran en círculo alrededor de una figura central. El espectador debe pausar el video en el momento exacto para que encaje la estrella.",
+   "primer_segundo": "Se ve a Cristiano Ronaldo en el centro de una cancha de fútbol con varias fotos suyas girando en círculo alrededor suyo.",
+   "por_que_engancha": "Genera el impulso irresistible de intentar parar el video en el momento justo para completar el desafío visual.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Cristiano Ronaldo"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Podemos hacer girar camisetas icónicas de distintos cracks mundiales alrededor de una silueta y pedir que pausen cuando coincida con el club correcto."
   },
   {
    "id": "R4kokfGTjnU",
@@ -309,145 +375,78 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer una ruleta de botines legendarios donde el espectador tenga que pausar para elegir los botines con los que marcarían un gol decisivo."
-  },
-  {
-   "id": "2Mq5wdHsUCQ",
-   "canal": "FootyMorph ",
-   "subs": 8060,
-   "nuevo": true,
-   "vistas": 961653,
-   "ratio": 32.3,
-   "puntaje": 37.73,
-   "nombre_formato": "Outfit Battle",
-   "mecanica": "Dos futbolistas famosos compiten probándose distintos conjuntos de ropa que caen desde arriba. El espectador debe pausar el video para ver qué combinación de estilo gana.",
-   "primer_segundo": "Se ve a Yamal y Ronaldo en ropa interior sobre fondo amarillo, mientras caen diferentes prendas de ropa desde la parte superior.",
-   "por_que_engancha": "Combina la curiosidad por la moda estrafalaria con el desafío interactivo de pausar en el momento exacto para armar el mejor conjunto.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Lamine Yamal",
-    "Cristiano Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer un 'Mystery Box Outfit Challenge' donde caigan cajas sorpresa sobre dos jugadores y el usuario tenga que pausar para descubrir qué equipación loca les tocó."
-  },
-  {
-   "id": "fuzTXpLiUb4",
-   "canal": "PauseMania",
-   "subs": 7680,
-   "nuevo": true,
-   "vistas": 1174422,
-   "ratio": 31.7,
-   "puntaje": 37.53,
-   "nombre_formato": "dressing challenge",
-   "mecanica": "Dos futbolistas calvos reciben accesorios aleatorios en tres rondas numeradas. El espectador debe pausar el video en el momento exacto para vestir a los jugadores.",
-   "primer_segundo": "Aparece un texto con números del 1 al 3, dos cadenas de oro colgando arriba y los futbolistas Cristiano Ronaldo y Lamine Yamal abajo.",
-   "por_que_engancha": "El desafío visual y el factor sorpresa de ver cómo quedan los jugadores con accesorios absurdos genera curiosidad y ganas de participar.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Lamine Yamal"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer un duelo de estilos donde aparezcan dos cracks y debamos parar la ruleta para elegir su mejor outfit completo de alfombra roja."
-  },
-  {
-   "id": "yfavrOXCmiI",
-   "canal": "GoalSpot Quiz",
-   "subs": 2080,
-   "nuevo": true,
-   "vistas": 2341849,
-   "ratio": 61.0,
-   "puntaje": 35.71,
-   "nombre_formato": "Find The Real Face Grid",
-   "mecanica": "Se presenta un panel numerado de 16 variantes distorsionadas de un futbolista donde solo 1 es la foto real sin editar. El usuario tiene pocos segundos para identificar la cara correcta antes de que un puntero la marque.",
-   "primer_segundo": "Se ve el título 'FIND RONALDO' con una rejilla de 16 caras distorsionadas de Cristiano Ronaldo y un temporizador en movimiento.",
-   "por_que_engancha": "Genera reto visual instantáneo impulsado por la urgencia del temporizador y la curiosidad de encontrar la cara real.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Arda Güler",
-    "Lamine Yamal"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Mostrar un cuerpo de futbolista en el centro y una ruleta de caras distorsionadas pasando a gran velocidad; el espectador debe pausar justo cuando pase la cara real correcta para completarlo."
   }
  ],
  "sin_analizar": [
   {
-   "id": "RAby4AJib70",
-   "canal": "UFYT786",
-   "vistas": 1793823,
-   "ratio": 200.9,
-   "titulo": "The Day Messi Was Complete 🙌🇦🇷🔥| #shorts #football #edit"
+   "id": "7wwPs2WUXGE",
+   "canal": "Rana Bhai",
+   "vistas": 730135,
+   "ratio": 131.8,
+   "titulo": "Ishowspeed and Ronaldo play Squid game #animation #funny #squidgame #shorts #3d #mrbeast #ronaldo"
   },
   {
-   "id": "dteTuv221CA",
-   "canal": "Hidden Football Stars!",
-   "vistas": 1548680,
-   "ratio": 58.7,
-   "titulo": "Find Ronaldo Ardaguler Yamal #ronaldo #yamal #ardagüler"
+   "id": "HA7IbeSxHBo",
+   "canal": "Balleno Media",
+   "vistas": 1911235,
+   "ratio": 79.6,
+   "titulo": "When Your Players Forget You're The Boss 😭🔥 | #realmadrid #ancelotti #doncarlo ​#football"
   },
   {
    "id": "7PVntvg8Tmg",
    "canal": "Football Tutorial Tekkers",
-   "vistas": 1678960,
-   "ratio": 53.0,
+   "vistas": 1827045,
+   "ratio": 57.7,
    "titulo": "Roberto Carlos Inspired Football Skills ⚽🔥 Amazing Soccer Tricks! #shorts"
   },
   {
-   "id": "0SKTWFH8Gzk",
-   "canal": "RenderedForNoReason",
-   "vistas": 4123397,
-   "ratio": 40.7,
-   "titulo": "Your Lips Never Actually Touch 💋 #shorts"
+   "id": "APDVLhEbO3U",
+   "canal": "Its Tenu",
+   "vistas": 2456724,
+   "ratio": 49.6,
+   "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😱🔥#viral"
   },
   {
    "id": "lLk-G9epgiI",
    "canal": "Shasha yt ",
-   "vistas": 4953017,
-   "ratio": 114.1,
+   "vistas": 4980566,
+   "ratio": 114.8,
    "titulo": "#football #funny #comedy #haaland #shorts #mbappe #explore #youtubeshorts #shortvideo #short #yt"
   },
   {
    "id": "YhzGxGSBDg8",
    "canal": "TheKing_id",
-   "vistas": 1743930,
-   "ratio": 47.5,
+   "vistas": 1781923,
+   "ratio": 48.5,
    "titulo": "Ternyata Tiang Sudut Sepak Bola Punya Teknologi Khusus!"
   },
   {
    "id": "B22W5wxPITI",
    "canal": "Sihax Fc",
-   "vistas": 4189740,
-   "ratio": 111.2,
+   "vistas": 4197837,
+   "ratio": 111.4,
    "titulo": "Yamal × Onana × Yamal jr skills 😁☠️ #shorts"
-  },
-  {
-   "id": "S26uLaLphLM",
-   "canal": "GoalOrvion",
-   "vistas": 2020854,
-   "ratio": 44.5,
-   "titulo": "Can Anyone Solve This? Fit All CR7 GOAT Stars 🎯⚽ | Football Challenge HQ #viral"
-  },
-  {
-   "id": "O05seTJExBI",
-   "canal": "GoalOrvion",
-   "vistas": 1872718,
-   "ratio": 41.3,
-   "titulo": "Can Anyone Solve This? Fit All CR7 GOAT Stars 🎯⚽ | Football Challenge HQ #viral"
   },
   {
    "id": "0v71KiV2hho",
    "canal": "AIWRLD",
-   "vistas": 3688993,
+   "vistas": 3691546,
    "ratio": 101.5,
    "titulo": "RONALDO VS HIS SON AT TRAINING 👀‼️ #ai #ronaldo #football #worldcup # shorts"
+  },
+  {
+   "id": "O05seTJExBI",
+   "canal": "GoalOrvion",
+   "vistas": 1873124,
+   "ratio": 40.5,
+   "titulo": "Can Anyone Solve This? Fit All CR7 GOAT Stars 🎯⚽ | Football Challenge HQ #viral"
+  },
+  {
+   "id": "6CYtCc8iTp8",
+   "canal": "SuNon",
+   "vistas": 3627308,
+   "ratio": 76.7,
+   "titulo": "The Power of Lamine Yamal and Ronaldo ☘️❤ #shorts #ronaldo #trendingshorts"
   }
  ]
 }

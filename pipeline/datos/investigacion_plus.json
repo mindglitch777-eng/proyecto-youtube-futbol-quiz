@@ -164,28 +164,26 @@
    ]
   },
   "goles": {
-   "fecha": "2026-11-27",
+   "fecha": "2026-12-03",
    "formato": "GOALS BY AGE",
    "mejor": {
     "id": "wvCpR_KsQoY",
-    "vistas": 25230
+    "vistas": 26065
    },
    "peor": {
     "id": "SdRavMn5AQE",
-    "vistas": 1580
+    "vistas": 1082
    },
    "diferencias": [
-    "Casting de jugadores: El video 1 usa el trío legendario definitivo (R9 vs Messi vs Ronaldo) con altísimo debate cultural; el video 2 usa 4 jugadores (incluyendo Lewandowski y Zlatan), lo que satura la pantalla y diluye el enfrentamiento directo.",
-    "Hook / Primer segundo: El video 1 arranca de inmediato en el frame 0 con acción (+12 goles de R9 a los 17 años), mientras que el video 2 empieza con cuatro ceros (0-0-0-0) y no hay movimiento real hasta los 19-20 años.",
-    "Métrica y dinamismo: 'League Goals' genera sumas constantes y números enormes cada año, manteniendo la emoción visual; 'European Cup Goals' tiene temporadas vacías o de pocos goles, volviendo el gráfico plano y monótono.",
-    "Ritmo de competencia y adelantamientos: En el video 1 hay cambios dramáticos de liderazgo y barras estirándose a lo largo de todo el video; en el video 2, los números se estancan por completo desde los 38 hasta los 42 años sin apenas sumar nada.",
-    "Claridad visual: 3 competidores permiten barras más gruesas, fotos de perfil más grandes y números legibles al instante, frente a 4 competidores que achican el espacio."
+    "El primer Short compara a R9, Messi y Ronaldo (3 jugadores); el segundo añade a Lewandowski y Zlatan (5 jugadores, más competencia visual).",
+    "El título del primer Short es 'LEAGUE GOALS BY AGE' (goles de liga), mientras que el segundo es 'EUROPEAN CUP GOALS BY AGE' (goles en copa europea), un nicho posiblemente menos masivo.",
+    "El ritmo del primer Short es más dinámico en las transiciones de goles y presenta a R9 liderando al principio, lo que genera una narrativa más atractiva para el espectador casual."
    ],
-   "primer_segundo": "Comenzar en el cuadro 0 con la primera animación de gol ya sumando (+X) y un jugador con ventaja numérica visible en lugar de arrancar en 0-0-0, eliminando cualquier segundo muerto de inicio.",
+   "primer_segundo": "El cuadro inicial del primer Short muestra claramente el título llamativo y las fotos de los 3 jugadores más populares del fútbol moderno, con una interfaz limpia.",
    "cambios": [
-    "Limitar la comparativa a máximo 3 jugadores élite para maximizar el tamaño de avatares, barras y legibilidad en pantalla vertical.",
-    "Elegir métricas de alto volumen (goles totales o goles en liga) para garantizar que en casi cada año haya incrementos dinámicos (+X) y evitar baches sin acción.",
-    "Recortar o acelerar drásticamente los años finales cuando las estadísticas se estanquen (no mostrar años consecutivos sin ningún gol sumado)."
+    "Limitar las comparaciones a máximo 3 jugadores para evitar saturar la pantalla con demasiada información y nombres complejos.",
+    "Usar métricas de liga nacional ('League Goals') en lugar de competiciones europeas específicas para atraer a un público más amplio.",
+    "Mantener la música y los efectos de sonido del primer Short, que generan mayor retención gracias a un ritmo más enérgico."
    ]
   },
   "cano": {
@@ -238,99 +236,89 @@
  "jugadores": [
   {
    "jugador": "Ronaldo",
-   "videos": 419,
-   "vistas": 203736934,
-   "vph": 2829008
+   "videos": 395,
+   "vistas": 216739844,
+   "vph": 3156735
   },
   {
    "jugador": "Yamal",
-   "videos": 301,
-   "vistas": 186472626,
-   "vph": 2379947
+   "videos": 240,
+   "vistas": 179210264,
+   "vph": 2360377
   },
   {
    "jugador": "Messi",
-   "videos": 214,
-   "vistas": 81130747,
-   "vph": 1229664
+   "videos": 203,
+   "vistas": 86969999,
+   "vph": 1349728
   },
   {
    "jugador": "Neymar",
-   "videos": 171,
-   "vistas": 72670424,
-   "vph": 1025747
+   "videos": 149,
+   "vistas": 68699232,
+   "vph": 990834
   },
   {
    "jugador": "Mbappé",
-   "videos": 171,
-   "vistas": 71267976,
-   "vph": 916192
-  },
-  {
-   "jugador": "Bellingham",
-   "videos": 26,
-   "vistas": 42864714,
-   "vph": 511462
+   "videos": 153,
+   "vistas": 70630746,
+   "vph": 910271
   },
   {
    "jugador": "Haaland",
-   "videos": 106,
-   "vistas": 34894282,
-   "vph": 504869
+   "videos": 105,
+   "vistas": 35161140,
+   "vph": 570754
+  },
+  {
+   "jugador": "Bellingham",
+   "videos": 23,
+   "vistas": 42755056,
+   "vph": 505340
   },
   {
    "jugador": "Raphinha",
-   "videos": 24,
-   "vistas": 15136589,
-   "vph": 289487
+   "videos": 18,
+   "vistas": 14655867,
+   "vph": 278934
   },
   {
    "jugador": "Güler",
-   "videos": 21,
-   "vistas": 13626698,
-   "vph": 157234
-  },
-  {
-   "jugador": "Olise",
-   "videos": 7,
-   "vistas": 5122825,
-   "vph": 58548
-  },
-  {
-   "jugador": "Vinícius",
-   "videos": 14,
-   "vistas": 4788892,
-   "vph": 56709
+   "videos": 20,
+   "vistas": 13903190,
+   "vph": 161071
   },
   {
    "jugador": "Kane",
    "videos": 6,
-   "vistas": 561359,
-   "vph": 55308
+   "vistas": 639173,
+   "vph": 59988
+  },
+  {
+   "jugador": "Olise",
+   "videos": 7,
+   "vistas": 5207583,
+   "vph": 58812
+  },
+  {
+   "jugador": "Vinícius",
+   "videos": 9,
+   "vistas": 2611300,
+   "vph": 35188
   }
  ],
  "publico": {
   "comentarios": 32,
   "pedidos": [
-   "Lamin",
-   "Messi",
-   "Neymar",
-   "Henry",
-   "Beckham",
-   "Ronaldo",
-   "Zidane",
-   "Cristiano Ronaldo",
-   "Yamal",
-   "Ronaldinho"
-  ],
-  "quejas": [
    "My Idol is not on here"
   ],
-  "dificultad": "Dicen que es fácil, muchos mencionan haberlo logrado al primer intento (first try) o varias veces.",
+  "quejas": [],
+  "dificultad": "La mayoría menciona que es fácil ('first try', 'ezzzz', 'second try')",
   "ideas": [
-   "Hacer videos con desafíos de Lamine Yamal",
-   "Incluir a ídolos faltantes pedidos por la comunidad como Beckham o Ronaldinho",
-   "Retos cronometrados para ver quién lo hace en el primer intento"
+   "Videos con Lamine Yamal",
+   "Videos con Thierry Henry",
+   "Videos con Cristiano Ronaldo",
+   "Retos de primer intento (first try challenges)"
   ]
  },
  "fecha": "2026-12-03"
