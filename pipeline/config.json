@@ -150,6 +150,11 @@
    "nombre": "SPLIT FACE",
    "min": 0,
    "max": 7
+  },
+  "eras": {
+   "nombre": "ERAS WHEEL",
+   "min": 0,
+   "max": 7
   }
  },
  "radar": {
@@ -331,9 +336,15 @@
    "estreno_hasta": "2026-12-01"
   },
   "split": {
+   "listo": true,
+   "max_semana": 3,
+   "nota": "30/11 encargo del CEO (brief_mecanicas_nuevas.md, mecánica 1; Goal Clash 21 M): 4 filas, mitad izquierda de la cara fija y la derecha en un carrusel; las 4 coinciden una vez por loop. Reglas V2. Propuesta con prototipo; entra cuando el CEO apruebe. 02/12: APROBADO por el CEO (#20, 'Aprobado'); 3 filas grandes; estreno hasta el 10/12 (3 lugares asegurados).",
+   "estreno_hasta": "2026-12-10"
+  },
+  "eras": {
    "listo": false,
    "max_semana": 3,
-   "nota": "30/11 encargo del CEO (brief_mecanicas_nuevas.md, mecánica 1; Goal Clash 21 M): 4 filas, mitad izquierda de la cara fija y la derecha en un carrusel; las 4 coinciden una vez por loop. Reglas V2. Propuesta con prototipo; entra cuando el CEO apruebe."
+   "nota": "03/12 encargo del CEO (brief_mecanicas_nuevas.md, mecánica 2): el mismo crack en 8 épocas (fotos con fecha elegidas a ojo); parar cuando la cara del año pedido pasa por la casilla de arriba. Reglas V2. Propuesta con prototipo; entra cuando el CEO apruebe."
   }
  }
 }

@@ -412,3 +412,13 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
 ## 2026-12-03 · CEO aprueba #25 ("sí")
 - Vistas por día 86 K → 14 K desde V2. Desde el 06/12: 4 de 6 vuelven al ESTILO VIEJO (24-30/11, versión limpia); V2 solo en ESCAPE (mejoró: 13,2 K), SPLIT y 1 de los 2 CONVEYOR (alterna 14:00/21:30) → A/B directo del motor. TODOS los títulos vuelven al formato viejo con nombres + hashtags de jugadores (los V2 "Can you stop the real X?! #football #shorts" rindieron 1,5-6 K). 05/12: los 4 videos que faltan subir salen con título viejo (datos/titulos_override.json). 04/12 ya estaba subido entero (sale V2).
 - Revisar el 08/12 y 09/12: vistas por día (meta volver a 60-80 K) y CONVEYOR viejo vs V2.
+
+## 2026-12-03 · Ingeniero
+- **Ingeniero:** (1) **SPLIT FACE** aprobado por el CEO en #20 ("Aprobado", 02/12) → listo:true y estreno hasta el 10/12 (3 lugares asegurados).
+  (2) Mecánica 2 del encargo: **ERAS WHEEL** (`eras`, listo:false): el mismo crack en 8 épocas con su año; parar cuando la cara del año
+  pedido (grande en el centro) pasa por la casilla de arriba. Reglas V2 (6 s, 3 vueltas, cuadro 0 lejos, sin aviso, marco solo en A).
+  Ventana ≈100 ms (B) / 4-3-2 cuadros (A). Messi, Ronaldo y Neymar, 8 fotos cada uno ELEGIDAS A OJO (`fabrica.ERAS`): la verificación
+  automática de poses_epoca.csv deja pasar a otras personas (señor de traje = "Messi 2011", fotógrafo = "Ronaldo 2006", otros jugadores en
+  Neymar 2011/2012/2019). Inspector sin defectos en A y B. Propuesta p009 (Issue #27). El estilo por lugar de CONVEYOR (#25) ya lo hizo
+  la sesión principal. Próximo turno: % QUADRANTS (mecánica 3).
+- **Para el CEO:** Issue #27 (ERAS WHEEL).

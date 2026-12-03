@@ -34,12 +34,12 @@ LOOKS = ["corona", "anteojos", "payaso", "cowboy", "cuernos", "aureola", "cadena
 DIAS = ["lun", "mar", "mie", "jue", "vie", "sab", "dom"]
 HORAS = {"stopA": "09:00", "find": "13:00", "look": "17:00", "noche": "21:00"}   # hora de Argentina
 FORMATO = {"stop": "STOP", "find": "FIND", "look": "¿CUÁL LOOK?", "cabeza": "CATCH THE RIGHT HEAD", "plinko": "PLINKO GOAT",
-           "hoyo": "BALL TO THE HOLE", "dress": "DRESS UP", "torre": "BALL TOWER", "rueda": "WHEEL STOP", "piernas": "LEGS WHEEL", "favorito": "STOP ON YOUR FAVORITE", "escape": "STOP TO ESCAPE", "goles": "GOALS BY AGE", "cinta": "CONVEYOR STOP", "vs": "VS STOP", "cano": "SKILL STOP", "anillos": "FACE SPIN", "split": "SPLIT FACE", "slot": "HEAD SLOT", "siuu": "SIUUU 67",
+           "hoyo": "BALL TO THE HOLE", "dress": "DRESS UP", "torre": "BALL TOWER", "rueda": "WHEEL STOP", "piernas": "LEGS WHEEL", "favorito": "STOP ON YOUR FAVORITE", "escape": "STOP TO ESCAPE", "goles": "GOALS BY AGE", "cinta": "CONVEYOR STOP", "vs": "VS STOP", "cano": "SKILL STOP", "anillos": "FACE SPIN", "split": "SPLIT FACE", "eras": "ERAS WHEEL", "slot": "HEAD SLOT", "siuu": "SIUUU 67",
            "penal": "PENALTY 100", "balon": "BALLON D'OR 100%", "cabezas": "HEAD FIT", "fitall": "FIT ALL", "pared": "WALL BALANCE",
            "circulo": "GOAT CIRCLE", "trayectoria": "GUESS BY CAREER", "tridente": "TRIDENT €150M",
            "q20fichaje": "HIDDEN TRANSFER", "q20costo": "WHO COST MORE", "q20balon": "BALLON D'OR PICKS"}
 SCRIPT = {"stop": "render_stop.py", "find": "render_find_v2.py", "look": "render_look.py", "cabeza": "render_cabeza.py",
-          "plinko": "render_plinko.py", "rueda": "render_rueda.py", "piernas": "render_piernas.py", "favorito": "render_favorito.py", "escape": "render_escape.py", "goles": "render_goles.py", "cinta": "render_cinta.py", "vs": "render_vs.py", "cano": "render_cano.py", "anillos": "render_anillos.py", "split": "render_split.py", "slot": "render_slot.py", "siuu": "render_siuu.py",
+          "plinko": "render_plinko.py", "rueda": "render_rueda.py", "piernas": "render_piernas.py", "favorito": "render_favorito.py", "escape": "render_escape.py", "goles": "render_goles.py", "cinta": "render_cinta.py", "vs": "render_vs.py", "cano": "render_cano.py", "anillos": "render_anillos.py", "split": "render_split.py", "eras": "render_eras.py", "slot": "render_slot.py", "siuu": "render_siuu.py",
           "penal": "render_penal.py", "balon": "render_balon.py", "cabezas": "render_cabezas.py", "fitall": "render_fitall.py",
           "pared": "render_pared.py", "circulo": "render_circulo.py", "trayectoria": "render_trayectoria.py",
           "tridente": "render_tridente.py", "q20fichaje": "render_q20.py", "q20costo": "render_q20.py", "q20balon": "render_q20.py",
@@ -550,6 +550,36 @@ def guion_anillos(gid, rng, V, fecha):
                 musica=f"rueda_original_{rng.randint(0, 2)}", fondo=fondo_variado(V, "anillos", rng), textos=tx)
 
 
+# ERAS WHEEL (03/12, encargo del CEO · brief_mecanicas_nuevas.md, mecánica 2; collage de Ronaldinho 12,5 M): el MISMO crack en
+# 8 épocas; parar cuando la cara del año pedido pasa por la casilla de arriba. Fotos con fecha (Wikimedia) ELEGIDAS A OJO el 03/12:
+# la verificación automática de poses_epoca.csv dejaba pasar a otras personas (un señor de traje como "Messi 2011", un
+# fotógrafo como "Ronaldo 2006", otros jugadores como "Neymar 2011/2012/2019"). Sumar fotos solo revisándolas a tamaño completo.
+ERAS = {
+    "lionel_messi": [(2005, "lionel_messi_2005_0"), (2007, "lionel_messi_2007_1"), (2013, "lionel_messi_2013_0"), (2015, "lionel_messi_2015_11"),
+                     (2017, "lionel_messi_2017_11"), (2018, "lionel_messi_2018_9"), (2025, "lionel_messi_2025_2"), (2026, "lionel_messi_2026_4")],
+    "cristiano_ronaldo": [(2008, "cristiano_ronaldo_2008_4"), (2012, "cristiano_ronaldo_2012_13"), (2015, "cristiano_ronaldo_2015_1"),
+                          (2016, "cristiano_ronaldo_2016_6"), (2018, "cristiano_ronaldo_2018_1"), (2019, "cristiano_ronaldo_2019_2"),
+                          (2022, "cristiano_ronaldo_2022_0"), (2026, "cristiano_ronaldo_2026_11")],
+    "neymar": [(2010, "neymar_2010_2"), (2013, "neymar_2013_2"), (2014, "neymar_2014_9"), (2015, "neymar_2015_2"), (2016, "neymar_2016_4"),
+               (2018, "neymar_2018_1"), (2022, "neymar_2022_8"), (2026, "neymar_2026_2")]}
+TIT_ERAS = ["Stop on {n} {y}! 🛑 Only 1% can", "{n} {y} — can you stop on it? 🛑😱", "Find {n} {y}! 🕰️ 99% miss it",
+            "{n} through the years 🕰️ Stop on {y}!"]
+
+
+def guion_eras(gid, rng, V, fecha):
+    ult = V.contadores.setdefault("eras_ult", [])
+    clave = min(sorted(ERAS), key=lambda c: (ult[-2:].count(c), rng.random()))
+    fotos = list(ERAS[clave]); rng.shuffle(fotos)
+    hechos = V.contadores.setdefault("eras_anios", [])
+    objetivo = rng.choice([a for a, _ in fotos if f"{clave}:{a}" not in hechos[-6:]] or [a for a, _ in fotos])
+    ult.append(clave); del ult[:-12]; hechos.append(f"{clave}:{objetivo}"); del hechos[:-24]
+    n = nombre_de(clave)
+    return dict(id=gid, clave=clave, nombre=n, fotos=[list(x) for x in fotos], objetivo=objetivo, dur=6.0, vueltas=3,
+                sentido=rng.choice([1, -1]), t_match=round(rng.uniform(1.5, 4.5), 2), tol=10.0,
+                musica=f"rueda_original_{rng.randint(0, 2)}", fondo=fondo_variado(V, "eras", rng),
+                textos=dict(gancho=f"STOP ON {n.upper()} {objetivo}", apuesta=f"STOP ON {n.upper()} {objetivo}", cta="HOW MANY TRIES?"))
+
+
 # SPLIT FACE (30/11, encargo del CEO · brief_mecanicas_nuevas.md, mecánica 1; Goal Clash 21 M): 4 filas; la mitad izquierda de
 # cada cara fija y la derecha en un carrusel de 6 famosos; las 4 coinciden UNA vez por loop (cada fila sola, varias veces).
 def guion_split(gid, rng, V, fecha):
@@ -849,6 +879,8 @@ def endurecer(g):
         g["umbral"] = min(0.97, round(g["umbral"] + 0.01, 3))
     if g.get("lento"):
         g["lento"] = max(2.0, g["lento"] - 0.5)
+    if g.get("fotos") and g.get("objetivo") and g.get("tol"):              # ERAS WHEEL: casilla 20 % más chica
+        g["tol"] = round(g["tol"] * 0.8, 2)
     if g.get("filas") and g.get("tol"):                                       # SPLIT FACE: ventana de las 4 filas 20 % más chica (≈96 ms)
         g["tol"] = round(g["tol"] * 0.8, 3)
     if isinstance(g.get("saltos"), list) and len(g["saltos"]) > 2:              # FAVORITE: más saltos (mismo patrón sin repetir seguido)
@@ -867,7 +899,7 @@ def endurecer(g):
 # 29/11 RITMO V2 (CEO + auditoría cuadro por cuadro de la IA de YouTube + 50 outliers de 5x-100x del nicho):
 # 6,0 s · cuadro 0 sin el reto resuelto · acelera 1x→2,2x y vuelve suave (loop sin costura) · base instrumental propia en loop
 # (sin la voz en español cortada) · UNA línea fija arriba que provoca al hincha · título corto de reto + #football #shorts.
-V2_FORMATOS = LIMPIO_PRUEBA | {"anillos", "split"}
+V2_FORMATOS = LIMPIO_PRUEBA | {"anillos", "split", "eras"}
 TIT_V2 = {
     "rueda": ["99.9% CAN'T find {n}'s body!! 🛑💀", "Can you find {n}'s real body?! 🛑⚽️"],
     "cinta": ["99.9% CAN'T stop {n}'s body!! 🛑💀", "Can you stop the real {n}?! 🛑⚽️"],
@@ -991,6 +1023,13 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             desc = (f"Stop the wheel when {g['nombre']}'s REAL legs are on top 🦵🛑 Only 1% get it first try. How many tries did it take you? 👇\n"
                     + " ".join(tag(x) for x in (g["nombre"], a, b)) + " #football #soccer #stopchallenge #shorts")
             fijado = ""; fotos = []; nombres = [g["nombre"], a, b]
+        elif tipo == "eras":
+            g = guion_eras(gid, rng, V, sl["fecha"])
+            n = g["nombre"]
+            titulo = V.titulo("eras", TIT_ERAS, rng).format(n=n, y=g["objetivo"]) + " " + tag(n)
+            desc = (f"Pause when {n} {g['objetivo']} is in the top frame 🛑 Only 1% get it first try. How many tries? Comment 👇\n"
+                    + tag(n) + " #football #shorts")
+            fijado = ""; fotos = []; nombres = [n]
         elif tipo == "split":
             g = guion_split(gid, rng, V, sl["fecha"])
             ns = [nombre_de(f["clave"]) for f in g["filas"]]
@@ -1145,7 +1184,7 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
         viejo_ok = dia.isoformat() >= "2026-12-03"                            # 03/12 CEO (#25): las vistas cayeron con V2 → vuelve lo que funcionaba
         if v2 and viejo_ok:                                                   # V2 queda solo en ESCAPE (mejoró), SPLIT y 1 de los 2 CONVEYOR
             n_cinta = sum(1 for m_ in manifiesto if m_["fecha"] == dia.isoformat() and m_["tipo"] == "cinta")
-            v2 = tipo in ("escape", "split") or (tipo == "cinta" and n_cinta == dia.toordinal() % 2)   # alterna 14:00 / 21:30
+            v2 = tipo in ("escape", "split", "eras") or (tipo == "cinta" and n_cinta == dia.toordinal() % 2)   # alterna 14:00 / 21:30
         titulo_viejo = titulo
         if v2:                                                                # 29/11 RITMO V2 en TODOS los retos (IA de YouTube + 50 outliers)
             ns = [x for x in nombres if isinstance(x, str)]
@@ -1156,6 +1195,8 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
                                                              f"{ns[0].upper()}?" if ns else "CAN YOU?")
             if tipo == "split":                                               # la regla del juego en la 2.ª línea
                 g["texto_fijo"] = "99.9% FAIL ON 1st TRY · STOP WHEN THE FACES MATCH"
+            if tipo == "eras":
+                g["texto_fijo"] = f"99.9% FAIL ON 1st TRY · STOP ON {g['nombre'].upper()} {g['objetivo']}"
             fijado = rng.choice(["Be honest: how many tries did it take you? 👀 (1st try = 🐐)",
                                  f"{ns[0] if ns else 'Yamal'} or {ns[1] if len(ns) > 1 else 'Mbappé'} — who is better right now? Reply below 👇",
                                  "Only 1% can pause on the green frame 🟢 Comment your tries!",
