@@ -1,31 +1,26 @@
 {
- "fecha": "2026-12-03",
- "autor": "Gerente IA · parte diario (03/12)",
+ "fecha": "2026-12-04",
+ "autor": "Parte automático (sin IA) · hallazgos del último turno del agente",
  "veredicto": {
-  "color": "amber",
-  "titulo": "Vuelve el estilo viejo desde el 06/12; hoy se pierden 2 videos por el cupo",
-  "frase": "Vistas por día +30 K y +38 K (parcial), lejos de los 65-88 K de la semana pasada. El CEO decidió volver al estilo que rendía en 4 de 6 videos. Rehacer días ya subidos gastó el cupo de YouTube: hoy salen 4."
+  "color": "red",
+  "titulo": "1400 de 1.000 suscriptores ✅",
+  "frase": "Algo necesita atención: 2026-12-03: 4 videos subidos de 6; 2026-12-04: 0 videos subidos de 6"
  },
  "numeros_clave": [
   {
-   "label": "Vistas del canal por día",
-   "valor": "+30 K · +38 K",
-   "nota": "02 y 03/12 (parcial)"
-  },
-  {
-   "label": "Vistas del canal por día",
-   "valor": "33 K",
-   "nota": "promedio de 3 días"
+   "label": "Suscriptores",
+   "valor": "1400 / 1.000",
+   "nota": "faltan 0"
   },
   {
    "label": "Videos de 10 K por día",
-   "valor": "1,29",
+   "valor": "0,71",
    "nota": "meta 3"
   },
   {
    "label": "Vistas de Shorts 90 días",
-   "valor": "1,78 M",
-   "nota": "26.8 semanas a 10 M"
+   "valor": "1,81 M",
+   "nota": "30.5 semanas a 10 M"
   }
  ],
  "hallazgos": [

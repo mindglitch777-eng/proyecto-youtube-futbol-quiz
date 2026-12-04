@@ -65,44 +65,44 @@
   },
   "rendimiento": {
    "estado": "ok",
-   "inicio": "2026-12-03T21:53:45+00:00",
+   "inicio": "2026-12-04T03:07:05+00:00",
    "resumen": {
-    "videos": 205,
-    "vistas_totales": 1794840,
+    "videos": 206,
+    "vistas_totales": 1805071,
     "por_formato": {
-     "escape": "5 videos · mediana 6,799 · mejor 13,256",
-     "cabezas": "18 videos · mediana 2,224 · mejor 26,876",
-     "cinta": "15 videos · mediana 9,936 · mejor 15,157",
-     "slot": "10 videos · mediana 4,103 · mejor 10,718",
-     "rueda": "31 videos · mediana 3,011 · mejor 10,460",
-     "anillos": "4 videos · mediana 1,356 · mejor 3,811",
-     "vs": "3 videos · mediana 3,776 · mejor 4,779",
-     "favorito": "14 videos · mediana 3,584 · mejor 8,900",
-     "cano": "3 videos · mediana 799 · mejor 800",
-     "goles": "3 videos · mediana 8,545 · mejor 25,662",
-     "balon": "11 videos · mediana 745 · mejor 5,584",
-     "dress": "3 videos · mediana 2,355 · mejor 6,201",
-     "circulo": "6 videos · mediana 1,136 · mejor 5,442",
-     "penal": "2 videos · mediana 1,479 · mejor 2,282",
-     "piernas": "2 videos · mediana 1,136 · mejor 1,232",
-     "fitall": "10 videos · mediana 728 · mejor 6,580",
-     "q20balon": "3 videos · mediana 325 · mejor 507",
-     "stop": "38 videos · mediana 1,052 · mejor 7,696",
-     "trayectoria": "1 videos · mediana 370 · mejor 370",
-     "q20costo": "1 videos · mediana 400 · mejor 400",
-     "find": "4 videos · mediana 696 · mejor 922",
+     "slot": "11 videos · mediana 3,241 · mejor 10,528",
+     "cinta": "16 videos · mediana 9,230 · mejor 14,993",
+     "goles": "4 videos · mediana 7,812 · mejor 25,324",
+     "escape": "5 videos · mediana 6,718 · mejor 12,655",
+     "cabezas": "18 videos · mediana 2,196 · mejor 25,664",
+     "rueda": "31 videos · mediana 2,980 · mejor 10,371",
+     "anillos": "4 videos · mediana 1,320 · mejor 3,746",
+     "vs": "3 videos · mediana 3,680 · mejor 4,717",
+     "favorito": "14 videos · mediana 3,528 · mejor 8,757",
+     "cano": "3 videos · mediana 787 · mejor 793",
+     "balon": "11 videos · mediana 741 · mejor 5,531",
+     "dress": "3 videos · mediana 2,337 · mejor 6,177",
+     "circulo": "6 videos · mediana 1,128 · mejor 5,399",
+     "penal": "2 videos · mediana 1,470 · mejor 2,267",
+     "piernas": "2 videos · mediana 1,130 · mejor 1,225",
+     "fitall": "10 videos · mediana 725 · mejor 6,546",
+     "q20balon": "3 videos · mediana 323 · mejor 505",
+     "stop": "38 videos · mediana 1,048 · mejor 7,669",
+     "trayectoria": "1 videos · mediana 368 · mejor 368",
+     "q20costo": "1 videos · mediana 398 · mejor 398",
+     "find": "4 videos · mediana 694 · mejor 919",
      "q20fichaje": "1 videos · mediana 56 · mejor 56",
-     "siuu": "1 videos · mediana 394 · mejor 394",
-     "tridente": "1 videos · mediana 480 · mejor 480",
-     "pared": "2 videos · mediana 502 · mejor 658",
-     "cabeza": "1 videos · mediana 411 · mejor 411",
-     "plinko": "1 videos · mediana 386 · mejor 386",
-     "ring": "1 videos · mediana 487 · mejor 487",
-     "otros": "2 videos · mediana 395 · mejor 512",
-     "carrera": "2 videos · mediana 372 · mejor 451"
+     "siuu": "1 videos · mediana 393 · mejor 393",
+     "tridente": "1 videos · mediana 478 · mejor 478",
+     "pared": "2 videos · mediana 500 · mejor 656",
+     "cabeza": "1 videos · mediana 410 · mejor 410",
+     "plinko": "1 videos · mediana 385 · mejor 385",
+     "ring": "1 videos · mediana 485 · mejor 485",
+     "otros": "2 videos · mediana 394 · mejor 511",
+     "carrera": "2 videos · mediana 371 · mejor 450"
     }
    },
-   "fin": "2026-12-03T21:53:47+00:00"
+   "fin": "2026-12-04T03:07:06+00:00"
   },
   "plan": {
    "estado": "ok",
@@ -146,20 +146,23 @@
    "fin": "2026-12-03T15:21:03+00:00"
   },
   "publicacion": {
-   "estado": "ok",
+   "estado": "error",
    "resumen": {
     "subidos": 0,
     "en_cola": 0,
     "freno": null,
-    "errores": [],
+    "errores": [
+     "Se pasó la hora y NO se subió: s1203_05_jue03_2130_cinta_v2",
+     "Se pasó la hora y NO se subió: s1203_06_jue03_2330_slot_v2"
+    ],
     "total_publicados": 260
    },
-   "inicio": "2026-12-03T21:53:44+00:00",
-   "fin": "2026-12-03T21:53:44+00:00"
+   "inicio": "2026-12-04T03:07:02+00:00",
+   "fin": "2026-12-04T03:07:02+00:00"
   },
   "analytics": {
    "estado": "ok",
-   "fin": "2026-12-03T21:53:52+00:00",
+   "fin": "2026-12-04T03:07:11+00:00",
    "resumen": {
     "videos": 196,
     "por_formato": {
@@ -200,5 +203,5 @@
  },
  "publicados": [],
  "historial": [],
- "actualizado": "2026-12-03T21:53:52+00:00"
+ "actualizado": "2026-12-04T03:07:11+00:00"
 }
