@@ -433,3 +433,15 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
 - 03/12 (pedido del Gerente en #27): los 24 años de ERAS verificados con la fecha real de Wikimedia (produccion/verificar_fechas.py +
   verificar_fechas.yml → fotos_epoca/fechas_verificadas.json): 24/24 coinciden (descripción en las 24, EXIF en 17); la fábrica usa solo
   fotos verificadas. Caras más grandes (270 px) y los años siempre encima. Lámina y hoja de p009 regeneradas.
+
+## 2026-12-04 · Gerente IA (turno diario)
+- **Vi:** 1.420 suscriptores; 1,82 M en 90 días (18 %). Vistas por día 30 K (02/12) → 55 K (03/12) → 42 K (04/12 a las 15:30): rebote con los títulos con nombres (CONVEYOR "Find Messi's real body" 10 K en 26 h).
+  El 04/12 estuvo **0 de 6** hasta las 15:46: el dueño borró los V2 programados (por #25) y GitHub se salteó 2 de las 4 corridas de PUBLICAR (13:17 y 16:47 UTC). La vigilancia avisaba "0 de 6" desde las 08:40 sin relanzar. Los 2 del 03/12 sin cupo quedaron vencidos (#28).
+  Hoja del 06/12: los 2 CONVEYOR salen con look V2 (texto "IMPOSSIBLE LEVEL", marco rojo); el de las 21:30 tenía que ser estilo viejo (#25). GOALS del 05/12: "Premier League Legends" con Kane, Rooney ("Wayne" en el título). CEO en #4: "Saca DRESS".
+- **Decidí e hice:** (1) relancé PUBLICAR → 04/12 6 de 6 (el de las 14:00 salió tarde, a las 15:46). (2) vigilancia.py: si un día queda corto y PUBLICAR no corre ni corrió en la última hora, la relanza (el planificador respeta el cupo).
+  6 preguntas: n = 1 día perdido casi entero / dato sano (publicados + log de la corrida) / otra explicación: no, las corridas de las 13:17 y 16:47 no existen / peor caso: relanzar de más, sin efecto (cupo y "nunca sube dos veces") / se mide: próximos días sin huecos de horas / mío (arreglar fallas).
+  Además (arreglos chicos): título del GOALS 05/12 vía titulos_override; baja de los 2 vencidos del 03/12 (subirlos daría 8 el 04/12); DRESS afuera para siempre (config + respuesta en #4).
+  Al Ingeniero: rehacer CONVEYOR 06/12 21:30 con estilo viejo (antes de que se suba) y dejar GOALS solo con famosos.
+- **No toqué:** nada de la grilla (el estilo viejo arranca el 06/12). #27 espera al CEO.
+- **Revisar el 2026-12-05:** que el CONVEYOR 06/12 21:30 esté rehecho con estilo viejo antes de subirse; 05/12 con sus 6. **08-09/12:** vistas por día con estilo viejo; CONVEYOR viejo vs V2. **10/12:** fin del estreno de SPLIT FACE.
+- **Para el CEO:** #27 (ERAS WHEEL). #4 y #25 aplicados: puede cerrarlos.

@@ -1,36 +1,65 @@
 {
  "fecha": "2026-12-04",
- "autor": "Parte automático (sin IA) · hallazgos del último turno del agente",
+ "autor": "Gerente IA (Claude)",
  "veredicto": {
-  "color": "red",
-  "titulo": "1420 de 1.000 suscriptores ✅",
-  "frase": "Algo necesita atención: 2026-12-04: 0 videos subidos de 6; Se pasó la hora y NO se subió: s1203_05_jue03_2130_cinta_v2"
+  "color": "amber",
+  "titulo": "El canal rebota tras volver a los títulos con nombres; hoy casi perdemos el día",
+  "frase": "Vistas por día 30 K → 55 K → 42 K (parcial). El 04/12 estuvo 0 de 6 hasta media tarde por corridas salteadas de GitHub; ya está completo y la vigilancia ahora relanza sola."
  },
  "numeros_clave": [
   {
    "label": "Suscriptores",
-   "valor": "1420 / 1.000",
-   "nota": "faltan 0"
+   "valor": "1.420 / 1.000",
+   "nota": "cumplido"
+  },
+  {
+   "label": "Vistas de Shorts 90 días",
+   "valor": "1,82 M / 10 M",
+   "nota": "18 % · ~29 semanas al ritmo actual"
+  },
+  {
+   "label": "Vistas del canal por día",
+   "valor": "55 K (03/12)",
+   "nota": "02/12: 30 K · 28/11: 86 K"
   },
   {
    "label": "Videos de 10 K por día",
    "valor": "0,71",
    "nota": "meta 3"
-  },
-  {
-   "label": "Vistas de Shorts 90 días",
-   "valor": "1,83 M",
-   "nota": "27.6 semanas a 10 M"
   }
  ],
  "hallazgos": [
   {
+   "tipo": "funciona",
+   "titulo": "Los títulos con nombres de estrellas vuelven a traer vistas",
+   "dato": "CONVEYOR 03/12 'Find Messi's real body': 10.007 en 26 h; los V2 con 'Can you stop the real X?!' hicieron 1,5-6 K. Vistas por día 30 K → 55 K.",
+   "por_que": "El título con 3 estrellas promete una decisión y atrae a fans de cada jugador.",
+   "confianza": "media (1-2 días de dato)",
+   "accion": "Desde el 06/12, 4 de 6 vuelven al estilo viejo (#25). Revisar el 08-09/12."
+  },
+  {
+   "tipo": "funciona",
+   "titulo": "GOALS BY AGE y HEAD FIT",
+   "dato": "GOALS 16.533 (02/12), mediana 8.295 (5 videos); HEAD FIT 28.480 (01/12).",
+   "por_que": "Comparaciones de leyendas que generan debate en comentarios.",
+   "confianza": "baja-media",
+   "accion": "Mantener; GOALS solo con famosos."
+  },
+  {
    "tipo": "no",
-   "titulo": "V2 bajó a CONVEYOR, el motor del canal",
-   "dato": "Vistas a las 20 h: CONVEYOR V2 3.088 contra 10-21 K del estilo viejo (6 de 7). ESCAPE V2 8.520 contra 3-6 K. Vistas del canal por día: 86 K (28/11) → 57 K → 30 K → 14 K parcial (02/12).",
-   "por_que": "Hipótesis: CONVEYOR perdió lo que lo hacía pegar (el título 'Find X's real body', la decisión entre 3 estrellas visible y el festejo); ESCAPE ganó con el reto más difícil. Además el 30/11 salieron solo 2 videos.",
-   "confianza": "baja-media (1-2 videos V2 por formato; la caída del canal sí es clara)",
-   "accion": "Decisión del CEO en #25: un CONVEYOR viejo por día como prueba A/B contra V2."
+   "titulo": "Un día casi sin videos",
+   "dato": "04/12: 0 de 6 hasta las 15:46 ART. El dueño borró los V2 programados (bien, por #25) y GitHub se salteó 2 de las 4 subidas automáticas. El de las 14:00 salió tarde.",
+   "por_que": "Nadie relanzaba la subida: la vigilancia solo avisaba.",
+   "confianza": "alta",
+   "accion": "La vigilancia ahora relanza la subida si falta y no corrió en la última hora."
+  },
+  {
+   "tipo": "ojo",
+   "titulo": "HEAD SLOT se cansa",
+   "dato": "Sus últimos 4 rinden el 45 % de los 4 anteriores; ya no es promovido.",
+   "por_que": "Mismo armado visual cambiando solo la cara.",
+   "confianza": "media",
+   "accion": "La poda lo despromovió; el cerebro le da menos lugares."
   },
   {
    "tipo": "ojo",
@@ -39,38 +68,6 @@
    "por_que": "YouTube cuenta cada subida, aunque el video se borre después.",
    "confianza": "alta",
    "accion": "Al rehacer un día, cancelar ANTES de que se suba la versión vieja; si ya se subió, esperar a que se libere el cupo."
-  },
-  {
-   "tipo": "funciona",
-   "titulo": "CONVEYOR STOP",
-   "dato": "11.621 de mediana a 48 h (11 videos, alta confianza)",
-   "por_que": "Es el formato que mejor rinde actualmente en el canal.",
-   "confianza": "alta",
-   "accion": "Mantenerlo activo en la rotación diaria."
-  },
-  {
-   "tipo": "funciona",
-   "titulo": "HEAD SLOT",
-   "dato": "7.640 de mediana a 48 h (8 videos, confianza media)",
-   "por_que": "Buen rendimiento sostenido con superestrellas.",
-   "confianza": "media",
-   "accion": "Seguir testeando con variantes de jugadores famosos."
-  },
-  {
-   "tipo": "no",
-   "titulo": "balon",
-   "dato": "Mediana de sus últimos 4 contra 4 anteriores: 0.51 (podado el 2026-11-28)",
-   "por_que": "El formato se cansó y bajó drásticamente las vistas.",
-   "confianza": "alta",
-   "accion": "El sistema ya lo podó automáticamente."
-  },
-  {
-   "tipo": "ojo",
-   "titulo": "Ritmo de fuertes por día",
-   "dato": "1.86 fuertes por día (la meta es 3)",
-   "por_que": "Estamos por debajo del norte establecido de videos fuertes diarios.",
-   "confianza": "alta",
-   "accion": "El ingeniero debe acelerar la salida de formatos nuevos."
   }
  ],
  "reglas_matematicas": [
@@ -82,17 +79,10 @@
   "Una prueba A/B gana con ≥ 90 % de seguridad y ≥ 4 videos por lado."
  ],
  "acciones": [
-  {
-   "quien": "CEO",
-   "que": "#27 ERAS WHEEL."
-  },
-  {
-   "quien": "Ingeniero",
-   "que": "ERAS WHEEL: años verificados con la fecha de la foto; % QUADRANTS."
-  },
-  {
-   "quien": "Gerente IA",
-   "que": "08-09/12: vistas por día con el estilo viejo y CONVEYOR viejo vs V2."
-  }
+  "Relancé la subida del 04/12 (6 de 6)",
+  "Vigilancia relanza la subida sola",
+  "Título del GOALS del 05/12 corregido",
+  "DRESS afuera (CEO #4)",
+  "Ingeniero: CONVEYOR viejo del 06/12 21:30 y GOALS solo con famosos"
  ]
 }

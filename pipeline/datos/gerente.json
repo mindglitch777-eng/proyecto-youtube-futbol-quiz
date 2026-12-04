@@ -1399,36 +1399,30 @@
  },
  "parte": {
   "fecha": "2026-12-04",
-  "autor": "máquina (sin IA)",
-  "titular": "1420 de 1.000 suscriptores ✅",
+  "autor": "Gerente IA (Claude)",
+  "titular": "1.420 suscriptores ✅ · 1,82 M de 10 M (18 %) · vistas por día rebotan: 30 K (02/12) → 55 K (03/12) → 42 K (04/12 a las 15:30)",
   "funciona": [
-   "CONVEYOR STOP del 03/12 14:00: 10.247 vistas en 26 h",
-   "HEAD FIT del 01/12 13:00: 28.482 vistas en 75 h",
-   "GOALS BY AGE del 02/12 20:00: 16.635 vistas en 44 h",
-   "Los más firmes (cerebro): CONVEYOR STOP mediana 9.221 (15 videos) · HEAD SLOT mediana 4.558 (10 videos)",
-   "Prueba VERSIÓN LIMPIA: gana LIMPIA · limpia 17 videos (x1.33 su formato, 161.0 % visto) vs normal 15 (x1.0, 162.3 %)",
-   "Prueba ESTILO (A v2 vs B copia de virales): en curso · A 1 videos (x0.95, None % visto) vs B 0 (x-, - %)",
-   "MODO SERIE: HEAD FIT pegó (28.480 vistas. 7.8x el canal) → sale 1 por día hasta el 09/12 con el título «Ronaldo head fit challenge 😱 Pause it! #ronaldo #messi»",
-   "MODO SERIE: CONVEYOR STOP pegó (19.604 vistas. 5.8x el canal) → sale 1 por día hasta el 07/12 con el título «Messi vs Neymar or Ronaldo conveyor challenge 😱🛑 #messi #ney»"
+   "HEAD FIT del 01/12: 28.480 vistas (7,8x el canal)",
+   "GOALS BY AGE: 16.533 (02/12) · mediana 8.295 (5 videos, confianza baja)",
+   "CONVEYOR estilo viejo con título 'Find Messi's real body' (03/12): 10.007 en 26 h, contra 3.088 de los V2 con título genérico",
+   "Prueba VERSIÓN LIMPIA terminada: gana LIMPIA (x1,42, 16 vs 15 videos)"
   ],
   "no_funciona": [
-   "BALLON D'OR 100% se cansa: sus últimos 4 rinden el 46 % de los 4 anteriores",
-   "HEAD SLOT se cansa: sus últimos 4 rinden el 44 % de los 4 anteriores",
-   "HEAD SLOT del 01/12: 2.716 vistas en 71 h",
-   "HEAD SLOT del 02/12: 2.702 vistas en 40 h",
-   "Videos de 10 K o más por día: 0,71 (meta 3)"
+   "04/12 estuvo 0 de 6 hasta las 15:46: el dueño borró los V2 programados y GitHub se salteó 2 corridas de subida (13:17 y 16:47 UTC). Lo relancé: subieron los 6; el de las 14:00 salió tarde (15:46)",
+   "Los 2 videos del 03/12 sin cupo (21:30 y 23:30) no salieron: el 03/12 quedó con 4",
+   "HEAD SLOT cansado (últimos 4 = 45 % de los anteriores); videos de 10 K por día: 0,71 (meta 3)",
+   "Hoja del 06/12: el CONVEYOR de las 21:30 sale con look V2 aunque tenía que ser estilo viejo (#25) → al Ingeniero"
   ],
   "hice": [
-   "Poda automática: HEAD SLOT deja de ser promovido (mediana de sus últimos 4: 3,519 vs canal 3,851)"
+   "Relancé la subida: 04/12 completo (6 de 6). El 05/12 sale 4 hoy a las 16:23 y 2 mañana a las 16:23 (cupo de 10 cada 24 h; todos antes de su hora)",
+   "Vigilancia: si un día queda corto y la subida no corrió en la última hora, la relanza sola",
+   "Título del GOALS del 05/12 corregido ('#wayne' → Rooney); dí de baja los 2 vencidos del 03/12",
+   "DRESS afuera para siempre (tu 'Saca DRESS' en #4)",
+   "Al Ingeniero: rehacer el CONVEYOR del 06/12 21:30 con estilo viejo y sacar de GOALS a los no-famosos (Kane, Rooney, Benzema)"
   ],
   "para_el_ceo": [
-   "2026-12-04: 0 videos subidos de 6",
-   "Se pasó la hora y NO se subió: s1203_05_jue03_2130_cinta_v2",
-   "Se pasó la hora y NO se subió: s1203_06_jue03_2330_slot_v2",
-   "Alarma abierta: #28 ALERTA subida a YouTube",
-   "Alarma abierta: #26 ALERTA del sistema: hay algo que revisar",
-   "Mañana hay 0 videos subidos (deberían ser 6); la publicación completa con la reserva.",
-   "Propuesta para decidir: #27 Propuesta p009: ERAS WHEEL (el mismo crack en 8 épocas: pausá en el año pedido) (respondé sí o no en el Issue)"
+   "ERAS WHEEL: #27 espera tu sí/no (te recomiendo sí) https://github.com/mindglitch777-eng/proyecto-youtube-futbol-quiz/issues/27",
+   "#4 y #25 ya están aplicados: podés cerrarlos"
   ]
  },
  "prueba_limpio": {

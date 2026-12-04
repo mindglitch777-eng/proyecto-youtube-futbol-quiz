@@ -144,6 +144,16 @@ def main():
         n = sum(1 for x in pub if x["fecha"] == f and x.get("video_id") and not x.get("reemplazado") and not x.get("cancelado"))
         if n < 6 and (d == 0 or datetime.now(ART).hour >= 20):
             problemas.append(f"{f}: {n} videos subidos de 6")
+            # 04/12 (Gerente): GitHub salteó 2 corridas de PUBLICAR y el día quedó 7 h en 0 de 6 sin que nadie relanzara.
+            # Si falta subir y PUBLICAR no corre ni corrió en la última hora, se relanza (el planificador respeta el cupo).
+            if not any("relancé PUBLICAR" in a for a in acciones):
+                rp = corridas("publicar_diario.yml", 3)
+                corriendo = any(r.get("status") != "completed" for r in rp)
+                reciente = rp and (ahora - datetime.fromisoformat(rp[0]["created_at"].replace("Z", "+00:00"))).total_seconds() < 3600
+                if not corriendo and not reciente:
+                    gh("api", "-X", "POST", f"repos/{REPO}/actions/workflows/publicar_diario.yml/dispatches",
+                       "-f", f"ref={os.environ.get('GITHUB_REF_NAME') or 'ccr-a2c8fa85-10k0an'}")
+                    acciones.append(f"relancé PUBLICAR ({f} con {n} de 6)")
     res = json.loads((DATOS / "reserva.json").read_text()) if (DATOS / "reserva.json").exists() else {"videos": []}
     libres = sum(1 for v in res["videos"] if not v.get("usado"))
     if libres < 4:
