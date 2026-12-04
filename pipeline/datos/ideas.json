@@ -248,8 +248,8 @@
   "desde": "2026-11-21",
   "puntaje": 31.2,
   "senales": [],
-  "ola_canales": 6,
-  "ola_confirmada": true,
+  "ola_canales": 1,
+  "ola_confirmada": false,
   "como": "Imitación de habilidades exageradas acompañadas de cartas con estadísticas infladas"
  },
  "brawl_analysis": {
@@ -2772,7 +2772,9 @@
    "iJ8qMk1knN0"
   ],
   "como": "Hacer un juego interactivo de 'Crea tu Palmarés': una cinta veloz de trofeos donde el espectador debe pausar para asignarle un trofeo al azar a Messi o Ronaldo y ver quién junta más puntos.",
-  "ejemplo": "https://www.youtube.com/shorts/iJ8qMk1knN0"
+  "ejemplo": "https://www.youtube.com/shorts/iJ8qMk1knN0",
+  "ola_canales": 1,
+  "ola_confirmada": false
  },
  "ai_3d_animation_skits": {
   "nombre": "AI & 3D Animation Skits",
@@ -2820,7 +2822,7 @@
   "desde": "2026-11-27",
   "puntaje": 24.0,
   "senales": [],
-  "ola_canales": 10,
+  "ola_canales": 4,
   "ola_confirmada": true,
   "como": "Historias, anécdotas y explicaciones sobre fútbol narradas con voz en off e imágenes."
  },
@@ -3188,9 +3190,9 @@
   "nombre": "grid_elimination_edit",
   "estado": "idea",
   "desde": "2026-11-27",
-  "puntaje": 8.0,
+  "puntaje": 17.2,
   "senales": [],
-  "ola_canales": 1,
+  "ola_canales": 2,
   "ola_confirmada": false,
   "como": "Cuadrícula de fotos de futbolistas que se van eliminando al ritmo de la música hasta dejar al ganador."
  },
@@ -3916,9 +3918,9 @@
   "nombre": "Player Confrontation",
   "estado": "idea",
   "desde": "2026-11-29",
-  "puntaje": 4.0,
+  "puntaje": 6.0,
   "senales": [],
-  "ola_canales": 1,
+  "ola_canales": 2,
   "ola_confirmada": false,
   "como": "Muestra momentos de tensión y choque físico directo entre deportistas durante un partido real."
  },
@@ -3926,7 +3928,7 @@
   "nombre": "Football Technique Tutorial",
   "estado": "idea",
   "desde": "2026-11-29",
-  "puntaje": 4.0,
+  "puntaje": 4.4,
   "senales": [],
   "ola_canales": 1,
   "ola_confirmada": false,
@@ -3936,10 +3938,10 @@
   "nombre": "Player Rating Swap Meme",
   "estado": "idea",
   "desde": "2026-11-29",
-  "puntaje": 8.0,
+  "puntaje": 16.2,
   "senales": [],
-  "ola_canales": 1,
-  "ola_confirmada": false,
+  "ola_canales": 3,
+  "ola_confirmada": true,
   "como": "Jugadas absurdas editadas donde las cartas de FIFA de los jugadores cambian sus valoraciones drásticamente según la acción."
  },
  "ai_locker_room_comedy": {
@@ -4076,10 +4078,10 @@
   "nombre": "String Cut Challenge",
   "estado": "idea",
   "desde": "2026-11-29",
-  "puntaje": 6.0,
+  "puntaje": 32.0,
   "senales": [],
-  "ola_canales": 1,
-  "ola_confirmada": false,
+  "ola_canales": 5,
+  "ola_confirmada": true,
   "como": "Participantes cortan cuerdas al azar que sostienen un objeto sobre contenedores de agua, perdiendo vidas con cada fallo."
  },
  "fake_imessage_chat_meme": {
@@ -4643,7 +4645,9 @@
    "vaQRgjYTP7A"
   ],
   "como": "Hacer un juego de elegir la figurita correcta recortada antes de que el jugador caiga en la carretilla.",
-  "ejemplo": "https://www.youtube.com/shorts/vaQRgjYTP7A"
+  "ejemplo": "https://www.youtube.com/shorts/vaQRgjYTP7A",
+  "ola_canales": 1,
+  "ola_confirmada": false
  },
  "student_vs_teacher_pairs": {
   "nombre": "Student vs Teacher Pairs",
@@ -4654,7 +4658,9 @@
    "R4kokfGTjnU"
   ],
   "como": "Hacer un minijuego 'Match the Student to the Teacher': la silueta del maestro gira en una ruleta rápida y el usuario debe pausar en el momento exacto para hacer coincidir al alumno con su maestro correcto.",
-  "ejemplo": "https://www.youtube.com/shorts/R4kokfGTjnU"
+  "ejemplo": "https://www.youtube.com/shorts/R4kokfGTjnU",
+  "ola_canales": 1,
+  "ola_confirmada": false
  },
  "ai_comedy_slapstick_skits": {
   "nombre": "AI Comedy & Slapstick Skits",
@@ -5276,7 +5282,9 @@
    "S26uLaLphLM"
   ],
   "como": "Podemos hacer girar camisetas icónicas de distintos cracks mundiales alrededor de una silueta y pedir que pausen cuando coincida con el club correcto.",
-  "ejemplo": "https://www.youtube.com/shorts/S26uLaLphLM"
+  "ejemplo": "https://www.youtube.com/shorts/S26uLaLphLM",
+  "ola_canales": 2,
+  "ola_confirmada": false
  },
  "player_customizer_challenge": {
   "nombre": "Player Customizer Challenge",
@@ -5438,5 +5446,428 @@
   "ola_canales": 1,
   "ola_confirmada": false,
   "como": "Cuadrículas con recortes de futbolistas que eliminan o cambian jugadores rápidamente al ritmo de la música."
+ },
+ "body_match_roulette": {
+  "nombre": "Body Match Roulette",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 40.21,
+  "senales": [
+   "O05seTJExBI"
+  ],
+  "como": "Crear una ruleta circular con cabezas de varias superestrellas (Messi, Ronaldo, Haaland, Vinicius) girando sobre un cuerpo legendario con el reto 'Pause to assemble the right GOAT'.",
+  "ejemplo": "https://www.youtube.com/shorts/O05seTJExBI",
+  "ola_canales": 1,
+  "ola_confirmada": false
+ },
+ "ai_comedy_skit": {
+  "nombre": "ai_comedy_skit",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 23.4,
+  "senales": [],
+  "ola_canales": 9,
+  "ola_confirmada": true,
+  "como": "Skathes de comedia generados con IA o animación 3D donde futbolistas famosos interactúan en situaciones absurdas o cotidianas."
+ },
+ "data_graph_edit": {
+  "nombre": "data_graph_edit",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 27.6,
+  "senales": [],
+  "ola_canales": 6,
+  "ola_confirmada": true,
+  "como": "Presenta estadísticas, líneas de tiempo o gráficos animados que transicionan rápidamente a clips de estrellas."
+ },
+ "brainrot_3d_escape": {
+  "nombre": "brainrot_3d_escape",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 22.4,
+  "senales": [],
+  "ola_canales": 4,
+  "ola_confirmada": true,
+  "como": "Animaciones 3D estilo meme donde futbolistas escapan contrarreloj de obstáculos mortales como lava o muros."
+ },
+ "choose_and_pause": {
+  "nombre": "choose_and_pause",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 22.2,
+  "senales": [],
+  "ola_canales": 3,
+  "ola_confirmada": true,
+  "como": "Desafíos rápidos donde el usuario debe pausar el video en el momento exacto para elegir una opción o ver el resultado."
+ },
+ "celebrity_pit_trap": {
+  "nombre": "celebrity_pit_trap",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 6.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Jugadores caen uno tras otro en cadena dentro de un mismo pozo de barro o trampa."
+ },
+ "scripted_doppelganger_drama": {
+  "nombre": "scripted_doppelganger_drama",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Dobles de futbolistas famosos protagonizan dramas callejeros mostrando humildad y ayudando a personas."
+ },
+ "player_face_transform": {
+  "nombre": "player_face_transform",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 3.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Un personaje ingiere un alimento o producto y sufre una transformación cómica adoptando la cara de un futbolista."
+ },
+ "superstar_stunt_elimination": {
+  "nombre": "superstar_stunt_elimination",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 8.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Acrobacias extremas o trucos evaluados con tildes y cruces asociadas a diferentes futbolistas en una lista."
+ },
+ "rivals_clash_comparison": {
+  "nombre": "rivals_clash_comparison",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 6.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Contrasta el éxito inicial de un joven prodigio frente a la frustración y revancha de su rival."
+ },
+ "choose_the_good_stuff": {
+  "nombre": "choose_the_good_stuff",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Jugadores eligen paquetes gigantes sorpresa donde uno recibe objetos inservibles y otros premios reales."
+ },
+ "real_or_ai_quiz": {
+  "nombre": "real_or_ai_quiz",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 6.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Entrevistador pone a prueba a personas preguntando si imágenes de futbolistas son reales o generadas por IA."
+ },
+ "celebrity_challenge_cookie": {
+  "nombre": "celebrity_challenge_cookie",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Futbolistas realizan desafíos de destreza o alimentación de forma divertida descubriendo sorpresas."
+ },
+ "jelly_face_freeze": {
+  "nombre": "jelly_face_freeze",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 3.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Se estiran gelatinas con caras y ojos saltones usando herramientas mientras suenan gritos icónicos."
+ },
+ "superstar_vs_superstar_comparison": {
+  "nombre": "superstar_vs_superstar_comparison",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 6.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Dos futbolistas compiten en situaciones cómicas para demostrar superioridad ante terceros."
+ },
+ "irl_meme_skit": {
+  "nombre": "irl_meme_skit",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Jóvenes recrean memes virales del fútbol en canchas de barrio superponiendo cartas y caras recortadas."
+ },
+ "cinematic_ai_trio_showdown": {
+  "nombre": "cinematic_ai_trio_showdown",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Enfrentamientos cinemáticos ficticios entre famosas delanteras históricas en versión infantil."
+ },
+ "level_ranking_compilation": {
+  "nombre": "level_ranking_compilation",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Clasifica jugadas o habilidades de fútbol progresivamente por niveles de dificultad con una barra lateral."
+ },
+ "streamer_reaction_clip": {
+  "nombre": "streamer_reaction_clip",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Un streamer reacciona en vivo y analiza jugadas virales de hijos de futbolistas famosos."
+ },
+ "match_highlights_montage": {
+  "nombre": "match_highlights_montage",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 3.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Resumen acelerado y dramático de los goles y reacciones de partidos históricos."
+ },
+ "live_action_skill_showcase": {
+  "nombre": "live_action_skill_showcase",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Demostración en vivo de dominadas y trucos técnicos de fútbol en canchas al aire libre."
+ },
+ "fictional_comeback_storyline": {
+  "nombre": "fictional_comeback_storyline",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Narrativa ficticia y exagerada de una remontada heroica liderada por un solo jugador lesionado."
+ },
+ "player_celebration_match": {
+  "nombre": "player_celebration_match",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 6.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Chicos imitan festejos en la tierra que transicionan a animaciones de cartas de FC Mobile."
+ },
+ "stats_comparison_graphic": {
+  "nombre": "stats_comparison_graphic",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 6.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Infografías estáticas comparando estadísticas históricas acompañadas de memes de reacción."
+ },
+ "kahoot_scoreboard_meme_edit": {
+  "nombre": "kahoot_scoreboard_meme_edit",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Utiliza resultados de juegos grupales tipo Kahoot como analogía humorística de un jugador cargando a su equipo."
+ },
+ "world_cup_final_animation_edit": {
+  "nombre": "world_cup_final_animation_edit",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Animaciones 2D que resumen finales épicas de mundiales combinadas con imágenes reales."
+ },
+ "commercial_player_edit": {
+  "nombre": "commercial_player_edit",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Clips de comerciales clásicos de fútbol complementados con la aparición de cartas y atributos de los jugadores."
+ },
+ "idol_reveal_prank": {
+  "nombre": "idol_reveal_prank",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Farsa romántica o situación cotidiana que termina revelando la devoción fanática por Cristiano Ronaldo o Messi."
+ },
+ "product_showcase_concept": {
+  "nombre": "product_showcase_concept",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Contrasta una idea ficticia o peligrosa con el producto real e innovador que se comercializa."
+ },
+ "wake_up_challenge": {
+  "nombre": "wake_up_challenge",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Un jugador se queda dormido en el vestuario y despierta tarde dándose cuenta de que está solo."
+ },
+ "player_name_pick": {
+  "nombre": "player_name_pick",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Tres futbolistas dicen sus nombres en la calle y el último da un apodo o respuesta graciosa inesperada."
+ },
+ "superhero_dressing_challenge": {
+  "nombre": "superhero_dressing_challenge",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 8.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Elementos y trajes de superhéroes caen progresivamente sobre recortes de futbolistas simulando disfraces."
+ },
+ "instrument_choice": {
+  "nombre": "instrument_choice",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Futbolistas eligen instrumentos musicales sobre una mesa para generar sonidos cómicos."
+ },
+ "goal_sync_edit": {
+  "nombre": "goal_sync_edit",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Compilación de jugadas sincronizadas rítmicamente con canciones y recortes de personajes bailando."
+ },
+ "fake_text_prank": {
+  "nombre": "fake_text_prank",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 3.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Capturas de chat narradas donde alguien bromea con su pareja simulando conocer a un futbolista famoso."
+ },
+ "3d_animated_skill_edit": {
+  "nombre": "3d_animated_skill_edit",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Alterna jugadas reales de fútbol con recreaciones animadas en 3D de personajes famosos ejecutando las mismas habilidades."
+ },
+ "celebration_meme_edit": {
+  "nombre": "celebration_meme_edit",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 6.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Una persona imita bailes o celebraciones de futbolistas intercaladas con reacciones reales de galas o partidos."
+ },
+ "meme_subverted_expectation": {
+  "nombre": "meme_subverted_expectation",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Presenta una serie de leyendas serias para terminar con un remate cómico inesperado."
+ },
+ "joke_stat_progression": {
+  "nombre": "joke_stat_progression",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Muestra objetos cotidianos o calzados asociados a estadísticas de fútbol cada vez más exageradas e imposibles."
+ },
+ "player_name_chain_game": {
+  "nombre": "player_name_chain_game",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Juego dinámico donde personas dicen nombres de futbolistas por turnos bajo límite de tiempo."
+ },
+ "mbappe_roasting_montage": {
+  "nombre": "mbappe_roasting_montage",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Montaje de jugadas y celebraciones de Mbappé acompañadas de comentarios humorísticos de fondo."
+ },
+ "aura_edit": {
+  "nombre": "aura_edit",
+  "estado": "idea",
+  "desde": "2026-12-04",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Ediciones épicas enfocadas en la presencia, mentalidad y momentos bajo presión de una estrella de fútbol."
  }
 }
