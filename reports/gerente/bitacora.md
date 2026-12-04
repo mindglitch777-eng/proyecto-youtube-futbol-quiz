@@ -445,3 +445,4 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
 - **No toqué:** nada de la grilla (el estilo viejo arranca el 06/12). #27 espera al CEO.
 - **Revisar el 2026-12-05:** que el CONVEYOR 06/12 21:30 esté rehecho con estilo viejo antes de subirse; 05/12 con sus 6. **08-09/12:** vistas por día con estilo viejo; CONVEYOR viejo vs V2. **10/12:** fin del estreno de SPLIT FACE.
 - **Para el CEO:** #27 (ERAS WHEEL). #4 y #25 aplicados: puede cerrarlos.
+- 04/12 (después del parte): el Ingeniero le pidió confirmación al dueño para rehacer el CONVEYOR 06/12 21:30. Si no llega a tiempo, sale como está (look V2): no lo freno porque la reserva solo tiene V2 y cancelarlo gastaría cupo sin cambiar el look. Pendiente del Ingeniero: causa del look V2, GOALS solo famosos y reserva con videos de estilo viejo.
