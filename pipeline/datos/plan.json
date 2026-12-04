@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-05",
+ "inicio": "2026-12-06",
  "grilla": [
   "14:00 cinta",
   "16:30 prueba",
@@ -14,7 +14,8 @@
   "cinta",
   "slot",
   "escape",
-  "goles"
+  "goles",
+  "split"
  ],
  "podadas": {
   "find": {
@@ -33,28 +34,22 @@
    "videos": 3
   }
  },
- "promovidas": {
-  "slot": {
-   "fecha": "2026-11-22",
-   "rinde": "mediana 8,460 vs canal 2,188",
-   "videos": 4
-  }
- },
+ "promovidas": {},
  "puntaje": {
   "goles": 177.9,
-  "cinta": 252.2,
-  "rueda": 265.8,
-  "stop": 89.7,
-  "cabezas": 145.0,
-  "slot": 127.4,
+  "cinta": 234.9,
+  "rueda": 255.8,
+  "stop": 89.8,
+  "cabezas": 158.8,
+  "slot": 122.0,
   "dress": 166.4,
-  "escape": 219.3,
+  "escape": 170.6,
   "fitall": 87.5,
-  "favorito": 120.9,
+  "favorito": 122.0,
   "balon": 62.4,
-  "circulo": 70.1,
-  "vs": 140.6,
-  "anillos": 46.2,
+  "circulo": 70.2,
+  "vs": 128.0,
+  "anillos": 44.8,
   "penal": 74.7,
   "find": 37.6,
   "piernas": 84.5,
@@ -62,25 +57,25 @@
   "otros": 54.3,
   "ring": 73.1,
   "carrera": 29.3,
-  "cano": 78.2,
+  "cano": 78.1,
   "cabeza": 136.5,
   "tridente": 73.2,
   "plinko": 41.2,
   "q20balon": 66.5,
-  "siuu": 31.4,
+  "siuu": 31.3,
   "q20costo": 58.0,
   "trayectoria": 110.7
  },
  "motor": "cerebro",
  "slots": [
   {
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "hora": "14:00",
    "tipo": "cinta",
    "serie_titulo": "Messi vs Neymar or Ronaldo conveyor challenge 😱🛑 #messi #neymar #ronaldo"
   },
   {
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "hora": "16:30",
    "tipo": "cabezas",
    "dur": 6.4,
@@ -91,25 +86,25 @@
    "serie_titulo": "Ronaldo head fit challenge 😱 Pause it! #ronaldo #messi"
   },
   {
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "hora": "18:30",
    "tipo": "escape"
   },
   {
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "hora": "20:00",
-   "tipo": "goles"
+   "tipo": "split"
   },
   {
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "hora": "21:30",
    "tipo": "cinta",
    "serie_titulo": "Messi vs Neymar or Ronaldo conveyor challenge 😱🛑 #messi #neymar #ronaldo"
   },
   {
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "hora": "23:30",
-   "tipo": "slot"
+   "tipo": "goles"
   }
  ]
 }
