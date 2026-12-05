@@ -1,25 +1,25 @@
 {
- "fecha": "2026-12-04",
+ "fecha": "2026-12-05",
  "canales_seguidos": 80,
- "canales_nuevos": 26,
- "revisados": 162,
- "fuera_de_serie": 426,
+ "canales_nuevos": 30,
+ "revisados": 167,
+ "fuera_de_serie": 449,
  "interacciones": {
   "comentar": {
-   "videos": 52,
-   "mediana": 1808590
+   "videos": 53,
+   "mediana": 2090303
   },
   "ninguna": {
-   "videos": 44,
-   "mediana": 1771601
+   "videos": 33,
+   "mediana": 1779658
   },
   "elegir": {
    "videos": 18,
-   "mediana": 3095400
+   "mediana": 3190952
   },
   "pausar": {
-   "videos": 16,
-   "mediana": 1850910
+   "videos": 15,
+   "mediana": 1878353
   },
   "adivinar": {
    "videos": 8,
@@ -50,6 +50,31 @@
    "idea_para_nosotros": "Hacer que Messi y Ronaldo minen bloques sorpresa donde uno libera un poder aleatorio y el espectador deba elegir quién gana la carrera antes de que caiga la lava."
   },
   {
+   "id": "yxUz2y-EET0",
+   "canal": "b6rs9",
+   "subs": 1080,
+   "nuevo": false,
+   "vistas": 910119,
+   "ratio": 6276.7,
+   "puntaje": 60.76,
+   "nombre_formato": "Top 5 Goal Ranking",
+   "mecanica": "Muestra un ranking interactivo del Top 5 de mejores goles para el Mundial 2026. A medida que avanza el video, se va revelando progresivamente cada jugador desde el puesto 5 hasta descubrir el número 1.",
+   "primer_segundo": "Se ve una jugada de gol en primer plano con el título 'Top 5 World Cup 2026 Goals' y la lista del 1 al 5 vacía.",
+   "por_que_engancha": "Genera curiosidad y debate por descubrir quién ocupará el puesto número 1 y si la audiencia está de acuerdo con el ranking.",
+   "interaccion": "comentar",
+   "jugadores": [
+    "Erling Haaland",
+    "Kylian Mbappé",
+    "Lionel Messi",
+    "Harry Kane",
+    "Jovane Cabral"
+   ],
+   "usa_clips_reales": true,
+   "replicable_con_codigo": 4,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer un ranking top 5 animado en 2D donde el puesto #1 esté oculto detrás de un carrusel veloz de superestrellas para que el espectador tenga que pausar el video y descubrir su ganador."
+  },
+  {
    "id": "2fOSVz-LGuQ",
    "canal": "FootyMorph ",
    "subs": 14000,
@@ -70,6 +95,28 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer una ruleta rápida donde el usuario deba pausar para elegir qué equipación retro se pone cada estrella."
+  },
+  {
+   "id": "BVEpZBdNxRU",
+   "canal": "FootyEdits FC",
+   "subs": 48600,
+   "nuevo": true,
+   "vistas": 20890402,
+   "ratio": 459.8,
+   "puntaje": 53.25,
+   "nombre_formato": "FIFA Card Swap Meme",
+   "mecanica": "Un jugador porta el dorsal 10 de Messi con una carta de 94 en pantalla, pero al cambiarse al dorsal 19 de Lamine Yamal su carta pasa a ser de bronce 67 como chiste. Juega con la expectativa del espectador sobre el nivel real y las cartas de EA FC.",
+   "primer_segundo": "Se ve a un jugador con dorsal 10 labeled 'L. Messi' y su carta de FIFA 94 RW.",
+   "por_que_engancha": "Combina el hype actual de la comparación Messi vs Lamine Yamal con humor visual y elementos de EA FC.",
+   "interaccion": "comentar",
+   "jugadores": [
+    "Lionel Messi",
+    "Lamine Yamal"
+   ],
+   "usa_clips_reales": true,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Crear un juego animado 2D de ruleta rápida donde las cartas de Messi y Yamal alternan entre stats de bronce 67 y 99 GOAT, desafiando al usuario a pausar en la carta perfecta de 99."
   },
   {
    "id": "vaQRgjYTP7A",
@@ -94,6 +141,28 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Hacer un juego de elegir la figurita correcta recortada antes de que el jugador caiga en la carretilla."
+  },
+  {
+   "id": "0d-DTrpoQaI",
+   "canal": "Its Tenu",
+   "subs": 35700,
+   "nuevo": true,
+   "vistas": 13570996,
+   "ratio": 187.1,
+   "puntaje": 45.44,
+   "nombre_formato": "Dressing Challenge",
+   "mecanica": "Accesorios y peinados bajan desde la parte superior para equipar progresivamente a los dos futbolistas. El juego evalúa cada intento completando un marcador numérico con checks verdes.",
+   "primer_segundo": "Se ven los recortes de Lamine Yamal y Cristiano Ronaldo rapados con un marcador 1-2-3 a la izquierda.",
+   "por_que_engancha": "Genera curiosidad visual al ver la transformación humorística y extravagante de dos estrellas del fútbol.",
+   "interaccion": "elegir",
+   "jugadores": [
+    "Lamine Yamal",
+    "Cristiano Ronaldo"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer una ruleta rápida de accesorios donde el espectador deba pausar en el segundo exacto para armar el 'look perfecto' de Mbappé vs Haaland."
   },
   {
    "id": "dteTuv221CA",
@@ -160,6 +229,55 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Podemos hacer girar camisetas icónicas de distintos cracks mundiales alrededor de una silueta y pedir que pausen cuando coincida con el club correcto."
+  },
+  {
+   "id": "drCOwM_HCUk",
+   "canal": "VsFootSoc ",
+   "subs": 1960,
+   "nuevo": true,
+   "vistas": 3047822,
+   "ratio": 108.9,
+   "puntaje": 40.74,
+   "nombre_formato": "Player Transformation & Kit Match",
+   "mecanica": "Dos versiones editadas de jugadores pasan por un proceso de limpieza y gimnasio para transformarse. Al final caen camisetas de fútbol que se prueban hasta encontrar el emparejamiento correcto.",
+   "primer_segundo": "Se ve a Lamine Yamal y Neymar en versión obesa y con barro, junto a íconos de bañera en la parte superior.",
+   "por_que_engancha": "Genera satisfacción visual por la transformación física extrema y el juego visual de vestir al jugador correcto.",
+   "interaccion": "elegir",
+   "jugadores": [
+    "Lamine Yamal",
+    "Neymar"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Crear un reto donde dos superestrellas van cambiando a toda velocidad de camisetas históricas y el usuario debe pausar el Short justo cuando ambas camisetas coincidan con sus equipos reales."
+  },
+  {
+   "id": "hdz1FS7uMJY",
+   "canal": "Minmoy sport T.M",
+   "subs": 6800,
+   "nuevo": true,
+   "vistas": 831175,
+   "ratio": 104.3,
+   "puntaje": 40.37,
+   "nombre_formato": "Match Revenge Edit",
+   "mecanica": "Muestra partidos pasados donde un equipo goleó a otro y la etiqueta 'Revenge'. Luego pasa a una pantalla estilizada presentando las revanchas agendadas con las figuras de cada club.",
+   "primer_segundo": "Se ven dos pantallas divididas con resultados de partidos (Arsenal 3-0 Real Madrid / Man City 3-1 Barcelona) y la palabra 'Revenge.'",
+   "por_que_engancha": "Genera expectativa y morbo comparando derrotas dolorosas pasadas con los próximos choques decisivos entre gigantes europeos.",
+   "interaccion": "comentar",
+   "jugadores": [
+    "Jude Bellingham",
+    "Kylian Mbappé",
+    "Vinícius Júnior",
+    "Lamine Yamal",
+    "Pedri",
+    "Raphinha",
+    "Lionel Messi"
+   ],
+   "usa_clips_reales": true,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Crear una ruleta rápida donde el usuario debe pausar en el jugador que logrará la revancha perfecta (ej. Mbappé vs Arsenal o Yamal vs Man City) para acumular puntos de predicción."
   },
   {
    "id": "O05seTJExBI",
@@ -239,30 +357,6 @@
    "idea_para_nosotros": "Hacer una ruleta rápida de 3 jugadores donde se deba pausar para formar el tridente de ataque ideal y dejar el resultado en comentarios."
   },
   {
-   "id": "iJ8qMk1knN0",
-   "canal": "TIFOO",
-   "subs": 7940,
-   "nuevo": false,
-   "vistas": 779802,
-   "ratio": 93.8,
-   "puntaje": 39.44,
-   "nombre_formato": "Player Trophy Comparison",
-   "mecanica": "Compara consecutivamente los 6 grandes trofeos del fútbol ganados por Yamal, Messi, Mbappé y Ronaldo. Muestra a cada jugador en pantalla mientras se van contando sus trofeos individuales y colectivos.",
-   "primer_segundo": "Se ven las imágenes de 4 futbolistas con marcador 0 y Lamine Yamal posando frente a 6 trofeos.",
-   "por_que_engancha": "Despierta el debate entre fanáticos al comparar directamente los logros históricos de leyendas contra jóvenes promesas.",
-   "interaccion": "comentar",
-   "jugadores": [
-    "Lamine Yamal",
-    "Lionel Messi",
-    "Kylian Mbappé",
-    "Cristiano Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer un juego interactivo de 'Crea tu Palmarés': una cinta veloz de trofeos donde el espectador debe pausar para asignarle un trofeo al azar a Messi o Ronaldo y ver quién junta más puntos."
-  },
-  {
    "id": "VA8-yOU-DFA",
    "canal": "WAZEN",
    "subs": 13800,
@@ -284,167 +378,77 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer un quiz de adivinar al jugador mediante una silueta que se revela de forma escalonada con temporizador rápido."
-  },
-  {
-   "id": "u6ARgu8ilPg",
-   "canal": "Aiko shorts ",
-   "subs": 54100,
-   "nuevo": false,
-   "vistas": 4155107,
-   "ratio": 84.3,
-   "puntaje": 38.52,
-   "nombre_formato": "Pajama Match Game",
-   "mecanica": "Un filtro muestra a cuatro futbolistas en caricatura durmiendo en camas de colores. El usuario mueve su cabeza para encajar un avatar flotante con el jugador y su pijama correspondiente.",
-   "primer_segundo": "Se ve a una creadora con cuatro camas de colores que contienen versiones en caricatura de futbolistas.",
-   "por_que_engancha": "Genera curiosidad visual al intentar combinar correctamente a los futbolistas estrella con su pijama.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Vinícius Jr",
-    "Lionel Messi",
-    "Neymar Jr"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Crear un juego visual animado en 2D donde 4 habitaciones de futbolistas (Messi, Ronaldo, Haaland, Mbappé) giran en pantalla y el espectador debe pausar el video en el momento exacto en que la pijama o accesorio coincide con su jugador correcto."
-  },
-  {
-   "id": "4X7dngtyGFQ",
-   "canal": "FootyMorph ",
-   "subs": 15100,
-   "nuevo": true,
-   "vistas": 1152573,
-   "ratio": 34.2,
-   "puntaje": 38.35,
-   "nombre_formato": "dressing challenge outfit matching",
-   "mecanica": "Las ropas pasan rápidamente sobre los cuerpos de Cristiano Ronaldo y Lamine Yamal. El espectador debe pausar el video para vestir a los jugadores con un conjunto completo.",
-   "primer_segundo": "Se ve a Cristiano Ronaldo y Lamine Yamal en ropa interior junto a diferentes conjuntos de ropa militar flotando, con números del 1 al 4 a la izquierda.",
-   "por_que_engancha": "Genera el impulso de pausar en el momento exacto para armar el mejor conjunto posible y ver qué combinación toca.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Lamine Yamal"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer una ruleta de botines legendarios donde el espectador tenga que pausar para elegir los botines con los que marcarían un gol decisivo."
-  },
-  {
-   "id": "2Mq5wdHsUCQ",
-   "canal": "FootyMorph ",
-   "subs": 8060,
-   "nuevo": true,
-   "vistas": 961653,
-   "ratio": 32.3,
-   "puntaje": 37.73,
-   "nombre_formato": "Outfit Battle",
-   "mecanica": "Dos futbolistas famosos compiten probándose distintos conjuntos de ropa que caen desde arriba. El espectador debe pausar el video para ver qué combinación de estilo gana.",
-   "primer_segundo": "Se ve a Yamal y Ronaldo en ropa interior sobre fondo amarillo, mientras caen diferentes prendas de ropa desde la parte superior.",
-   "por_que_engancha": "Combina la curiosidad por la moda estrafalaria con el desafío interactivo de pausar en el momento exacto para armar el mejor conjunto.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Lamine Yamal",
-    "Cristiano Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer un 'Mystery Box Outfit Challenge' donde caigan cajas sorpresa sobre dos jugadores y el usuario tenga que pausar para descubrir qué equipación loca les tocó."
-  },
-  {
-   "id": "fuzTXpLiUb4",
-   "canal": "PauseMania",
-   "subs": 7680,
-   "nuevo": true,
-   "vistas": 1174422,
-   "ratio": 31.7,
-   "puntaje": 37.53,
-   "nombre_formato": "dressing challenge",
-   "mecanica": "Dos futbolistas calvos reciben accesorios aleatorios en tres rondas numeradas. El espectador debe pausar el video en el momento exacto para vestir a los jugadores.",
-   "primer_segundo": "Aparece un texto con números del 1 al 3, dos cadenas de oro colgando arriba y los futbolistas Cristiano Ronaldo y Lamine Yamal abajo.",
-   "por_que_engancha": "El desafío visual y el factor sorpresa de ver cómo quedan los jugadores con accesorios absurdos genera curiosidad y ganas de participar.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Lamine Yamal"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer un duelo de estilos donde aparezcan dos cracks y debamos parar la ruleta para elegir su mejor outfit completo de alfombra roja."
   }
  ],
  "sin_analizar": [
   {
-   "id": "BVEpZBdNxRU",
-   "canal": "FootyEdits FC",
-   "vistas": 7038500,
-   "ratio": 153.4,
-   "titulo": "Messi x Yamal Skills❤️‍🔥🤣 #viral #trending #foryou"
-  },
-  {
    "id": "APDVLhEbO3U",
    "canal": "Its Tenu",
-   "vistas": 4021068,
-   "ratio": 65.7,
+   "vistas": 4031254,
+   "ratio": 55.6,
    "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😱🔥#viral"
   },
   {
-   "id": "k1DbOE37Fnk",
-   "canal": "RAIN FCC🌧️",
-   "vistas": 5830728,
-   "ratio": 58.9,
-   "titulo": "Keyne vs. Yamal Skills🤣🥅🔥"
-  },
-  {
-   "id": "9p-2dBb3jLI",
-   "canal": "GloKick",
-   "vistas": 861026,
-   "ratio": 103.1,
-   "titulo": "What do you think? 👀⚽️ #football #soccer #shorts"
+   "id": "w7iXByb6up4",
+   "canal": "LUPIN DOUPT ",
+   "vistas": 2364199,
+   "ratio": 61.3,
+   "titulo": "do you help him? #ronaldo #messi #funny"
   },
   {
    "id": "AzjbwJun7Vc",
    "canal": "Not Mehfooz",
-   "vistas": 2771559,
-   "ratio": 49.8,
+   "vistas": 2872381,
+   "ratio": 56.1,
    "titulo": "NFL Mascot's Insane Tightrope Walk!"
+  },
+  {
+   "id": "JrEnKFzG_64",
+   "canal": "LLV",
+   "vistas": 646186,
+   "ratio": 328.8,
+   "titulo": "Футбол - більше ніж гра | #YouTube #LLV #мбаппе #mbappe #meme #football #футбол #огляд"
   },
   {
    "id": "lLk-G9epgiI",
    "canal": "Shasha yt ",
-   "vistas": 5366288,
-   "ratio": 126.1,
+   "vistas": 5495213,
+   "ratio": 126.6,
    "titulo": "#football #funny #comedy #haaland #shorts #mbappe #explore #youtubeshorts #shortvideo #short #yt"
+  },
+  {
+   "id": "9wc_AIvT_DQ",
+   "canal": "SΔIF UNIVERSE",
+   "vistas": 3201463,
+   "ratio": 139.6,
+   "titulo": "When the goalkeeper rushes out #efootball #efootball2027 #shorts #pes"
+  },
+  {
+   "id": "Ac1y6E7GlgM",
+   "canal": "Blockstalks",
+   "vistas": 5042739,
+   "ratio": 115.0,
+   "titulo": "They both kicked at the same time😭😭 #football  #edit #shorts"
   },
   {
    "id": "B22W5wxPITI",
    "canal": "Sihax Fc",
-   "vistas": 4366052,
-   "ratio": 113.5,
+   "vistas": 4590379,
+   "ratio": 118.3,
    "titulo": "Yamal × Onana × Yamal jr skills 😁☠️ #shorts"
-  },
-  {
-   "id": "drCOwM_HCUk",
-   "canal": "VsFootSoc ",
-   "vistas": 1386173,
-   "ratio": 50.5,
-   "titulo": "Yamal vs Neymar 🔥 Which one is your favorite? Part 2⚽ #shorts"
   },
   {
    "id": "6FBWi4DMvqE",
    "canal": "GloKick",
-   "vistas": 491232,
-   "ratio": 58.8,
+   "vistas": 511826,
+   "ratio": 61.1,
    "titulo": "The end... 👀 #football #soccer"
   },
   {
    "id": "Gtn6I7Lsem8",
    "canal": "GuedesXT",
-   "vistas": 2370955,
-   "ratio": 95.7,
+   "vistas": 2489295,
+   "ratio": 100.4,
    "titulo": "O FELINO MAIS RÁPIDO DO MUNDO 🤯 #shorts #guepardo   #viral"
   }
  ]
