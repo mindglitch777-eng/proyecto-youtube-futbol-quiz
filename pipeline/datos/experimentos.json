@@ -1,78 +1,5 @@
 {
- "activos": [
-  {
-   "id": "e3_rueda_titulo",
-   "tipo": "rueda",
-   "param": "titulo_estilo",
-   "brazos": [
-    "vs",
-    "find"
-   ],
-   "inicio": "2026-11-15",
-   "estado": "en curso",
-   "pregunta": "¿WHEEL rinde más con título 'X vs Y or Z stop challenge' o con 'Find X's real body'?",
-   "medicion": {
-    "\"vs\"": {
-     "videos": 11,
-     "vistas_48h_esperadas": 2668,
-     "p_mejor": 0.5
-    },
-    "\"find\"": {
-     "videos": 0,
-     "vistas_48h_esperadas": 2670,
-     "p_mejor": 0.5
-    }
-   }
-  },
-  {
-   "id": "e4_favorito_leyendas",
-   "tipo": "favorito",
-   "param": "leyendas",
-   "brazos": [
-    true,
-    false
-   ],
-   "inicio": "2026-11-15",
-   "estado": "en curso",
-   "pregunta": "¿STOP ON YOUR FAVORITE rinde más con leyendas (Ronaldinho, Zidane…) o solo con estrellas de hoy?",
-   "medicion": {
-    "true": {
-     "videos": 12,
-     "vistas_48h_esperadas": 3024,
-     "p_mejor": 0.5
-    },
-    "false": {
-     "videos": 0,
-     "vistas_48h_esperadas": 3026,
-     "p_mejor": 0.5
-    }
-   }
-  },
-  {
-   "id": "e5_cabezas_duracion",
-   "tipo": "cabezas",
-   "param": "dur",
-   "brazos": [
-    6.4,
-    8.0
-   ],
-   "inicio": "2026-11-15",
-   "estado": "en curso",
-   "pregunta": "¿HEAD FIT rinde más con 6,4 s (actual) o con 8 s (la IA de YouTube dice que 7-9 s es lo óptimo)?",
-   "medicion": {
-    "6.4": {
-     "videos": 9,
-     "vistas_48h_esperadas": 3485,
-     "p_mejor": 0.53
-    },
-    "8.0": {
-     "videos": 0,
-     "vistas_48h_esperadas": 3350,
-     "p_mejor": 0.47
-    }
-   }
-  }
- ],
+ "activos": [],
  "terminados": [
   {
    "id": "e1_stop_arranque",
@@ -127,6 +54,84 @@
    "ganador": null,
    "fin": "2026-11-15",
    "motivo": "auditoría C2: el STOP clásico salió de la grilla (CEO 15/11)"
+  },
+  {
+   "id": "e3_rueda_titulo",
+   "tipo": "rueda",
+   "param": "titulo_estilo",
+   "brazos": [
+    "vs",
+    "find"
+   ],
+   "inicio": "2026-11-15",
+   "estado": "empate",
+   "pregunta": "¿WHEEL rinde más con título 'X vs Y or Z stop challenge' o con 'Find X's real body'?",
+   "medicion": {
+    "\"vs\"": {
+     "videos": 11,
+     "vistas_48h_esperadas": 2654,
+     "p_mejor": 0.5
+    },
+    "\"find\"": {
+     "videos": 0,
+     "vistas_48h_esperadas": 2656,
+     "p_mejor": 0.5
+    }
+   },
+   "ganador": null,
+   "fin": "2026-12-06"
+  },
+  {
+   "id": "e4_favorito_leyendas",
+   "tipo": "favorito",
+   "param": "leyendas",
+   "brazos": [
+    true,
+    false
+   ],
+   "inicio": "2026-11-15",
+   "estado": "empate",
+   "pregunta": "¿STOP ON YOUR FAVORITE rinde más con leyendas (Ronaldinho, Zidane…) o solo con estrellas de hoy?",
+   "medicion": {
+    "true": {
+     "videos": 12,
+     "vistas_48h_esperadas": 3007,
+     "p_mejor": 0.5
+    },
+    "false": {
+     "videos": 0,
+     "vistas_48h_esperadas": 3003,
+     "p_mejor": 0.5
+    }
+   },
+   "ganador": null,
+   "fin": "2026-12-06"
+  },
+  {
+   "id": "e5_cabezas_duracion",
+   "tipo": "cabezas",
+   "param": "dur",
+   "brazos": [
+    6.4,
+    8.0
+   ],
+   "inicio": "2026-11-15",
+   "estado": "empate",
+   "pregunta": "¿HEAD FIT rinde más con 6,4 s (actual) o con 8 s (la IA de YouTube dice que 7-9 s es lo óptimo)?",
+   "medicion": {
+    "6.4": {
+     "videos": 9,
+     "vistas_48h_esperadas": 3450,
+     "p_mejor": 0.53
+    },
+    "8.0": {
+     "videos": 0,
+     "vistas_48h_esperadas": 3317,
+     "p_mejor": 0.47
+    }
+   },
+   "ganador": null,
+   "fin": "2026-12-06"
   }
  ]
 }
