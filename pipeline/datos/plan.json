@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-08",
+ "inicio": "2026-12-09",
  "grilla": [
   "14:00 cinta",
   "16:30 prueba",
@@ -12,6 +12,7 @@
   "cabezas",
   "rueda",
   "cinta",
+  "slot",
   "escape",
   "goles",
   "split"
@@ -31,11 +32,6 @@
    "fecha": "2026-11-29",
    "rinde": "últimos 3: 1,033, 822, 1,289 vs canal 2,741",
    "videos": 3
-  },
-  "slot": {
-   "fecha": "2026-12-05",
-   "rinde": "últimos 3: 1,182, 1,984, 2,731 vs canal 4,266",
-   "videos": 11
   }
  },
  "promovidas": {
@@ -46,25 +42,25 @@
   }
  },
  "puntaje": {
-  "goles": 127.2,
-  "cinta": 248.8,
-  "rueda": 251.7,
-  "stop": 89.8,
-  "cabezas": 156.7,
-  "slot": 117.6,
-  "dress": 271.3,
-  "escape": 160.0,
+  "goles": 155.7,
+  "cinta": 248.9,
+  "rueda": 251.4,
+  "stop": 89.9,
+  "cabezas": 156.1,
+  "slot": 108.8,
+  "dress": 271.4,
+  "escape": 118.8,
   "fitall": 87.5,
-  "favorito": 122.6,
-  "balon": 77.7,
-  "circulo": 70.2,
+  "favorito": 122.7,
+  "balon": 77.3,
+  "circulo": 72.8,
   "vs": 126.6,
-  "anillos": 44.5,
+  "anillos": 44.4,
   "penal": 74.7,
   "find": 37.6,
   "piernas": 84.5,
   "pared": 62.2,
-  "otros": 54.3,
+  "otros": 30.9,
   "ring": 73.1,
   "carrera": 29.3,
   "cano": 78.1,
@@ -72,44 +68,43 @@
   "tridente": 73.2,
   "plinko": 41.2,
   "q20balon": 135.3,
-  "siuu": 31.3,
-  "q20costo": 58.0,
-  "trayectoria": 110.7
+  "siuu": 31.2,
+  "q20costo": 58.0
  },
  "motor": "cerebro",
  "slots": [
   {
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "hora": "14:00",
    "tipo": "cinta",
    "serie_titulo": "Find Messi's real body 🛑🔥 Neymar or Yamal? #messi #neymar #yamal"
   },
   {
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "hora": "16:30",
    "tipo": "cabezas",
    "serie_titulo": "Ronaldo head fit challenge 😱 Pause it! #ronaldo #messi"
   },
   {
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "hora": "18:30",
    "tipo": "escape"
   },
   {
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "hora": "20:00",
-   "tipo": "split"
+   "tipo": "slot"
   },
   {
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "hora": "21:30",
    "tipo": "cinta",
    "serie_titulo": "Find Messi's real body 🛑🔥 Neymar or Yamal? #messi #neymar #yamal"
   },
   {
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "hora": "23:30",
-   "tipo": "goles"
+   "tipo": "split"
   }
  ]
 }
