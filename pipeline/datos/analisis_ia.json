@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-07",
- "autor": "Gerente Gemini (semanal, sin Claude)",
+ "fecha": "2026-12-08",
+ "autor": "Parte automático (sin IA) · hallazgos del último turno del agente",
  "veredicto": {
-  "color": "amber",
-  "titulo": "2.090.503 vistas acumuladas (21% de la meta de 10M)",
-  "frase": "En suscriptores ya cumplimos la meta con 1.530. A este ritmo semanal de 390.247 vistas nos quedan 20,3 semanas para monetizar."
+  "color": "red",
+  "titulo": "1530 de 1.000 suscriptores ✅",
+  "frase": "Algo necesita atención: publicar_diario.yml corrió 3 veces en 24 h (mínimo 4): GitHub está salteando sus horarios; Alarma abierta: #32 ALERTA del sistema: hay algo que revisar"
  },
  "numeros_clave": [
   {
@@ -14,13 +14,13 @@
   },
   {
    "label": "Videos de 10 K por día",
-   "valor": "1,29",
+   "valor": "1,43",
    "nota": "meta 3"
   },
   {
    "label": "Vistas de Shorts 90 días",
-   "valor": "2,09 M",
-   "nota": "20.3 semanas a 10 M"
+   "valor": "2,10 M",
+   "nota": "19.9 semanas a 10 M"
   }
  ],
  "hallazgos": [
