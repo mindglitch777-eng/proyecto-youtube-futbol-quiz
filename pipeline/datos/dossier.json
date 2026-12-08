@@ -1,29 +1,29 @@
 {
- "fecha": "2026-12-07",
+ "fecha": "2026-12-08",
  "canales_seguidos": 80,
- "canales_nuevos": 30,
- "revisados": 182,
- "fuera_de_serie": 535,
+ "canales_nuevos": 26,
+ "revisados": 177,
+ "fuera_de_serie": 549,
  "interacciones": {
   "comentar": {
-   "videos": 52,
-   "mediana": 2493833
+   "videos": 61,
+   "mediana": 2387451
   },
   "ninguna": {
-   "videos": 43,
-   "mediana": 1779658
+   "videos": 37,
+   "mediana": 1896968
   },
   "elegir": {
    "videos": 15,
-   "mediana": 3014399
+   "mediana": 2794765
   },
   "pausar": {
    "videos": 11,
    "mediana": 1878353
   },
   "adivinar": {
-   "videos": 4,
-   "mediana": 1025054
+   "videos": 3,
+   "mediana": 880824
   }
  },
  "ideas": [
@@ -73,28 +73,6 @@
    "replicable_con_codigo": 4,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Hacer un ranking top 5 animado en 2D donde el puesto #1 esté oculto detrás de un carrusel veloz de superestrellas para que el espectador tenga que pausar el video y descubrir su ganador."
-  },
-  {
-   "id": "2fOSVz-LGuQ",
-   "canal": "FootyMorph ",
-   "subs": 14000,
-   "nuevo": true,
-   "vistas": 4797429,
-   "ratio": 145.0,
-   "puntaje": 54.03,
-   "nombre_formato": "Dressing Challenge",
-   "mecanica": "Dos jugadores de fútbol reciben diferentes combinaciones de ropa de forma aleatoria mediante recortes animados. El espectador ve cómo cambian de vestimenta hasta quedar completamente vestidos.",
-   "primer_segundo": "Aparecen Cristiano Ronaldo y Lamine Yamal en ropa interior junto a opciones de pantalones numeradas y el título VS.",
-   "por_que_engancha": "La combinación de caras de futbolistas famosos con ropa extravagante genera curiosidad por ver el resultado final.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Lamine Yamal"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer una ruleta rápida donde el usuario deba pausar para elegir qué equipación retro se pone cada estrella."
   },
   {
    "id": "BVEpZBdNxRU",
@@ -378,78 +356,100 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer una ruleta rápida de 3 jugadores donde se deba pausar para formar el tridente de ataque ideal y dejar el resultado en comentarios."
+  },
+  {
+   "id": "4X7dngtyGFQ",
+   "canal": "FootyMorph ",
+   "subs": 15100,
+   "nuevo": true,
+   "vistas": 1152573,
+   "ratio": 34.2,
+   "puntaje": 38.35,
+   "nombre_formato": "dressing challenge outfit matching",
+   "mecanica": "Las ropas pasan rápidamente sobre los cuerpos de Cristiano Ronaldo y Lamine Yamal. El espectador debe pausar el video para vestir a los jugadores con un conjunto completo.",
+   "primer_segundo": "Se ve a Cristiano Ronaldo y Lamine Yamal en ropa interior junto a diferentes conjuntos de ropa militar flotando, con números del 1 al 4 a la izquierda.",
+   "por_que_engancha": "Genera el impulso de pausar en el momento exacto para armar el mejor conjunto posible y ver qué combinación toca.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Lamine Yamal"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer una ruleta de botines legendarios donde el espectador tenga que pausar para elegir los botines con los que marcarían un gol decisivo."
   }
  ],
  "sin_analizar": [
   {
-   "id": "swDApyBhQFs",
-   "canal": "BroMoment USA ",
-   "vistas": 515157,
-   "ratio": 133.5,
-   "titulo": "Cristiano Ronaldo VS 999 LVL Boss  Can Ronaldo Defeat Messi  Help Ronaldo"
-  },
-  {
-   "id": "U3geKBu3f2o",
-   "canal": "Goal_storm30",
-   "vistas": 1969475,
-   "ratio": 61.6,
-   "titulo": "Always Ronaldo Goat♾️🙌🏻 #footballshorts #goalstorm #football #soccer #edit #dribbling"
-  },
-  {
-   "id": "vBRoJ3z-S48",
-   "canal": "BroMoment USA ",
-   "vistas": 345856,
-   "ratio": 89.6,
-   "titulo": "Messi & Ronaldo VS 999 LVL Boss Can Messi & Ronaldo Defeat Zidane & Ronaldinho Help Messi & Ronaldo"
-  },
-  {
    "id": "51D15kn7hMI",
    "canal": "Hddgjad",
-   "vistas": 1645576,
-   "ratio": 54.4,
+   "vistas": 1781305,
+   "ratio": 58.6,
    "titulo": "Ugandan Player Breaks Racket, Rival Wang Zhengxing Lends & Gifts New One!#Badminton #respect"
-  },
-  {
-   "id": "YKlh888iEk0",
-   "canal": "Crush Lab",
-   "vistas": 757257,
-   "ratio": 66.7,
-   "titulo": "Neymar vs Ronaldo vs Messi 😱🔥 Who Will Win? Part 2 #shorts"
-  },
-  {
-   "id": "Zp8W8wE2RdQ",
-   "canal": " El genio del fútbol ",
-   "vistas": 3198463,
-   "ratio": 136.5,
-   "titulo": "¡Georgina no podía creer quién estaba pilotando el avión!  #football #ronaldo #shorts #edit #viral"
-  },
-  {
-   "id": "nX0NDZ6mT1o",
-   "canal": "Hddgjad",
-   "vistas": 1547532,
-   "ratio": 51.2,
-   "titulo": "Rings 10cm Too High! Brazilian Rival Lifts Him to Gold, Takes Silver!#Olympics #sportsmanship"
-  },
-  {
-   "id": "7tPrnZm-l6w",
-   "canal": "Yamal Era",
-   "vistas": 788375,
-   "ratio": 61.7,
-   "titulo": "Ronaldo & Messi in the SAME Team?! 🤯🔥 Carlos Tevez's Dream XI #messi #ronaldo #fyp #viral"
-  },
-  {
-   "id": "0L-v2mEzjCA",
-   "canal": "Hddgjad",
-   "vistas": 1510475,
-   "ratio": 50.0,
-   "titulo": "He Stomped Zlatan’s Head… Big Mistake! Instant Karma Minutes Later! #shorts #football #zlatan"
   },
   {
    "id": "3whk5S8P6bo",
    "canal": "Football DNA",
-   "vistas": 2559038,
-   "ratio": 127.9,
+   "vistas": 2697686,
+   "ratio": 129.6,
    "titulo": "TOP 10 MOST INSANE LONG-RANGE GOALS IN FOOTBALL HISTORY! 🤯🚀 #football #shorts"
+  },
+  {
+   "id": "Zp8W8wE2RdQ",
+   "canal": " El genio del fútbol ",
+   "vistas": 3208651,
+   "ratio": 117.9,
+   "titulo": "¡Georgina no podía creer quién estaba pilotando el avión!  #football #ronaldo #shorts #edit #viral"
+  },
+  {
+   "id": "gx8JNgByoQc",
+   "canal": "OVERWORLD VIBES ",
+   "vistas": 605256,
+   "ratio": 209.2,
+   "titulo": "Messi + Ronaldo vs 10 Legends Combined: Who Scored More?⚽️🔥"
+  },
+  {
+   "id": "9fdZ2DwfXN0",
+   "canal": "Neroo",
+   "vistas": 1204511,
+   "ratio": 144.5,
+   "titulo": "Gareth bale x Free Kick Skills 🔥🤣🥅"
+  },
+  {
+   "id": "m3BdHxxCD9A",
+   "canal": "Backyard Athletics",
+   "vistas": 5755083,
+   "ratio": 85.7,
+   "titulo": "Five Star Nick Lennear had T-Bean shook‼️😂🔥 #footballshorts #footballmemes #theu #memes #meme"
+  },
+  {
+   "id": "WzL8lct5DPM",
+   "canal": "Oanh Béo 136",
+   "vistas": 5439248,
+   "ratio": 85.0,
+   "titulo": "💔 Lamine Yamal & Ronaldo: The Pain, Struggles and Tears Behind Their Success! 😢#trending #ronaldo"
+  },
+  {
+   "id": "-qXzYV_GrtU",
+   "canal": "Surkentfc",
+   "vistas": 1448340,
+   "ratio": 39.9,
+   "titulo": "Yamal Lamine x Mbappe Skills 😂☠️🔥"
+  },
+  {
+   "id": "RkgopqPsfEw",
+   "canal": "ROCK FCC",
+   "vistas": 4777786,
+   "ratio": 82.8,
+   "titulo": "Yamal X Vini JR Skills 🤣🔥☠️"
+  },
+  {
+   "id": "CKnbRWGJzBU",
+   "canal": "Football Heatwar",
+   "vistas": 15638273,
+   "ratio": 22.3,
+   "titulo": "The Art of the Goal Line Clearance  Save 🧤🔥 #football #skills #hopecore"
   }
  ]
 }
