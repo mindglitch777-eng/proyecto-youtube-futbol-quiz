@@ -1,10 +1,10 @@
 {
  "fecha": "2026-12-07",
- "autor": "Parte automático (sin IA) · hallazgos del último turno del agente",
+ "autor": "Gerente Gemini (semanal, sin Claude)",
  "veredicto": {
-  "color": "red",
-  "titulo": "1530 de 1.000 suscriptores ✅",
-  "frase": "Algo necesita atención: publicar_diario.yml corrió 3 veces en 24 h (mínimo 4): GitHub está salteando sus horarios; el Ingeniero no anotó su turno de hoy en la bitácora (¿corrió? ¿pudo guardar?)"
+  "color": "amber",
+  "titulo": "2.090.503 vistas acumuladas (21% de la meta de 10M)",
+  "frase": "En suscriptores ya cumplimos la meta con 1.530. A este ritmo semanal de 390.247 vistas nos quedan 20,3 semanas para monetizar."
  },
  "numeros_clave": [
   {
@@ -26,43 +26,43 @@
  "hallazgos": [
   {
    "tipo": "funciona",
-   "titulo": "Los títulos con nombres de estrellas vuelven a traer vistas",
-   "dato": "CONVEYOR 03/12 'Find Messi's real body': 10.007 en 26 h; los V2 con 'Can you stop the real X?!' hicieron 1,5-6 K. Vistas por día 30 K → 55 K.",
-   "por_que": "El título con 3 estrellas promete una decisión y atrae a fans de cada jugador.",
-   "confianza": "media (1-2 días de dato)",
-   "accion": "Desde el 06/12, 4 de 6 vuelven al estilo viejo (#25). Revisar el 08-09/12."
+   "titulo": "CONVEYOR STOP (cinta)",
+   "dato": "8.108 vistas de mediana a 48 h",
+   "por_que": "Es el formato más consistente del canal y mantiene el rendimiento esperado alto.",
+   "confianza": "alta (20 videos)",
+   "accion": "El sistema lo mantiene como pilar principal de la fábrica diaria."
   },
   {
    "tipo": "funciona",
-   "titulo": "GOALS BY AGE y HEAD FIT",
-   "dato": "GOALS 16.533 (02/12), mediana 8.295 (5 videos); HEAD FIT 28.480 (01/12).",
-   "por_que": "Comparaciones de leyendas que generan debate en comentarios.",
-   "confianza": "baja-media",
-   "accion": "Mantener; GOALS solo con famosos."
+   "titulo": "GOALS BY AGE (goles)",
+   "dato": "5.048 vistas de mediana a 48 h (pico de 13.127)",
+   "por_que": "Genera muy buen enganche con la evolución de los jugadores.",
+   "confianza": "media (7 videos)",
+   "accion": "El sistema lo promovió el 05/12 para darle más espacio en la grilla."
+  },
+  {
+   "tipo": "funciona",
+   "titulo": "STOP TO ESCAPE",
+   "dato": "6.009 vistas de mediana a 48 h",
+   "por_que": "Responde excelente a la lógica de frenar en el momento justo.",
+   "confianza": "media (8 videos)",
+   "accion": "Se mantiene activo en el grupo de pruebas principales."
+  },
+  {
+   "tipo": "ojo",
+   "titulo": "HEAD SLOT (slot)",
+   "dato": "Rendimiento cayó a 0,32 respecto a su tráfico previo",
+   "por_que": "Muestra signos claros de desgaste por repetición, aunque metió un video protector de 12.081 vistas.",
+   "confianza": "alta (12 videos)",
+   "accion": "Fue despromovido y podado, pero reingresó protegido el 07/12."
   },
   {
    "tipo": "no",
-   "titulo": "Un día casi sin videos",
-   "dato": "04/12: 0 de 6 hasta las 15:46 ART. El dueño borró los V2 programados (bien, por #25) y GitHub se salteó 2 de las 4 subidas automáticas. El de las 14:00 salió tarde.",
-   "por_que": "Nadie relanzaba la subida: la vigilancia solo avisaba.",
-   "confianza": "alta",
-   "accion": "La vigilancia ahora relanza la subida si falta y no corrió en la última hora."
-  },
-  {
-   "tipo": "ojo",
-   "titulo": "HEAD SLOT se cansa",
-   "dato": "Sus últimos 4 rinden el 45 % de los 4 anteriores; ya no es promovido.",
-   "por_que": "Mismo armado visual cambiando solo la cara.",
-   "confianza": "media",
-   "accion": "La poda lo despromovió; el cerebro le da menos lugares."
-  },
-  {
-   "tipo": "ojo",
-   "titulo": "Rehacer días ya subidos gasta el cupo",
-   "dato": "El 03/12 sale con 4 de 6: las 10 subidas de las últimas 24 h se usaron en versiones que después se cancelaron. Borrar un programado no devuelve cupo.",
-   "por_que": "YouTube cuenta cada subida, aunque el video se borre después.",
-   "confianza": "alta",
-   "accion": "Al rehacer un día, cancelar ANTES de que se suba la versión vieja; si ya se subió, esperar a que se libere el cupo."
+   "titulo": "STOP CHALLENGE",
+   "dato": "994 vistas de mediana a 48 h",
+   "por_que": "Está totalmente desgastado y rinde muy por debajo del promedio del canal.",
+   "confianza": "alta (38 videos)",
+   "accion": "Se recomienda recortar su frecuencia de producción al mínimo."
   }
  ],
  "reglas_matematicas": [
@@ -74,10 +74,9 @@
   "Una prueba A/B gana con ≥ 90 % de seguridad y ≥ 4 videos por lado."
  ],
  "acciones": [
-  "Relancé la subida del 04/12 (6 de 6)",
-  "Vigilancia relanza la subida sola",
-  "Título del GOALS del 05/12 corregido",
-  "DRESS afuera (CEO #4)",
-  "Ingeniero: CONVEYOR viejo del 06/12 21:30 y GOALS solo con famosos"
+  {
+   "quien": "Ingeniero (lunes)",
+   "que": "Construir e implementar el nuevo formato «FIFA Card Swap Meme», una ruleta rápida 2D donde las cartas de las estrellas alternan entre stats de bronce 67 y 99 GOAT para pausar."
+  }
  ]
 }
