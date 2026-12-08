@@ -14,15 +14,14 @@
    "fecha": "2026-11-29",
    "rinde": "últimos 3: 1,033, 822, 1,289 vs canal 2,741",
    "videos": 3
+  },
+  "rueda": {
+   "fecha": "2026-12-08",
+   "rinde": "últimos 3: 4,349, 1,221, 3,138 vs canal 4,731",
+   "videos": 31
   }
  },
- "promovidas": {
-  "goles": {
-   "fecha": "2026-12-05",
-   "rinde": "mediana 13,127 vs canal 4,266",
-   "videos": 4
-  }
- },
+ "promovidas": {},
  "historial": [
   {
    "fecha": "2026-11-15",
@@ -95,7 +94,19 @@
    "formato": "slot",
    "cambio": "vuelve",
    "motivo": "tiene un video de 12,081 entre sus últimos 4 (protegido)"
+  },
+  {
+   "fecha": "2026-12-08",
+   "formato": "rueda",
+   "cambio": "podado",
+   "motivo": "últimos 3: 4,349, 1,221, 3,138 vs canal 4,731"
+  },
+  {
+   "fecha": "2026-12-08",
+   "formato": "goles",
+   "cambio": "deja de ser promovido",
+   "motivo": "mediana de sus últimos 4: 3,852 vs canal 4,731"
   }
  ],
- "mediana_canal": 4196
+ "mediana_canal": 4731
 }
