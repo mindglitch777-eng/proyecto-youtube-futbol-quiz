@@ -475,3 +475,9 @@ Todos con Gemini o código: Claude no corre en ninguno.
 11. **Semáforo honesto** (pipeline/semaforo.py → datos/semaforo.json, en cada publicación): ROJO solo si hoy o mañana no tienen sus 6 videos en YouTube, si las vistas caen más de 30 % (2 días contra los 7 anteriores) o si el control de calidad frenó un video de hoy/mañana. Lo técnico pasajero pasa a AMARILLO.
 12. **Parte semanal de una página** (pipeline/parte_semanal.py, lunes, sin IA): vistas, cuánto falta para los 10 M, 3 mejores y 3 peores, qué hicieron el gerente y el control de calidad, y UNA decisión. Issue "parte-semanal" (cierra el anterior). El mensaje de Gemini sigue actualizando la página pero ya no abre otro Issue.
 Pruebas: 41 escenarios OK + prueba de humo OK.
+
+## 2026-12-09 · CRACK VS CELEBRITY aprobado (CEO, #35: "sí, aprobado") + MrBeast e IShowSpeed
+- config: celebridad listo: true, estreno hasta el 14/12 (lugar asegurado; hoy el plan lo pone a las 23:30). Spec en estado "aprobado". La prueba de escenarios ahora exige que todo formato al aire tenga estado "aprobado".
+- MrBeast e IShowSpeed: la búsqueda de PNG no encontró nada; nuevo pipeline/recortar_fotos.py hace el recorte desde las fotos LIBRES de Wikimedia (BiRefNet de retratos + silueta de busto + solo la persona de la cara). Quedaron 3 de MrBeast y 1 de IShowSpeed (camiseta roja de Singapur), revisados a ojo; descartadas las fotos de costado o con gente/objetos adelante.
+- Crédito: cuando el recorte sale de una foto libre, la descripción del video lleva autor y licencia (CC BY / CC BY-SA) solos.
+- render_cinta: un busto corto (foto cortada en el pecho) se agranda hasta la altura de los demás (máx x1,8): la celebridad queda con la cara grande y se reconoce al toque.

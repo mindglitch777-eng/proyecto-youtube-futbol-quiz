@@ -695,10 +695,13 @@ def motor_fabrica_arma_el_dia():
 
 @prueba
 def motor_no_sale_sin_el_si_del_ceo():
+    """Una spec solo puede estar en listo: true si su estado es 'aprobado' (el sí del CEO); las propuestas nunca salen al aire."""
     import e4_plan
-    assert not e4_plan.CONFIG["pruebas"]["celebridad"].get("listo"), "celebridad tiene que estar en listo: false hasta el sí del CEO"
     import motor_formatos as M
-    igual(M.specs()["celebridad"]["estado"], "propuesta")
+    for k, s in M.specs().items():
+        if e4_plan.CONFIG["pruebas"].get(k, {}).get("listo"):
+            igual(s.get("estado"), "aprobado", f"{k} está al aire sin aprobación:")
+    igual(M.specs()["celebridad"]["estado"], "aprobado", "CRACK VS CELEBRITY (sí del CEO, #35):")
 
 
 # =====================================================================================================  BLOQUE C: ARCHIVO

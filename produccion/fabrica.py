@@ -1101,7 +1101,7 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
                 if len(titulo) + len(tag(x)) + 1 <= 100:
                     titulo += " " + tag(x)
             desc = desc + "\n" + " ".join(tag(x) for x in nombres) + " #football #soccer #stopchallenge #shorts"
-            fotos = []
+            fotos = g.get("creditos", [])                                     # recortes de fotos libres (MrBeast, IShowSpeed): crédito
         elif tipo in ("cinta", "slot"):
             g = (guion_cinta if tipo == "cinta" else guion_slot)(gid, rng, V, sl["fecha"])
             a, b = rng.sample(g["otros"], 2)

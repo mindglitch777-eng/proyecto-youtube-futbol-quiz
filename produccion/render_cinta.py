@@ -42,6 +42,9 @@ def armar(g):
     pz = []
     for n in g["torsos"]:
         t, cx = RR.torso(n)
+        caras = t.height / RR.CARA                                             # alto del recorte medido en caras
+        if caras < 4.0:                                                        # 09/12: busto de foto libre (MrBeast, IShowSpeed) cortado en el
+            t, cx = RR.torso(n, False, min(1.8, 4.2 / caras))                  # pecho: más grande, para que llegue a la cintura como los demás
         pz.append((escalar(t, S), cx * S))
     t, cx = RR.torso(g["cuerpo"], True, RR.CHICO)
     k = g.get("pos_correcto", 3)

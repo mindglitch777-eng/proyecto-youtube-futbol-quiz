@@ -58,6 +58,13 @@ def piezas_de(clave, tipo_pieza):
     return sorted(p.stem for p in (PROD / "assets" / "fotos").glob(f"{clave}_*.jpg"))
 
 
+def _indice():
+    try:
+        return json.loads((PROD / "assets" / "recortes" / "indice.json").read_text())
+    except Exception:
+        return {}
+
+
 def validar(spec):
     return reglas.validar_spec(spec, hay_pieza)
 
@@ -91,6 +98,9 @@ def construir(spec, gid, rng, V, fecha, F):
             i = rng.randrange(len(g["torsos"]))
             g["torsos"][i] = rng.choice(piezas_de(clave, "torsos"))
             g["otros"][i] = c_nombre
+            foto = _indice().get(g["torsos"][i], {}).get("foto")             # recorte hecho desde una foto libre: va su crédito
+            if foto:
+                g["creditos"] = [foto]
         else:
             i = rng.randrange(len(g["cabezas"]))
             g["cabezas"][i] = clave
@@ -134,6 +144,8 @@ def muestra(spec_id, semilla=1, salida=None):
     if salida:
         Path(salida).parent.mkdir(parents=True, exist_ok=True)
         mp4.replace(salida); mp4 = Path(salida)
+        import shutil
+        shutil.rmtree(PROD / "salida" / gid, ignore_errors=True); ruta.unlink(missing_ok=True)   # sin restos en produccion/salida
     print(f"muestra lista: {mp4}\n  título: {titulo}")
     return mp4, titulo
 
