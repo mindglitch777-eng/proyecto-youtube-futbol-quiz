@@ -1017,7 +1017,7 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             ns = [nombre_de(GOLES_CARA[k]) for k in g["jugadores"]]
             sub = g["subtitulo"].title() if " vs " not in g["subtitulo"].lower() and "·" not in g["subtitulo"] else " vs ".join(ns)
             titulo = V.titulo("goles", TIT_GOLES, rng).format(s=sub, y=g["yt"])
-            titulo = titulo[:95] + " " + " ".join(tag(x) for x in ns[:2])
+            titulo = titulo[:1].upper() + titulo[1:95] + " " + " ".join(tag(x) for x in ns[:2])   # 09/12: "club goals until…" salía en minúscula
             desc = (f"{g['yt'][0].upper() + g['yt'][1:]}: " + " vs ".join(ns) + ". Official goals (club + country), season by season.\n"
                     "Who's the GOAT? Comment 👇\n" + " ".join(tag(x) for x in ns) + " #football #soccer #goals #shorts")
             fijado = "Who's the GOAT for you? 👇"; fotos = []; nombres = ns
@@ -1224,7 +1224,7 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
                     titulo = titulo if "mpossible" in titulo else "IMPOSSIBLE LEVEL 💀 " + titulo
                 g["texto_fijo"] = g["texto_fijo"].replace("99.9% FAIL ON 1st TRY", "IMPOSSIBLE LEVEL")
             if dia.isoformat() >= "2026-12-02":                               # 30/11 CEO: prueba A/B, mitad y mitad por día y lugar
-                g["estilo"] = "B" if (dia.toordinal() + lugar) % 2 else "A"   # A = v2 (texto fijo, marco, aceleración)
+                g["estilo"] = "B" if (viejo_ok or (dia.toordinal() + lugar) % 2) else "A"   # 09/12: ganó B (x1,29 vs x0,86) → siempre B
                 if g["estilo"] == "B":                                        # B = copia de los virales (sin texto, sin marco,
                     g["texto_fijo"] = ""                                      #     velocidad constante, costados a opacidad completa)
         elif tipo in LIMPIO_PRUEBA:                                           # 22/11 prueba A/B "versión limpia": alterna por formato

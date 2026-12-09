@@ -263,7 +263,8 @@
    "listo": true
   },
   "rueda": {
-   "listo": true
+   "listo": false,
+   "nota": "09/12 CEO (bloque A): sale de la rotación (mediana 1,9 K, cansado)."
   },
   "fitall": {
    "listo": false,
@@ -325,8 +326,8 @@
   },
   "goles": {
    "listo": true,
-   "max_semana": 3,
-   "nota": "19/11 pedido del CEO (idea de la investigación 2.0: un video así hizo 6,45 M). Carrera de goles REALES por edad (Wikipedia) con la línea del año y burbujas +N. Sistema dinámico: goles_catalogo.py (60 escenarios: grupos × estadísticas × 'a la misma edad'), nunca repite hasta agotar el catálogo; varía paleta, música original y ritmo. ~60-70 s.",
+   "max_semana": 2,
+   "nota": "19/11 pedido del CEO (idea de la investigación 2.0: un video así hizo 6,45 M). Carrera de goles REALES por edad (Wikipedia) con la línea del año y burbujas +N. Sistema dinámico: goles_catalogo.py (60 escenarios: grupos × estadísticas × 'a la misma edad'), nunca repite hasta agotar el catálogo; varía paleta, música original y ritmo. ~60-70 s. 09/12 CEO (bloque A): máx. 2 por semana (tope duro), nunca a las 23:30: rinde 2-4 K y 77-82 % visto.",
    "tope_duro": true
   },
   "anillos": {
@@ -337,8 +338,8 @@
   },
   "split": {
    "listo": true,
-   "max_semana": 3,
-   "nota": "30/11 encargo del CEO (brief_mecanicas_nuevas.md, mecánica 1; Goal Clash 21 M): 4 filas, mitad izquierda de la cara fija y la derecha en un carrusel; las 4 coinciden una vez por loop. Reglas V2. Propuesta con prototipo; entra cuando el CEO apruebe. 02/12: APROBADO por el CEO (#20, 'Aprobado'); 3 filas grandes; estreno hasta el 10/12 (3 lugares asegurados).",
+   "max_semana": 14,
+   "nota": "30/11 encargo del CEO (brief_mecanicas_nuevas.md, mecánica 1; Goal Clash 21 M): 4 filas, mitad izquierda de la cara fija y la derecha en un carrusel; las 4 coinciden una vez por loop. Reglas V2. Propuesta con prototipo; entra cuando el CEO apruebe. 02/12: APROBADO por el CEO (#20, 'Aprobado'); 3 filas grandes; estreno hasta el 10/12 (3 lugares asegurados). 09/12 CEO (bloque A): 2 por día fijos (18:30 y 21:30): 25,6 K · 19,8 K · 11,3 K, el mejor estreno del canal.",
    "estreno_hasta": "2026-12-10"
   },
   "eras": {

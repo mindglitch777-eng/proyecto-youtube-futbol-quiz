@@ -446,3 +446,10 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
 - **Revisar el 2026-12-05:** que el CONVEYOR 06/12 21:30 esté rehecho con estilo viejo antes de subirse; 05/12 con sus 6. **08-09/12:** vistas por día con estilo viejo; CONVEYOR viejo vs V2. **10/12:** fin del estreno de SPLIT FACE.
 - **Para el CEO:** #27 (ERAS WHEEL). #4 y #25 aplicados: puede cerrarlos.
 - 04/12 (después del parte): el Ingeniero le pidió confirmación al dueño para rehacer el CONVEYOR 06/12 21:30. Si no llega a tiempo, sale como está (look V2): no lo freno porque la reserva solo tiene V2 y cancelarlo gastaría cupo sin cambiar el look. Pendiente del Ingeniero: causa del look V2, GOALS solo famosos y reserva con videos de estilo viejo.
+
+## 2026-12-09 · CEO aprueba el BLOQUE A del diagnóstico
+- Vistas por día recuperadas: 76-79 K desde el 06/12 (27-30 K con V2). Meta para monetizar: ~110 K/día.
+- Grilla nueva: 14:00 CONVEYOR · 16:30 prueba · 18:30 SPLIT FACE · 20:00 prueba · 21:30 SPLIT FACE · 23:30 prueba. FIJOS = CONVEYOR + SPLIT FACE (25,6 / 19,8 / 11,3 K). ESCAPE y HEAD FIT pasan al cerebro.
+- WHEEL fuera (1,9 K). GOALS BY AGE máx. 2/semana con tope duro y nunca a la noche (salía 7 de 8 días por un error: la "promovida" no respetaba el tope; arreglado). HEAD SLOT tope duro 3/semana. Si no queda nada que respete los topes, sale HEAD FIT.
+- V2 siempre en variante B (ganó: x1,29 vs x0,86). Títulos de GOALS con mayúscula inicial (uno salió "club goals…" y hizo 34 vistas).
+- Revisar el 14/12: vistas por día y SPLIT FACE con 2 por día (¿se cansa?).

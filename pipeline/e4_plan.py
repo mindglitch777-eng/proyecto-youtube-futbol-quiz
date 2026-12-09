@@ -25,15 +25,15 @@ from comun import CONFIG, cargar, etapa, guardar
 # 18/11 DECISIÓN DEL CEO: volvemos a 6 por día SOLO con lo que rinde muy bien. CONVEYOR (2 de 2 videos de 19-23 K) sale todos los
 # días; STOP ON YOUR FAVORITE (17 K) también; WHEEL y HEAD FIT (cansados) se turnan: un día cada uno. 3 lugares de prueba para lo
 # que rinde + estrenos de formatos nuevos (lo nuevo pega más: CONVEYOR, FAVORITE y HEAD FIT hicieron sus mejores números al debut).
-GRILLA = [("14:00", "cinta", None), ("16:30", "prueba", None), ("18:30", "escape", None),
-          ("20:00", "prueba", None), ("21:30", "cinta", None), ("23:30", "prueba", None)]   # 29/11 IA de YouTube: horarios EE. UU. (14-20 h) + Indonesia (21:30 y 23:30); CONVEYOR 2 por día, ESCAPE 1 por día   # 29/11 CEO: WHEEL deja de ser fijo (1,24x, se cansó); el cerebro elige   # WHEEL aguanta (mediana 7,3 K después del debut); HEAD FIT pasa a prueba   # 07/11: la noche rinde 4-7 veces más   # 06/11: HEAD FIT fijo (23.514 vistas en su 1.er video)
-FIJOS = {"cinta", "escape"}                                                 # 29/11: WHEEL pasa a rotación                                         # 18/11: lugar fijo todos los días
+GRILLA = [("14:00", "cinta", None), ("16:30", "prueba", None), ("18:30", "split", None),
+          ("20:00", "prueba", None), ("21:30", "split", None), ("23:30", "prueba", None)]   # 09/12 CEO (bloque A): CONVEYOR 1 (14:00, rinde el doble que a las 21:30), SPLIT FACE 2 por día; ESCAPE y HEAD FIT al cerebro   # 29/11 IA de YouTube: horarios EE. UU. (14-20 h) + Indonesia (21:30 y 23:30); CONVEYOR 2 por día, ESCAPE 1 por día   # 29/11 CEO: WHEEL deja de ser fijo (1,24x, se cansó); el cerebro elige   # WHEEL aguanta (mediana 7,3 K después del debut); HEAD FIT pasa a prueba   # 07/11: la noche rinde 4-7 veces más   # 06/11: HEAD FIT fijo (23.514 vistas en su 1.er video)
+FIJOS = {"cinta", "split"}                                                 # 29/11: WHEEL pasa a rotación                                         # 18/11: lugar fijo todos los días
 VARIANTES = {"cinta", "piernas", "slot"}
 # 15/11 (auditoría B2): FAMILIAS. El público se cansa de la MECÁNICA, no solo del formato: máximo 2 por familia por día.
 FAMILIAS = {"rueda": "WHEEL", "piernas": "WHEEL", "cinta": "WHEEL",
             "cabezas": "CABEZAS", "slot": "CABEZAS", "fitall": "CABEZAS",
             "favorito": "ELEGI", "circulo": "ELEGI",
-            "balon": "MOMENTO", "siuu": "MOMENTO", "penal": "MOMENTO", "vs": "DUELO", "dress": "MOMENTO", "escape": "ESCAPE", "cano": "SKILL", "goles": "STATS"}
+            "balon": "MOMENTO", "siuu": "MOMENTO", "penal": "MOMENTO", "vs": "DUELO", "dress": "MOMENTO", "escape": "ESCAPE", "cano": "SKILL", "goles": "STATS", "split": "SPLIT"}
 MAX_FAMILIA_DIA = 2
 # 15/11 (auditoría B1 + CEO: "arranquemos ya"): SEMANA DE VOLUMEN 16-22/11 (16 y 17 con extras): 8 videos por día. Los 2 lugares extra van SOLO a familias que ya dieron
 # videos de 10 K (WHEEL, CABEZAS, ELEGÍ). Se compara contra la semana de 6 (videos de 10 K por día y vistas por día).
@@ -232,16 +232,21 @@ def main(inicio=None, dias=7):
             del_dia |= {k for k in activas if fam_n.get(FAMILIAS.get(k, k), 0) >= MAX_FAMILIA_DIA}
             flojos = {k for k in activas if FAMILIAS.get(k) not in VOLUMEN["familias"]} if tipo == "fuerte" else set()   # B1
             libres = [k for k in activas if k not in del_dia and k not in ola_fija
+                      and not (k == "goles" and hora >= "23:00")                # 09/12: GOALS BY AGE nunca a la noche
                       and not (CONFIG["pruebas"][k].get("tope_duro") and semana.get(k, 0) >= tope[k])]   # 18/11: topes duros (originalidad)
             cand = [k for k in libres if k not in flojos and semana.get(k, 0) < tope[k]] or \
                    [k for k in libres if k not in flojos] or \
                    [k for k in libres if semana.get(k, 0) < tope[k]] or libres or \
                    [k for k in activas if k not in del_dia and k not in ola_fija] or activas   # 18/11: antes pasar un tope que repetir en el día
+            sin_goles = [k for k in cand if not (k == "goles" and hora >= "23:00")
+                         and not (CONFIG["pruebas"][k].get("tope_duro") and semana.get(k, 0) >= tope[k])]
+            cand = sin_goles or (["cabezas"] if "cabezas" in activas else cand)   # 09/12: los topes duros se respetan siempre; si no queda nada, HEAD FIT
             if not cand:
                 slots.append(dict(fecha=dia, hora=hora, tipo="stop", dificil=False, arranque=rng.choice(["estrella", "grilla"]))); continue
             estrenos = [k for k in cand if (CONFIG["pruebas"][k].get("estreno_hasta") or "") >= dia
                         and semana.get(k, 0) < ESTRENO_LUGARES]                  # 15/11: formato nuevo = lugares asegurados su 1.ª semana
-            fijas = [k for k in promovidas if k not in hoy_pruebas and k not in FIJOS and k not in del_dia]   # las fijas ya tienen su lugar
+            fijas = [k for k in promovidas if k not in hoy_pruebas and k not in FIJOS and k not in del_dia
+                     and k in cand]                                            # 09/12: la promovida también respeta su tope (GOALS salía 7 de 8 días)   # las fijas ya tienen su lugar
             en_serie = [k for k in series_dia if k in activas and k not in FIJOS and k not in hoy_pruebas
                         and k not in {x["tipo"] for x in slots if x["fecha"] == dia}]
             if en_serie:                                                        # MODO SERIE: 1 por día mientras dure (antes que todo)
