@@ -114,6 +114,16 @@ def podar():
         elif len(xs) >= 4 and st.median(xs) >= 1.5 * med and k not in poda["promovidas"]:
             poda["promovidas"][k] = dict(fecha=hoy.isoformat(), rinde=f"mediana {int(st.median(xs)):,} vs canal {int(med):,}", videos=len(xs))
             anotar(k, "promovido", poda["promovidas"][k]["rinde"])
+    # 09/12 (plan B pieza 1): los FIJOS también se vigilan. Si los últimos 4 de un fijo rinden menos de la MITAD del canal,
+    # pierde su lugar fijo (pasa a "prueba", lo elige el cerebro) hasta que uno de sus 2 últimos vuelva a superar la mediana.
+    caidos = poda.setdefault("fijos_caidos", {})
+    for k in FIJOS:
+        xs = por.get(k, [])
+        if k in caidos and xs and max(xs[-2:]) >= med:
+            caidos.pop(k); anotar(k, "recupera su lugar fijo", f"último: {xs[-1]:,} vs canal {int(med):,}")
+        elif k not in caidos and len(xs) >= 4 and st.median(xs[-4:]) < 0.5 * med:
+            caidos[k] = dict(fecha=hoy.isoformat(), rinde=f"mediana de sus últimos 4: {int(st.median(xs[-4:])):,} vs canal {int(med):,}")
+            anotar(k, "pierde su lugar fijo", caidos[k]["rinde"])
     poda["historial"] = poda["historial"][-100:]
     poda["mediana_canal"] = int(med)
     guardar("poda.json", poda)
@@ -160,7 +170,8 @@ def main(inicio=None, dias=7):
         if M and (M["horas"].get(h[:5]) or {}).get("videos", 0) >= 2:
             return M["horas"][h[:5]]["efecto"]                                  # cerebro: efecto de la hora descontando el formato
         x = hrs.get(h[:2]); return (x["mediana"] / 8000 - 1) if x and x["videos"] >= 2 else 0.0
-    grilla = list(GRILLA)
+    caidos_ = poda.get("fijos_caidos", {})
+    grilla = [(h_, "prueba" if t_ in caidos_ else t_, e_) for h_, t_, e_ in GRILLA]   # 09/12: el fijo que se cayó cede su lugar
     tope_ = lambda k: CONFIG["pruebas"].get(k, {}).get("max_semana")              # 24/11: la promovida respeta su tope semanal (BALLON D'OR, tope 2, salía todos los días)
     desde_ = (inicio - timedelta(days=6)).isoformat()
     usados_ = lambda k: sum(1 for p_ in cargar("publicados.json", []) if p_.get("tipo") == k and p_.get("video_id") and not p_.get("cancelado") and desde_ <= p_["fecha"] < inicio.isoformat())

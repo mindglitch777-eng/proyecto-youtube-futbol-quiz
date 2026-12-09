@@ -453,3 +453,9 @@ Datos de la semana: 1.330 suscriptores, 1,63 M vistas en 90 días, 58-88 K vista
 - WHEEL fuera (1,9 K). GOALS BY AGE máx. 2/semana con tope duro y nunca a la noche (salía 7 de 8 días por un error: la "promovida" no respetaba el tope; arreglado). HEAD SLOT tope duro 3/semana. Si no queda nada que respete los topes, sale HEAD FIT.
 - V2 siempre en variante B (ganó: x1,29 vs x0,86). Títulos de GOALS con mayúscula inicial (uno salió "club goals…" y hizo 34 vistas).
 - Revisar el 14/12: vistas por día y SPLIT FACE con 2 por día (¿se cansa?).
+
+## 2026-12-09 · Plan B, piezas 1 a 4 automáticas (sin Claude)
+1. **Fijos vigilados** (e4_plan.podar): si los últimos 4 de CONVEYOR o SPLIT FACE rinden < 50 % de la mediana del canal, pierden su lugar fijo (lo toma el cerebro) hasta que uno de sus 2 últimos supere la mediana. Queda en poda.json (fijos_caidos + historial).
+2. **Formato de la semana** (formato_semana.py, lunes en gerente_gemini.yml): Issue "formato-semana" con 3 candidatos (cola del CEO: DRESSING 20 M, CRACK vs CELEBRIDAD 11,7 M, % QUADRANTS 6,9 M; después ideas.json). El CEO elige; Claude lo construye en UNA sesión cuando se lo pide.
+3. **Segunda oportunidad** (segunda_oportunidad.py, en cada publicación): video con 20-30 h y < 2.000 vistas → título nuevo de la fórmula que más rinde para su formato (una vez). Necesita el permiso de edición (scope youtube.force-ssl): si falta, abre UN Issue "permiso-edicion" con el paso a paso y se cierra solo cuando funciona. Medición en datos/segunda_oportunidad.json.
+4. **Banco de títulos** (titulos_banco.py, en cada publicación): mide cada plantilla contra la mediana de su formato; Variedad.titulo elige con ese peso (mejores hoy: "99.9% WILL FAIL the FIT challenge" x6,0 · "{n} head fit challenge" x2,9 · "{n} vs {a} or {b} stop challenge" x2,5; peores: "Fit {n}'s head 🎰 Only 1% hit the jackpot" x0,46).

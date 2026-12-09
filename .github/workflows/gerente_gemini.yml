@@ -24,9 +24,12 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -q requests
       - run: python3 pipeline/gerente_gemini.py
+      - name: Formato de la semana (Issue con 3 candidatos para el CEO)
+        run: cd pipeline && python3 formato_semana.py
+        continue-on-error: true
       - name: Guardar
         if: always()
         run: |
           python3 pipeline/guardar_avance.py "Gerente Gemini"
-          git add reports/gerente/semanal_*.md 2>/dev/null; git commit -q -m "Gerente Gemini: mensaje semanal" || true
+          git add reports/gerente/semanal_*.md pipeline/datos/cola_formatos.json 2>/dev/null; git commit -q -m "Gerente Gemini: mensaje semanal" || true
           for i in 1 2 3 4; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 7; done

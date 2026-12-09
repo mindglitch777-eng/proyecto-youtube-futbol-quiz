@@ -68,6 +68,9 @@ jobs:
       - name: Medir rendimiento del canal
         run: cd pipeline && python e3_rendimiento.py
         continue-on-error: true
+      - name: Banco de títulos (aprende qué plantilla rinde) y segunda oportunidad (título nuevo a los flojos de 24 h)
+        run: cd pipeline && python titulos_banco.py && python segunda_oportunidad.py
+        continue-on-error: true
       - name: Analytics de cada video (retención, suscriptores, tráfico)
         run: cd pipeline && python e3b_analytics.py
         continue-on-error: true

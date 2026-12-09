@@ -24,6 +24,19 @@ def _tupla(x):
     return tuple(_tupla(i) if isinstance(i, list) else i for i in x)
 
 
+_BANCO = None
+
+
+def _banco():
+    global _BANCO
+    if _BANCO is None:
+        try:
+            _BANCO = json.loads((Path(__file__).resolve().parent.parent / "pipeline" / "datos" / "titulos_banco.json").read_text())
+        except Exception:
+            _BANCO = {}
+    return _BANCO
+
+
 class Variedad:
     def __init__(self, datos=None):
         d = datos or {}
@@ -89,11 +102,23 @@ class Variedad:
         return m
 
     def titulo(self, formato, plantillas, rng):
+        """09/12 (plan B pieza 4): elige con peso según el BANCO DE TÍTULOS (pipeline/titulos_banco.py, datos/titulos_banco.json):
+        la plantilla que rinde x2 sale más seguido, la que rinde x0,5 casi no sale; con menos de 3 videos medidos, peso normal.
+        Nunca la misma dos veces seguidas y cada uso reciente le resta peso (variedad)."""
         uso = self.titulos.setdefault(formato, [])
-        c = Counter(uso)
         cand = [i for i in range(len(plantillas)) if not uso or i != uso[-1]] or list(range(len(plantillas)))
-        minimo = min(c[i] for i in cand)
-        i = rng.choice([i for i in cand if c[i] == minimo])
+        banco = _banco()
+        recientes = Counter(uso[-6:])
+        def peso(i):
+            b = banco.get(plantillas[i]) or {}
+            r = min(3.0, max(0.25, b["ratio"])) if b.get("n", 0) >= 3 else 1.0
+            return r * (0.6 ** recientes[i])
+        ws = [peso(i) for i in cand]
+        x = rng.random() * sum(ws)
+        for i, w in zip(cand, ws):
+            x -= w
+            if x <= 0:
+                break
         uso.append(i); self.titulos[formato] = uso[-100:]
         return plantillas[i]
 
