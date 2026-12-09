@@ -704,6 +704,24 @@ def motor_no_sale_sin_el_si_del_ceo():
     igual(M.specs()["celebridad"]["estado"], "aprobado", "CRACK VS CELEBRITY (sí del CEO, #35):")
 
 
+@prueba
+def arranque_nunca_resuelto():
+    """09/12 (CEO): el cuadro 0 de TODOS los estilos arranca en el punto más lejos de cualquier acierto."""
+    import os
+    import ritmo as RT
+    for v2, b in (("0", "0"), ("1", "1"), ("1", "0")):
+        os.environ["RITMO_V2"], os.environ["ESTILO_B"] = v2, b
+        for dur, ev in ((6.6, [0.45, 2.65, 4.85]), (6.4, [0.45 + k * 1.28 for k in range(5)]), (6.0, [3.0, 0.2, 1.1, 4.4])):
+            t0 = RT.tau(0, dur, ev)
+            dist = min(min((t0 - e) % dur, (e - t0) % dur) for e in ev)
+            hueco = max(((sorted(ev)[(i + 1) % len(ev)] - sorted(ev)[i]) % dur) for i in range(len(ev)))
+            assert dist >= hueco / 2 - 0.01, (v2, b, dur, t0, dist)
+            reales = RT.a_real(ev, dur)
+            assert all(abs(RT.tau(r, dur, ev) - (e % dur)) < 0.02 or abs(abs(RT.tau(r, dur, ev) - (e % dur)) - dur) < 0.02
+                       for r, e in zip(reales, sorted(ev, key=lambda e: (e - RT.offset(dur, ev)) % dur))), "el sonido cae donde se ve"
+    os.environ.pop("RITMO_V2"); os.environ.pop("ESTILO_B")
+
+
 # =====================================================================================================  BLOQUE C: ARCHIVO
 @prueba
 def archivo_formatos_fuera_del_plan_pero_recuperables():

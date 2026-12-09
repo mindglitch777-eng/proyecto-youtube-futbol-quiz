@@ -140,15 +140,16 @@ def main(guion):
     A = armar(g); dur = g["dur"]
     A["textos"] = g.get("textos") or G.elegir("split", g["id"], "")
     todas, filas = eventos(g)
+    base = todas + [t for t, _ in filas]                                       # 09/12: arranca lejos de TODO acierto (también de una fila sola)
     mudo = out / "mudo.mp4"
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                           "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", str(mudo)], stdin=subprocess.PIPE)
     for f in range(int(round(dur * FPS))):
-        p.stdin.write(np.asarray(cuadro(g, A, RT.tau(f / FPS, dur, todas)), np.uint8).tobytes())
+        p.stdin.write(np.asarray(cuadro(g, A, RT.tau(f / FPS, dur, todas, base)), np.uint8).tobytes())
     p.stdin.close(); p.wait()
-    con, solo = audio(g, RT.a_real(todas, dur), [(t, i) for t, i in RT.a_real(filas, dur)], dur)
+    con, solo = audio(g, RT.a_real(todas, dur, base), [(t, i) for t, i in RT.a_real(filas, dur, base)], dur)
     M.mezclar(out, mudo, {"short.mp4": con, "short_solo_efectos.mp4": solo})
-    print(out / "short.mp4", dur, "s", "acierto (real)", [round(x, 2) for x in RT.a_real(todas, dur)])
+    print(out / "short.mp4", dur, "s", "acierto (real)", [round(x, 2) for x in RT.a_real(todas, dur, base)])
 
 
 if __name__ == "__main__":

@@ -481,3 +481,9 @@ Pruebas: 41 escenarios OK + prueba de humo OK.
 - MrBeast e IShowSpeed: la búsqueda de PNG no encontró nada; nuevo pipeline/recortar_fotos.py hace el recorte desde las fotos LIBRES de Wikimedia (BiRefNet de retratos + silueta de busto + solo la persona de la cara). Quedaron 3 de MrBeast y 1 de IShowSpeed (camiseta roja de Singapur), revisados a ojo; descartadas las fotos de costado o con gente/objetos adelante.
 - Crédito: cuando el recorte sale de una foto libre, la descripción del video lleva autor y licencia (CC BY / CC BY-SA) solos.
 - render_cinta: un busto corto (foto cortada en el pecho) se agranda hasta la altura de los demás (máx x1,8): la celebridad queda con la cara grande y se reconoce al toque.
+
+## 2026-12-09 · El reto ya no arranca resuelto (CEO: "ya suele aparecer medio resuelto")
+- Causa: el "cuadro 0 lejos del acierto" solo existía en V2. Al volver al estilo viejo (03/12), CONVEYOR, HEAD SLOT y HEAD FIT volvieron a mostrar PERFECT! / JACKPOT a los 0,45 s. En SPLIT FACE el arranque se calculaba solo contra el acierto de las 3 filas juntas, y a mitad de ciclo las filas con giros pares coincidían solas (parecía casi resuelto).
+- Arreglo (ritmo.py): todos los estilos arrancan en el punto del ciclo más lejos de cualquier acierto, a velocidad constante; el sonido se corre igual. SPLIT FACE y ERAS calculan el arranque contra TODOS los aciertos (también los de una fila sola). Prueba de escenarios nueva: arranque_nunca_resuelto.
+- Dificultad: los datos de NIVEL IMPOSIBLE (14 videos) no muestran que más difícil rinda más (mediana 5,4 K vs 4,2 K, mismo % visto 162 vs 163, y por formato va para los dos lados). No se endurece todo: se sigue midiendo con la prueba A/B que ya corre.
+- Se rehace el 11/12 (todavía no subido) para que salga con el arreglo.

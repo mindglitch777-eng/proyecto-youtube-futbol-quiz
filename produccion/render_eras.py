@@ -126,7 +126,7 @@ def main(guion):
     for f in range(int(round(dur * FPS))):
         p.stdin.write(np.asarray(cuadro(g, A, RT.tau(f / FPS, dur, ev)), np.uint8).tobytes())
     p.stdin.close(); p.wait()
-    con, solo = audio(g, RT.a_real(ev, dur), RT.a_real(pasos, dur), dur)
+    con, solo = audio(g, RT.a_real(ev, dur), RT.a_real(pasos, dur, ev), dur)
     M.mezclar(out, mudo, {"short.mp4": con, "short_solo_efectos.mp4": solo})
     print(out / "short.mp4", dur, "s", "aciertos (real)", [round(x, 2) for x in RT.a_real(ev, dur)])
 

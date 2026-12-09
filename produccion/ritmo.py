@@ -66,23 +66,32 @@ def offset(dur, eventos):
     return (a + g / 2) % dur
 
 
-def tau(t, dur, eventos):
-    """Tiempo 'del ciclo' que hay que dibujar en el segundo real t."""
+def lejos():
+    """09/12 (CEO: "ya suele aparecer medio resuelto"): el cuadro 0 arranca en el punto del ciclo MÁS LEJOS de cualquier acierto
+    también en el estilo viejo (antes solo en V2: el CONVEYOR, HEAD SLOT y HEAD FIT viejos mostraban PERFECT! a los 0,45 s)."""
+    return os.environ.get("ARRANQUE_LEJOS", "1") == "1"
+
+
+def tau(t, dur, eventos, base=None):
+    """Tiempo 'del ciclo' que hay que dibujar en el segundo real t. `base`: eventos para elegir el arranque (por defecto los mismos)."""
+    base = eventos if base is None else base
     if not activo():
-        return t
+        return (offset(dur, base) + t) % dur if lejos() else t                # velocidad constante, arranque lejos del acierto
+    eventos = base
     if estilo_b():
         return (offset(dur, eventos) + t) % dur                               # B: velocidad constante
     return (offset(dur, eventos) + dur * _W(t / dur)) % dur
 
 
-def a_real(eventos, dur):
-    """Pasa los eventos (aciertos, en tiempo del ciclo) a segundos reales del video, para que el sonido caiga donde se ve."""
-    if not activo():
+def a_real(eventos, dur, base=None):
+    """Pasa los eventos (aciertos, en tiempo del ciclo) a segundos reales del video, para que el sonido caiga donde se ve.
+    `base`: los mismos eventos que se usaron en tau para elegir el arranque (si no, el sonido se corre)."""
+    if not activo() and not lejos():
         return eventos
-    o = offset(dur, eventos)
+    o = offset(dur, eventos if base is None else base)
     out = []
     for e in eventos:
-        tr = ((_tiempo(e) - o) % dur) if estilo_b() else dur * _Winv(((_tiempo(e) - o) % dur) / dur)
+        tr = ((_tiempo(e) - o) % dur) if (estilo_b() or not activo()) else dur * _Winv(((_tiempo(e) - o) % dur) / dur)
         out.append((tr,) + tuple(e[1:]) if isinstance(e, (list, tuple)) else tr)
     return sorted(out, key=_tiempo)
 
