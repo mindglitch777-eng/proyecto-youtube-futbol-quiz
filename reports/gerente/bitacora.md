@@ -487,3 +487,6 @@ Pruebas: 41 escenarios OK + prueba de humo OK.
 - Arreglo (ritmo.py): todos los estilos arrancan en el punto del ciclo más lejos de cualquier acierto, a velocidad constante; el sonido se corre igual. SPLIT FACE y ERAS calculan el arranque contra TODOS los aciertos (también los de una fila sola). Prueba de escenarios nueva: arranque_nunca_resuelto.
 - Dificultad: los datos de NIVEL IMPOSIBLE (14 videos) no muestran que más difícil rinda más (mediana 5,4 K vs 4,2 K, mismo % visto 162 vs 163, y por formato va para los dos lados). No se endurece todo: se sigue midiendo con la prueba A/B que ya corre.
 - Se rehace el 11/12 (todavía no subido) para que salga con el arreglo.
+
+## 2026-12-09 · Segunda oportunidad de títulos: apagada
+- El CEO decidió que no hace falta (no se pide el permiso de edición). Se saca del workflow de publicación; el código queda en pipeline/segunda_oportunidad.py por si se quiere volver. Issue #34 cerrado.
