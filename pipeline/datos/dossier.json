@@ -2,24 +2,24 @@
  "fecha": "2026-12-08",
  "canales_seguidos": 80,
  "canales_nuevos": 26,
- "revisados": 177,
- "fuera_de_serie": 549,
+ "revisados": 190,
+ "fuera_de_serie": 558,
  "interacciones": {
   "comentar": {
-   "videos": 61,
-   "mediana": 2387451
+   "videos": 68,
+   "mediana": 2383631
   },
   "ninguna": {
-   "videos": 37,
-   "mediana": 1896968
+   "videos": 40,
+   "mediana": 1849815
   },
   "elegir": {
-   "videos": 15,
-   "mediana": 2794765
+   "videos": 16,
+   "mediana": 2580122
   },
   "pausar": {
-   "videos": 11,
-   "mediana": 1878353
+   "videos": 12,
+   "mediana": 1731828
   },
   "adivinar": {
    "videos": 3,
@@ -73,6 +73,29 @@
    "replicable_con_codigo": 4,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Hacer un ranking top 5 animado en 2D donde el puesto #1 esté oculto detrás de un carrusel veloz de superestrellas para que el espectador tenga que pausar el video y descubrir su ganador."
+  },
+  {
+   "id": "X8TgsrvPQ44",
+   "canal": "SAS Creation",
+   "subs": 15600,
+   "nuevo": true,
+   "vistas": 1062173,
+   "ratio": 719.4,
+   "puntaje": 57.14,
+   "nombre_formato": "AI Candy Pull Challenge",
+   "mecanica": "Tres jugadores en versión IA eligen un vaso con golosinas y tiran hacia arriba para descubrir la longitud de su premio. Mientras los dos primeros compiten por la tira más larga, el último saca una tira gigante inesperada como remate cómico.",
+   "primer_segundo": "Se observa a Mbappé, Lamine Yamal y Vinícius Jr. (en versión IA) posando frente a tres recipientes de golosinas.",
+   "por_que_engancha": "La expectativa y curiosidad por descubrir qué jugador sacará el premio más grande genera retención hasta el desenlace.",
+   "interaccion": "ninguna",
+   "jugadores": [
+    "Lamine Yamal",
+    "Kylian Mbappé",
+    "Vinícius Jr."
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer un minijuego animado donde 3 estrellas suben una cinta de trofeos/goles y el usuario debe pausar el video en el momento exacto para darle la cinta más larga a su jugador favorito."
   },
   {
    "id": "BVEpZBdNxRU",
@@ -211,6 +234,51 @@
    "idea_para_nosotros": "Un reto de pausar en 7 segundos para armar el outfit legendario de un crack (Messi vs Ronaldo) antes de que la animación le ponga un peinado ridículo."
   },
   {
+   "id": "3MrxnHf-0gs",
+   "canal": "rk shorts ",
+   "subs": 2880,
+   "nuevo": true,
+   "vistas": 849816,
+   "ratio": 152.7,
+   "puntaje": 43.68,
+   "nombre_formato": "Head-to-Head Dressing Challenge",
+   "mecanica": "Se muestran los cuerpos/rostros de Lamine Yamal y Cristiano Ronaldo mientras descienden secuencialmente diferentes elementos de ropa y accesorios (trajes, gafas, cadenas, peinados). Cada elemento se ajusta a los personajes para completar su transformación visual paso a paso.",
+   "primer_segundo": "Aparecen trajes de etiqueta vacíos etiquetados con números y abajo los rostros de Yamal y Ronaldo con sus camisetas de fútbol.",
+   "por_que_engancha": "La satisfacción visual progresiva de ver la transformación estética y comparar el estilo final entre dos figuras populares del fútbol.",
+   "interaccion": "elegir",
+   "jugadores": [
+    "Lamine Yamal",
+    "Cristiano Ronaldo"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer un 'Stop the Fit Challenge' donde accesorios y trajes emblemáticos caen velozmente en un bucle y el usuario debe pausar el Short en el fotograma preciso para vestir perfectamente a su superestrella preferida."
+  },
+  {
+   "id": "WsHaHFf9wSw",
+   "canal": "NetVantaZ",
+   "subs": 1480,
+   "nuevo": true,
+   "vistas": 1222866,
+   "ratio": 124.5,
+   "puntaje": 41.9,
+   "nombre_formato": "Find The Player Grid Quiz",
+   "mecanica": "Presenta una cuadrícula de 25 caras recortadas de un mismo futbolista con leves variaciones visuales o expresiones. El espectador tiene unos segundos mientras baja una barra de tiempo para encontrar la opción correcta o diferente antes de que una flecha roja la señale.",
+   "primer_segundo": "Se observa una rejilla de 25 rostros de Lamine Yamal con el título 'FIND YAMINE YAMAL' y una barra verde de progreso arriba.",
+   "por_que_engancha": "Genera un reto visual directo a contrarreloj que obliga al espectador a escanear rápidamente la pantalla o pausar para resolver el acertijo.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Lamine Yamal",
+    "Erling Haaland",
+    "Cristiano Ronaldo"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Podemos armar un juego interactivo de 'Pausa en el segundo exacto' donde 4 superestrellas cambian velozmente en una rejilla 2x2 y el espectador debe congelar la imagen cuando la combinación o el jugador objetivo coincida."
+  },
+  {
    "id": "S26uLaLphLM",
    "canal": "GoalOrvion",
    "subs": 4090,
@@ -300,156 +368,78 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Crear una ruleta circular con cabezas de varias superestrellas (Messi, Ronaldo, Haaland, Vinicius) girando sobre un cuerpo legendario con el reto 'Pause to assemble the right GOAT'."
-  },
-  {
-   "id": "R4kokfGTjnU",
-   "canal": "gutamiks",
-   "subs": 653,
-   "nuevo": false,
-   "vistas": 599169,
-   "ratio": 478.6,
-   "puntaje": 40.2,
-   "nombre_formato": "Student vs Teacher Pairs",
-   "mecanica": "Aparecen parejas de futbolistas espalda con espalda etiquetados como 'student' y 'teacher'. Al ritmo de la música, se suceden fotos editadas comparando promesas o figuras jóvenes con leyendas que los inspiraron.",
-   "primer_segundo": "Se ve a Pedri y a Iniesta espalda con espalda con los textos 'student' y 'teacher'",
-   "por_que_engancha": "Genera debate y nostalgia al asociar a las nuevas estrellas con sus máximos referentes históricos.",
-   "interaccion": "comentar",
-   "jugadores": [
-    "Pedri",
-    "Andrés Iniesta",
-    "Jude Bellingham",
-    "Mesut Özil",
-    "Erling Haaland",
-    "Zlatan Ibrahimović",
-    "Lamine Yamal",
-    "Lionel Messi",
-    "Vinícius Jr.",
-    "Neymar Jr."
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 3,
-   "idea_para_nosotros": "Hacer un minijuego 'Match the Student to the Teacher': la silueta del maestro gira en una ruleta rápida y el usuario debe pausar en el momento exacto para hacer coincidir al alumno con su maestro correcto."
-  },
-  {
-   "id": "9Y2SN1XvVmU",
-   "canal": "BambilYT",
-   "subs": 13300,
-   "nuevo": true,
-   "vistas": 650997,
-   "ratio": 38.5,
-   "puntaje": 39.64,
-   "nombre_formato": "Player Grid Puzzle",
-   "mecanica": "La pantalla muestra rápidamente grillas con recortes de distintos jugadores famosos en loop. El espectador debe pausar en el momento exacto para elegir a su favorito o completar la formación.",
-   "primer_segundo": "Aparece una grilla de 3x3 con recortes repetidos del jugador Vinícius Jr sobre fondo blanco.",
-   "por_que_engancha": "Genera un desafío visual y de reflejos inmediato al intentar pausar justo en la superestrella preferida.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Vinícius Jr",
-    "Jude Bellingham",
-    "Erling Haaland",
-    "Neymar",
-    "Lionel Messi",
-    "Cristiano Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer una ruleta rápida de 3 jugadores donde se deba pausar para formar el tridente de ataque ideal y dejar el resultado en comentarios."
-  },
-  {
-   "id": "4X7dngtyGFQ",
-   "canal": "FootyMorph ",
-   "subs": 15100,
-   "nuevo": true,
-   "vistas": 1152573,
-   "ratio": 34.2,
-   "puntaje": 38.35,
-   "nombre_formato": "dressing challenge outfit matching",
-   "mecanica": "Las ropas pasan rápidamente sobre los cuerpos de Cristiano Ronaldo y Lamine Yamal. El espectador debe pausar el video para vestir a los jugadores con un conjunto completo.",
-   "primer_segundo": "Se ve a Cristiano Ronaldo y Lamine Yamal en ropa interior junto a diferentes conjuntos de ropa militar flotando, con números del 1 al 4 a la izquierda.",
-   "por_que_engancha": "Genera el impulso de pausar en el momento exacto para armar el mejor conjunto posible y ver qué combinación toca.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Lamine Yamal"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer una ruleta de botines legendarios donde el espectador tenga que pausar para elegir los botines con los que marcarían un gol decisivo."
   }
  ],
  "sin_analizar": [
   {
-   "id": "51D15kn7hMI",
-   "canal": "Hddgjad",
-   "vistas": 1781305,
-   "ratio": 58.6,
-   "titulo": "Ugandan Player Breaks Racket, Rival Wang Zhengxing Lends & Gifts New One!#Badminton #respect"
+   "id": "QLUUuyAFk5A",
+   "canal": "The Goats Funny",
+   "vistas": 5412088,
+   "ratio": 107.9,
+   "titulo": "Neymar and Kylian Mbappé were not prepared for Haaland's solo"
   },
   {
-   "id": "3whk5S8P6bo",
-   "canal": "Football DNA",
-   "vistas": 2697686,
-   "ratio": 129.6,
-   "titulo": "TOP 10 MOST INSANE LONG-RANGE GOALS IN FOOTBALL HISTORY! 🤯🚀 #football #shorts"
+   "id": "a0gEc2icg_U",
+   "canal": "MiniFooty Legends",
+   "vistas": 6118624,
+   "ratio": 99.4,
+   "titulo": "PELE SCORED. MARADONA SCORED. RONALDO… 😭💀"
   },
   {
-   "id": "Zp8W8wE2RdQ",
-   "canal": " El genio del fútbol ",
-   "vistas": 3208651,
-   "ratio": 117.9,
-   "titulo": "¡Georgina no podía creer quién estaba pilotando el avión!  #football #ronaldo #shorts #edit #viral"
-  },
-  {
-   "id": "gx8JNgByoQc",
-   "canal": "OVERWORLD VIBES ",
-   "vistas": 605256,
-   "ratio": 209.2,
-   "titulo": "Messi + Ronaldo vs 10 Legends Combined: Who Scored More?⚽️🔥"
-  },
-  {
-   "id": "9fdZ2DwfXN0",
-   "canal": "Neroo",
-   "vistas": 1204511,
-   "ratio": 144.5,
-   "titulo": "Gareth bale x Free Kick Skills 🔥🤣🥅"
+   "id": "h_iYYNYTcMo",
+   "canal": "FootyEdits FC",
+   "vistas": 2037382,
+   "ratio": 43.2,
+   "titulo": "Raphinha x Courtois x Yamal Jr. Skills 🤣🔥🥅 #viral #trending #foryou"
   },
   {
    "id": "m3BdHxxCD9A",
    "canal": "Backyard Athletics",
-   "vistas": 5755083,
-   "ratio": 85.7,
+   "vistas": 6546817,
+   "ratio": 89.6,
    "titulo": "Five Star Nick Lennear had T-Bean shook‼️😂🔥 #footballshorts #footballmemes #theu #memes #meme"
+  },
+  {
+   "id": "BqD781PT5wo",
+   "canal": "React Rush Official",
+   "vistas": 883255,
+   "ratio": 52.0,
+   "titulo": "Can Haaland Really Play a Cardboard Melodica?😂 #shorts #haaland #mbappe #yamal #bellingham"
   },
   {
    "id": "WzL8lct5DPM",
    "canal": "Oanh Béo 136",
-   "vistas": 5439248,
-   "ratio": 85.0,
+   "vistas": 5513368,
+   "ratio": 92.6,
    "titulo": "💔 Lamine Yamal & Ronaldo: The Pain, Struggles and Tears Behind Their Success! 😢#trending #ronaldo"
-  },
-  {
-   "id": "-qXzYV_GrtU",
-   "canal": "Surkentfc",
-   "vistas": 1448340,
-   "ratio": 39.9,
-   "titulo": "Yamal Lamine x Mbappe Skills 😂☠️🔥"
-  },
-  {
-   "id": "RkgopqPsfEw",
-   "canal": "ROCK FCC",
-   "vistas": 4777786,
-   "ratio": 82.8,
-   "titulo": "Yamal X Vini JR Skills 🤣🔥☠️"
   },
   {
    "id": "CKnbRWGJzBU",
    "canal": "Football Heatwar",
-   "vistas": 15638273,
-   "ratio": 22.3,
+   "vistas": 17548797,
+   "ratio": 24.7,
    "titulo": "The Art of the Goal Line Clearance  Save 🧤🔥 #football #skills #hopecore"
+  },
+  {
+   "id": "sYQA5DT5r3E",
+   "canal": "React Vai",
+   "vistas": 16680265,
+   "ratio": 63.9,
+   "titulo": "Haaland Fooled Mbappe,Yamal,Bellingham 🤣⚽ #shorts #haaland #mbappe #yamal #bellingham"
+  },
+  {
+   "id": "4sR_pJWTQDM",
+   "canal": "Vestuario Viral",
+   "vistas": 2164004,
+   "ratio": 38.3,
+   "titulo": "¡Lamine Se Queda ATRAPADO En La Cinta De MALETAS Y Flick FLIPA! 😱🧳#lamineyamal #gavi #hansiflick"
+  },
+  {
+   "id": "9fdZ2DwfXN0",
+   "canal": "Neroo",
+   "vistas": 1619177,
+   "ratio": 121.0,
+   "titulo": "Gareth bale x Free Kick Skills 🔥🤣🥅"
   }
  ]
 }
