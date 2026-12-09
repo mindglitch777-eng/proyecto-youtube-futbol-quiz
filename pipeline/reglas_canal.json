@@ -1,0 +1,234 @@
+{
+ "version": "2026-12-09",
+ "que_es": "LIBRO DE REGLAS ÚNICO del canal Futbol Edition. Lo leen el control de calidad, el gerente diario y el motor de formatos (pipeline/reglas.py). Toda lección nueva se agrega acá, con fecha y evidencia, y los tres sistemas la aplican solos.",
+ "canal": {
+  "idioma_videos": "en",
+  "nicho": "football stop/pause challenges con superestrellas (Shorts 6-10 s, loop sin costura)",
+  "meta": "10 M de vistas de Shorts en 90 días (~110 K por día)",
+  "videos_por_dia": 6,
+  "subidas_max_24h": 10
+ },
+ "titulos": {
+  "largo_max": 100,
+  "largo_min": 20,
+  "requiere_jugador": true,
+  "sin_jugador_permitido": [
+   "trayectoria",
+   "tridente",
+   "q20fichaje",
+   "q20costo",
+   "q20balon",
+   "goles"
+  ],
+  "hashtags_max": 4,
+  "emojis_max": 4,
+  "prohibidos": [
+   {
+    "patron": "IMPOSSIBLE LEVEL",
+    "por": "03/12 #25: los títulos 'imposible' rindieron 1,6 K contra 13 K"
+   },
+   {
+    "patron": "^99\\.9% CAN'T",
+    "por": "03/12 #25: los títulos genéricos V2 sin nombres hundieron las vistas"
+   },
+   {
+    "patron": "^Can you (stop|find|fit|hit|free|nutmeg) .*\\?!",
+    "por": "03/12 #25: plantilla genérica V2"
+   },
+   {
+    "patron": "(?i)subscribe|like and",
+    "por": "pedir suscripción en el título baja el clic"
+   },
+   {
+    "patron": "(?i)\\bclickbait\\b",
+    "por": "política de YouTube: título engañoso"
+   }
+  ],
+  "cortado_si_termina_en_palabra_y_largo_mayor_a": 94,
+  "lecciones": [
+   "Los títulos con NOMBRES de superestrellas y sus hashtags (#messi #ronaldo) son los que traen vistas (03/12).",
+   "Mejores plantillas medidas: '99.9% WILL FAIL the FIT challenge 💀 {n} edition' x6,0; '{n} head fit challenge 😱 Pause it!' x2,9; '{n} vs {a} or {b} stop challenge 🔥🛑' x2,5.",
+   "Peor plantilla: 'Fit {n}'s head 🎰 Only 1% hit the jackpot' x0,46.",
+   "Fórmula del viral de 11,7 M: '{crack} vs {celebridad} or {crack2} stop challenge'."
+  ]
+ },
+ "video": {
+  "dur_min": 4.5,
+  "dur_max": 60.0,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps_min": 24,
+  "audio_obligatorio": true,
+  "luz_min_primer_cuadro": 12,
+  "diferencia_min_entre_cuadros": 1.5,
+  "peso_min_kb": 150
+ },
+ "produccion": {
+  "estilo": "B",
+  "estilo_por": "09/12: estilo B (copia de los virales: sin texto, sin marco, velocidad constante) x1,29 contra A x0,86",
+  "superestrellas": [
+   "cristiano_ronaldo",
+   "lionel_messi",
+   "kylian_mbapp",
+   "lamine_yamal",
+   "neymar",
+   "vin_cius_j_nior",
+   "erling_haaland"
+  ],
+  "leyendas": [
+   "ronaldinho",
+   "zinedine_zidane",
+   "david_beckham",
+   "thierry_henry",
+   "zlatan_ibrahimovi"
+  ],
+  "celebridades": {
+   "mrbeast": "MrBeast",
+   "ishowspeed": "IShowSpeed",
+   "khaby_lame": "Khaby Lame"
+  },
+  "fijos": [
+   "cinta",
+   "split"
+  ],
+  "retirados": {
+   "rueda": "WHEEL fuera (bloque A, 08/12): rendía x0,3",
+   "dress": "DRESS UP rindió 483 vistas; el CEO lo sacó el 02/12 (#4)"
+  },
+  "topes_semana": {
+   "goles": 2,
+   "slot": 3
+  },
+  "lecciones": [
+   "Solo famosos: superestrellas y leyendas; nada de jugadores medianos (15/11 CEO).",
+   "SPLIT FACE (copia de un viral de 10 M+ con nuestras estrellas) hizo 25 K en el estreno: copiar mecánicas probadas, no inventar.",
+   "El cuadro 0 nunca muestra el reto resuelto.",
+   "Un formato fijo cuya mediana de los últimos 4 cae debajo de 0,5x el canal se degrada solo (poda)."
+  ]
+ },
+ "control_calidad": {
+  "gemini_max_por_corrida": 14,
+  "confianza_min_para_rechazar": 0.75,
+  "rechazan": [
+   "pantalla_vacia",
+   "imagen_rota",
+   "texto_cortado",
+   "marca_de_agua",
+   "contenido_inapropiado",
+   "sin_personas",
+   "recorte_feo"
+  ],
+  "checklist": [
+   "Se ve al menos una persona/futbolista reconocible, nítida y entera (no cortada a la mitad por un borde de la pantalla).",
+   "No hay pantallas negras, vacías, congeladas ni imágenes rotas o pixeladas.",
+   "No hay marcas de agua de bancos de imágenes (Shutterstock, Freepik, Magnific, Getty, Alamy, pngtree...).",
+   "Si hay texto en pantalla, está completo y legible (no cortado por el borde).",
+   "Los recortes de personas tienen bordes limpios (sin restos de fondo cuadrados grandes).",
+   "Nada inapropiado (violencia, desnudos, símbolos de odio).",
+   "Lo que muestra el video coincide con el título (si el título nombra a un jugador o a un famoso, la mecánica es con él)."
+  ]
+ },
+ "gerente_diario": {
+  "acciones_max_por_dia": 3,
+  "enfriamiento_dias": 3,
+  "evaluar_a_los_dias": 3,
+  "revertir_si_cae": 0.85,
+  "freno_de_mano_si_canal_cae": 0.75,
+  "acciones": {
+   "peso_plantilla": {
+    "desc": "Multiplica el peso de una plantilla de título (cuánto sale).",
+    "min": 0.3,
+    "max": 2.0,
+    "requiere_medidos": 3
+   },
+   "tope_semana": {
+    "desc": "Cambia cuántas veces por semana sale una prueba (no los fijos).",
+    "min": 1,
+    "max": 14,
+    "paso_max": 2
+   },
+   "pausar_prueba": {
+    "desc": "Pausa una prueba que rinde mal (>= 4 videos medidos y mediana < 0,5x el canal).",
+    "min_medidos": 4,
+    "ratio_max": 0.5
+   },
+   "reactivar_prueba": {
+    "desc": "Saca la pausa de una prueba que el gerente pausó antes."
+   }
+  },
+  "nunca": [
+   "Tocar los formatos fijos (cinta, split) más allá de los pesos de títulos.",
+   "Activar un formato que no está aprobado por el CEO (listo: false).",
+   "Borrar, despublicar ni editar videos publicados.",
+   "Cambiar la cantidad de videos por día o los horarios."
+  ]
+ },
+ "motor_formatos": {
+  "bases": {
+   "cinta": {
+    "script": "render_cinta.py",
+    "perillas": {
+     "dur": [
+      5.5,
+      9.0
+     ],
+     "vueltas": [
+      2,
+      5
+     ],
+     "t_encaje": [
+      0.3,
+      0.7
+     ]
+    },
+    "piezas": "torsos"
+   },
+   "cabezas": {
+    "script": "render_cabezas.py",
+    "perillas": {
+     "dur": [
+      5.5,
+      9.0
+     ],
+     "vueltas": [
+      3,
+      6
+     ]
+    },
+    "piezas": "caras"
+   },
+   "slot": {
+    "script": "render_slot.py",
+    "perillas": {
+     "dur": [
+      5.5,
+      9.0
+     ],
+     "vueltas": [
+      2,
+      5
+     ],
+     "t_encaje": [
+      0.3,
+      0.7
+     ]
+    },
+    "piezas": "caras"
+   }
+  },
+  "pieza_especial": [
+   "celebridad",
+   "leyenda",
+   "superestrella"
+  ],
+  "regla": "Un formato nuevo es una COMBINACIÓN de piezas probadas (mecánica ganadora + jugadores/famosos + título de viral). Nunca sale al aire sin muestra y sin el 'sí' del CEO (listo: false)."
+ },
+ "seguridad": [
+  "Nunca borrar videos publicados (los borra el CEO en YouTube Studio).",
+  "Nunca guardar claves en el repo (es PÚBLICO): solo en los secretos de GitHub.",
+  "Nada de descargar videos de YouTube ni scrapear: solo la API oficial.",
+  "Una sola clave por servicio: nunca varias para esquivar la cuota.",
+  "Cambios grandes necesitan el 'sí' explícito del CEO; el silencio NO es sí.",
+  "Los agentes de Claude están apagados por pedido del CEO: los sistemas automáticos usan Gemini o código."
+ ]
+}

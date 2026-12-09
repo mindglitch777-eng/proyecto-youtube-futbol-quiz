@@ -71,6 +71,12 @@ jobs:
       - name: Banco de títulos (aprende qué plantilla rinde) y segunda oportunidad (título nuevo a los flojos de 24 h)
         run: cd pipeline && python titulos_banco.py && python segunda_oportunidad.py
         continue-on-error: true
+      - name: Gerente diario (Gemini decide cosas chicas dentro de barandas; se deshace solo si el canal cae)
+        run: |
+          git fetch -q origin datos-vivos || true
+          cd pipeline && python gerente_diario.py
+        env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
+        continue-on-error: true
       - name: Analytics de cada video (retención, suscriptores, tráfico)
         run: cd pipeline && python e3b_analytics.py
         continue-on-error: true

@@ -44,6 +44,18 @@ SCRIPT = {"stop": "render_stop.py", "find": "render_find_v2.py", "look": "render
           "pared": "render_pared.py", "circulo": "render_circulo.py", "trayectoria": "render_trayectoria.py",
           "tridente": "render_tridente.py", "q20fichaje": "render_q20.py", "q20costo": "render_q20.py", "q20balon": "render_q20.py",
           "hoyo": "render_hoyo.py", "dress": "render_dress.py", "torre": "render_torre.py"}
+# 09/12 SISTEMA 4: FORMATOS POR SPEC (pipeline/formatos/*.json, pipeline/motor_formatos.py). Cada spec combina una mecánica
+# ganadora (base) con piezas nuevas (p. ej. una celebridad entre los cracks). Sale al aire solo con "listo": true en el config (sí del CEO).
+try:
+    sys.path.insert(0, str(ROOT.parent / "pipeline"))
+    import motor_formatos as MOTOR
+    SPECS = MOTOR.specs()
+except Exception as _e:                                                       # sin specs la fábrica sigue igual que antes
+    print("motor de formatos no cargó:", _e, file=sys.stderr); MOTOR, SPECS = None, {}
+MOTOR_BASE = {k: s["base"] for k, s in SPECS.items()}
+for _k, _s in SPECS.items():
+    FORMATO.setdefault(_k, _s["nombre"]); SCRIPT.setdefault(_k, SCRIPT[_s["base"]])
+
 TIT_DRESS = ["Pause when it fits 😂 {a} & {b} drip challenge", "Dress them up 😎 Can you stop at the right time? {a} & {b}",
              "Make {a} and {b} DRIP 🥶 Pause it!", "{a} & {b} bald edition 😂 Pause to dress them", "Stop it when it fits 🛑😂 {a} vs {b}"]
 TIT_TORRE = ["Whose country is this? 🏳️ {a}, {b} or {c} 👇", "Guess the flag before it's revealed 😳 {a}, {b} or {c}?",
@@ -1017,7 +1029,9 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             ns = [nombre_de(GOLES_CARA[k]) for k in g["jugadores"]]
             sub = g["subtitulo"].title() if " vs " not in g["subtitulo"].lower() and "·" not in g["subtitulo"] else " vs ".join(ns)
             titulo = V.titulo("goles", TIT_GOLES, rng).format(s=sub, y=g["yt"])
-            titulo = titulo[:1].upper() + titulo[1:95] + " " + " ".join(tag(x) for x in ns[:2])   # 09/12: "club goals until…" salía en minúscula
+            tags_ = " ".join(tag(x) for x in ns[:2])
+            corte = titulo if len(titulo) + len(tags_) < 100 else titulo[:99 - len(tags_)].rsplit(" ", 1)[0].rstrip(" :—-&")   # 09/12: cortar en palabra entera
+            titulo = corte[:1].upper() + corte[1:] + " " + tags_                 # 09/12: "club goals until…" salía en minúscula
             desc = (f"{g['yt'][0].upper() + g['yt'][1:]}: " + " vs ".join(ns) + ". Official goals (club + country), season by season.\n"
                     "Who's the GOAT? Comment 👇\n" + " ".join(tag(x) for x in ns) + " #football #soccer #goals #shorts")
             fijado = "Who's the GOAT for you? 👇"; fotos = []; nombres = ns
@@ -1078,6 +1092,13 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             desc = (f"Pause when the ball is in YOUR player's gold zone 👑 {a} or {b}? Who did you make win? Comment 👇\n"
                     + " ".join(tag(x) for x in (a, b)) + " #football #stopchallenge #shorts")
             fijado = ""; fotos = []; nombres = [a, b]
+        elif tipo in SPECS:                                                   # 09/12 sistema 4: formato por spec
+            g, titulo, nombres, desc, fijado = MOTOR.construir(SPECS[tipo], gid, rng, V, sl["fecha"], sys.modules[__name__])
+            for x in nombres:
+                if len(titulo) + len(tag(x)) + 1 <= 100:
+                    titulo += " " + tag(x)
+            desc = desc + "\n" + " ".join(tag(x) for x in nombres) + " #football #soccer #stopchallenge #shorts"
+            fotos = []
         elif tipo in ("cinta", "slot"):
             g = (guion_cinta if tipo == "cinta" else guion_slot)(gid, rng, V, sl["fecha"])
             a, b = rng.sample(g["otros"], 2)
@@ -1192,11 +1213,11 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             g["dur"] = sl["dur"]
         desc = _cuatro_hashtags(desc)                                          # 15/11 (IA de YouTube): 3-4 hashtags, no más
         ruta = sem / "guiones" / f"{gid}.json"
-        v2 = tipo in V2_FORMATOS
+        v2 = tipo in V2_FORMATOS or tipo in MOTOR_BASE                         # 09/12: los formatos por spec salen como la copia de los virales (B)
         viejo_ok = dia.isoformat() >= "2026-12-03"                            # 03/12 CEO (#25): las vistas cayeron con V2 → vuelve lo que funcionaba
         if v2 and viejo_ok:                                                   # V2 queda solo en ESCAPE (mejoró), SPLIT y 1 de los 2 CONVEYOR
             n_cinta = sum(1 for m_ in manifiesto if m_["fecha"] == dia.isoformat() and m_["tipo"] == "cinta")
-            v2 = tipo in ("escape", "split", "eras") or (tipo == "cinta" and n_cinta == dia.toordinal() % 2)   # alterna 14:00 / 21:30
+            v2 = tipo in ("escape", "split", "eras") or tipo in MOTOR_BASE or (tipo == "cinta" and n_cinta == dia.toordinal() % 2)   # alterna 14:00 / 21:30
         titulo_viejo = titulo
         if v2:                                                                # 29/11 RITMO V2 en TODOS los retos (IA de YouTube + 50 outliers)
             ns = [x for x in nombres if isinstance(x, str)]
@@ -1214,7 +1235,7 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
                                  "Only 1% can pause on the green frame 🟢 Comment your tries!",
                                  "Next player? Most liked comment gets the next challenge ⚽🔥"])
             titulo = titulo_viejo if viejo_ok else titulo_v2(tipo, ns, rng)   # 03/12: los títulos con nombres y hashtags vuelven
-            if isinstance(g.get("vueltas"), int) and tipo in ("rueda", "cinta", "cabezas", "slot"):
+            if isinstance(g.get("vueltas"), int) and MOTOR_BASE.get(tipo, tipo) in ("rueda", "cinta", "cabezas", "slot"):
                 g["vueltas"] = 3                                              # 29/11 IA de YouTube: el objetivo pasa 3 veces en 6 s (lenta, media, rápida)
             # 29/11 CEO: 1 de cada 3 = NIVEL IMPOSIBLE (se mide). Fijo por día y lugar (no depende de la memoria): 2 de 6 por día.
             lugar = sum(1 for m_ in manifiesto if m_["fecha"] == dia.isoformat())

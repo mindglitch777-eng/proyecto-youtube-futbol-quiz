@@ -27,6 +27,22 @@ def _tupla(x):
 _BANCO = None
 
 
+_GERENTE = None
+
+
+def _peso_gerente(plantilla):
+    """09/12 sistema 3: peso que puso el GERENTE DIARIO a la plantilla (0,3-2,0; 1 = normal). Se deshace solo si el canal cae."""
+    global _GERENTE
+    if _GERENTE is None:
+        try:
+            p = RUTA.parent / "gerente_diario.json"
+            _GERENTE = json.loads(p.read_text()).get("ajustes", {}).get("pesos_plantilla", {}) if p.exists() else {}
+        except Exception:
+            _GERENTE = {}
+    v = _GERENTE.get(plantilla, 1.0)
+    return min(2.0, max(0.3, v)) if isinstance(v, (int, float)) else 1.0
+
+
 def _banco():
     global _BANCO
     if _BANCO is None:
@@ -112,7 +128,7 @@ class Variedad:
         def peso(i):
             b = banco.get(plantillas[i]) or {}
             r = min(3.0, max(0.25, b["ratio"])) if b.get("n", 0) >= 3 else 1.0
-            return r * (0.6 ** recientes[i])
+            return r * _peso_gerente(plantillas[i]) * (0.6 ** recientes[i])
         ws = [peso(i) for i in cand]
         x = rng.random() * sum(ws)
         for i, w in zip(cand, ws):

@@ -70,6 +70,8 @@ def main():
     previos = [p["titulo"] for p in publicados if p.get("video_id") and p.get("titulo")][-60:]
     ovr = cargar("titulos_override.json", {})                                # 03/12 (CEO, #25): títulos de estilo viejo para lo ya fabricado
     for m in cola:
+        if m.get("bloqueado"):                                                # 09/12: el control de calidad lo frenó (video roto)
+            errores.append(f"{m['id']}: frenado por el control de calidad ({m['bloqueado'][:160]})"); continue
         if m["id"] in ovr:
             m = dict(m, titulo=ovr[m["id"]])
         ruta = carpeta / m["archivo"]

@@ -1,0 +1,48 @@
+name: MUESTRA de formato nuevo (motor por spec, sin Claude)
+
+# 09/12 (sistema 4): renderiza 2 muestras de cada formato en pipeline/formatos/*.json con "estado": "propuesta" que todavía no
+# tiene muestra, las sube como Release "muestra-<id>" y abre un Issue para que el CEO responda "sí" o "no".
+# Lo dispara: un cambio en una spec, el gerente de los lunes (después de que Gemini propone) o a mano.
+on:
+  push:
+    paths: [pipeline/formatos/*.json]
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: 'id de la spec (vacío = todas las propuestas sin muestra)'
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: {group: muestra-formato, cancel-in-progress: false}
+
+jobs:
+  muestra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SPEC: ${{ github.event.inputs.spec }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Herramientas
+        run: |
+          for i in 1 2 3 4 5; do sudo apt-get update -qq -o Acquire::Retries=3 && sudo apt-get install -y -qq -o Acquire::Retries=5 --fix-missing ffmpeg libcairo2 fonts-noto-color-emoji && break; sleep $((i * 20)); done
+          pip install -q -r pipeline/requirements.txt
+          curl -sSL -o produccion/assets/modelos/face_detection_yunet_2023mar.onnx https://github.com/opencv/opencv_zoo/raw/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx
+          curl -sSL -o produccion/assets/modelos/lbfmodel.yaml https://raw.githubusercontent.com/kurnianggoro/GSOC2017/master/data/lbfmodel.yaml
+      - name: Muestras + Issue
+        run: python3 pipeline/muestra_formato.py
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pipeline/formatos
+          git commit -q -m "Motor de formatos: muestras listas" || echo "nada nuevo"
+          for i in 1 2 3 4; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 7; done

@@ -1,0 +1,722 @@
+#!/usr/bin/env python3
+"""
+PRUEBAS DE ESCENARIOS de los 4 sistemas del 09/12 (pedido del CEO: "con pruebas de escenarios posibles, todos los posibles").
+Sin internet y sin gastar Gemini: a Gemini se lo SIMULA (contesta bien, mal, basura, nada, se cae, se pasa de las reglas).
+Corre en la prueba de humo (pruebas.yml) en cada cambio de código. Sale con error si algún escenario falla.
+
+    python3 pipeline/pruebas_sistemas.py            # todo
+    python3 pipeline/pruebas_sistemas.py gerente    # solo los escenarios que contienen "gerente"
+"""
+import copy
+import json
+import random
+import shutil
+import subprocess
+import sys
+import tempfile
+import traceback
+from datetime import date, timedelta
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
+sys.path.insert(0, str(AQUI.parent / "produccion"))
+
+import reglas  # noqa: E402
+
+PRUEBAS = []
+TMP = Path(tempfile.mkdtemp(prefix="pruebas_sistemas_"))
+
+
+def prueba(f):
+    PRUEBAS.append(f)
+    return f
+
+
+def igual(a, b, msg=""):
+    assert a == b, f"{msg} esperaba {b!r}, salió {a!r}"
+
+
+def tiene(problemas, texto):
+    assert any(texto in p for p in problemas), f"esperaba un problema con '{texto}', salió {problemas}"
+
+
+# =====================================================================================================  SISTEMA 1: REGLAS
+BUENOS = [
+    ("Yamal vs Haaland or Neymar conveyor challenge 😱🛑 #yamal #haaland #neymar", "cinta", ["Yamal", "Haaland", "Neymar"]),
+    ("Neymar head fit challenge 😱 Pause it! #neymar #messi #ronaldo", "cabezas", ["Neymar", "Messi", "Ronaldo"]),
+    ("Stop when the faces match! Haaland 🧩 #haaland", "split", ["Haaland"]),
+    ("Free Messi, Henry or Neymar? 🔑 Stop the key in the lock #messi #henry #neymar", "escape", ["Messi", "Henry", "Neymar"]),
+    ("Can you fit Mbappé's head perfectly? 🤯 #mbappe #messi #ronaldo", "cabezas", ["Mbappé", "Messi", "Ronaldo"]),
+    ("Ronaldo vs MrBeast or Mbappé stop challenge 🔥🛑 #ronaldo #mrbeast #mbappe", "celebridad", ["Ronaldo", "MrBeast", "Mbappé"]),
+    ("Who had more? Premier League Legends league goals by age 📊 #kane #wayne", "goles", []),
+]
+
+
+@prueba
+def reglas_titulos_buenos_pasan():
+    for t, tipo, n in BUENOS:
+        igual(reglas.validar_titulo(t, n, tipo), [], t)
+
+
+@prueba
+def reglas_titulos_prohibidos():
+    tiene(reglas.validar_titulo("IMPOSSIBLE LEVEL 💀 Stop the real Messi 🛑 #messi", ["Messi"], "cinta"), "IMPOSSIBLE")
+    tiene(reglas.validar_titulo("99.9% CAN'T stop on Vinícius!! 🐐💀 #football #shorts", ["Vinícius"], "favorito"), "CAN'T")
+    tiene(reglas.validar_titulo("Can you hit the Mbappé jackpot?! 🎰⚽️ #football #shorts", ["Mbappé"], "slot"), "Can you")
+    tiene(reglas.validar_titulo("Subscribe for more Messi stop challenges 🛑", ["Messi"], "cinta"), "subscribe")
+
+
+@prueba
+def reglas_titulos_forma():
+    tiene(reglas.validar_titulo("x" * 101 + " Messi", ["Messi"], "cinta"), "largo")
+    tiene(reglas.validar_titulo("Messi 🛑", ["Messi"], "cinta"), "corto")
+    tiene(reglas.validar_titulo("{n} vs Messi stop challenge 🛑🔥", ["Messi"], "cinta"), "plantilla")
+    tiene(reglas.validar_titulo("Stop the real body on the belt 🛑🔥 who is it?", ["Messi", "Ronaldo"], "cinta"), "no nombra")
+    tiene(reglas.validar_titulo("Messi stop challenge #a #b #c #d #e", ["Messi"], "cinta"), "hashtags")
+    tiene(reglas.validar_titulo("Messi stop challenge 🛑🔥😱💀🐐", ["Messi"], "cinta"), "emojis")
+    tiene(reglas.validar_titulo("Ronaldo vs Messi vs Lewandowski vs Zlatan — Champions League & European goals by age ⚽ The answer will su",
+                                [], "goles"), "cortado")
+    igual(reglas.validar_titulo("", [], "cinta"), ["título vacío"])
+    igual(reglas.validar_titulo(None, [], "cinta"), ["título vacío"])
+
+
+@prueba
+def reglas_titulos_acentos_y_apellidos():
+    igual(reglas.validar_titulo("Stop mbappe's body on the belt 🛑 who else?", ["Mbappé"], "cinta"), [])
+    igual(reglas.validar_titulo("Stop VINICIUS on the belt 🛑 who else?", ["Vinícius Júnior"], "cinta"), [])   # apellido/último nombre
+
+
+@prueba
+def reglas_titulos_historicos_buenos():
+    """Los títulos que el canal publicó con estilo viejo (los que funcionan) no se rechazan: < 5 % de falsos positivos."""
+    p = AQUI / "datos" / "publicados.json"
+    if not p.exists():
+        return
+    pub = [x for x in json.loads(p.read_text()) if x.get("video_id") and x.get("titulo")][-300:]
+    malos = [x for x in pub if reglas.validar_titulo(x["titulo"], x.get("jugadores") or [], x.get("tipo"))
+             and not any(k in x["titulo"] for k in ("IMPOSSIBLE", "CAN'T", "Can you"))]
+    assert len(malos) <= max(2, len(pub) * 0.05), [x["titulo"] for x in malos[:5]]
+
+
+VIDEO_OK = dict(dur=6.0, ancho=1080, alto=1920, fps=30, audio=True, luz0=90, diferencia=12, kb=2400)
+
+
+@prueba
+def reglas_video():
+    igual(reglas.validar_video(VIDEO_OK), [])
+    tiene(reglas.validar_video(None), "no existe")
+    tiene(reglas.validar_video({**VIDEO_OK, "dur": 2}), "dura")
+    tiene(reglas.validar_video({**VIDEO_OK, "dur": 75}), "Short")
+    tiene(reglas.validar_video({**VIDEO_OK, "ancho": 720, "alto": 1280}), "tamaño")
+    tiene(reglas.validar_video({**VIDEO_OK, "fps": 12}), "cuadros/s")
+    tiene(reglas.validar_video({**VIDEO_OK, "audio": False}), "audio")
+    tiene(reglas.validar_video({**VIDEO_OK, "luz0": 3}), "negro")
+    tiene(reglas.validar_video({**VIDEO_OK, "diferencia": 0.1}), "congelado")
+    tiene(reglas.validar_video({**VIDEO_OK, "kb": 20}), "chico")
+    igual(reglas.validar_video({**VIDEO_OK, "luz0": None, "diferencia": None}), [], "sin cuadros medidos no se inventa un problema:")
+
+
+def ctx_gerente(**kw):
+    pruebas = {"goles": {"listo": True, "max_semana": 2, "tope_duro": True}, "slot": {"listo": True, "max_semana": 3},
+               "escape": {"listo": True, "max_semana": 7}, "cabezas": {"listo": True, "max_semana": 7},
+               "fitall": {"listo": True, "max_semana": 7}, "dress": {"listo": False}, "cinta": {"listo": True}, "split": {"listo": True}}
+    c = dict(pruebas=pruebas, banco={"{n} head fit challenge 😱 Pause it!": {"n": 7, "ratio": 2.9}, "poca": {"n": 1, "ratio": 5}},
+             historial=[], hoy="2026-12-09", medidas={"escape": {"n": 6, "ratio": 0.3}, "slot": {"n": 2, "ratio": 0.2}},
+             pausadas=set(), pausadas_por_gerente=set())
+    c.update(kw)
+    return c
+
+
+@prueba
+def reglas_acciones_gerente():
+    v = reglas.validar_accion
+    c = ctx_gerente()
+    assert v(dict(accion="peso_plantilla", objetivo="{n} head fit challenge 😱 Pause it!", valor=1.5), c)[0]
+    assert not v(dict(accion="peso_plantilla", objetivo="{n} head fit challenge 😱 Pause it!", valor=5), c)[0], "peso fuera de rango"
+    assert not v(dict(accion="peso_plantilla", objetivo="{n} head fit challenge 😱 Pause it!", valor="1.5"), c)[0], "peso texto"
+    assert not v(dict(accion="peso_plantilla", objetivo="no existe", valor=1.2), c)[0], "plantilla desconocida"
+    assert not v(dict(accion="peso_plantilla", objetivo="poca", valor=1.2), c)[0], "pocos medidos"
+    assert not v(dict(accion="borrar_video", objetivo="x", valor=1), c)[0], "acción fuera de la lista"
+    assert not v("cualquier cosa", c)[0]
+    assert not v(dict(accion="tope_semana", objetivo="", valor=3), c)[0], "sin objetivo"
+    assert not v(dict(accion="tope_semana", objetivo="cinta", valor=3), c)[0], "fijo"
+    assert not v(dict(accion="pausar_prueba", objetivo="split", valor=None), c)[0], "fijo"
+    assert not v(dict(accion="tope_semana", objetivo="dress", valor=3), c)[0], "sin el sí del CEO"
+    assert not v(dict(accion="tope_semana", objetivo="inventado", valor=3), c)[0], "no existe"
+    assert v(dict(accion="tope_semana", objetivo="escape", valor=8), c)[0]
+    assert not v(dict(accion="tope_semana", objetivo="escape", valor=11), c)[0], "paso grande"
+    assert not v(dict(accion="tope_semana", objetivo="escape", valor=7), c)[0], "no cambia"
+    assert not v(dict(accion="tope_semana", objetivo="escape", valor=True), c)[0], "bool"
+    assert not v(dict(accion="tope_semana", objetivo="escape", valor=20), c)[0], "fuera de rango"
+    assert v(dict(accion="pausar_prueba", objetivo="escape"), c)[0]
+    assert not v(dict(accion="pausar_prueba", objetivo="slot"), c)[0], "pocos medidos"
+    assert not v(dict(accion="pausar_prueba", objetivo="cabezas"), c)[0], "sin medidas"
+    c2 = ctx_gerente(pausadas={"goles", "slot", "fitall"})
+    assert not v(dict(accion="pausar_prueba", objetivo="escape"), c2)[0], "quedarían menos de 3"
+    assert not v(dict(accion="reactivar_prueba", objetivo="escape"), c)[0], "no la pausó el gerente"
+    assert v(dict(accion="reactivar_prueba", objetivo="escape"), ctx_gerente(pausadas_por_gerente={"escape"}))[0]
+
+
+@prueba
+def reglas_enfriamiento_y_maximo():
+    v = reglas.validar_accion
+    h = [dict(objetivo="escape", estado="aplicada", fecha="2026-12-08")]
+    assert not v(dict(accion="tope_semana", objetivo="escape", valor=8), ctx_gerente(historial=h))[0], "enfriamiento"
+    h = [dict(objetivo="escape", estado="aplicada", fecha="2026-12-01")]
+    assert v(dict(accion="tope_semana", objetivo="escape", valor=8), ctx_gerente(historial=h))[0], "enfriamiento vencido"
+    h = [dict(objetivo=f"x{i}", estado="aplicada", fecha="2026-12-09") for i in range(3)]
+    assert not v(dict(accion="tope_semana", objetivo="escape", valor=8), ctx_gerente(historial=h))[0], "máximo por día"
+    h = [dict(objetivo=f"x{i}", estado="rechazada", fecha="2026-12-09") for i in range(5)]
+    assert v(dict(accion="tope_semana", objetivo="escape", valor=8), ctx_gerente(historial=h))[0], "las rechazadas no cuentan"
+
+
+SPEC_OK = {"id": "celebridad", "nombre": "CRACK VS CELEBRITY", "base": "cinta", "piezas": {"especial": "celebridad"},
+           "perillas": {"dur": 6.6, "vueltas": 3}, "titulos": ["{n} vs {c} or {a} stop challenge 🔥🛑"]}
+
+
+@prueba
+def reglas_specs():
+    si = lambda c, t: True   # noqa: E731
+    no = lambda c, t: False  # noqa: E731
+    igual(reglas.validar_spec(SPEC_OK, si), [])
+    tiene(reglas.validar_spec(SPEC_OK, no), "no hay recortes")
+    tiene(reglas.validar_spec({**SPEC_OK, "base": "rueda"}, si), "base desconocida")
+    tiene(reglas.validar_spec({**SPEC_OK, "base": "laser"}, si), "base desconocida")
+    tiene(reglas.validar_spec({**SPEC_OK, "perillas": {"dur": 30}}, si), "fuera de rango")
+    tiene(reglas.validar_spec({**SPEC_OK, "perillas": {"velocidad_luz": 1}}, si), "no permitida")
+    tiene(reglas.validar_spec({**SPEC_OK, "piezas": {"especial": "celebridad", "celebridades": ["elon_musk"]}}, si), "no aprobadas")
+    tiene(reglas.validar_spec({**SPEC_OK, "piezas": {"especial": "dragones"}}, si), "desconocida")
+    tiene(reglas.validar_spec({**SPEC_OK, "id": "Con Espacios"}, si), "id inválido")
+    tiene(reglas.validar_spec({**SPEC_OK, "id": "dress"}, si), "retirado")
+    tiene(reglas.validar_spec({**SPEC_OK, "titulos": ["IMPOSSIBLE LEVEL 💀 {n} vs {c}"]}, si), "IMPOSSIBLE")
+    tiene(reglas.validar_spec({**SPEC_OK, "titulos": [3]}, si), "no es texto")
+    tiene(reglas.validar_spec({k: v for k, v in SPEC_OK.items() if k != "titulos"}, si), "falta 'titulos'")
+    igual(reglas.validar_spec("no", si), ["spec mal formada"])
+
+
+@prueba
+def reglas_para_gemini():
+    t = reglas.para_gemini("titulos", "gerente_diario")
+    assert "SEGURIDAD" in t and "TITULOS" in t and "Nunca borrar" in t
+
+
+@prueba
+def reglas_libro_coherente():
+    R = reglas.cargar()
+    import e4_plan
+    igual(set(R["produccion"]["fijos"]), set(e4_plan.FIJOS), "fijos del libro vs planificador:")
+    import fabrica
+    igual(R["produccion"]["superestrellas"], fabrica.SUPERESTRELLAS, "superestrellas del libro vs fábrica:")
+    for k in R["produccion"]["retirados"]:
+        assert not e4_plan.CONFIG["pruebas"].get(k, {}).get("listo"), f"{k} está retirado pero listo en el config"
+    for b, d in R["motor_formatos"]["bases"].items():
+        assert (AQUI.parent / "produccion" / d["script"]).exists(), d["script"]
+
+
+# =====================================================================================================  SISTEMA 2: CONTROL DE CALIDAD
+def video(nombre, color="testsrc2", dur=6, tam="1080x1920", audio=True, quieto=False):
+    ruta = TMP / f"{nombre}.mp4"
+    src = f"color=c=black:s={tam}:d={dur}" if color == "negro" else (f"color=c=0x3366cc:s={tam}:d={dur}" if quieto else f"testsrc2=s={tam}:d={dur}")
+    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", src + ":r=30"]
+    if audio:
+        cmd += ["-f", "lavfi", "-i", f"sine=f=440:d={dur}", "-shortest"]
+    cmd += ["-pix_fmt", "yuv420p", "-c:v", "libx264", "-preset", "ultrafast", str(ruta)]
+    subprocess.run(cmd, check=True, capture_output=True, timeout=120)
+    return ruta
+
+
+def hay_ffmpeg():
+    return shutil.which("ffmpeg") and shutil.which("ffprobe")
+
+
+M_OK = dict(id="prueba_cinta", tipo="cinta", titulo="Yamal vs Haaland or Neymar conveyor challenge 😱🛑 #yamal", jugadores=["Yamal", "Haaland"])
+
+
+def cc():
+    import control_calidad as CC
+    CC.LOG = TMP / "control_calidad.json"
+    return CC
+
+
+@prueba
+def calidad_medidas_de_video_reales():
+    if not hay_ffmpeg():
+        print("   (sin ffmpeg: salteada)"); return
+    CC = cc()
+    igual(CC.revisar(video("bueno"), M_OK, usar_gemini=False), [], "video bueno:")
+    tiene(CC.revisar(video("negro", color="negro"), M_OK, usar_gemini=False), "negro")
+    tiene(CC.revisar(video("corto", dur=2), M_OK, usar_gemini=False), "dura")
+    tiene(CC.revisar(video("mudo", audio=False), M_OK, usar_gemini=False), "audio")
+    tiene(CC.revisar(video("chico", tam="720x1280"), M_OK, usar_gemini=False), "tamaño")
+    tiene(CC.revisar(video("quieto", quieto=True), M_OK, usar_gemini=False), "congelado")
+    tiene(CC.revisar(TMP / "no_existe.mp4", M_OK, usar_gemini=False), "no existe")
+    roto = TMP / "roto.mp4"; roto.write_bytes(b"esto no es un video")
+    tiene(CC.revisar(roto, M_OK, usar_gemini=False), "no existe")
+    tiene(CC.revisar(video("bueno"), {**M_OK, "titulo": "IMPOSSIBLE LEVEL 💀 Yamal 🛑"}, usar_gemini=False), "IMPOSSIBLE")
+
+
+class GeminiFalso:
+    def __init__(self, respuesta=None, error=False):
+        self.respuesta, self.error, self.llamadas = respuesta, error, 0
+
+    def __call__(self, partes):
+        self.llamadas += 1
+        assert partes[0]["text"] and all("inlineData" in p for p in partes[1:]), "tiene que mandar texto + imágenes"
+        if self.error:
+            raise RuntimeError("Gemini se cayó")
+        return copy.deepcopy(self.respuesta)
+
+
+@prueba
+def calidad_gemini_escenarios():
+    if not hay_ffmpeg():
+        print("   (sin ffmpeg: salteada)"); return
+    CC = cc()
+    v = video("bueno")
+    casos = [
+        ("aprueba", dict(aprobado=True, confianza=0.9, problemas=[]), False),
+        ("rechaza grave seguro", dict(aprobado=False, confianza=0.9, problemas=[{"categoria": "marca_de_agua", "detalle": "Shutterstock"}]), True),
+        ("rechaza grave dudoso", dict(aprobado=False, confianza=0.5, problemas=[{"categoria": "marca_de_agua", "detalle": "?"}]), False),
+        ("rechaza algo no grave", dict(aprobado=False, confianza=0.95, problemas=[{"categoria": "otro", "detalle": "me gusta poco"}]), False),
+        ("aprueba pero anota", dict(aprobado=True, confianza=0.9, problemas=[{"categoria": "recorte_feo", "detalle": "borde"}]), False),
+        ("lista en vez de dict", [dict(aprobado=False, confianza=0.9, problemas=[{"categoria": "pantalla_vacia", "detalle": "x"}])], True),
+        ("confianza en texto", dict(aprobado=False, confianza="alta", problemas=[{"categoria": "imagen_rota", "detalle": "x"}]), False),
+        ("confianza > 1", dict(aprobado=False, confianza=7, problemas=[{"categoria": "imagen_rota", "detalle": "x"}]), True),
+        ("problemas basura", dict(aprobado=False, confianza=0.9, problemas=["texto", 3, None]), False),
+        ("sin 'aprobado'", dict(ok=False), False),
+        ("basura", "no es json", False),
+        ("nada", None, False),
+    ]
+    for nombre, resp, rechaza in casos:
+        g = GeminiFalso(resp)
+        f = CC.revisar(v, M_OK, llamar=g)
+        igual(bool(f), rechaza, f"Gemini '{nombre}':")
+        igual(g.llamadas, 1, f"Gemini '{nombre}' llamadas:")
+    g = GeminiFalso(error=True)
+    igual(CC.revisar(v, M_OK, llamar=g), [], "si Gemini se cae, el video no se frena:")
+    g = GeminiFalso(dict(aprobado=True, confianza=1, problemas=[]))
+    CC.revisar(video("negro", color="negro"), M_OK, llamar=g)
+    igual(g.llamadas, 0, "si lo barato ya falla, no se gasta Gemini:")
+
+
+@prueba
+def calidad_sin_clave_y_cupo():
+    CC = cc()
+    import os
+    viejo = os.environ.pop("GEMINI_API_KEY", None)
+    try:
+        igual(CC.preguntar_gemini([b"x"], "t", "cinta", []), None, "sin clave:")
+        os.environ["GEMINI_API_KEY"] = "falsa"
+        CC._USADOS["gemini"] = 10 ** 6
+        igual(CC.preguntar_gemini([b"x"], "t", "cinta", []), None, "cupo agotado:")
+    finally:
+        CC._USADOS["gemini"] = 0
+        os.environ.pop("GEMINI_API_KEY", None)
+        if viejo:
+            os.environ["GEMINI_API_KEY"] = viejo
+
+
+@prueba
+def calidad_anota_y_recorta_el_registro():
+    CC = cc()
+    for i in range(410):
+        CC.anotar(dict(id=f"v{i}", fallas=[]))
+    log = json.loads(CC.LOG.read_text())
+    igual(len(log), 400); igual(log[-1]["id"], "v409")
+
+
+@prueba
+def calidad_publicador_respeta_bloqueados():
+    src = (AQUI / "e6_publicar.py").read_text()
+    assert 'm.get("bloqueado")' in src and "continue" in src.split('m.get("bloqueado")')[1][:400]
+    src5 = (AQUI / "e5_produccion.py").read_text()
+    assert "control_calidad" in src5 and 'm["bloqueado"]' in src5
+
+
+# =====================================================================================================  SISTEMA 3: GERENTE DIARIO
+def serie(vistas_por_dia, desde="2026-11-20"):
+    """canal_serie falsa: varias lecturas por día con el total acumulado."""
+    d0, total, s = date.fromisoformat(desde), 1_000_000, []
+    for i, v in enumerate(vistas_por_dia):
+        d = (d0 + timedelta(days=i)).isoformat()
+        s.append([f"{d}T03:00", total + v // 3, 1500]); total += v
+        s.append([f"{d}T23:00", total, 1500])
+    return s
+
+
+def gd():
+    import gerente_diario as G
+    return G
+
+
+CONFIG_PRUEBA = {"pruebas": ctx_gerente()["pruebas"]}
+BANCO = {"{n} head fit challenge 😱 Pause it!": {"n": 7, "ratio": 2.9}, "Fit {n}'s head 🎰 Only 1% hit the jackpot": {"n": 5, "ratio": 0.46},
+         "nueva": {"n": 1, "ratio": 9}}
+
+
+def publicados_falsos():
+    pub, rend, k = [], {}, 0
+    for tipo, vistas in (("escape", [9000, 8000, 10000, 12000, 9500]), ("cinta", [20000] * 6), ("slot", [1000, 900, 1200, 800]),
+                         ("fitall", [30000, 28000, 35000, 31000])):
+        for v in vistas:
+            k += 1
+            pub.append(dict(id=f"p{k}", tipo=tipo, fecha="2026-12-01", video_id=f"v{k}"))
+            rend[f"v{k}"] = dict(id=f"v{k}", horas=72, vistas_48h=v)
+    return pub, rend
+
+
+@prueba
+def gerente_vistas_diarias():
+    G = gd()
+    vd = G.vistas_diarias(serie([80000, 90000, 70000]))
+    igual(vd, {"2026-11-21": 90000, "2026-11-22": 70000})
+    s = serie([80000, 90000]) + [["2026-11-25T10:00", 9_999_999_999, 1]]   # salto de 2 días: no cuenta
+    igual(len(G.vistas_diarias(s)), 1)
+    s = serie([80000, 90000]); s[-1][1] = 5                               # total que baja (dato roto): no cuenta
+    igual(G.vistas_diarias(s), {})
+    igual(G.vistas_diarias([]), {})
+    igual(G.vistas_diarias([["2026-11-20T01:00", None, 1]]), {})
+
+
+def correr(est=None, vd=None, hoy="2026-12-09", llamar=None, usar_gemini=False):
+    G = gd()
+    pub, rend = publicados_falsos()
+    vd = vd if vd is not None else {(date(2026, 11, 25) + timedelta(days=i)).isoformat(): 80000 for i in range(14)}
+    return G.correr(hoy=date.fromisoformat(hoy), est=est if est is not None else G.estado_vacio(), config=copy.deepcopy(CONFIG_PRUEBA),
+                    banco=BANCO, publicados=pub, rend=rend, vd=vd, llamar=llamar, usar_gemini=usar_gemini)
+
+
+@prueba
+def gerente_pocos_datos_no_toca():
+    est, notas = correr(vd={"2026-12-07": 1, "2026-12-08": 2})
+    igual([a for a in est["historial"] if a["estado"] == "aplicada"], [])
+    tiene(notas, "menos de 5 días")
+
+
+@prueba
+def gerente_reglas_sin_gemini():
+    est, notas = correr()
+    ap = [a for a in est["historial"] if a["estado"] == "aplicada"]
+    assert 1 <= len(ap) <= 3, notas
+    aj = est["ajustes"]
+    igual(aj["pesos_plantilla"].get("{n} head fit challenge 😱 Pause it!"), 1.5, "sube la plantilla x2,9:")
+    igual(aj["pesos_plantilla"].get("Fit {n}'s head 🎰 Only 1% hit the jackpot"), 0.5, "baja la plantilla x0,46:")
+    assert "nueva" not in aj["pesos_plantilla"], "con 1 video medido no se toca"
+    assert all(a["origen"] == "reglas" for a in ap)
+
+
+@prueba
+def gerente_una_vez_por_dia():
+    est, _ = correr()
+    n = len(est["historial"])
+    est, notas = correr(est=est)
+    igual(len(est["historial"]), n); tiene(notas, "ya decidió")
+
+
+@prueba
+def gerente_deshace_si_cae():
+    G = gd()
+    est, _ = correr(hoy="2026-12-05", vd={(date(2026, 11, 25) + timedelta(days=i)).isoformat(): 80000 for i in range(10)})
+    antes = copy.deepcopy(est["ajustes"])
+    assert antes["pesos_plantilla"], "tenía que aplicar algo"
+    vd = {(date(2026, 11, 25) + timedelta(days=i)).isoformat(): 80000 for i in range(10)}
+    vd.update({"2026-12-06": 50000, "2026-12-07": 52000, "2026-12-08": 51000})   # cae 36 %
+    est2, notas = correr(est=est, vd=vd, hoy="2026-12-09")
+    rev = [a for a in est2["historial"] if a["estado"] == "revertida"]
+    assert rev, notas
+    for a in rev:
+        if a["accion"] == "peso_plantilla":
+            assert a["objetivo"] not in est2["ajustes"]["pesos_plantilla"] or est2["ajustes"]["pesos_plantilla"][a["objetivo"]] == a["antes"]
+    assert G is not None
+
+
+@prueba
+def gerente_confirma_si_no_cae():
+    est, _ = correr(hoy="2026-12-05")
+    vd = {(date(2026, 11, 25) + timedelta(days=i)).isoformat(): 80000 for i in range(14)}
+    vd.update({"2026-12-06": 85000, "2026-12-07": 90000, "2026-12-08": 88000})
+    est2, notas = correr(est=est, vd=vd, hoy="2026-12-09")
+    conf = [a for a in est2["historial"] if a["estado"] == "confirmada"]
+    assert conf and all(a["fecha"] == "2026-12-05" for a in conf), notas
+    assert est2["ajustes"]["pesos_plantilla"], "lo confirmado queda"
+
+
+@prueba
+def gerente_espera_3_dias_para_evaluar():
+    est, _ = correr(hoy="2026-12-07")
+    vd = {(date(2026, 11, 25) + timedelta(days=i)).isoformat(): 80000 for i in range(13)}
+    vd["2026-12-08"] = 10000
+    est2, _ = correr(est=est, vd=vd, hoy="2026-12-09")
+    igual([a["estado"] for a in est2["historial"] if a["fecha"] == "2026-12-07" and a["estado"] != "rechazada"],
+          [a["estado"] for a in est["historial"] if a["fecha"] == "2026-12-07" and a["estado"] != "rechazada"], "no evalúa antes de tiempo:")
+
+
+@prueba
+def gerente_freno_de_mano():
+    est, _ = correr(hoy="2026-12-05")
+    vd = {(date(2026, 11, 25) + timedelta(days=i)).isoformat(): 80000 for i in range(12)}
+    vd.update({"2026-12-07": 30000, "2026-12-08": 28000})
+    est2, notas = correr(est=est, vd=vd, hoy="2026-12-09")
+    tiene(notas, "FRENO DE MANO")
+    igual(est2["ajustes"]["pesos_plantilla"], {}, "deshace todo:")
+    igual([a for a in est2["historial"] if a["fecha"] == "2026-12-09" and a["estado"] == "aplicada"], [], "y ese día no toca nada:")
+
+
+@prueba
+def gerente_gemini_se_pasa_de_las_reglas():
+    malas = {"acciones": [dict(accion="borrar_video", objetivo="v1", valor=1, motivo="rinde mal"),
+                          dict(accion="pausar_prueba", objetivo="cinta", valor=None, motivo="fijo"),
+                          dict(accion="tope_semana", objetivo="dress", valor=5, motivo="sin aprobar"),
+                          dict(accion="peso_plantilla", objetivo="{n} head fit challenge 😱 Pause it!", valor=50, motivo="exagera"),
+                          dict(accion="tope_semana", objetivo="escape", valor=14, motivo="salto grande")],
+             "parte": "probé cosas"}
+    est, notas = correr(llamar=lambda p: copy.deepcopy(malas), usar_gemini=True)
+    igual([a for a in est["historial"] if a["estado"] == "aplicada"], [], "nada de eso se aplica:")
+    igual(len([a for a in est["historial"] if a["estado"] == "rechazada"]), 5)
+    igual(est["ajustes"], gd().estado_vacio()["ajustes"], "los ajustes quedan intactos:")
+
+
+@prueba
+def gerente_gemini_bien():
+    buenas = {"acciones": [dict(accion="tope_semana", objetivo="fitall", valor=8, motivo="rinde x1,5"),
+                           dict(accion="peso_plantilla", objetivo="{n} head fit challenge 😱 Pause it!", valor=1.8, motivo="x2,9")],
+              "parte": "Subo FIT ALL y la plantilla de HEAD FIT."}
+    est, notas = correr(llamar=lambda p: copy.deepcopy(buenas), usar_gemini=True)
+    igual(est["ajustes"]["topes"].get("fitall"), 8)
+    igual(est["ajustes"]["pesos_plantilla"].get("{n} head fit challenge 😱 Pause it!"), 1.8)
+    assert all(a["origen"] == "gemini" for a in est["historial"])
+    tiene(notas, "Gemini:")
+
+
+@prueba
+def gerente_gemini_basura_usa_reglas():
+    for resp in (None, "texto", {"acciones": "no lista"}, [], {"otra": 1}):
+        est, _ = correr(llamar=lambda p, r=resp: r, usar_gemini=True)
+        assert all(a["origen"] == "reglas" for a in est["historial"]), resp
+    def explota(p):
+        raise RuntimeError("caído")
+    est, _ = correr(llamar=explota, usar_gemini=True)
+    assert est["historial"] and all(a["origen"] == "reglas" for a in est["historial"])
+
+
+@prueba
+def gerente_maximo_3_por_dia():
+    muchas = {"acciones": [dict(accion="tope_semana", objetivo=k, valor=8, motivo="x") for k in ("escape", "cabezas", "fitall")] +
+                          [dict(accion="peso_plantilla", objetivo="{n} head fit challenge 😱 Pause it!", valor=1.2, motivo="x"),
+                           dict(accion="peso_plantilla", objetivo="Fit {n}'s head 🎰 Only 1% hit the jackpot", valor=0.5, motivo="x")]}
+    est, _ = correr(llamar=lambda p: copy.deepcopy(muchas), usar_gemini=True)
+    igual(len([a for a in est["historial"] if a["estado"] == "aplicada"]), 3)
+
+
+@prueba
+def gerente_aplicar_y_deshacer_simetricos():
+    G = gd()
+    cfg = copy.deepcopy(CONFIG_PRUEBA)
+    for a in (dict(accion="peso_plantilla", objetivo="t", valor=1.7), dict(accion="tope_semana", objetivo="escape", valor=9),
+              dict(accion="pausar_prueba", objetivo="escape"), dict(accion="reactivar_prueba", objetivo="slot")):
+        est = G.estado_vacio()
+        if a["accion"] == "reactivar_prueba":
+            est["ajustes"]["pausadas"] = ["slot"]
+        antes = copy.deepcopy(est["ajustes"])
+        G.aplicar(est, a, cfg)
+        assert est["ajustes"] != antes, a
+        G.deshacer(est, a, cfg)
+        igual(est["ajustes"], antes, f"deshacer {a['accion']}:")
+
+
+@prueba
+def gerente_ajustes_llegan_al_plan_y_a_los_titulos():
+    import e4_plan
+    import comun
+    viejo = comun.cargar
+    try:
+        comun_cargar = lambda n, d=None: ({"ajustes": {"topes": {"escape": 9, "cinta": 1, "dress": 3, "goles": 99}, "pausadas": ["slot", "split", "x"]}}
+                                          if n == "gerente_diario.json" else viejo(n, d))
+        e4_plan.cargar = comun_cargar
+        c = e4_plan._con_ajustes({"pruebas": copy.deepcopy(CONFIG_PRUEBA["pruebas"])})
+        igual(c["pruebas"]["escape"]["max_semana"], 9)
+        assert "max_semana" not in c["pruebas"]["cinta"], "el fijo no se toca por tope"
+        assert "max_semana" not in c["pruebas"]["dress"], "lo no aprobado no se toca"
+        igual(c["pruebas"]["goles"]["max_semana"], 2, "tope fuera de rango ignorado:")
+        igual(c["pruebas"]["slot"]["listo"], False); igual(c["pruebas"]["split"]["listo"], True, "un fijo nunca se pausa:")
+        e4_plan.cargar = lambda n, d=None: (_ for _ in ()).throw(ValueError("roto"))
+        c2 = {"pruebas": {"a": {"listo": True}}}
+        igual(e4_plan._con_ajustes(c2), c2, "archivo roto = plan igual que antes:")
+    finally:
+        e4_plan.cargar = viejo
+    import variedad
+    variedad._GERENTE = {"a": 1.5, "b": 99, "c": "x", "d": -3}
+    igual([variedad._peso_gerente(k) for k in "abcde"], [1.5, 2.0, 1.0, 0.3, 1.0])
+    variedad._GERENTE = None
+
+
+# =====================================================================================================  SISTEMA 4: MOTOR DE FORMATOS
+def motor_con_piezas_falsas():
+    import motor_formatos as M
+    M._hay, M._piezas = getattr(M, "_hay", M.hay_pieza), getattr(M, "_piezas", M.piezas_de)
+    M.hay_pieza = lambda c, t: True
+    M.piezas_de = lambda c, t: [f"{c}_0"]
+    return M
+
+
+def motor_restaurar(M):
+    M.hay_pieza, M.piezas_de = M._hay, M._piezas
+
+
+@prueba
+def motor_specs_del_repo_validas():
+    M = motor_con_piezas_falsas()
+    try:
+        specs = M.specs()
+        assert "celebridad" in specs
+        for k, s in specs.items():
+            igual(M.validar(s), [], f"spec {k}:")
+    finally:
+        motor_restaurar(M)
+
+
+@prueba
+def motor_celebridad_30_semillas():
+    import fabrica as F
+    from variedad import Variedad
+    M = motor_con_piezas_falsas()
+    try:
+        V = Variedad.cargar()
+        vistas = set()
+        for s in range(30):
+            g, t, n, d, f = M.construir(M.specs()["celebridad"], f"x{s}", random.Random(s), V, "2026-12-31", F)
+            vistas.add(g["celebridad"])
+            nombres_cel = set(reglas.cargar()["produccion"]["celebridades"].values())
+            assert any(x in t for x in nombres_cel), t
+            igual(reglas.validar_titulo(t, n, "celebridad"), [], t)
+            assert g["celebridad"] + "_0" in g["torsos"] and len(g["torsos"]) == 6, g["torsos"]
+            assert len(n) == 3 and n[1] in nombres_cel
+            assert g["dur"] == 6.6 and g["vueltas"] == 3 and g["spec"] == "celebridad"
+            assert "{" not in d and "{" not in f
+        igual(len(vistas), 3, "rota las 3 celebridades:")
+    finally:
+        motor_restaurar(M)
+
+
+@prueba
+def motor_sin_piezas_no_fabrica():
+    import fabrica as F
+    import motor_formatos as M
+    viejo = M.hay_pieza
+    M.hay_pieza = lambda c, t: False
+    try:
+        try:
+            M.construir(M.specs()["celebridad"], "x", random.Random(1), None, "2026-12-31", F)
+            raise AssertionError("tenía que negarse")
+        except ValueError as e:
+            assert "no hay recortes" in str(e)
+    finally:
+        M.hay_pieza = viejo
+
+
+@prueba
+def motor_base_cabezas():
+    import fabrica as F
+    from variedad import Variedad
+    M = motor_con_piezas_falsas()
+    try:
+        spec = {**SPEC_OK, "id": "cabeza_celeb", "base": "cabezas", "perillas": {"vueltas": 4},
+                "titulos": ["{n} head fit challenge 😱 {c} is in!"]}
+        g, t, n, _, _ = M.construir(spec, "x", random.Random(3), Variedad.cargar(), "2026-12-31", F)
+        assert g["celebridad"] in g["cabezas"] and g["vueltas"] == 4, g
+        igual(reglas.validar_titulo(t, n, "cabezas"), [], t)
+    finally:
+        motor_restaurar(M)
+
+
+@prueba
+def motor_spec_fuera_de_reglas_no_fabrica():
+    import fabrica as F
+    M = motor_con_piezas_falsas()
+    try:
+        for mala in ({**SPEC_OK, "perillas": {"dur": 99}}, {**SPEC_OK, "base": "rueda"}, {**SPEC_OK, "titulos": ["IMPOSSIBLE LEVEL {n}"]}):
+            try:
+                M.construir(mala, "x", random.Random(1), None, "2026-12-31", F)
+                raise AssertionError(f"tenía que negarse: {mala}")
+            except ValueError:
+                pass
+    finally:
+        motor_restaurar(M)
+
+
+@prueba
+def motor_gemini_propone():
+    import motor_formatos as M
+    dir_viejo = M.DIR
+    M.DIR = TMP / "formatos"; M.DIR.mkdir(exist_ok=True)
+    (M.DIR / "celebridad.json").write_text(json.dumps(SPEC_OK))
+    M2 = motor_con_piezas_falsas()
+    try:
+        resp = {"specs": [
+            {"id": "leyenda_cinta", "nombre": "LEGEND BELT", "base": "cinta", "piezas": {"especial": "leyenda"},
+             "titulos": ["{n} vs {a} or {b} legends stop challenge 🔥🛑"]},
+            {"id": "laser_show", "nombre": "LASER", "base": "laser", "titulos": ["{n} laser 🔥"]},
+            {"id": "celebridad", "nombre": "DUPLICADA", "base": "cinta", "titulos": ["{n} vs {a} 🔥"]},
+            {"id": "imposible_x", "nombre": "IMP", "base": "slot", "titulos": ["IMPOSSIBLE LEVEL 💀 {n}"]},
+            "basura"]}
+        nuevas = M2.proponer(llamar=lambda p: copy.deepcopy(resp), maximo=5)
+        igual(nuevas, ["leyenda_cinta"])
+        s = json.loads((M.DIR / "leyenda_cinta.json").read_text())
+        igual(s["estado"], "propuesta", "lo que propone Gemini nunca sale al aire solo:")
+        for r in (None, "x", {"specs": None}, {"specs": [1, 2]}):
+            igual(M2.proponer(llamar=lambda p, r=r: r), [], f"respuesta {r!r}:")
+    finally:
+        motor_restaurar(M2)
+        M.DIR = dir_viejo
+
+
+@prueba
+def motor_fabrica_arma_el_dia():
+    """La fábrica (sin render) arma un video de la spec como cualquier otro tipo: título, formato, estilo B, hashtags."""
+    import fabrica as F
+    M = motor_con_piezas_falsas()
+    try:
+        F.SPECS = M.specs(); F.MOTOR_BASE = {k: s["base"] for k, s in F.SPECS.items()}
+        sem = TMP / "semana"
+        slots = [dict(fecha="2026-12-31", hora="14:00", tipo="celebridad"), dict(fecha="2026-12-31", hora="16:30", tipo="cinta")]
+        man, _ = F.fabricar(slots, sem, random.Random(5), prefijo="t", renderizar=False)
+        m = man[0]
+        igual(m["formato"], "CRACK VS CELEBRITY"); igual(m["tipo"], "celebridad")
+        igual(m.get("estilo"), "B", "sale como la copia de los virales:")
+        assert len(m["titulo"]) <= 100 and "#" in m["titulo"], m["titulo"]
+        igual(reglas.validar_titulo(m["titulo"], m["jugadores"], "celebridad"), [], m["titulo"])
+        g = json.loads((sem / "guiones" / f"{m['id']}.json").read_text())
+        assert g.get("celebridad") and g["v2"] and g["texto_fijo"] == "", g
+        igual(F.SCRIPT["celebridad"], "render_cinta.py")
+    finally:
+        motor_restaurar(M)
+
+
+@prueba
+def motor_no_sale_sin_el_si_del_ceo():
+    import e4_plan
+    assert not e4_plan.CONFIG["pruebas"]["celebridad"].get("listo"), "celebridad tiene que estar en listo: false hasta el sí del CEO"
+    import motor_formatos as M
+    igual(M.specs()["celebridad"]["estado"], "propuesta")
+
+
+# =====================================================================================================
+def main():
+    filtro = sys.argv[1] if len(sys.argv) > 1 else ""
+    fallas = 0
+    corridas = [f for f in PRUEBAS if filtro in f.__name__]
+    for f in corridas:
+        try:
+            f()
+            print(f"OK     {f.__name__}")
+        except Exception:
+            fallas += 1
+            print(f"FALLA  {f.__name__}\n" + "".join("       " + x + "\n" for x in traceback.format_exc().splitlines()[-6:]))
+    shutil.rmtree(TMP, ignore_errors=True)
+    print(f"\n{len(corridas) - fallas} de {len(corridas)} escenarios OK")
+    sys.exit(1 if fallas else 0)
+
+
+if __name__ == "__main__":
+    main()

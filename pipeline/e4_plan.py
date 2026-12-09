@@ -19,6 +19,28 @@ from datetime import date, datetime, timedelta, timezone
 
 from comun import CONFIG, cargar, etapa, guardar
 
+
+def _con_ajustes(config):
+    """09/12 sistema 3: aplica los ajustes del GERENTE DIARIO (datos/gerente_diario.json → ajustes): topes por semana y pausas de
+    pruebas. Solo pruebas aprobadas por el CEO; los fijos nunca. Si el archivo no está o está roto, el plan sale igual que antes."""
+    import copy
+    try:
+        aj = (cargar("gerente_diario.json", {}) or {}).get("ajustes") or {}
+    except Exception:
+        return config
+    c = copy.deepcopy(config)
+    fijos = {"cinta", "split"}
+    for k, v in (aj.get("topes") or {}).items():
+        if k in c["pruebas"] and k not in fijos and c["pruebas"][k].get("listo") and isinstance(v, int) and not isinstance(v, bool) and 1 <= v <= 14:
+            c["pruebas"][k]["max_semana"] = v
+    for k in aj.get("pausadas") or []:
+        if k in c["pruebas"] and k not in fijos:
+            c["pruebas"][k]["listo"] = False
+    return c
+
+
+CONFIG = _con_ajustes(CONFIG)
+
 # 15/11 DECISIÓN DEL CEO: sale el STOP clásico (desde el 07/11: mediana 1.650 a 48 h, 0 videos de 10 K, 2 de 6 lugares) y salen los
 # quiz. Los 4 lugares de prueba van a la mecánica que funciona (PARAR en el momento justo) con otras lógicas: WHEEL/HEAD FIT y sus
 # variantes (LEGS WHEEL, CONVEYOR, HEAD SLOT), BALLON D'OR, FIT ALL, SIUUU, PENALTY, GOAT CIRCLE. El cerebro elige cuál.

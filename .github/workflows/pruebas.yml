@@ -30,6 +30,8 @@ jobs:
           curl -sSL -o produccion/assets/modelos/lbfmodel.yaml https://raw.githubusercontent.com/kurnianggoro/GSOC2017/master/data/lbfmodel.yaml
       - name: Prueba de humo
         run: python pipeline/prueba_humo.py --render 2>&1 | tee "$RUNNER_TEMP/humo.txt"; exit ${PIPESTATUS[0]}
+      - name: Escenarios de los 4 sistemas (reglas, control de calidad, gerente diario, motor de formatos)
+        run: python pipeline/pruebas_sistemas.py 2>&1 | tee -a "$RUNNER_TEMP/humo.txt"; exit ${PIPESTATUS[0]}
       - name: Avisar si falló
         if: failure()
         run: |

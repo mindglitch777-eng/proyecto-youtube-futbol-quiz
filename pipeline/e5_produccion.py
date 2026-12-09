@@ -15,7 +15,7 @@ sys.path.insert(0, str(RAIZ / "produccion"))
 sys.path.insert(0, str(RAIZ / "research"))
 
 
-def controlar(ruta, det):
+def controlar(ruta, det, m=None):
     from control_retencion import REGLAS
     from medir_gancho import medir
     r = medir(dict(id=Path(ruta).stem, ruta=str(ruta), grupo="control"), det)
@@ -28,6 +28,12 @@ def controlar(ruta, det):
         fallas += [f"inspector: {x}" for x in defectos]
     except Exception as e:
         print("inspector no corrió:", e)
+    if m is not None:                                                          # 09/12 sistema 2: control de calidad (reglas + Gemini mira 3 cuadros)
+        try:
+            import control_calidad as CC
+            fallas += [f"calidad: {x}" for x in CC.revisar(ruta, m)]
+        except Exception as e:
+            print("control de calidad no corrió:", e)
     return fallas, r
 
 
@@ -48,7 +54,7 @@ def main():
     for m in manifiesto:
         for intento in range(3):
             ruta = sem / m["archivo"]
-            fallas, medida = controlar(ruta, det) if ruta.exists() else (["no se generó"], None)
+            fallas, medida = controlar(ruta, det, m) if ruta.exists() else (["no se generó"], None)
             m["control"] = "PASA" if not fallas else "NO PASA: " + "; ".join(fallas)
             if not fallas or intento == 2:
                 break
@@ -63,6 +69,9 @@ def main():
             for k in ("titulo", "descripcion", "fijado", "jugadores", "tags", "soluciones"):
                 if k in n:
                     m[k] = n[k]
+    for m in manifiesto:                                                       # 09/12 sistema 2: un video ROTO (negro, congelado, sin audio,
+        if "calidad: video:" in m.get("control", ""):                          # tamaño mal) después de 3 intentos NO se sube: avisa la vigía
+            m["bloqueado"] = m["control"]
     (sem / "videos.json").write_text(json.dumps(manifiesto, ensure_ascii=False, indent=1))
     (sem / "CALENDARIO.md").write_text("# Calendario de la semana\n\n| # | Día | Hora (ARG) | Formato | Título | Control |\n|---|---|---|---|---|---|\n" +
                                        "\n".join(f"| {m['n']} | {m['fecha']} | {m['hora']} | {m['formato']} | {m['titulo']} | {m['control']} |" for m in manifiesto) + "\n")
