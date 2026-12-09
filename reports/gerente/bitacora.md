@@ -490,3 +490,6 @@ Pruebas: 41 escenarios OK + prueba de humo OK.
 
 ## 2026-12-09 · Segunda oportunidad de títulos: apagada
 - El CEO decidió que no hace falta (no se pide el permiso de edición). Se saca del workflow de publicación; el código queda en pipeline/segunda_oportunidad.py por si se quiere volver. Issue #34 cerrado.
+
+## 2026-12-09 · ERAS WHEEL aprobado (#27)
+- CEO: "sí a ERAS". Entra a la rotación con estreno asegurado 1 por día hasta el 16/12 (max 7/semana); se mide junto con CRACK VS CELEBRITY. Ya arranca lejos del acierto (arreglo de hoy). #25 y #4 cerrados por pedido del CEO (ya resueltos).
