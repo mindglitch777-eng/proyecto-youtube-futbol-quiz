@@ -19,6 +19,11 @@
    "fecha": "2026-12-08",
    "rinde": "últimos 3: 4,349, 1,221, 3,138 vs canal 4,731",
    "videos": 31
+  },
+  "goles": {
+   "fecha": "2026-12-09",
+   "rinde": "últimos 3: 819, 2,132, 4,129 vs canal 4,190",
+   "videos": 8
   }
  },
  "promovidas": {},
@@ -106,7 +111,14 @@
    "formato": "goles",
    "cambio": "deja de ser promovido",
    "motivo": "mediana de sus últimos 4: 3,852 vs canal 4,731"
+  },
+  {
+   "fecha": "2026-12-09",
+   "formato": "goles",
+   "cambio": "podado",
+   "motivo": "últimos 3: 819, 2,132, 4,129 vs canal 4,190"
   }
  ],
- "mediana_canal": 4202
+ "mediana_canal": 4190,
+ "fijos_caidos": {}
 }

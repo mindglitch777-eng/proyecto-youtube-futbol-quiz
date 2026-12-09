@@ -13,8 +13,8 @@
   "cinta",
   "slot",
   "escape",
-  "goles",
-  "split"
+  "split",
+  "celebridad"
  ],
  "podadas": {
   "find": {
@@ -36,6 +36,11 @@
    "fecha": "2026-12-08",
    "rinde": "últimos 3: 4,349, 1,221, 3,138 vs canal 4,731",
    "videos": 31
+  },
+  "goles": {
+   "fecha": "2026-12-09",
+   "rinde": "últimos 3: 819, 2,132, 4,129 vs canal 4,190",
+   "videos": 8
   }
  },
  "promovidas": {},
@@ -79,7 +84,7 @@
   {
    "fecha": "2026-12-11",
    "hora": "16:30",
-   "tipo": "slot"
+   "tipo": "celebridad"
   },
   {
    "fecha": "2026-12-11",
@@ -89,7 +94,7 @@
   {
    "fecha": "2026-12-11",
    "hora": "20:00",
-   "tipo": "escape"
+   "tipo": "slot"
   },
   {
    "fecha": "2026-12-11",
@@ -99,7 +104,7 @@
   {
    "fecha": "2026-12-11",
    "hora": "23:30",
-   "tipo": "cabezas"
+   "tipo": "escape"
   }
  ]
 }
