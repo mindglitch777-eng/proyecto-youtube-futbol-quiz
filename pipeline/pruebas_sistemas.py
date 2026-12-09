@@ -701,6 +701,64 @@ def motor_no_sale_sin_el_si_del_ceo():
     igual(M.specs()["celebridad"]["estado"], "propuesta")
 
 
+# =====================================================================================================  BLOQUE C: ARCHIVO
+@prueba
+def archivo_formatos_fuera_del_plan_pero_recuperables():
+    import e4_plan
+    import fabrica as F
+    arch = json.loads((AQUI / "formatos_archivados.json").read_text())["pruebas"]
+    igual(len(arch), 18)
+    for k in arch:
+        assert k not in e4_plan.CONFIG["pruebas"], f"{k} sigue en el config"
+    sem = TMP / "archivo"
+    man, _ = F.fabricar([dict(fecha="2026-12-31", hora="12:00", tipo="favorito")], sem, random.Random(1), prefijo="a", renderizar=False)
+    assert man and man[0]["titulo"], "un formato archivado tiene que poder volver"
+    for k in ("favorito", "fitall", "vs", "dress"):
+        sc = F.SCRIPT[k]
+        assert (F.ROOT / sc).exists() or (F.ROOT / "archivo" / sc).exists(), sc
+
+
+@prueba
+def semaforo_honesto():
+    import semaforo as S
+    hoy = date(2026, 12, 9)
+    pub = [dict(id=f"a{i}", fecha=d, video_id=f"v{d}{i}") for d in ("2026-12-09", "2026-12-10") for i in range(6)]
+    vd = {(hoy - timedelta(days=i)).isoformat(): 78000 for i in range(1, 10)}
+    igual(S.calcular(hoy, pub, vd)["color"], "verde", "todo bien:")
+    r = S.calcular(hoy, pub[:-1], vd); igual(r["color"], "rojo"); tiene(r["rojo"], "Mañana")
+    r = S.calcular(hoy, [dict(p, cancelado=True) if p["fecha"] == "2026-12-09" and p["id"] == "a0" else p for p in pub], vd)
+    tiene(r["rojo"], "Hoy")
+    vd2 = dict(vd); vd2["2026-12-08"] = vd2["2026-12-07"] = 40000
+    tiene(S.calcular(hoy, pub, vd2)["rojo"], "cayeron")
+    vd3 = dict(vd); vd3["2026-12-08"] = vd3["2026-12-07"] = 60000            # -23 %: no es rojo
+    igual(S.calcular(hoy, pub, vd3)["color"], "verde", "caída chica:")
+    igual(S.calcular(hoy, pub, {})["color"], "verde", "sin datos de vistas no inventa rojo:")
+    r = S.calcular(hoy, pub, vd, bloqueados=[dict(fecha="2026-12-10", hora="14:00", tipo="cinta", bloqueado="video: sin audio")])
+    tiene(r["rojo"], "frenó")
+    igual(S.calcular(hoy, pub, vd, bloqueados=[dict(fecha="2026-12-20", bloqueado="x")])["color"], "verde", "frenado lejano:")
+    html = (AQUI / "tablero" / "app.html").read_text()
+    assert "semaforo.json" in html and 'amarillo.push("Técnico' in html, "el tablero tiene que usar el semáforo honesto"
+
+
+@prueba
+def parte_semanal_una_pagina():
+    import parte_semanal as P
+    hoy = date(2026, 12, 14)
+    vd = {(hoy - timedelta(days=i)).isoformat(): 80000 + i * 1000 for i in range(1, 15)}
+    pub, rend = publicados_falsos()
+    pub = [dict(p, fecha="2026-12-10", titulo=f"Video {p['id']}") for p in pub]
+    ger = {"historial": [dict(fecha="2026-12-09", accion="peso_plantilla", objetivo="x", estado="revertida", revertida_el="2026-12-12", evaluacion="cayó"),
+                         dict(fecha="2026-12-10", accion="tope_semana", objetivo="escape", estado="confirmada")]}
+    t = P.armar(hoy, vd, pub, rend, ger, [dict(cuando="2026-12-10T10:00", fallas=["x"]), dict(cuando="2026-12-11T10:00", fallas=[])], None)
+    for parte in ("## 1. Vistas", "## 2. Monetización", "Faltan", "## 3.", "## 4.", "1 deshechos", "rehízo 1", "**Ninguna.**"):
+        assert parte in t, (parte, t)
+    assert len(t.splitlines()) < 40, "una página"
+    t = P.armar(hoy, {}, [], {}, {}, [], "**#9 · algo**")
+    assert "Sin datos" in t and "#9" in t
+    vd = {(hoy - timedelta(days=i)).isoformat(): 130000 for i in range(1, 8)}
+    assert "Llegamos" in P.armar(hoy, vd, [], {}, {}, [], None)
+
+
 # =====================================================================================================
 def main():
     filtro = sys.argv[1] if len(sys.argv) > 1 else ""

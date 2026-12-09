@@ -222,72 +222,8 @@
   }
  },
  "pruebas": {
-  "siuu": {
-   "listo": false,
-   "nota": "18/11 CEO: solo formatos que rinden muy bien (SIUUU 664-1.305). En pausa; puede volver rehecho más difícil."
-  },
-  "penal": {
-   "listo": false,
-   "max_semana": 2,
-   "nota": "16/11 Gerente: máx. 2 por semana hasta que tenga variantes visuales (originalidad 68: sus videos salen casi idénticos entre sí, distancia 0-6). Revisar 23/11. 29/11: SALE (ranking de la IA de YouTube, últimos 14 días: puesto 7).",
-   "tope_duro": true
-  },
-  "balon": {
-   "listo": false,
-   "max_semana": 2,
-   "nota": "16/11 Gerente: máx. 2 por semana hasta que tenga variantes visuales (originalidad 68: sus videos salen casi idénticos entre sí, distancia 0-6). Revisar 23/11. 29/11: SALE por decisión del CEO ('los que no funcionan los vamos sacando'): 0,33x el canal en 11 videos.",
-   "tope_duro": true
-  },
-  "find": {
-   "listo": false,
-   "max_semana": 1,
-   "nota": "15/11 CEO: fuera, no usa la lógica de parar (FIND 2.692/2.860, 0 suscriptores)."
-  },
-  "dress": {
-   "listo": false,
-   "nota": "17/11: CEO aprobó 2 pruebas (#13): 19/11 20:00 y 20/11 20:00 como extras rehechos. Queda fuera de la rotación del cerebro (listo:false). 22/11: si no pasan 120 % visto y la mediana del canal a 48 h, sale para siempre. 02/12: CEO en #4 \"Saca DRESS\" → afuera para siempre (no vuelve sin pedido del CEO)."
-  },
-  "circulo": {
-   "listo": false,
-   "nota": "18/11 CEO: solo formatos que rinden muy bien (GOAT CIRCLE ~1-1,4 K en sus últimos videos). En pausa; puede volver rehecho más difícil."
-  },
-  "trayectoria": {
-   "listo": false,
-   "nota": "15/11 CEO: los quiz no funcionan (WHO IS THIS 182, PRICE TAG 1.251, BALLON Q 889/445, CAREER 1.122; 92 % visto). Fuera de rotación."
-  },
-  "tridente": {
-   "listo": false,
-   "nota": "15/11 CEO: fuera, no usa la lógica de parar (TRIDENT 1.663 vistas)."
-  },
   "cabezas": {
    "listo": true
-  },
-  "rueda": {
-   "listo": false,
-   "nota": "09/12 CEO (bloque A): sale de la rotación (mediana 1,9 K, cansado)."
-  },
-  "fitall": {
-   "listo": false,
-   "protegido_hasta": "2026-11-30",
-   "nota": " 21/11: protegido de la poda hasta el 30/11 (CEO): el mismo formato hizo 12,6 M en RyukX; se compara la ejecución antes de decidir. 29/11: SALE por decisión del CEO ('los que no funcionan los vamos sacando'): 0,23x el canal en 10 videos."
-  },
-  "q20fichaje": {
-   "listo": false,
-   "nota": "15/11 CEO: los quiz no funcionan (WHO IS THIS 182, PRICE TAG 1.251, BALLON Q 889/445, CAREER 1.122; 92 % visto). Fuera de rotación."
-  },
-  "q20costo": {
-   "listo": false,
-   "nota": "15/11 CEO: los quiz no funcionan (WHO IS THIS 182, PRICE TAG 1.251, BALLON Q 889/445, CAREER 1.122; 92 % visto). Fuera de rotación."
-  },
-  "q20balon": {
-   "listo": false,
-   "nota": "15/11 CEO: los quiz no funcionan (WHO IS THIS 182, PRICE TAG 1.251, BALLON Q 889/445, CAREER 1.122; 92 % visto). Fuera de rotación."
-  },
-  "piernas": {
-   "listo": false,
-   "max_semana": 3,
-   "nota": "18/11 CEO: solo formatos que rinden muy bien (LEGS WHEEL 1,5-1,8 K en sus 3 videos). En pausa; puede volver rehecho más difícil.",
-   "estreno_hasta": "2026-11-22"
   },
   "cinta": {
    "listo": true,
@@ -301,40 +237,17 @@
    "estreno_hasta": "2026-11-22",
    "tope_duro": true
   },
-  "favorito": {
-   "listo": false,
-   "estreno_hasta": "2026-11-24",
-   "nota": "15/11 idea aprobada por el CEO (mercado 1,3 M). Estreno: 3 lugares asegurados la 1.ª semana. 29/11: SALE (ranking de la IA de YouTube, últimos 14 días: 61 % eligió verlo, 9,4 K (puesto 6))."
-  },
-  "vs": {
-   "listo": false,
-   "max_semana": 4,
-   "nota": "18/11: el CEO pidió 'más difícil, más rápido' (#14): 4 idas en 7 s y zona dorada 0,94. Estreno: 3 lugares asegurados la 1.ª semana. 29/11: SALE (ranking de la IA de YouTube, últimos 14 días: 'gold zone' 6,7 K (puesto 7)).",
-   "estreno_hasta": "2026-11-25"
-  },
   "escape": {
    "listo": true,
    "max_semana": 4,
    "estreno_hasta": "2026-11-25",
    "nota": "18/11 pedido del CEO (formatos nuevos ya, más difíciles). Estreno: 3 lugares asegurados la 1.ª semana."
   },
-  "cano": {
-   "listo": false,
-   "max_semana": 4,
-   "nota": "19/11 pedido del CEO (SKILL STOP): caño. Defensor superestrella grande; la pelota corre por detrás de sus piernas y hay que pausar con la pelota entre los pies (cámara lenta 4x en el hueco; NUTMEG! solo mientras está ahí). Propuesta con prototipo; entra cuando el CEO apruebe (al aprobarse: estreno_hasta +7 días). APROBADO 19/11 (#15) con arreglos: pelota grande (radio 124, antes 40) y solo defensores con piernas muy abiertas (Mbappé, Yamal). Estreno hasta 26/11. 29/11: SALE por decisión del CEO ('los que no funcionan los vamos sacando'): 0,38x el canal en 3 videos.",
-   "estreno_hasta": "2026-11-26"
-  },
   "goles": {
    "listo": true,
    "max_semana": 2,
    "nota": "19/11 pedido del CEO (idea de la investigación 2.0: un video así hizo 6,45 M). Carrera de goles REALES por edad (Wikipedia) con la línea del año y burbujas +N. Sistema dinámico: goles_catalogo.py (60 escenarios: grupos × estadísticas × 'a la misma edad'), nunca repite hasta agotar el catálogo; varía paleta, música original y ritmo. ~60-70 s. 09/12 CEO (bloque A): máx. 2 por semana (tope duro), nunca a las 23:30: rinde 2-4 K y 77-82 % visto.",
    "tope_duro": true
-  },
-  "anillos": {
-   "listo": false,
-   "max_semana": 4,
-   "nota": "23/11 idea n.º 1 (caras que giran y encajan) con vuelta propia: la cara gigante de una estrella en 3 anillos que giran; pausar cuando queda armada (PERFECT FACE! solo mientras está armada). Propuesta con prototipo; entra cuando el CEO apruebe. 24/11: APROBADO por el CEO (#17); estreno hasta el 01/12. 29/11: SALE (ranking de la IA de YouTube, últimos 14 días: 'spinning face' puesto 7).",
-   "estreno_hasta": "2026-12-01"
   },
   "split": {
    "listo": true,

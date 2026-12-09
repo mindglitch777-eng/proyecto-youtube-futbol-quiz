@@ -19,7 +19,8 @@ from comun import RAIZ, cargar, guardar
 ART = timezone(timedelta(hours=-3))
 OBJETIVO = 12
 POR_CORRIDA = 4
-TIPOS = ["rueda", "cabezas", "cinta"]                                         # 15/11: sin STOP clásico (decisión del CEO)
+TIPOS = ["cabezas", "cinta", "split"]                                         # 09/12: WHEEL retirado → SPLIT FACE (bloque C)
+# antes: ["rueda", "cabezas", "cinta"]                                         # 15/11: sin STOP clásico (decisión del CEO)
 def _horas():
     """01/12: las horas salen de la grilla VIVA de e4_plan (antes estaban copiadas a mano: quedaron las viejas 13:00/15:00 y la
     reserva 'llenaba huecos' que no existían → 8 videos por día, 2 de estilo viejo)."""

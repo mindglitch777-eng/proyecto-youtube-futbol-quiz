@@ -24,7 +24,10 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q requests
-      - run: python3 pipeline/gerente_gemini.py
+      - run: python3 pipeline/gerente_gemini.py --sin-issue   # 09/12: el aviso al CEO es el parte de una página (abajo)
+      - name: Parte semanal de una página (Issue "parte-semanal", sin IA)
+        run: python3 pipeline/parte_semanal.py
+        continue-on-error: true
       - name: Formato de la semana (Issue con 3 candidatos para el CEO)
         run: cd pipeline && python3 formato_semana.py
         continue-on-error: true
@@ -36,6 +39,6 @@ jobs:
         if: always()
         run: |
           python3 pipeline/guardar_avance.py "Gerente Gemini"
-          git add reports/gerente/semanal_*.md pipeline/datos/cola_formatos.json pipeline/formatos 2>/dev/null; git commit -q -m "Gerente Gemini: mensaje semanal" || true
+          git add reports/gerente/semanal_*.md reports/gerente/parte_*.md pipeline/datos/cola_formatos.json pipeline/formatos 2>/dev/null; git commit -q -m "Gerente Gemini: mensaje semanal" || true
           for i in 1 2 3 4; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 7; done
           gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/muestra_formato.yml/dispatches" -f ref="${GITHUB_REF_NAME}" || true   # muestras de las specs nuevas

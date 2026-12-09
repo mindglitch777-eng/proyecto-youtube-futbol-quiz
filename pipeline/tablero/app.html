@@ -342,7 +342,7 @@ const fmt = n => n == null ? "—" : n >= 1e6 ? (n / 1e6).toFixed(1) + " M" : n 
 const SVGNS = "http://www.w3.org/2000/svg";
 const sv = (t, a) => { const e = document.createElementNS(SVGNS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
 const hace = iso => { if (!iso) return "—"; const m = Math.round((Date.now() - new Date(iso)) / 60000); return m < 1 ? "recién" : m < 60 ? `hace ${m} min` : m < 1440 ? `hace ${Math.round(m / 60)} h` : `hace ${Math.round(m / 1440)} d`; };
-let D_IDEAS = null, D_PLUS = null; let D_RES = null, D_VIG = null; let D = {}, CORRIDA = null, D_OLAS = null, D_INV = null, D_GER = null, D_CER = null, D_AN = null, RUNS = [], ISSUES = null, SEL = "cerebro";
+let D_IDEAS = null, D_PLUS = null; let D_RES = null, D_VIG = null, D_SEM = null; let D = {}, CORRIDA = null, D_OLAS = null, D_INV = null, D_GER = null, D_CER = null, D_AN = null, RUNS = [], ISSUES = null, SEL = "cerebro";
 
 async function traer(url) { try { const r = await fetch(url, {cache: "no-store"}); return r.ok ? await r.json() : null; } catch (e) { return null; } }
 
@@ -358,7 +358,8 @@ async function cargar() {
   [D_GER, D_CER, D_AN] = await Promise.all([traer(RAW(CFG.rama, "pipeline/datos/gerente.json")), traer(RAW(CFG.rama, "pipeline/datos/cerebro.json")),
                                             traer(RAW(CFG.rama, "pipeline/datos/analisis_ia.json"))]);
   [D_IDEAS, D_PLUS] = await Promise.all([traer(RAW(CFG.rama, "pipeline/datos/ideas.json")), traer(RAW(CFG.rama, "pipeline/datos/investigacion_plus.json"))]);
-  [D_RES, D_VIG] = await Promise.all([traer(RAW(CFG.rama, "pipeline/datos/reserva.json")), traer(RAW(CFG.rama, "pipeline/datos/vigilancia.json"))]);
+  [D_RES, D_VIG, D_SEM] = await Promise.all([traer(RAW(CFG.rama, "pipeline/datos/reserva.json")), traer(RAW(CFG.rama, "pipeline/datos/vigilancia.json")),
+                                             traer(RAW(CFG.rama, "pipeline/datos/semaforo.json"))]);
   D_GER = D_GER || s.gerente || null; D_CER = D_CER || s.cerebro || null; D_AN = D_AN || s.analisis_ia || null;
   D = {estado: estado || s.estado || {}, radar: (radar && radar.virales) || s.radar || [], analisis: analisis || s.analisis || {},
        plan: plan || s.plan || {}, semana: semana || s.semana || {}, publicados: publicados || s.publicados || [], vivo: vivo || s.vivo || null,
@@ -638,22 +639,23 @@ function pintarSistemaResumen() {
   $("r-sis-d").textContent = malos.length ? "mirar: " + malos.join(", ") : "todo en orden";
 }
 function pintarSemaforo() {
-  // UN SOLO VISTAZO (15/11, pedido del CEO): verde = no hacés nada · amarillo = hay algo para decidir · rojo = algo se rompió
-  const rojo = [], amarillo = [];
+  // 09/12 SEMÁFORO HONESTO (bloque C, sí del CEO): ROJO solo si pega en el canal (pipeline/semaforo.py: hoy/mañana sin sus 6 videos,
+  // vistas -30 %, un video frenado por el control de calidad). Lo técnico pasajero (un workflow falló, la vigilancia encontró algo) es AMARILLO.
+  const rojo = [...((D_SEM && D_SEM.rojo) || [])], amarillo = [];
   const v = vigUltimo();
-  (v.problemas || []).forEach(p => rojo.push(p));
-  Object.entries(ESTADOS || {}).forEach(([k, e]) => { if (e.cls === "err") { const n = NODOS.find(x => x.id === k); rojo.push(`${n ? n.t : k}: ${e.txt}`); } });
+  (v.problemas || []).forEach(p => amarillo.push("Técnico (se arregla solo): " + p));
+  Object.entries(ESTADOS || {}).forEach(([k, e]) => { if (e.cls === "err") { const n = NODOS.find(x => x.id === k); amarillo.push(`Técnico: ${n ? n.t : k}: ${e.txt}`); } });
   const iss = ISSUES || [];
-  iss.filter(i => tipoIssue(i) === "alerta").forEach(i => rojo.push(`Alarma abierta: ${i.title}`));
+  iss.filter(i => tipoIssue(i) === "alerta").forEach(i => amarillo.push(`Aviso abierto: ${i.title}`));
   const prop = iss.filter(i => tipoIssue(i) === "propuesta"), cons = iss.filter(i => tipoIssue(i) === "consulta");
   if (prop.length) amarillo.push(`${prop.length} propuesta${prop.length > 1 ? "s" : ""} para decidir (pestaña Propuestas, respondé sí o no)`);
   if (cons.length) amarillo.push(`${cons.length} consulta${cons.length > 1 ? "s" : ""} con respuesta del Gerente para leer`);
-  const est = rojo.length ? ["var(--err)", "Algo se rompió y necesita atención"] : amarillo.length ? ["var(--amber)", "Todo anda. Hay algo para que decidas"]
+  const est = rojo.length ? ["var(--err)", "Esto afecta al canal y necesita atención"] : amarillo.length ? ["var(--amber)", "El canal anda bien. Hay algo para mirar o decidir"]
             : ["var(--ok)", "Todo en orden. No tenés que hacer nada hoy"];
   $("semaforo").style.setProperty("--sc", est[0]); $("sem-t").textContent = est[1];
   const L = $("sem-l"); L.innerHTML = "";
   [...new Set(rojo)].slice(0, 4).forEach(x => L.append(el("li", null, x)));
-  amarillo.forEach(x => L.append(el("li", null, x)));
+  [...new Set(amarillo)].slice(0, 5).forEach(x => L.append(el("li", null, x)));
   if (!rojo.length && !amarillo.length) L.append(el("li", null, "La fábrica, la publicación, la reserva, la vigilancia y la poda trabajan solas."));
 }
 function pintarResumen() {

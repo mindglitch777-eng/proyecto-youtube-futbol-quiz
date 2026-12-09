@@ -77,6 +77,9 @@ jobs:
           cd pipeline && python gerente_diario.py
         env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
         continue-on-error: true
+      - name: Semáforo honesto (rojo solo si pega en el canal)
+        run: cd pipeline && python semaforo.py
+        continue-on-error: true
       - name: Analytics de cada video (retención, suscriptores, tráfico)
         run: cd pipeline && python e3b_analytics.py
         continue-on-error: true

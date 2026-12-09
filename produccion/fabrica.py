@@ -18,6 +18,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+sys.path.append(str(ROOT / "archivo"))                                          # 09/12: formatos archivados (bloque C) siguen al alcance
 FOTOS = json.loads((ROOT / "assets" / "fotos" / "frontales.json").read_text())
 CRED = json.loads((ROOT / "assets" / "fotos" / "creditos.json").read_text())
 
@@ -955,7 +956,9 @@ def render(args):
     limpio = gj.get("limpio")
     env = dict(os.environ, GANCHO_LIMPIO="1" if limpio else "0", RITMO_V2="1" if gj.get("v2") else "0", TEXTO_FIJO=gj.get("texto_fijo", ""),
                ESTILO_B="1" if gj.get("estilo") == "B" else "0")
-    r = subprocess.run([sys.executable, str(ROOT / SCRIPT[tipo]), str(ruta)], capture_output=True, text=True, cwd=ROOT, env=env)
+    script = ROOT / SCRIPT[tipo] if (ROOT / SCRIPT[tipo]).exists() else ROOT / "archivo" / SCRIPT[tipo]
+    env["PYTHONPATH"] = os.pathsep.join([str(ROOT), env.get("PYTHONPATH", "")])   # un script archivado encuentra a render_plinko, etc.
+    r = subprocess.run([sys.executable, str(script), str(ruta)], capture_output=True, text=True, cwd=ROOT, env=env)
     return ruta, r.returncode, r.stderr[-400:]
 
 

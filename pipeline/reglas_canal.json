@@ -103,8 +103,10 @@
    "Solo famosos: superestrellas y leyendas; nada de jugadores medianos (15/11 CEO).",
    "SPLIT FACE (copia de un viral de 10 M+ con nuestras estrellas) hizo 25 K en el estreno: copiar mecánicas probadas, no inventar.",
    "El cuadro 0 nunca muestra el reto resuelto.",
-   "Un formato fijo cuya mediana de los últimos 4 cae debajo de 0,5x el canal se degrada solo (poda)."
-  ]
+   "Un formato fijo cuya mediana de los últimos 4 cae debajo de 0,5x el canal se degrada solo (poda).",
+   "Una sola prueba A/B a la vez (09/12, bloque C): con varias encimadas no se sabe qué causó qué. Hoy la única es NIVEL IMPOSIBLE (1 de cada 3 videos V2)."
+  ],
+  "archivados": "18 formatos apagados en pipeline/formatos_archivados.json (código en produccion/archivo/). Vuelven solo con el sí del CEO."
  },
  "control_calidad": {
   "gemini_max_por_corrida": 14,
