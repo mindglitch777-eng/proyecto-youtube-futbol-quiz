@@ -847,8 +847,7 @@ DRESS_TORSOS = {"lamine_yamal": ["lamine_yamal_0"], "cristiano_ronaldo": ["crist
                 "lionel_messi": ["lionel_messi_2"], "kylian_mbapp": ["kylian_mbapp_11"], "erling_haaland": ["erling_haaland_2"],
                 "neymar": ["neymar_2"], "vin_cius_j_nior": ["vin_cius_j_nior_13"]}
 DRESS_PARES = [("lamine_yamal", "cristiano_ronaldo")] * 5 + [("lionel_messi", "cristiano_ronaldo"), ("lamine_yamal", "lionel_messi"),
-               ("kylian_mbapp", "erling_haaland"), ("lamine_yamal", "kylian_mbapp"), ("cristiano_ronaldo", "kylian_mbapp"),
-               ("neymar", "vin_cius_j_nior")]                                  # los 5 virales de la semana son Yamal vs Ronaldo
+               ("kylian_mbapp", "erling_haaland"), ("lamine_yamal", "kylian_mbapp"), ("cristiano_ronaldo", "kylian_mbapp")]   # sin Neymar/Vinícius de pareja: rinden la mitad                                  # los 5 virales de la semana son Yamal vs Ronaldo
 DRESS_FONDOS = [(255, 214, 0), (255, 214, 0), (168, 245, 106), (255, 170, 205), (120, 210, 255)]
 
 
@@ -864,7 +863,7 @@ def guion_dressing(gid, rng, V, fecha):
         a, b = b, a
     malos = de({"cabeza"}); rng.shuffle(malos)
     buenos = [n for n in de({"sombrero", "cabeza"}) if n in ("corona", "durag", "panuelo_rastas", "gorra_hacia_atras", "gorro_vaquero")]
-    final = rng.choice(buenos) if buenos else malos.pop()
+    final = rng.choice(buenos) if buenos else ("peluca_violeta" if "peluca_violeta" in malos else malos[-1])   # el pelo azul punk es el que mejor calza
     malos = [m for m in malos if m != final][:rng.choice([2, 3])]
     pasos = [{"n": rng.choice(de({"cuello"}))}, {"n": rng.choice(de({"ojos"}))}] + [{"n": m, "ok": False} for m in malos] + [{"n": final}]
     return dict(id=gid, jugadores=[rng.choice(DRESS_TORSOS[a]), rng.choice(DRESS_TORSOS[b])], nombres=[nombre_de(a), nombre_de(b)],
