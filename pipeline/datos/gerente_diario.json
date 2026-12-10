@@ -32,13 +32,49 @@
    "base_vistas": 78190.0,
    "antes": 1.0,
    "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "{n} head fit challenge 😱 Pause it!",
+   "valor": 1.5,
+   "motivo": "Excelente rendimiento con ratio 2.67x en 3 videos medidos.",
+   "fecha": "2026-12-10",
+   "origen": "gemini",
+   "base_vistas": 77340.0,
+   "antes": 1.0,
+   "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "Fit {n}'s head 🎰 Only 1% hit the jackpot",
+   "valor": 0.5,
+   "motivo": "Rendimiento flojo confirmado con ratio 0.47x en 3 videos medidos.",
+   "fecha": "2026-12-10",
+   "origen": "gemini",
+   "base_vistas": 77340.0,
+   "antes": 1.0,
+   "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "Stop the ball on your favorite player ⚽🛑 {a}, {b} or {c}?",
+   "valor": 0.7,
+   "motivo": "Bajo desempeño constante con ratio 0.62x en 6 videos medidos.",
+   "fecha": "2026-12-10",
+   "origen": "gemini",
+   "base_vistas": 77340.0,
+   "antes": 1.0,
+   "estado": "aplicada"
   }
  ],
  "ajustes": {
   "pesos_plantilla": {
    "99.9% WILL FAIL the FIT challenge 💀 {n} edition": 1.5,
    "{n} vs {a} or {b} stop challenge 🔥🛑": 1.5,
-   "{n} vs {a} or {b} head slot 🎰🛑": 1.5
+   "{n} vs {a} or {b} head slot 🎰🛑": 1.5,
+   "{n} head fit challenge 😱 Pause it!": 1.5,
+   "Fit {n}'s head 🎰 Only 1% hit the jackpot": 0.5,
+   "Stop the ball on your favorite player ⚽🛑 {a}, {b} or {c}?": 0.7
   },
   "topes": {},
   "pausadas": []
@@ -51,6 +87,15 @@
     "APLICADA peso_plantilla 99.9% WILL FAIL the FIT challenge 💀 {n} edition → 1.5 (Gran rendimiento con ratio 5.41x en 4 videos medidos.)",
     "APLICADA peso_plantilla {n} vs {a} or {b} stop challenge 🔥🛑 → 1.5 (Buen desempeño con ratio 2.47x en 5 videos medidos.)",
     "APLICADA peso_plantilla {n} vs {a} or {b} head slot 🎰🛑 → 1.5 (Rendimiento sólido con ratio 2.01x en 4 videos medidos.)"
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "notas": [
+    "Gemini: Ajusté los pesos de títulos para darle más salida a la plantilla rendidora de head fit y planché las que venían rindiendo por debajo de la media.\nTodo medido con muestra suficiente para cuidar las reproducciones sin inventar nada raro.",
+    "APLICADA peso_plantilla {n} head fit challenge 😱 Pause it! → 1.5 (Excelente rendimiento con ratio 2.67x en 3 videos medidos.)",
+    "APLICADA peso_plantilla Fit {n}'s head 🎰 Only 1% hit the jackpot → 0.5 (Rendimiento flojo confirmado con ratio 0.47x en 3 videos medidos.)",
+    "APLICADA peso_plantilla Stop the ball on your favorite player ⚽🛑 {a}, {b} or {c}? → 0.7 (Bajo desempeño constante con ratio 0.62x en 6 videos medidos.)"
    ]
   }
  ]
