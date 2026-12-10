@@ -19492,5 +19492,468 @@
     "Hacer un morphing procedural fluido entre las siluetas en lugar de saltos estáticos para un acabado más cinemático."
    ]
   }
+ },
+ {
+  "id": "-na3vGiUtBM",
+  "titulo": "🔥 Ronaldo vs Yamal 👑 Who Has The Best Style? Dressing Challenge!#viral #football",
+  "vistas": 11823479,
+  "analisis": {
+   "nombre_formato": "VS Outfit Dressing Swap",
+   "mecanica": "Dos personajes hipermusculados en ropa interior reciben 4 outfits animados en secuencia cayendo desde arriba para comparar su estilo.",
+   "que_hace_el_espectador": "Mirar, comparar estilos, elegir al ganador y comentar cuál outfit queda mejor.",
+   "cuadro_0": "Fondo amarillo #FFD700. Lista vertical 1-4 a la izquierda. Texto 'VS' en el centro. Sprites hipermusculados de Ronaldo y Yamal en calzoncillos. Elementos de ropa cayendo desde el borde superior.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Cuerpos base en calzoncillos. Outfit 1 (Traje negro / Vestido negro) cayendo desde arriba.",
+     "sonido": "Música reggaeton / urbana animada."
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Outfit 1 bajando a mitad de pantalla sobre los personajes.",
+     "sonido": "Música continua."
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Outfit 1 completamente equipado en Ronaldo (saco negro) y Yamal (top/falda negra).",
+     "sonido": "Música continua."
+    },
+    {
+     "t": "1.5",
+     "pantalla": " Outfit 1 desaparece, vuelve a cuerpo base.",
+     "sonido": "Beat de música."
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Cuerpos base despejados.",
+     "sonido": "Música continua."
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Outfit 2 (Camisetas estampadas rojo/blanco y bermudas) cae y se equipa al instante.",
+     "sonido": "Música continua."
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Personajes posando con Outfit 2 completo.",
+     "sonido": "Música continua."
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Outfit 2 desaparece.",
+     "sonido": "Beat de música."
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Outfit 3 (Musculosa blanca, jeans anchos y cadenas) cayendo.",
+     "sonido": "Música continua."
+    },
+    {
+     "t": "4.5",
+     "pantalla": "Outfit 3 equipado en ambos personajes.",
+     "sonido": "Música continua."
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Outfit 3 equipado con detalle de cadenas y accesorios.",
+     "sonido": "Música continua."
+    },
+    {
+     "t": "5.5",
+     "pantalla": "Outfit 3 desaparece.",
+     "sonido": "Beat de música."
+    },
+    {
+     "t": "6.0",
+     "pantalla": "Outfit 4 (Chaquetas y pantalones camuflados) cayendo desde arriba.",
+     "sonido": "Música continua."
+    },
+    {
+     "t": "6.5",
+     "pantalla": "Outfit 4 a mitad de caída.",
+     "sonido": "Música continua."
+    },
+    {
+     "t": "7.0",
+     "pantalla": "Outfit 4 se equipa completamente (Ronaldo crema/verde, Yamal negro/gris).",
+     "sonido": "Música continua."
+    },
+    {
+     "t": "7.5",
+     "pantalla": "Outfit 4 encajado perfectamente.",
+     "sonido": "Música continua."
+    },
+    {
+     "t": "8.0",
+     "pantalla": "Muestra final de Outfit 4.",
+     "sonido": "Música remata."
+    },
+    {
+     "t": "8.5",
+     "pantalla": "Prepara reinicio de ropa.",
+     "sonido": "Fin de loop de audio."
+    },
+    {
+     "t": "9.0",
+     "pantalla": "Reinicio a cuadro 0.",
+     "sonido": "Loop fluido."
+    }
+   ],
+   "duracion_s": 9.0,
+   "loop": "Sí, empalma directamente volviendo a hacer caer el primer outfit al terminar el cuarto.",
+   "gancho": "Cuerpos exageradamente musculosos de futbolistas famosos vestidos con ropa urbana y estrambótica en cambios de 2 segundos.",
+   "dopamina": [
+    "Descubrimiento del outfit sorpresivo en t=1.0s",
+    "Humor por outfits inusuales (falda en Yamal)",
+    "Transición rápida cada 2 segundos",
+    "Estética saturada y alto contraste visual"
+   ],
+   "audio": "Track de reggaeton/funk brasileño de ritmo rápido con beats marcados en los cambios de prenda.",
+   "por_que_comentan": "Debaten quién vistió mejor, critican el outfit 1 de Yamal o eligen su número favorito (1-4).",
+   "assets_necesarios": [
+    "Fondo amarillo solido",
+    "PNG Ronaldo musculoso en calzoncillos",
+    "PNG Yamal musculoso en calzoncillos",
+    "PNGs recortados de outfits 1, 2, 3 y 4 (superiores e inferiores por separado)",
+    "Texto 'VS' y números 1-4",
+    "Track audio MP3"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 2,
+   "receta_para_programarlo": [
+    "1. Crear lienzo vertical 1080x1920 con fondo amarillo #FFD700.",
+    "2. Posicionar personajes estáticos a X=270 (Ronaldo) y X=810 (Yamal), Y=1100.",
+    "3. Cargar arrays de assets de ropa [Outfit1, Outfit2, Outfit3, Outfit4].",
+    "4. Para cada outfit: interpolar posición Y de -500 a Y_objetivo en 0.4s usando función de suavizado (EaseOut).",
+    "5. Mantener outfit visible 1.2s y ocultar instantáneamente antes del siguiente ciclo.",
+    "6. Renderizar video final a 30fps con MoviePy o OpenCV en Python."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Agregar contador de votos dinámico en pantalla según interactúa la ropa.",
+    "Incluir efectos de sonido 'swosh' y 'pop' en cada caída de prenda.",
+    "Añadir animación sutil de parpadeo o respiración en los personajes."
+   ]
+  }
+ },
+ {
+  "id": "6WrdLjZ1bDo",
+  "titulo": "Lamine Yamal vs Ronaldo Dressing Style ⚡🔥",
+  "vistas": 10787188,
+  "analisis": {
+   "nombre_formato": "Transformación por Etapas en Dueto PNG",
+   "mecanica": "Dos personajes alineados reciben objetos desde arriba que interactúan con su cuerpo (ducha, jabón, hamburguesas, pesas, cortadora de pelo, camisetas), cambiando su aspecto físico secuencialmente.",
+   "que_hace_el_espectador": "Mira la evolución visual, compara entre ambos personajes y anticipa el resultado final.",
+   "cuadro_0": "Fondo amarillo sólido (#FFFF00). Arriba: dos duchas plateadas con agua celeste/amarilla. Abajo: Lamine Yamal (izquierda) y Cristiano Ronaldo (derecha) musculosos y sin remera.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Duchas bajan sobre las cabezas de Yamal y Ronaldo.",
+     "sonido": "Música alegre / ritmo urbano"
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Caída de agua simulada sobre las cabezas de los personajes.",
+     "sonido": "Efecto de agua / ducha"
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Las duchas cubren los rostros por completo.",
+     "sonido": "Música ritmica"
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Las duchas bajan y desaparecen por la parte inferior.",
+     "sonido": "Efecto deslizamiento"
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Personajes limpios sin duchas.",
+     "sonido": "Música rítmica"
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Jabones verdes 'SOAP' aparecen sobre sus pechos.",
+     "sonido": "Efecto pop / jabón"
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Jabones generan espuma cubriendo sus torsos.",
+     "sonido": "Música rítmica"
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Espuma se distribuye sobre el cuerpo de ambos.",
+     "sonido": "Música rítmica"
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Jabones bajan y desaparecen.",
+     "sonido": "Efecto de deslizamiento"
+    },
+    {
+     "t": "4.5",
+     "pantalla": "Cuerpos cubiertos de espuma brillante.",
+     "sonido": "Música rítmica"
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Espuma desaparece dejando los torsos limpios.",
+     "sonido": "Música rítmica"
+    },
+    {
+     "t": "5.5",
+     "pantalla": "Transición limpia antes del siguiente objeto.",
+     "sonido": "Música rítmica"
+    },
+    {
+     "t": "6.0",
+     "pantalla": "Dos hamburguesas grandes caen desde arriba.",
+     "sonido": "Efecto de caída / impacto"
+    },
+    {
+     "t": "6.5",
+     "pantalla": "Hamburguesas se posicionan frente a las bocas.",
+     "sonido": "Efecto de mordisco"
+    },
+    {
+     "t": "7.0",
+     "pantalla": "Personajes engordan instantáneamente y aparecen mancuernas arriba.",
+     "sonido": "Efecto visual / cambio físico"
+    },
+    {
+     "t": "7.5",
+     "pantalla": "Mancuernas bajan hacia los hombros de las versiones obesas.",
+     "sonido": "Música rítmica"
+    },
+    {
+     "t": "8.0",
+     "pantalla": "Mancuernas tocan los cuerpos.",
+     "sonido": "Efecto metálico / golpe"
+    },
+    {
+     "t": "8.5",
+     "pantalla": "Mancuernas bajan y desaparecen.",
+     "sonido": "Efecto de deslizamiento"
+    },
+    {
+     "t": "9.0",
+     "pantalla": "Personajes vuelven a estar fit y sonrientes.",
+     "sonido": "Música rítmica"
+    },
+    {
+     "t": "9.5",
+     "pantalla": "Transición limpia.",
+     "sonido": "Música rítmica"
+    },
+    {
+     "t": "10.0",
+     "pantalla": "Dos cortadoras de pelo descienden desde arriba.",
+     "sonido": "Efecto de motor / zumbido"
+    },
+    {
+     "t": "10.5",
+     "pantalla": "Cortadoras se posicionan sobre la cabeza de cada uno.",
+     "sonido": "Zumbido de cortadora"
+    },
+    {
+     "t": "11.0",
+     "pantalla": "Cortadoras bajan recortando el cabello largo.",
+     "sonido": "Zumbido de cortadora"
+    },
+    {
+     "t": "11.5",
+     "pantalla": "Cortadoras pasan por el torso y bajan.",
+     "sonido": "Zumbido de cortadora"
+    },
+    {
+     "t": "12.0",
+     "pantalla": "Cortadoras desaparecen en la parte inferior.",
+     "sonido": "Música rítmica"
+    },
+    {
+     "t": "12.5",
+     "pantalla": "Aparecen con nuevo corte de pelo corto.",
+     "sonido": "Música rítmica"
+    },
+    {
+     "t": "13.0",
+     "pantalla": "Camisetas de España (Yamal) y Portugal (Ronaldo) caen desde arriba.",
+     "sonido": "Efecto de caída de tela"
+    },
+    {
+     "t": "13.5",
+     "pantalla": "Camisetas encajan en los cuerpos de los jugadores.",
+     "sonido": "Efecto de encaje / éxito"
+    },
+    {
+     "t": "14.0",
+     "pantalla": "Jugadores vestidos con sus camisetas de selección completas.",
+     "sonido": "Música final / remate"
+    },
+    {
+     "t": "14.5",
+     "pantalla": "Pose final completa de ambos futbolistas equipados.",
+     "sonido": "Música final"
+    },
+    {
+     "t": "15.0",
+     "pantalla": "Cierre de animación en posición final.",
+     "sonido": "Fin de track"
+    }
+   ],
+   "duracion_s": 15.0,
+   "loop": "No conecta perfectamente en loop continuo, pero la pose final permite reiniciar con las duchas bajando de nuevo.",
+   "gancho": "Aparición inmediata de dos figuras populares del fútbol en paralelo con elementos animados sobre fondo brillante.",
+   "dopamina": [
+    "Transformación física graciosa (engordar/adelgazar) al segundo 7",
+    "Cambio de look instantáneo con cortadora de pelo al segundo 12",
+    "Revelación final del uniforme de selección al segundo 14"
+   ],
+   "audio": "Pista musical urbana/remix de ritmo constante con efectos de sonido sincronizados (agua, mordiscos, cortadora, deslizamientos).",
+   "por_que_comentan": "Debaten quién quedó mejor, comparan a Yamal con Ronaldo o comentan sobre los cambios de look.",
+   "assets_necesarios": [
+    "Fondo amarillo #FFFF00",
+    "PNGs de Yamal (fit, gordo, cabello largo, cabello corto)",
+    "PNGs de Ronaldo (fit, gordo, cabello largo, cabello corto)",
+    "PNG duchas con agua",
+    "PNG jabón SOAP con espuma",
+    "PNG hamburguesa completa",
+    "PNG mancuernas",
+    "PNG cortadora de pelo",
+    "PNG camisetas de España y Portugal",
+    "Efectos de sonido (agua, comiendo, cortadora, swoosh)"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 2,
+   "receta_para_programarlo": [
+    "1. Crear lienzo vertical 1080x1920 con fondo amarillo sólido.",
+    "2. Definir dos columnas X fijas (X1=270px para Yamal, X2=810px para Ronaldo).",
+    "3. Cargar arrays de estados de personajes (sprites fit, gordo, pelo corto/largo).",
+    "4. Animación de caídas: interpolar posición Y de los props desde Y=-200 hasta Y=1920 en tiempos t específicos.",
+    "5. Intercambiar la imagen del personaje cuando el prop colisiona/pasa por su posición Y central.",
+    "6. Renderizar fotogramas a 30 fps usando OpenCV/MoviePy y superponer audio mix."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Agregar un marcador de puntos o 'estilo' sobre cada jugador que cambie dinámicamente según la prenda/transformación.",
+    "Incluir efectos visuales de partículas (destellos, rayos) en cada transformación clave.",
+    "Hacer el final interactivo pidiendo al usuario votar en comentarios cuál outfit gana."
+   ]
+  }
+ },
+ {
+  "id": "a-m9i3SUeqQ",
+  "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😮‍💨🔥 #viral #shorts #shortvideo #rona",
+  "vistas": 3801825,
+  "analisis": {
+   "nombre_formato": "Dressing Challenge / Match the Outfit",
+   "mecanica": "Dos figuras famosas (Yamal y Ronaldo) reciben prendas de vestir animadas que caen en capas desde la parte superior hasta completar diferentes outfits secuenciales numerados del 1 al 4.",
+   "que_hace_el_espectador": "Mira la transformación visual, compara cuál outfit le queda mejor a cada personaje y comenta su combinación favorita.",
+   "cuadro_0": "Fondo amarillo sólido. Arriba a la izquierda, lista vertical de números 1 a 4 en rojo. En el centro, Lamine Yamal (izquierda) y Cristiano Ronaldo (derecha) en pantalones cortos de fútbol sin camiseta. Caída inicial de pantalones de pijama rojos a cuadros.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Fondo amarillo con Yamal y Ronaldo sin camiseta. Caen pantalones a cuadros rojos.",
+     "sonido": "Música urbana / reggaeton acelerado con beat marcante."
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Pantalones a cuadros cubren las piernas. Aparecen remeras negras de Spider-Man descendiendo.",
+     "sonido": "Ritmo musical continuo."
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Remeras de Spider-Man sobre el pecho de ambos jugadores.",
+     "sonido": "Vocal 'Tranki tranki'."
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Outfits de Spider-Man colocados completamente.",
+     "sonido": "Beat musical en loop."
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Transición: desaparece outfit 1. Caen pantalones negros de vestir.",
+     "sonido": "Efecto de sonido de transición vocal."
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Pantalones negros se posicionan sobre los personajes.",
+     "sonido": "Beat musical continuo."
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Caen camisas elegolas blancas a rayas desde arriba.",
+     "sonido": "Vocal 'I ke fue'."
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Camisas elegantes se ajustan al torso de Yamal y Ronaldo.",
+     "sonido": "Ritmo musical activo."
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Outfit elegante completo visible por un instante.",
+     "sonido": "Beat en loop."
+    },
+    {
+     "t": "4.5",
+     "pantalla": "Desaparece outfit elegante. Caen pantalones holgados negros con zapatillas blancas.",
+     "sonido": "Transición musical corta."
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Pantalones y calzado se acomodan en la parte inferior.",
+     "sonido": "Beat de reggaeton continuo."
+    },
+    {
+     "t": "5.5",
+     "pantalla": "Caen sacos/cardigans grises sobre remera blanca.",
+     "sonido": "Vocal 'Doggystyle / Tranki'."
+    },
+    {
+     "t": "6.0",
+     "pantalla": "Outfit casual/streetwear ensamblado sobre ambos jugadores.",
+     "sonido": "Cierre de ciclo musical."
+    },
+    {
+     "t": "6.5",
+     "pantalla": "Reinicio rápido del ciclo de prendas.",
+     "sonido": "Música reinicia en loop."
+    }
+   ],
+   "duracion_s": 7,
+   "loop": "Sí, empalma de manera continua reiniciando la caída de ropa sobre las figuras base.",
+   "gancho": "Uso de dos futbolistas hiperfamosos en un formato visual rápido y satisfactorio de cambio de ropa estilo videojuego.",
+   "dopamina": [
+    "Animación fluida de encaje de prendas",
+    "Estética de cambio de outfit tipo GTA/videojuego",
+    "Comparación de estilo entre dos ídolos del fútbol"
+   ],
+   "audio": "Música estilo Guaracha / Reggaeton de ritmo rápido con efectos vocales recortados.",
+   "por_que_comentan": "Debaten cuál outfit se ve mejor, quién tiene más estilo o eligen un número del 1 al 4.",
+   "assets_necesarios": [
+    "PNG recortado de Lamine Yamal (pose frontal)",
+    "PNG recortado de Cristiano Ronaldo (pose frontal)",
+    "PNGs recortados de prendas (pantalones, camisetas, camisas, sacos, zapatillas)",
+    "Fondo amarillo HD",
+    "Textos numéricos 1-4",
+    "Pista de audio Guaracha/TikTok trend"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 2,
+   "receta_para_programarlo": [
+    "1. Crear lienzo de 1080x1920 con fondo amarillo (#FFFF00).",
+    "2. Posicionar las imágenes base fijas de los dos jugadores alineadas horizontalmente.",
+    "3. Definir array de objetos 'outfits' con capas superiores e inferiores en PNG.",
+    "4. Animar la propiedad Y de las prendas desde Y=-500 hasta la posición final del cuerpo usando interpolación lineal (0.3s).",
+    "5. Mantener visible cada outfit por 1.2s y alternar al siguiente ordenadamente.",
+    "6. Sincronizar las transiciones con los golpes de ritmo del audio cargado con MoviePy/OpenCV."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Agregar contador de votos flotante en pantalla para incentivar comentarios.",
+    "Incluir efectos sonoros (swoosh/pop) al encajar cada prenda.",
+    "Añadir una opción final absurda o divertida (ej. disfraz de superhéroe o vestido) para generar risa y share."
+   ]
+  }
  }
 ]
