@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-11",
+ "inicio": "2026-12-12",
  "grilla": [
   "14:00 cinta",
   "16:30 prueba",
@@ -14,6 +14,7 @@
   "slot",
   "escape",
   "split",
+  "eras",
   "celebridad"
  ],
  "podadas": {
@@ -45,20 +46,20 @@
  },
  "promovidas": {},
  "puntaje": {
-  "goles": 75.2,
-  "cinta": 245.1,
-  "rueda": 267.1,
-  "stop": 105.9,
-  "cabezas": 162.1,
+  "goles": 69.2,
+  "cinta": 241.5,
+  "rueda": 280.8,
+  "stop": 391.1,
+  "cabezas": 166.3,
+  "split": 151.5,
   "slot": 117.8,
   "dress": 271.4,
-  "escape": 123.8,
+  "escape": 124.3,
   "fitall": 98.0,
   "favorito": 122.7,
   "balon": 77.3,
   "circulo": 97.4,
   "vs": 126.6,
-  "split": 145.8,
   "anillos": 44.5,
   "penal": 74.7,
   "find": 30.2,
@@ -70,41 +71,41 @@
   "cano": 114.9,
   "cabeza": 136.5,
   "tridente": 73.2,
-  "plinko": 41.2,
-  "q20balon": 135.3
+  "plinko": 41.2
  },
  "motor": "cerebro",
  "slots": [
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "hora": "14:00",
-   "tipo": "cinta",
-   "serie_titulo": "Find Messi's real body 🛑🔥 Neymar or Yamal? #messi #neymar #yamal"
+   "tipo": "cinta"
   },
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "hora": "16:30",
+   "tipo": "eras"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "18:30",
+   "tipo": "split",
+   "serie_titulo": "Stop when the faces match! Neymar 🧩 #neymar"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "20:00",
    "tipo": "celebridad"
   },
   {
-   "fecha": "2026-12-11",
-   "hora": "18:30",
-   "tipo": "split"
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "20:00",
-   "tipo": "slot"
-  },
-  {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "hora": "21:30",
-   "tipo": "split"
+   "tipo": "split",
+   "serie_titulo": "Stop when the faces match! Neymar 🧩 #neymar"
   },
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "hora": "23:30",
-   "tipo": "escape"
+   "tipo": "slot"
   }
  ]
 }
