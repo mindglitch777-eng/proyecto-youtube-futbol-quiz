@@ -1,7 +1,11 @@
 {
- "hora": "2026-12-09T14:58-03:00",
- "ok": true,
- "problemas": [],
- "subidos_ahora": 0,
- "en_cola": []
+ "hora": "2026-12-09T22:01-03:00",
+ "ok": false,
+ "problemas": [
+  "s1211_06_vie11_2330_escape: frenado por el control de calidad (NO PASA: brillo del cuadro 0 ≥ 130; cara más grande ≥ 3 % de la pantalla en el cuadro 0; movimiento en el primer segundo ≥ 4; nunca más de 4 s sin un cambio gra)"
+ ],
+ "subidos_ahora": 5,
+ "en_cola": [
+  "s1211_06_vie11_2330_escape"
+ ]
 }
