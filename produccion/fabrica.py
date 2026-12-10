@@ -865,7 +865,7 @@ def guion_dressing(gid, rng, V, fecha):
     pasos = [{"n": rng.choice(de({"cuello"}))}, {"n": rng.choice(de({"ojos"}))}] + [{"n": m, "ok": False} for m in pelucas]   # reto: caen
                                                                                # pelucas de corrido, NINGUNA queda; el que mira pausa cuando calza
     return dict(id=gid, jugadores=[rng.choice(DRESS_TORSOS[a]), rng.choice(DRESS_TORSOS[b])], nombres=[nombre_de(a), nombre_de(b)],
-                pasos=pasos, fondo=list(rng.choice(DRESS_FONDOS)), musica=V.musica(rng), t_falla=1.0, cola=0.6, final=False)
+                pasos=pasos, fondo=list(rng.choice(DRESS_FONDOS)), musica=V.musica(rng), t_falla=1.0, cola=0.6, final=False, pelados=True)
 
 
 def guion_torre(gid, rng, V, fecha):

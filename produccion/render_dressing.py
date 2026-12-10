@@ -59,8 +59,62 @@ def _modelos():
     return det, lbf
 
 
+def pelar(im, p):
+    """10/12 (CEO: "probá pelados", como el viral de 31 M). Solo se tocan los píxeles que son PELO (lejos del color de la piel
+    de las mejillas en Lab): adentro del cráneo pasan a piel sombreada, afuera del cráneo se borran. La frente queda original,
+    así no hay línea de corte (el DRESS de noviembre pintaba todo desde las cejas)."""
+    a = np.asarray(im.getchannel("A"), np.float32)
+    rgb = np.asarray(im.convert("RGB"), np.float32)
+    h, w = a.shape
+    A = float(np.linalg.norm(p[16] - p[0])); cx = (p[0, 0] + p[16, 0]) / 2; cejas = float(p[17:27, 1].min())
+    parches = []
+    for k in (27, 28, 29):                                                      # tabique de la nariz: piel limpia (sin barba ni sombra)
+        x0, y0 = int(p[k, 0]), int(p[k, 1])
+        parches.append(rgb[y0 - 3:y0 + 3, x0 - 3:x0 + 3].reshape(-1, 3))
+    for k in (2, 14):
+        x0, y0 = int((p[k, 0] + p[30, 0]) / 2), int(p[k, 1] - A * 0.08)
+        parches.append(rgb[y0 - 3:y0 + 3, x0 - 3:x0 + 3].reshape(-1, 3))
+    piel = np.median(np.vstack(parches), 0)
+    lab = cv2.cvtColor(rgb.astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.float32)
+    lab_p = cv2.cvtColor(piel.reshape(1, 1, 3).astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.float32)[0, 0]
+    dist = np.sqrt(((lab[..., 1:] - lab_p[1:]) ** 2).sum(-1) + (1.0 * (lab[..., 0] - lab_p[0])).clip(-999, 0) ** 2
+                   + (0.5 * (lab[..., 0] - lab_p[0])).clip(0, 999) ** 2)                    # más oscuro, más claro (rubio) o de otro tono
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    sien = float((p[0, 1] + p[16, 1]) / 2)
+    rx, ry = A * 0.52, (sien - cejas) + A * 0.50                                  # el cráneo mide lo mismo que la cara en las sienes
+    cyk = sien                                                                    # sigue el contorno sin escalón
+    e = (np.abs((xx - cx) / rx) ** 2.6 + np.abs((yy - cyk) / ry) ** 2.6) ** (2 / 2.6)   # superelipse: tapa redonda, no huevo
+    arriba = yy < cejas - A * 0.02
+    pelo = (dist > 20) & arriba & (a > 40)
+    pelo = cv2.morphologyEx(pelo.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8)).astype(bool)
+    craneo = (e <= 1) & (yy < cyk)
+    ojos = float(p[36:48, 1].min())
+    patilla = pelo & (yy < ojos) & (np.abs(xx - cx) < A * 0.64)                # pelo de los costados hasta los ojos
+    pinta = ((pelo | ((a < 128) & arriba)) & craneo) | patilla                                # pelo o hueco adentro del cráneo → piel
+    luz = np.clip(1.06 - 0.22 * e - 0.08 * ((xx - cx + A * 0.15) / A) ** 2, 0.74, 1.1)
+    calva = piel[None, None, :] * 0.95 * luz[..., None]
+    calva += (np.exp(-(((xx - cx + A * 0.13) / (A * 0.17)) ** 2 + ((yy - (cyk - ry * 0.6)) / (A * 0.09)) ** 2)) * 34)[..., None]
+    calva += np.random.default_rng(0).normal(0, 2.2, calva.shape)
+    m = cv2.GaussianBlur(pinta.astype(np.float32), (0, 0), max(1.0, A * 0.018))
+    sube = np.clip((cejas - A * 0.22 - yy) / (A * 0.28), 0, 1) * craneo          # arriba de la frente siempre es cráneo (degradé largo)
+    m = np.maximum(m, cv2.GaussianBlur(sube.astype(np.float32), (0, 0), A * 0.03))[..., None]
+    out = rgb * (1 - m) + calva * m
+    alfa = a.copy()
+    alfa = np.maximum(alfa, m[..., 0] * 255)
+    # forma de la cabeza: cráneo ∪ cara ∪ orejas; el pelo que sobresale (arriba de la nariz y fuera de esa forma) se borra
+    cab = np.zeros((h, w), np.uint8)
+    cv2.fillConvexPoly(cab, cv2.convexHull(np.vstack([p[:17], [[p[16, 0], cyk], [p[0, 0], cyk]]]).astype(np.int32)), 1)
+    for sgn, k in ((-1, 0), (1, 16)):
+        cv2.ellipse(cab, (int(p[k, 0] + sgn * A * 0.06), int((cejas + p[33, 1]) / 2 + A * 0.06)), (int(A * 0.14), int(A * 0.30)), 0, 0, 360, 1, -1)
+    cab = (cab > 0) | (e <= 1.0)
+    borde = cv2.GaussianBlur(cab.astype(np.float32), (0, 0), 1.6)
+    zona = yy < p[30, 1]
+    alfa = np.where(zona, np.minimum(alfa, borde * 255), alfa)
+    return Image.fromarray(np.dstack([np.clip(out, 0, 255), alfa]).astype(np.uint8))
+
+
 @lru_cache(maxsize=16)
-def jugador(clave):
+def jugador(clave, pelado=False):
     """Recorte del crack escalado para que la cara mida CARA_A, recortado a la altura del pecho, + sus 68 puntos."""
     im = Image.open(REC / f"{clave}.png").convert("RGBA")
     det, lbf = _modelos()
@@ -74,11 +128,13 @@ def jugador(clave):
     p = np.asarray(pts[0], np.float32).reshape(-1, 2)[:68]
     s = CARA_A / float(np.linalg.norm(p[16] - p[0]))
     im = im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS); p = p * s
+    if pelado:
+        im = pelar(im, p)
     return im, p
 
 
-def colocar(ancho_mitad, cx_mitad, clave):
-    im, p = jugador(clave)
+def colocar(ancho_mitad, cx_mitad, clave, pelado=False):
+    im, p = jugador(clave, pelado)
     cx = (p[0, 0] + p[16, 0]) / 2
     dx = cx_mitad - cx
     dy = Y_MENTON - p[8, 1]                                                    # el torso sigue hasta abajo de la pantalla
@@ -142,7 +198,7 @@ def suave(u):
 
 
 def armar(g):
-    js = [colocar(W / 2, W * (0.26 + 0.48 * i), c) for i, c in enumerate(g["jugadores"])]
+    js = [colocar(W / 2, W * (0.26 + 0.48 * i), c, g.get("pelados", False)) for i, c in enumerate(g["jugadores"])]
     piezas = [[pieza(s["n"], j[2]) for j in js] for s in g["pasos"]]
     traba = [max((y + img.height) / VEL for img, (x, y) in pz) for pz in piezas]   # cuándo llega a su lugar cada accesorio
     return dict(js=js, piezas=piezas, traba=traba)
