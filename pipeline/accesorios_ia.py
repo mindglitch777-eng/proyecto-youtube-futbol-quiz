@@ -41,11 +41,11 @@ def generar(key, modelos, prompt):
     for m in modelos:
         for intento in range(2):
             try:
-                r = requests.post(f"{API}/models/{m}:generateContent?key={key}", timeout=300,
+                r = requests.post(f"{API}/models/{m}:generateContent?key={key}", timeout=90,
                                   json={"contents": [{"parts": [{"text": prompt}]}],
                                         "generationConfig": {"responseModalities": ["TEXT", "IMAGE"]}})
-            except requests.RequestException:
-                continue
+            except requests.RequestException as e:
+                print("  ", m, "sin respuesta:", type(e).__name__, flush=True); continue
             if r.status_code != 200:
                 print("  ", m, r.status_code, r.text[:160], flush=True)
                 if r.status_code in (400, 404, 403):
@@ -91,7 +91,7 @@ def main():
     pedido = json.loads((DIR / "pedido.json").read_text())
     ip = DIR / "indice.json"
     indice = json.loads(ip.read_text()) if ip.exists() else {}
-    modelos = modelos_imagen(key)
+    modelos = modelos_imagen(key)[:3]
     print("modelos de imagen:", modelos[:6], flush=True)
     from rembg import new_session
     sesion = new_session(os.environ.get("MODELO_FONDO", "birefnet-general"))
@@ -100,6 +100,7 @@ def main():
         n = it["n"]
         if (DIR / f"{n}.png").exists() and not it.get("rehacer"):
             continue
+        print("pidiendo", n, flush=True)
         prompt = ESTILO.format(cosa=it["prompt"])
         m, b = generar(key, modelos, prompt)
         if not b:
