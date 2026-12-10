@@ -29,7 +29,7 @@ def _con_ajustes(config):
     except Exception:
         return config
     c = copy.deepcopy(config)
-    fijos = {"cinta", "split"}
+    fijos = {"cinta", "split", "cabezas"}
     for k, v in (aj.get("topes") or {}).items():
         if k in c["pruebas"] and k not in fijos and c["pruebas"][k].get("listo") and isinstance(v, int) and not isinstance(v, bool) and 1 <= v <= 14:
             c["pruebas"][k]["max_semana"] = v
@@ -47,9 +47,9 @@ CONFIG = _con_ajustes(CONFIG)
 # 18/11 DECISIÓN DEL CEO: volvemos a 6 por día SOLO con lo que rinde muy bien. CONVEYOR (2 de 2 videos de 19-23 K) sale todos los
 # días; STOP ON YOUR FAVORITE (17 K) también; WHEEL y HEAD FIT (cansados) se turnan: un día cada uno. 3 lugares de prueba para lo
 # que rinde + estrenos de formatos nuevos (lo nuevo pega más: CONVEYOR, FAVORITE y HEAD FIT hicieron sus mejores números al debut).
-GRILLA = [("14:00", "cinta", None), ("16:30", "prueba", None), ("18:30", "split", None),
+GRILLA = [("14:00", "cinta", None), ("16:30", "cabezas", None), ("18:30", "split", None),
           ("20:00", "prueba", None), ("21:30", "split", None), ("23:30", "prueba", None)]   # 09/12 CEO (bloque A): CONVEYOR 1 (14:00, rinde el doble que a las 21:30), SPLIT FACE 2 por día; ESCAPE y HEAD FIT al cerebro   # 29/11 IA de YouTube: horarios EE. UU. (14-20 h) + Indonesia (21:30 y 23:30); CONVEYOR 2 por día, ESCAPE 1 por día   # 29/11 CEO: WHEEL deja de ser fijo (1,24x, se cansó); el cerebro elige   # WHEEL aguanta (mediana 7,3 K después del debut); HEAD FIT pasa a prueba   # 07/11: la noche rinde 4-7 veces más   # 06/11: HEAD FIT fijo (23.514 vistas en su 1.er video)
-FIJOS = {"cinta", "split"}                                                 # 29/11: WHEEL pasa a rotación                                         # 18/11: lugar fijo todos los días
+FIJOS = {"cinta", "split", "cabezas"}   # 10/12: HEAD FIT fijo (23 K de mediana, 2.º mejor; los estrenos lo dejaron en 0 el 11 y 12/12)                                                 # 29/11: WHEEL pasa a rotación                                         # 18/11: lugar fijo todos los días
 VARIANTES = {"cinta", "piernas", "slot"}
 # 15/11 (auditoría B2): FAMILIAS. El público se cansa de la MECÁNICA, no solo del formato: máximo 2 por familia por día.
 FAMILIAS = {"rueda": "WHEEL", "piernas": "WHEEL", "cinta": "WHEEL",

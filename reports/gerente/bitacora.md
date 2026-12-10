@@ -498,3 +498,7 @@ Pruebas: 41 escenarios OK + prueba de humo OK.
 - El 11/12 23:30 (ESCAPE) se frenó 3 veces por "video congelado", pero el video estaba bien: en ESCAPE solo se mueve la llave (diferencia 0,5 entre cuadros) y los 3 cuadros caían en la misma fase del loop. Ese día quedó con 5 videos.
 - Arreglo: 5 cuadros en tiempos que no coinciden con el loop, y "congelado" solo si la diferencia es < 0,25 (un video realmente congelado da ~0). La IA de control ahora ve 5 cuadros en vez de 3 (menos falsas alarmas tipo "no aparece la celebridad").
 - Se fabrica el ESCAPE faltante del 11/12 23:30 como extra.
+
+## 2026-12-10 · HEAD FIT vuelve a ser fijo (16:30)
+- Datos 01-08/12 a 48 h: SPLIT 26 K, HEAD FIT 23 K, CONVEYOR 12 K, ESCAPE 6 K, SLOT 5 K, GOALS 3 K. Los videos viven ~2 días (vida total = 1,04x lo de 48 h).
+- Con los dos estrenos (CELEBRITY y ERAS) el cerebro dejó a HEAD FIT en 0 el 11 y el 12/12. Ahora es fijo a las 16:30 (su mejor hora); quedan 2 lugares de prueba para estrenos y rotación.
