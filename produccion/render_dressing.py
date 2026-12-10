@@ -125,11 +125,14 @@ def falla(img, xy, k):
 
 
 # ---------------------------------------------------------------- tiempos
-def linea(g):
-    """[(paso, t0, t_fin, ok)] y duración. Los que calzan: t_paso; los que fallan: t_falla."""
+VEL = 2100                                       # px/s: todo cae a la misma velocidad (cruza la pantalla en ~1 s)
+
+
+def linea(g, A=None):
+    """[(paso, t0, t_fin, ok)] y duración. El siguiente arranca cuando el anterior ya se trabó (o va por la mitad, si no va)."""
     t, out = 0.0, []
     for k, s in enumerate(g["pasos"]):
-        d = g.get("t_paso", 1.0) if s.get("ok", True) else g.get("t_falla", 1.3)
+        d = (A["traba"][k] + 0.3 if A else g.get("t_paso", 0.95)) if s.get("ok", True) else g.get("t_falla", 0.75)
         out.append((k, t, t + d, s.get("ok", True))); t += d
     return out, t + g.get("cola", 1.6)
 
@@ -141,47 +144,36 @@ def suave(u):
 def armar(g):
     js = [colocar(W / 2, W * (0.26 + 0.48 * i), c) for i, c in enumerate(g["jugadores"])]
     piezas = [[pieza(s["n"], j[2]) for j in js] for s in g["pasos"]]
-    fallas = {k: [falla(*piezas[k][i], k) for i in range(2)] for k, s in enumerate(g["pasos"]) if not s.get("ok", True)}
-    return dict(js=js, piezas=piezas, fallas=fallas)
+    traba = [max((y + img.height) / VEL for img, (x, y) in pz) for pz in piezas]   # cuándo llega a su lugar cada accesorio
+    return dict(js=js, piezas=piezas, traba=traba)
 
 
 ORDEN = {"cuello": 0, "boca": 1, "ojos": 2, "cabeza": 3, "sombrero": 4}
 
 
 def cuadro(g, A, t, dur):
-    lin, _ = linea(g)
+    lin, _ = linea(g, A)
     im = Image.new("RGBA", (W, H), tuple(g.get("fondo", (255, 214, 0))) + (255,))
     for j_im, xy, _ in A["js"]:
         im.alpha_composite(j_im, xy)
     capas = []
-    for k, t0, t1, ok in lin:
-        lugar = ACC[g["pasos"][k]["n"]][0]
-        if t < t0:
-            continue
-        T_CAE = 0.42
+    for k, t0, t1, ok in lin:                                                  # 10/12 CEO: NADA frena ni "se sienta" mal:
+        lugar = ACC[g["pasos"][k]["n"]][0]                                     # todo cae de corrido atravesando el cuerpo; el que
+        if t < t0:                                                             # va se queda fijo al pasar por su lugar, el que no
+            continue                                                           # sigue de largo y desaparece por abajo (la gente pausa)
         for i in range(2):
             img, (x, y) = A["piezas"][k][i]
+            yc = -img.height + VEL * (t - t0)
             if ok:
-                if t < t0 + T_CAE:                                            # baja y frena en su lugar
-                    e = suave((t - t0) / T_CAE); y = -img.height + (y + img.height) * e
-                elif t < t0 + T_CAE + 0.12:                                   # rebotecito
-                    y += -10 * math.sin((t - t0 - T_CAE) / 0.12 * math.pi)
-                capas.append((ORDEN[lugar], img, x, y))
-            elif t < t1:
-                fimg, (fx, fyy) = A["fallas"][k][i]
-                if t < t0 + T_CAE:
-                    e = suave((t - t0) / T_CAE); capas.append((ORDEN[lugar], fimg, fx, -fimg.height + (fyy + fimg.height) * e))
-                elif t < t0 + 0.85:                                           # queda mal y tiembla
-                    capas.append((ORDEN[lugar], fimg, fx + 9 * math.sin((t - t0) * 70), fyy))
-                else:                                                         # se cae
-                    u = (t - t0 - 0.85) / max(0.05, t1 - t0 - 0.85)
-                    capas.append((ORDEN[lugar], fimg, fx, fyy + (H - fyy + 50) * u * u))
+                capas.append((ORDEN[lugar], img, x, min(y, yc)))
+            elif yc < H:
+                capas.append((ORDEN[lugar] + 10, img, x, yc))                    # el que pasa va por encima de todo
     # un accesorio que calzó en el paso 3 reemplaza (tapa) a las pelucas que fallaron: ya se fueron
     for _, img, x, y in sorted(capas, key=lambda c: c[0]):
         im.alpha_composite(img, (int(x), int(y)))
     d = ImageDraw.Draw(im)
-    puestos = [(k, g["pasos"][k]) for k, t0, _, ok in lin if ok and t >= t0 + 0.42]
-    actual = next(((k, ok, t0) for k, t0, t1, ok in lin if t0 <= t < t1), None)
+    puestos = [(k, g["pasos"][k]) for k, t0, _, ok in lin if ok and t >= t0 + A["traba"][k]]
+    actual = None
     filas = g.get("filas", 3)
     for r in range(filas):
         y = 120 + r * 112
@@ -218,7 +210,7 @@ def buzzer(d=0.35):
     return (s * np.exp(-t * 3)).astype(np.float32)
 
 
-def audio(g, dur):
+def audio(g, dur, A):
     sr = M.SR; n = int(dur * sr); fx = np.zeros(n, np.float32)
 
     def add(t0, sig, v=1.0):
@@ -226,13 +218,11 @@ def audio(g, dur):
         if sig is None or a >= n:
             return
         b = min(n, a + len(sig)); fx[a:b] += sig[: b - a] * v
-    lin, _ = linea(g)
+    lin, _ = linea(g, A)
     for k, t0, t1, ok in lin:
         add(t0, M.whoosh(0.4), 0.45)
         if ok:
-            add(t0 + 0.42, M.golpe(0.1), 0.6); add(t0 + 0.42, M.ding(0.5), 0.5)
-        else:
-            add(t0 + 0.45, buzzer(), 0.5)
+            add(t0 + A["traba"][k], M.golpe(0.1), 0.6); add(t0 + A["traba"][k], M.ding(0.5), 0.5)
     add(lin[-1][2] + 0.25, M.ding(0.9), 0.4)
     mu = P.musica(g, dur)
     return np.tanh((mu * 0.75 + fx) * 1.1) * 0.9, np.tanh(fx * 1.1) * 0.85
@@ -241,14 +231,14 @@ def audio(g, dur):
 def main(guion):
     g = json.loads(Path(guion).read_text())
     out = ROOT / "salida" / g["id"]; out.mkdir(parents=True, exist_ok=True)
-    A = armar(g); _, dur = linea(g)
+    A = armar(g); _, dur = linea(g, A)
     mudo = out / "mudo.mp4"
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                           "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", str(mudo)], stdin=subprocess.PIPE)
     for f in range(int(round(dur * FPS))):
         p.stdin.write(np.asarray(cuadro(g, A, f / FPS, dur), np.uint8).tobytes())
     p.stdin.close(); p.wait()
-    con, solo = audio(g, dur)
+    con, solo = audio(g, dur, A)
     M.mezclar(out, mudo, {"short.mp4": con, "short_solo_efectos.mp4": solo})
     print(out / "short.mp4", round(dur, 2), "s")
 

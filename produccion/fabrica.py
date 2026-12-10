@@ -867,7 +867,7 @@ def guion_dressing(gid, rng, V, fecha):
     malos = [m for m in malos if m != final][:rng.choice([2, 3])]
     pasos = [{"n": rng.choice(de({"cuello"}))}, {"n": rng.choice(de({"ojos"}))}] + [{"n": m, "ok": False} for m in malos] + [{"n": final}]
     return dict(id=gid, jugadores=[rng.choice(DRESS_TORSOS[a]), rng.choice(DRESS_TORSOS[b])], nombres=[nombre_de(a), nombre_de(b)],
-                pasos=pasos, fondo=list(rng.choice(DRESS_FONDOS)), musica=V.musica(rng), t_paso=1.0, t_falla=1.3, cola=1.6)
+                pasos=pasos, fondo=list(rng.choice(DRESS_FONDOS)), musica=V.musica(rng), t_falla=0.75, cola=1.6)
 
 
 def guion_torre(gid, rng, V, fecha):
