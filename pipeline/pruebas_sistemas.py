@@ -778,6 +778,10 @@ def parte_semanal_una_pagina():
     assert "Sin datos" in t and "#9" in t
     vd = {(hoy - timedelta(days=i)).isoformat(): 130000 for i in range(1, 8)}
     assert "Llegamos" in P.armar(hoy, vd, [], {}, {}, [], None)
+    olas = {"7d": {"familias": {"skills": dict(mediana=900000, mas_1M=50), "dress": dict(mediana=200000, mas_1M=15, top=[dict(titulo="Yamal vs Ronaldo Dressing", vistas=31e6)]),
+                                "stop": dict(mediana=33000, mas_1M=1)}}}
+    t = P.armar(hoy, vd, [], {}, {}, [], None, olas)
+    assert "Qué está pegando" in t and "dress" in t and "lo nuestro" in t and "skills" not in t and "## 6." in t, t
 
 
 # =====================================================================================================

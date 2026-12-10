@@ -35,12 +35,12 @@ LOOKS = ["corona", "anteojos", "payaso", "cowboy", "cuernos", "aureola", "cadena
 DIAS = ["lun", "mar", "mie", "jue", "vie", "sab", "dom"]
 HORAS = {"stopA": "09:00", "find": "13:00", "look": "17:00", "noche": "21:00"}   # hora de Argentina
 FORMATO = {"stop": "STOP", "find": "FIND", "look": "¿CUÁL LOOK?", "cabeza": "CATCH THE RIGHT HEAD", "plinko": "PLINKO GOAT",
-           "hoyo": "BALL TO THE HOLE", "dress": "DRESS UP", "torre": "BALL TOWER", "rueda": "WHEEL STOP", "piernas": "LEGS WHEEL", "favorito": "STOP ON YOUR FAVORITE", "escape": "STOP TO ESCAPE", "goles": "GOALS BY AGE", "cinta": "CONVEYOR STOP", "vs": "VS STOP", "cano": "SKILL STOP", "anillos": "FACE SPIN", "split": "SPLIT FACE", "eras": "ERAS WHEEL", "slot": "HEAD SLOT", "siuu": "SIUUU 67",
+           "hoyo": "BALL TO THE HOLE", "dress": "DRESS UP", "torre": "BALL TOWER", "rueda": "WHEEL STOP", "piernas": "LEGS WHEEL", "favorito": "STOP ON YOUR FAVORITE", "escape": "STOP TO ESCAPE", "goles": "GOALS BY AGE", "cinta": "CONVEYOR STOP", "vs": "VS STOP", "cano": "SKILL STOP", "anillos": "FACE SPIN", "split": "SPLIT FACE", "eras": "ERAS WHEEL", "dressing": "DRESSING CHALLENGE", "slot": "HEAD SLOT", "siuu": "SIUUU 67",
            "penal": "PENALTY 100", "balon": "BALLON D'OR 100%", "cabezas": "HEAD FIT", "fitall": "FIT ALL", "pared": "WALL BALANCE",
            "circulo": "GOAT CIRCLE", "trayectoria": "GUESS BY CAREER", "tridente": "TRIDENT €150M",
            "q20fichaje": "HIDDEN TRANSFER", "q20costo": "WHO COST MORE", "q20balon": "BALLON D'OR PICKS"}
 SCRIPT = {"stop": "render_stop.py", "find": "render_find_v2.py", "look": "render_look.py", "cabeza": "render_cabeza.py",
-          "plinko": "render_plinko.py", "rueda": "render_rueda.py", "piernas": "render_piernas.py", "favorito": "render_favorito.py", "escape": "render_escape.py", "goles": "render_goles.py", "cinta": "render_cinta.py", "vs": "render_vs.py", "cano": "render_cano.py", "anillos": "render_anillos.py", "split": "render_split.py", "eras": "render_eras.py", "slot": "render_slot.py", "siuu": "render_siuu.py",
+          "plinko": "render_plinko.py", "rueda": "render_rueda.py", "piernas": "render_piernas.py", "favorito": "render_favorito.py", "escape": "render_escape.py", "goles": "render_goles.py", "cinta": "render_cinta.py", "vs": "render_vs.py", "cano": "render_cano.py", "anillos": "render_anillos.py", "split": "render_split.py", "eras": "render_eras.py", "dressing": "render_dressing.py", "slot": "render_slot.py", "siuu": "render_siuu.py",
           "penal": "render_penal.py", "balon": "render_balon.py", "cabezas": "render_cabezas.py", "fitall": "render_fitall.py",
           "pared": "render_pared.py", "circulo": "render_circulo.py", "trayectoria": "render_trayectoria.py",
           "tridente": "render_tridente.py", "q20fichaje": "render_q20.py", "q20costo": "render_q20.py", "q20balon": "render_q20.py",
@@ -59,6 +59,8 @@ for _k, _s in SPECS.items():
 
 TIT_DRESS = ["Pause when it fits 😂 {a} & {b} drip challenge", "Dress them up 😎 Can you stop at the right time? {a} & {b}",
              "Make {a} and {b} DRIP 🥶 Pause it!", "{a} & {b} bald edition 😂 Pause to dress them", "Stop it when it fits 🛑😂 {a} vs {b}"]
+TIT_DRESSING = ["{a} vs {b} Dressing Challenge 😱🔥", "{a} vs {b} 👑 Who wears it better? Dressing Challenge",
+                "Dressing Challenge: {a} vs {b} 😂🔥 Who won?", "{a} vs {b} drip check 💎😱 Dressing Challenge"]
 TIT_TORRE = ["Whose country is this? 🏳️ {a}, {b} or {c} 👇", "Guess the flag before it's revealed 😳 {a}, {b} or {c}?",
              "Satisfying ball tower ⚽ whose country? {a}, {b} or {c}", "Only real fans get this 🤯 {a}, {b} or {c}?",
              "Wait for the colors... 👀 {a}, {b} or {c}?"]
@@ -840,6 +842,35 @@ def guion_dress(gid, rng, V, fecha):
                 items=[{"n": "anteojos", "ok": True}] + medio + [pelo], t_item=1.0, t_cae=0.5, cola=0.3, escala=1.25, estilo="muzam")
 
 
+# 10/12 DRESSING (apuesta 1 del CEO): fotos de frente revisadas a ojo (los lentes y pelucas se ubican con los 68 puntos de la cara)
+DRESS_TORSOS = {"lamine_yamal": ["lamine_yamal_0"], "cristiano_ronaldo": ["cristiano_ronaldo_0", "cristiano_ronaldo_14"],
+                "lionel_messi": ["lionel_messi_2"], "kylian_mbapp": ["kylian_mbapp_11"], "erling_haaland": ["erling_haaland_2"],
+                "neymar": ["neymar_2"], "vin_cius_j_nior": ["vin_cius_j_nior_13"]}
+DRESS_PARES = [("lamine_yamal", "cristiano_ronaldo")] * 5 + [("lionel_messi", "cristiano_ronaldo"), ("lamine_yamal", "lionel_messi"),
+               ("kylian_mbapp", "erling_haaland"), ("lamine_yamal", "kylian_mbapp"), ("cristiano_ronaldo", "kylian_mbapp"),
+               ("neymar", "vin_cius_j_nior")]                                  # los 5 virales de la semana son Yamal vs Ronaldo
+DRESS_FONDOS = [(255, 214, 0), (255, 214, 0), (168, 245, 106), (255, 170, 205), (120, 210, 255)]
+
+
+def guion_dressing(gid, rng, V, fecha):
+    import render_dressing as RD
+    hay = {p.stem for p in RD.IA.glob("*.png")}
+    de = lambda lugares: [n for n, (l, _, _) in RD.ACC.items() if l in lugares and n in hay]
+    ult = V.contadores.setdefault("dressing_ult", [])
+    pares = sorted(DRESS_PARES, key=lambda p: (ult[-4:].count("|".join(p)), rng.random()))
+    a, b = pares[0]
+    ult.append(f"{a}|{b}"); del ult[:-12]
+    if rng.random() < 0.5:
+        a, b = b, a
+    malos = de({"cabeza"}); rng.shuffle(malos)
+    buenos = [n for n in de({"sombrero", "cabeza"}) if n in ("corona", "durag", "panuelo_rastas", "gorra_hacia_atras", "gorro_vaquero")]
+    final = rng.choice(buenos) if buenos else malos.pop()
+    malos = [m for m in malos if m != final][:rng.choice([2, 3])]
+    pasos = [{"n": rng.choice(de({"cuello"}))}, {"n": rng.choice(de({"ojos"}))}] + [{"n": m, "ok": False} for m in malos] + [{"n": final}]
+    return dict(id=gid, jugadores=[rng.choice(DRESS_TORSOS[a]), rng.choice(DRESS_TORSOS[b])], nombres=[nombre_de(a), nombre_de(b)],
+                pasos=pasos, fondo=list(rng.choice(DRESS_FONDOS)), musica=V.musica(rng), t_paso=1.0, t_falla=1.3, cola=1.6)
+
+
 def guion_torre(gid, rng, V, fecha):
     import cartas
     import render_torre as RT
@@ -1000,6 +1031,14 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
                     + " #football #soccer #challenge #pausechallenge #shorts")
             fijado = "Be honest… how many did you stop on time? 😂"
             fotos = [FOTOS[c] for c in g["jugadores"]]; nombres = ns
+        elif tipo == "dressing":
+            g = guion_dressing(gid, rng, V, sl["fecha"])
+            ns = g["nombres"]
+            titulo = V.titulo("dressing", TIT_DRESSING, rng).format(a=ns[0], b=ns[1]) + " " + " ".join(tag(n) for n in ns)
+            desc = ("Who wears it better? 👑 Comment the winner 👇\n" + " ".join(tag(n) for n in ns)
+                    + " #football #dressingchallenge #shorts")
+            fijado = f"{ns[0]} or {ns[1]}? Who has the better drip 💎👇"
+            fotos = []; nombres = ns
         elif tipo == "torre":
             g = guion_torre(gid, rng, V, sl["fecha"])
             ns = g["nombres"]
