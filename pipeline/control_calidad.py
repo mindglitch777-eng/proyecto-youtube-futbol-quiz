@@ -54,7 +54,7 @@ def medir(ruta):
     try:
         import numpy as np
         from PIL import Image
-        for f in (0.0, 0.5, 0.9):
+        for f in (0.0, 0.23, 0.47, 0.71, 0.9):   # 10/12: 5 cuadros en tiempos que no caen en la misma fase del loop
             t = max(0.0, info["dur"] * f - (0 if f == 0 else 0.05))
             with tempfile.NamedTemporaryFile(suffix=".jpg") as tmp:
                 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.2f}", "-i", str(ruta), "-frames:v", "1", "-vf", "scale=540:960",

@@ -493,3 +493,8 @@ Pruebas: 41 escenarios OK + prueba de humo OK.
 
 ## 2026-12-09 · ERAS WHEEL aprobado (#27)
 - CEO: "sí a ERAS". Entra a la rotación con estreno asegurado 1 por día hasta el 16/12 (max 7/semana); se mide junto con CRACK VS CELEBRITY. Ya arranca lejos del acierto (arreglo de hoy). #25 y #4 cerrados por pedido del CEO (ya resueltos).
+
+## 2026-12-10 · Control de calidad: falsa alarma de "congelado" en ESCAPE
+- El 11/12 23:30 (ESCAPE) se frenó 3 veces por "video congelado", pero el video estaba bien: en ESCAPE solo se mueve la llave (diferencia 0,5 entre cuadros) y los 3 cuadros caían en la misma fase del loop. Ese día quedó con 5 videos.
+- Arreglo: 5 cuadros en tiempos que no coinciden con el loop, y "congelado" solo si la diferencia es < 0,25 (un video realmente congelado da ~0). La IA de control ahora ve 5 cuadros en vez de 3 (menos falsas alarmas tipo "no aparece la celebridad").
+- Se fabrica el ESCAPE faltante del 11/12 23:30 como extra.
