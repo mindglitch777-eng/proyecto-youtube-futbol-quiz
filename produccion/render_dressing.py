@@ -41,7 +41,7 @@ ACC = {
     "lentes_negros": ("ojos", 1.12, 0.5), "lentes_dorados": ("ojos", 1.15, 0.5), "lentes_corazon": ("ojos", 1.2, 0.5),
     "lentes_futuristas": ("ojos", 1.25, 0.5),
     "peluca_rosa": ("cabeza", 1.85, 0.30), "peluca_afro": ("cabeza", 2.3, 0.45), "peluca_anime": ("cabeza", 2.0, 0.40),
-    "peluca_rubia": ("cabeza", 1.95, 0.28), "peluca_violeta": ("cabeza", 1.7, 0.40), "panuelo_rastas": ("cabeza", 1.75, 0.22),
+    "peluca_rubia": ("cabeza", 1.95, 0.28), "peluca_roja": ("cabeza", 2.0, 0.40), "peluca_morada": ("cabeza", 1.85, 0.30), "peluca_violeta": ("cabeza", 1.7, 0.40), "panuelo_rastas": ("cabeza", 1.75, 0.22),
     "corona": ("sombrero", 1.0, 0.92), "gorro_vaquero": ("sombrero", 2.0, 0.80), "gorra_hacia_atras": ("sombrero", 1.35, 0.80),
     "durag": ("cabeza", 1.45, 0.30), "bigote": ("boca", 0.62, 0.5),
 }
@@ -177,7 +177,7 @@ def cuadro(g, A, t, dur):
     filas = g.get("filas", 3)
     for r in range(filas):
         y = 120 + r * 112
-        P.texto(d, (78, y), f"{r + 1}.", 92, (255, 255, 255), 10)
+        d.text((78, y), f"{r + 1}", font=P.fuente(96), fill=(20, 150, 255), anchor="mm", stroke_width=10, stroke_fill=(255, 255, 255))
         if r < len(puestos):
             n = puestos[r][1]["n"]
             nom = NOMBRE_N.get(n, NOMBRE[ACC[n][0]])
@@ -186,7 +186,7 @@ def cuadro(g, A, t, dur):
             tilde(d, ok_x, y, 30, VERDE)
         elif r == len(puestos) and actual and not actual[1] and t - actual[2] > 0.42:
             cruz(d, 165, y, 30, ROJO)
-    if t >= lin[-1][2] + 0.25:                                                 # pose final: la pregunta para comentar
+    if g.get("final", True) and t >= lin[-1][2] + 0.25:                        # pose final (el viral no la tiene: corta seco)
         P.texto(d, (W / 2, 560), "WHO WEARS IT BETTER?", 72, (255, 255, 255), 10)
         for i, (j_im, xy, pp) in enumerate(A["js"]):
             P.texto(d, (int(W * (0.26 + 0.48 * i)), 665), g["nombres"][i].upper(), 70, (255, 255, 255), 9)
