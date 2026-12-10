@@ -1,6 +1,13 @@
 {
- "fecha": "2026-12-09 22:27",
+ "fecha": "2026-12-10 01:38",
  "tareas": [
+  {
+   "id": "alarma-36-2026-12-10",
+   "prioridad": 1,
+   "tipo": "ALARMA",
+   "que": "Alarma abierta hace más de 2 h: #36 ALERTA subida a YouTube. Diagnosticar la causa y arreglarla.",
+   "issue": 36
+  },
   {
    "id": "ceo_mecanicas_3011",
    "prioridad": 1,
@@ -39,7 +46,7 @@
    "que": "Construir e implementar el nuevo formato «FIFA Card Swap Meme», una ruleta rápida 2D donde las cartas de las estrellas alternan entre stats de bronce 67 y 99 GOAT para pausar."
   },
   {
-   "id": "recambio-2026-12-09",
+   "id": "recambio-2026-12-10",
    "prioridad": 3,
    "tipo": "RECAMBIO",
    "que": "Hay 2 formatos fuertes en rotación (split, cinta) y se cansan balon, goles, slot. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
