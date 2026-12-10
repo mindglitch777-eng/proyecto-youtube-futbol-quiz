@@ -22,6 +22,8 @@ import numpy as np
 import requests
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 CACHE = ROOT / "assets" / "voz"
 CACHE.mkdir(parents=True, exist_ok=True)
 MODELOS = os.environ.get("GEMINI_TTS_MODELS", "gemini-2.5-flash-preview-tts,gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts").split(",")

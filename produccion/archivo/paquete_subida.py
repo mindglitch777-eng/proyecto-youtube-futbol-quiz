@@ -5,6 +5,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 g = json.loads(Path(sys.argv[1]).read_text())
 cred = json.loads((ROOT / "assets/fotos/creditos.json").read_text())
 out = ROOT / "salida" / g["id"]

@@ -17,6 +17,8 @@ from PIL import Image
 import caras_find as CF
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 FRONT = json.loads((ROOT / "assets" / "fotos" / "frontales.json").read_text())
 
 

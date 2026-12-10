@@ -29,6 +29,8 @@ import render_plinko as P
 import render_rueda as R
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 W, H, FPS = 1080, 1920, 30
 BAR_Y, BAR_X0, BAR_X1 = 800, 90, 990
 UMBRAL = 0.88                         # |posición| desde la que la pelota está en la zona dorada (≈0,5 s por pasada)

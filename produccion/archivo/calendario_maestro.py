@@ -10,6 +10,8 @@ from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 DIAS = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
 
 # (id, motivo) en orden; las dos primeras van hoy y mañana por los eventos

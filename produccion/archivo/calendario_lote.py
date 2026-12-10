@@ -5,6 +5,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 lote = sys.argv[1]
 filas = []
 for g_path in sorted((ROOT / "guiones").glob(f"{lote}_*.json")):

@@ -23,6 +23,8 @@ import motor as M
 import render_plinko as P
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 W, H, FPS = 1080, 1920, 30
 FOTOS = json.loads((ROOT / "assets" / "fotos" / "frontales.json").read_text())
 CW, CH = 320, 300                      # carta

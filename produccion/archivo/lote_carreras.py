@@ -6,6 +6,8 @@ from pathlib import Path
 from render_carrera import lineas_voz
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 ORO, CIAN, BLANCO_, GRANATE = [255, 205, 70], [90, 210, 255], [245, 245, 245], [200, 30, 90]
 
 

@@ -25,6 +25,8 @@ import pelado as PE
 import render_plinko as P
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 W, H, FPS = 1080, 1920, 30
 FONDO = (255, 228, 0)
 ANCHO_B = 960

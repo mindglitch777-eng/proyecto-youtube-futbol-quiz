@@ -32,6 +32,8 @@ from voz_gemini import voces_guion  # noqa: E402
 from banderas import PAIS, png as bandera_png  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 FOTOS = ROOT / "assets" / "fotos"
 CX, CY, DIAM = 505, 1010, 720          # círculo central (corrido a la izquierda por los botones de Shorts)
 DIAM_S = 470                            # círculos de la revelación

@@ -17,6 +17,8 @@ import requests
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 KEY = os.environ.get("GEMINI_API_KEY")
 MODELS = ["gemini-3.5-flash", "gemini-3.6-flash", "gemini-flash-latest", "gemini-3.5-flash-lite"]
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"

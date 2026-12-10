@@ -24,6 +24,8 @@ import motor as M
 import render_stop as RS
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 W, H, FPS = 1080, 1920, 30
 F_TIT = str(ROOT / "assets" / "fuentes" / "ArchivoBlack-Regular.ttf")
 S, FX, FY = 800, 175, 420            # tamaño y posición de la cara

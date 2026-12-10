@@ -25,6 +25,8 @@ import motor as M
 import render_runner as RR
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 W, H, FPS = 1080, 1920, 30
 F_TIT = str(ROOT / "assets" / "fuentes" / "ArchivoBlack-Regular.ttf")
 F_NUM = str(ROOT / "assets" / "fuentes" / "Anton-Regular.ttf")

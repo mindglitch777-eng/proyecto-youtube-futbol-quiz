@@ -8,6 +8,8 @@ import cv2
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 sys.path.insert(0, str(ROOT))
 from fusion import Fusion  # noqa: E402
 

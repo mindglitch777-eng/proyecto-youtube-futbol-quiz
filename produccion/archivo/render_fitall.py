@@ -29,6 +29,8 @@ import render_plinko as P
 import render_rueda as RR
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 REC = ROOT / "assets" / "recortes"
 W, H, FPS = 1080, 1920, 30
 CARA = 128                    # 22/11: el tamaño de FIT ALL lo rediseña el Ingeniero (con 160 el anillo se salía de la pantalla)

@@ -23,6 +23,8 @@ import render_plinko as P
 import render_rueda as R
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 W, H, FPS = 1080, 1920, 30
 PISO = 1640
 ALTO = 760

@@ -19,6 +19,8 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 POSES = pd.read_csv(ROOT / "assets/poses.csv")
 
 # nombre corto en pantalla/voz -> nombre del pedido de fotos

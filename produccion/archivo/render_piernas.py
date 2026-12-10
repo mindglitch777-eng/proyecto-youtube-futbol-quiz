@@ -25,6 +25,8 @@ import render_plinko as P
 import render_rueda as RR
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 W, H, FPS = RR.W, RR.H, RR.FPS
 HUECO = 120
 ESCALA = 0.92

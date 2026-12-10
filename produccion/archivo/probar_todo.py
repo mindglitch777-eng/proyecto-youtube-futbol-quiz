@@ -13,6 +13,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 TRABAJOS = (
     [("render_copa_v2.py", f"copa_0{i}", f"copa_0{i}_v2", (40, 62)) for i in (1, 2, 3)]
     + [("render_ring_escape.py", f"ring_0{i}", f"ring_0{i}", (18, 40)) for i in (1, 2, 3)]

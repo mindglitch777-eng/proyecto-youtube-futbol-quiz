@@ -24,6 +24,8 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 FOTOS = ROOT / "assets" / "fotos"
 FUENTE = str(ROOT / "assets" / "fuentes" / "Anton-Regular.ttf")
 FUENTE2 = str(ROOT / "assets" / "fuentes" / "ArchivoBlack-Regular.ttf")

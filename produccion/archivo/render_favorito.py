@@ -24,6 +24,8 @@ import render_plinko as P
 import render_rueda as RR
 
 ROOT = Path(__file__).resolve().parent
+if ROOT.name == "archivo":                      # módulo archivado: los assets siguen en produccion/
+    ROOT = ROOT.parent
 W, H, FPS = RR.W, RR.H, RR.FPS
 D_CARA = 350                                      # 15/11 (CEO): caras GRANDES y bien visibles (antes cartas chicas)
 COLS = [W / 2 - 262, W / 2 + 262]

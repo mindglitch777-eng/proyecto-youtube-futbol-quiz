@@ -1,0 +1,32 @@
+name: Accesorios con IA (DRESSING)
+
+on:
+  push:
+    paths: [produccion/assets/dress_ia/pedido.json, pipeline/accesorios_ia.py]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: {group: accesorios-ia, cancel-in-progress: false}
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests pillow "rembg[cpu]"
+      - run: python pipeline/accesorios_ia.py
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add produccion/assets/dress_ia
+          git commit -m "Accesorios generados con IA (DRESSING)" || echo "nada nuevo"
+          for i in 1 2 3 4 5 6; do git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 7; done
