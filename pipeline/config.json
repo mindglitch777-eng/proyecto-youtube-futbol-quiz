@@ -266,6 +266,14 @@
    "max_semana": 7,
    "nota": "09/12 CEO: formato de la semana = CRACK VS CELEBRITY (viral 11,7 M 'Ronaldo vs MrBeast or Mbappé stop challenge'), en lugar de DRESSING. Primer formato del MOTOR POR SPEC (pipeline/formatos/celebridad.json): CONVEYOR con MrBeast / IShowSpeed / Khaby Lame en la cinta. Propuesta con muestra; entra con el sí del CEO (listo: true). 09/12: APROBADO por el CEO (#35, 'sí, aprobado'). Estreno hasta el 14/12 (lugares asegurados); después se mide y lo maneja la poda / el gerente. Celebridades: Khaby Lame (recortes PNG), MrBeast e IShowSpeed (recortes desde fotos libres de Wikimedia con crédito).",
    "estreno_hasta": "2026-12-14"
+  },
+  "dressing": {
+   "listo": true,
+   "max_semana": 3,
+   "tope_duro": true,
+   "prueba_videos": 3,
+   "estreno_hasta": "2026-12-14",
+   "nota": "10/12 CEO: 'sí a DRESSING pero en método de prueba: si en tres videos no consigue lo que necesitamos se va afuera'. Copia del viral Yamal vs Ronaldo (31 M): cadena y lentes quedan, cascada de pelucas que no frena, jugadores pelados. Prueba de 3 videos: si la mediana de los 3 a 48 h queda bajo la mediana del canal, se poda solo (e4_plan.podar)."
   }
  }
 }

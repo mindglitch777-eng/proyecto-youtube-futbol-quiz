@@ -55,7 +55,7 @@ VARIANTES = {"cinta", "piernas", "slot"}
 FAMILIAS = {"rueda": "WHEEL", "piernas": "WHEEL", "cinta": "WHEEL",
             "cabezas": "CABEZAS", "slot": "CABEZAS", "fitall": "CABEZAS",
             "favorito": "ELEGI", "circulo": "ELEGI",
-            "balon": "MOMENTO", "siuu": "MOMENTO", "penal": "MOMENTO", "vs": "DUELO", "dress": "MOMENTO", "escape": "ESCAPE", "cano": "SKILL", "goles": "STATS", "split": "SPLIT"}
+            "balon": "MOMENTO", "siuu": "MOMENTO", "penal": "MOMENTO", "vs": "DUELO", "dress": "MOMENTO", "escape": "ESCAPE", "cano": "SKILL", "goles": "STATS", "split": "SPLIT", "dressing": "DRESSING"}
 MAX_FAMILIA_DIA = 2
 # 15/11 (auditoría B1 + CEO: "arranquemos ya"): SEMANA DE VOLUMEN 16-22/11 (16 y 17 con extras): 8 videos por día. Los 2 lugares extra van SOLO a familias que ya dieron
 # videos de 10 K (WHEEL, CABEZAS, ELEGÍ). Se compara contra la semana de 6 (videos de 10 K por día y vistas por día).
@@ -122,6 +122,15 @@ def podar():
         if k in FIJOS or not v.get("listo"):
             continue
         xs = por.get(k, [])
+        n_ = v.get("prueba_videos")                                            # 10/12 CEO: "si en tres videos no consigue lo que necesitamos se va afuera"
+        if n_ and len(xs) >= n_ and not v.get("prueba_superada"):
+            if st.median(xs[:n_]) < med and k not in poda["podadas"]:
+                poda["podadas"][k] = dict(fecha=hoy.isoformat(), rinde=f"prueba de {n_}: {', '.join(f'{a:,}' for a in xs[:n_])} vs canal {int(med):,}",
+                                          videos=len(xs), prueba=True)
+                anotar(k, "afuera (prueba fallida)", poda["podadas"][k]["rinde"])
+            elif st.median(xs[:n_]) >= med:
+                poda.setdefault("pruebas_superadas", {})[k] = f"prueba de {n_}: mediana {int(st.median(xs[:n_])):,} vs canal {int(med):,}"
+            continue
         protegido = any(a >= 10_000 for a in xs[-4:]) or (v.get("protegido_hasta") or "") >= hoy.isoformat()   # 21/11: protección a mano (CEO)
         if k in poda["podadas"] and protegido:
             poda["podadas"].pop(k); anotar(k, "vuelve", f"tiene un video de {max(xs[-4:]):,} entre sus últimos 4 (protegido)")
@@ -157,6 +166,9 @@ def main(inicio=None, dias=7):
     inicio, dias = fechas(inicio, dias)
     poda, pts = podar()
     activas = [k for k, v in CONFIG["pruebas"].items() if v.get("listo") and k not in poda["podadas"]]
+    salidos = lambda k: sum(1 for p_ in cargar("publicados.json", []) if p_.get("tipo") == k and p_.get("video_id") and not p_.get("cancelado"))
+    activas = [k for k in activas if not (CONFIG["pruebas"][k].get("prueba_videos") and k not in poda.get("pruebas_superadas", {})
+                                          and salidos(k) >= CONFIG["pruebas"][k]["prueba_videos"])]   # prueba de N: no sale más hasta medirse
     promovidas = sorted([k for k in activas if k in poda["promovidas"]], key=lambda k: k in FIJOS)   # las que no tienen lugar fijo primero
     rng = random.Random(inicio.toordinal())
     usos = {k: 0 for k in activas}
