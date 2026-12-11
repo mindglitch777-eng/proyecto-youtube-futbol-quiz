@@ -65,6 +65,28 @@
    "base_vistas": 77340.0,
    "antes": 1.0,
    "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "Football Stop Challenge ⚽🛑 Only 1% can stop it 6️⃣7️⃣",
+   "valor": 2.0,
+   "motivo": "Gran desempeño acumulado con un ratio de 5.49x en 3 videos medidos.",
+   "fecha": "2026-12-11",
+   "origen": "gemini",
+   "base_vistas": 75931.0,
+   "antes": 1.0,
+   "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "Fit {n}'s head 🛑 Only 1% can",
+   "valor": 0.5,
+   "motivo": "Rendimiento deficiente registrado con un ratio de 0.43x en 3 videos medidos.",
+   "fecha": "2026-12-11",
+   "origen": "gemini",
+   "base_vistas": 75931.0,
+   "antes": 1.0,
+   "estado": "aplicada"
   }
  ],
  "ajustes": {
@@ -74,7 +96,9 @@
    "{n} vs {a} or {b} head slot 🎰🛑": 1.5,
    "{n} head fit challenge 😱 Pause it!": 1.5,
    "Fit {n}'s head 🎰 Only 1% hit the jackpot": 0.5,
-   "Stop the ball on your favorite player ⚽🛑 {a}, {b} or {c}?": 0.7
+   "Stop the ball on your favorite player ⚽🛑 {a}, {b} or {c}?": 0.7,
+   "Football Stop Challenge ⚽🛑 Only 1% can stop it 6️⃣7️⃣": 2.0,
+   "Fit {n}'s head 🛑 Only 1% can": 0.5
   },
   "topes": {},
   "pausadas": []
@@ -96,6 +120,14 @@
     "APLICADA peso_plantilla {n} head fit challenge 😱 Pause it! → 1.5 (Excelente rendimiento con ratio 2.67x en 3 videos medidos.)",
     "APLICADA peso_plantilla Fit {n}'s head 🎰 Only 1% hit the jackpot → 0.5 (Rendimiento flojo confirmado con ratio 0.47x en 3 videos medidos.)",
     "APLICADA peso_plantilla Stop the ball on your favorite player ⚽🛑 {a}, {b} or {c}? → 0.7 (Bajo desempeño constante con ratio 0.62x en 6 videos medidos.)"
+   ]
+  },
+  {
+   "fecha": "2026-12-11",
+   "notas": [
+    "Gemini: Subimos al máximo el peso de la plantilla de Stop Challenge 67 por su altísimo rendimiento (5.49x).\nReducimos el peso del título de Fit Head por bajo desempeño (0.43x).",
+    "APLICADA peso_plantilla Football Stop Challenge ⚽🛑 Only 1% can stop it 6️⃣7️⃣ → 2.0 (Gran desempeño acumulado con un ratio de 5.49x en 3 videos medidos.)",
+    "APLICADA peso_plantilla Fit {n}'s head 🛑 Only 1% can → 0.5 (Rendimiento deficiente registrado con un ratio de 0.43x en 3 videos medidos.)"
    ]
   }
  ]

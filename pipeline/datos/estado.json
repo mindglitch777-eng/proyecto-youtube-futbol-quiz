@@ -65,45 +65,45 @@
   },
   "rendimiento": {
    "estado": "ok",
-   "inicio": "2026-12-11T00:16:34+00:00",
+   "inicio": "2026-12-11T03:41:17+00:00",
    "resumen": {
-    "videos": 246,
-    "vistas_totales": 2305190,
+    "videos": 248,
+    "vistas_totales": 2315766,
     "por_formato": {
-     "cinta": "29 videos · mediana 7,207 · mejor 16,452",
-     "slot": "14 videos · mediana 3,304 · mejor 7,773",
-     "escape": "12 videos · mediana 4,165 · mejor 11,332",
-     "cabezas": "25 videos · mediana 4,781 · mejor 18,338",
-     "goles": "10 videos · mediana 3,352 · mejor 18,736",
-     "split": "3 videos · mediana 20,767 · mejor 28,694",
-     "rueda": "31 videos · mediana 2,411 · mejor 8,314",
-     "anillos": "4 videos · mediana 834 · mejor 2,595",
-     "vs": "3 videos · mediana 2,643 · mejor 3,478",
-     "favorito": "14 videos · mediana 2,498 · mejor 6,246",
-     "cano": "3 videos · mediana 567 · mejor 626",
-     "balon": "11 videos · mediana 625 · mejor 4,372",
-     "dress": "3 videos · mediana 1,919 · mejor 5,556",
-     "circulo": "6 videos · mediana 933 · mejor 4,386",
-     "penal": "2 videos · mediana 1,230 · mejor 1,903",
-     "piernas": "2 videos · mediana 946 · mejor 1,029",
-     "fitall": "10 videos · mediana 638 · mejor 5,685",
-     "q20balon": "3 videos · mediana 279 · mejor 430",
-     "stop": "38 videos · mediana 942 · mejor 6,931",
+     "split": "4 videos · mediana 19,372 · mejor 27,755",
+     "cinta": "29 videos · mediana 7,172 · mejor 16,065",
+     "slot": "14 videos · mediana 3,270 · mejor 7,681",
+     "escape": "12 videos · mediana 4,112 · mejor 11,082",
+     "cabezas": "25 videos · mediana 4,743 · mejor 17,944",
+     "goles": "10 videos · mediana 3,366 · mejor 18,649",
+     "rueda": "31 videos · mediana 2,405 · mejor 8,283",
+     "anillos": "4 videos · mediana 829 · mejor 2,581",
+     "vs": "3 videos · mediana 2,633 · mejor 3,462",
+     "favorito": "14 videos · mediana 2,485 · mejor 6,215",
+     "cano": "3 videos · mediana 564 · mejor 623",
+     "balon": "11 videos · mediana 623 · mejor 4,355",
+     "dress": "3 videos · mediana 1,912 · mejor 5,545",
+     "circulo": "6 videos · mediana 930 · mejor 4,370",
+     "penal": "2 videos · mediana 1,226 · mejor 1,897",
+     "piernas": "2 videos · mediana 942 · mejor 1,025",
+     "fitall": "10 videos · mediana 636 · mejor 5,670",
+     "q20balon": "3 videos · mediana 278 · mejor 429",
+     "stop": "38 videos · mediana 940 · mejor 6,918",
      "trayectoria": "1 videos · mediana 318 · mejor 318",
-     "q20costo": "1 videos · mediana 346 · mejor 346",
-     "find": "4 videos · mediana 614 · mejor 841",
+     "q20costo": "1 videos · mediana 345 · mejor 345",
+     "find": "4 videos · mediana 612 · mejor 840",
      "q20fichaje": "1 videos · mediana 49 · mejor 49",
-     "siuu": "1 videos · mediana 347 · mejor 347",
-     "tridente": "1 videos · mediana 422 · mejor 422",
-     "pared": "2 videos · mediana 445 · mejor 583",
-     "cabeza": "1 videos · mediana 373 · mejor 373",
-     "plinko": "1 videos · mediana 353 · mejor 353",
-     "ring": "1 videos · mediana 445 · mejor 445",
-     "otros": "2 videos · mediana 362 · mejor 469",
-     "carrera": "2 videos · mediana 342 · mejor 415"
+     "siuu": "1 videos · mediana 346 · mejor 346",
+     "tridente": "1 videos · mediana 421 · mejor 421",
+     "pared": "2 videos · mediana 444 · mejor 582",
+     "cabeza": "1 videos · mediana 372 · mejor 372",
+     "plinko": "1 videos · mediana 352 · mejor 352",
+     "ring": "1 videos · mediana 444 · mejor 444",
+     "otros": "2 videos · mediana 362 · mejor 468",
+     "carrera": "2 videos · mediana 342 · mejor 414"
     }
    },
-   "fin": "2026-12-11T00:16:35+00:00"
+   "fin": "2026-12-11T03:41:19+00:00"
   },
   "plan": {
    "estado": "ok",
@@ -147,20 +147,22 @@
    "fin": "2026-12-10T06:03:50+00:00"
   },
   "publicacion": {
-   "estado": "ok",
+   "estado": "error",
    "resumen": {
-    "subidos": 1,
-    "en_cola": 0,
+    "subidos": 2,
+    "en_cola": 1,
     "freno": null,
-    "errores": [],
-    "total_publicados": 312
+    "errores": [
+     "s1211_06_vie11_2330_escape: frenado por el control de calidad (NO PASA: brillo del cuadro 0 ≥ 130; cara más grande ≥ 3 % de la pantalla en el cuadro 0; movimiento en el primer segundo ≥ 4; nunca más de 4 s sin un cambio gra)"
+    ],
+    "total_publicados": 314
    },
-   "inicio": "2026-12-11T00:16:28+00:00",
-   "fin": "2026-12-11T00:16:30+00:00"
+   "inicio": "2026-12-11T03:41:11+00:00",
+   "fin": "2026-12-11T03:41:15+00:00"
   },
   "analytics": {
    "estado": "ok",
-   "fin": "2026-12-11T00:16:42+00:00",
+   "fin": "2026-12-11T03:41:55+00:00",
    "resumen": {
     "videos": 200,
     "por_formato": {
@@ -196,5 +198,5 @@
  },
  "publicados": [],
  "historial": [],
- "actualizado": "2026-12-11T00:16:42+00:00"
+ "actualizado": "2026-12-11T03:41:55+00:00"
 }
