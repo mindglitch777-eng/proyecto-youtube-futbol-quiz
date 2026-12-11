@@ -4129,6 +4129,16 @@
    [
     "erling_haaland_3",
     "3",
+    "lamine_yamal_0",
+    "neymar_2",
+    "vin_cius_j_nior_0",
+    "kylian_mbapp_0",
+    "cristiano_ronaldo_0",
+    "lionel_messi_0"
+   ],
+   [
+    "erling_haaland_3",
+    "3",
     "lionel_messi_0",
     "cristiano_ronaldo_0",
     "kylian_mbapp_0",
@@ -4584,6 +4594,16 @@
    [
     "lamine_yamal_10",
     "3",
+    "erling_haaland_1",
+    "lionel_messi_0",
+    "vin_cius_j_nior_3",
+    "neymar_2",
+    "cristiano_ronaldo_0",
+    "kylian_mbapp_0"
+   ],
+   [
+    "lamine_yamal_10",
+    "3",
     "lionel_messi_0",
     "kylian_mbapp_0",
     "cristiano_ronaldo_0",
@@ -5221,6 +5241,16 @@
     "erling_haaland_1",
     "lamine_yamal_0",
     "kylian_mbapp_0"
+   ],
+   [
+    "vin_cius_j_nior_14",
+    "3",
+    "erling_haaland_1",
+    "lionel_messi_0",
+    "cristiano_ronaldo_0",
+    "kylian_mbapp_0",
+    "neymar_2",
+    "lamine_yamal_0"
    ],
    [
     "vin_cius_j_nior_14",
@@ -6041,7 +6071,10 @@
   "trallallero_2",
   "bombardiro_0",
   "tung_tung_0",
-  "patapim_0"
+  "patapim_0",
+  "chipi_chapa_0",
+  "trallallero_1",
+  "trallallero_2"
  ],
  "titulos": {
   "plinko": [
@@ -6460,7 +6493,6 @@
    5
   ],
   "cabezas": [
-   1,
    0,
    2,
    0,
@@ -6559,7 +6591,8 @@
    3,
    4,
    5,
-   4
+   4,
+   5
   ],
   "circulo": [
    0,
@@ -6754,9 +6787,6 @@
   ],
   "cinta": [
    0,
-   1,
-   4,
-   0,
    6,
    7,
    5,
@@ -6852,7 +6882,10 @@
    0,
    2,
    1,
-   5
+   5,
+   6,
+   3,
+   1
   ],
   "favorito": [
    3,
@@ -7085,6 +7118,14 @@
   "eras": [
    1,
    3,
+   2,
+   0,
+   1,
+   3
+  ],
+  "dressing": [
+   1,
+   3,
    2
   ]
  },
@@ -7237,9 +7278,6 @@
    "kylian_mbapp_12"
   ],
   "cinta_ult": [
-   "erling_haaland_3",
-   "lionel_messi_3",
-   "cristiano_ronaldo_14",
    "neymar_1",
    "kylian_mbapp_12",
    "vin_cius_j_nior_14",
@@ -7248,7 +7286,10 @@
    "lionel_messi_3",
    "cristiano_ronaldo_14",
    "neymar_1",
-   "kylian_mbapp_12"
+   "kylian_mbapp_12",
+   "vin_cius_j_nior_14",
+   "lamine_yamal_10",
+   "erling_haaland_3"
   ],
   "favorito_ult": [
    "kylian_mbapp",
@@ -7265,7 +7306,6 @@
    "neymar"
   ],
   "fit_ult": [
-   "kylian_mbapp",
    "lionel_messi",
    "lamine_yamal",
    "kylian_mbapp",
@@ -7276,7 +7316,8 @@
    "cristiano_ronaldo",
    "lionel_messi",
    "kylian_mbapp",
-   "neymar"
+   "neymar",
+   "cristiano_ronaldo"
   ],
   "vs_ult": [
    "cristiano_ronaldo_14|kylian_mbapp_12",
@@ -7447,7 +7488,7 @@
   "limpio_rueda": 24,
   "limpio_balon": 9,
   "limpio_escape": 12,
-  "limpio_cinta": 54,
+  "limpio_cinta": 57,
   "limpio_favorito": 19,
   "limpio_vs": 9,
   "limpio_cano": 3,
@@ -7480,39 +7521,39 @@
    "estadio_6~calido",
    "estadio_0"
   ],
-  "limpio_cabezas": 33,
+  "limpio_cabezas": 34,
   "imp_slot": 3,
   "imp_favorito": 1,
   "imp_escape": 3,
   "imp_cinta": 3,
   "imp_anillos": 1,
   "split_ult": [
+   "neymar",
+   "lionel_messi",
    "lamine_yamal",
    "erling_haaland",
-   "neymar",
+   "vin_cius_j_nior",
    "cristiano_ronaldo",
    "kylian_mbapp",
-   "vin_cius_j_nior",
-   "lionel_messi",
-   "neymar",
    "lamine_yamal",
-   "vin_cius_j_nior",
+   "lionel_messi",
    "erling_haaland",
-   "kylian_mbapp"
+   "vin_cius_j_nior",
+   "cristiano_ronaldo"
   ],
   "split_fondo": [
-   "estadio_6",
-   "estadio_0~espejo",
-   "estadio_0~calido",
-   "estadio_6~espejo~calido",
-   "estadio_0~espejo",
-   "estadio_6",
    "estadio_0~calido",
    "estadio_0~espejo~calido",
    "estadio_6~espejo~frio",
    "estadio_0~espejo",
    "estadio_6~calido",
-   "estadio_0~calido"
+   "estadio_0~calido",
+   "estadio_6~espejo",
+   "estadio_6~espejo",
+   "estadio_0~espejo~calido",
+   "estadio_6~calido",
+   "estadio_0",
+   "estadio_6~espejo~calido"
   ],
   "celebridad_celeb": [
    "ishowspeed",
@@ -7525,17 +7566,31 @@
   "eras_ult": [
    "cristiano_ronaldo",
    "lionel_messi",
+   "neymar",
+   "cristiano_ronaldo",
+   "lionel_messi",
    "neymar"
   ],
   "eras_anios": [
    "cristiano_ronaldo:2018",
    "lionel_messi:2017",
-   "neymar:2013"
+   "neymar:2013",
+   "cristiano_ronaldo:2022",
+   "lionel_messi:2026",
+   "neymar:2014"
   ],
   "eras_fondo": [
    "estadio_0",
    "estadio_0~espejo~calido",
-   "estadio_6~calido"
+   "estadio_6~calido",
+   "estadio_6~espejo",
+   "estadio_6~espejo~calido",
+   "estadio_0~frio"
+  ],
+  "dressing_ult": [
+   "cristiano_ronaldo|kylian_mbapp",
+   "lamine_yamal|cristiano_ronaldo",
+   "lamine_yamal|kylian_mbapp"
   ]
  }
 }

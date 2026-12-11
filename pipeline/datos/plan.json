@@ -1,8 +1,8 @@
 {
- "inicio": "2026-12-12",
+ "inicio": "2026-12-13",
  "grilla": [
   "14:00 cinta",
-  "16:30 prueba",
+  "16:30 cabezas",
   "18:30 split",
   "20:00 prueba",
   "21:30 split",
@@ -15,7 +15,8 @@
   "escape",
   "split",
   "eras",
-  "celebridad"
+  "celebridad",
+  "dressing"
  ],
  "podadas": {
   "find": {
@@ -46,20 +47,20 @@
  },
  "promovidas": {},
  "puntaje": {
-  "goles": 69.2,
-  "cinta": 241.5,
-  "rueda": 280.8,
+  "goles": 64.4,
+  "cinta": 242.5,
+  "rueda": 280.9,
   "stop": 391.1,
-  "cabezas": 166.3,
-  "split": 151.5,
-  "slot": 117.8,
+  "cabezas": 168.8,
+  "split": 218.0,
+  "slot": 118.8,
   "dress": 271.4,
-  "escape": 124.3,
-  "fitall": 98.0,
-  "favorito": 122.7,
+  "escape": 125.4,
+  "fitall": 144.9,
+  "favorito": 122.8,
   "balon": 77.3,
   "circulo": 97.4,
-  "vs": 126.6,
+  "vs": 125.2,
   "anillos": 44.5,
   "penal": 74.7,
   "find": 30.2,
@@ -69,43 +70,41 @@
   "ring": 73.1,
   "carrera": 40.8,
   "cano": 114.9,
-  "cabeza": 136.5,
-  "tridente": 73.2,
-  "plinko": 41.2
+  "cabeza": 136.5
  },
  "motor": "cerebro",
  "slots": [
   {
-   "fecha": "2026-12-12",
+   "fecha": "2026-12-13",
    "hora": "14:00",
    "tipo": "cinta"
   },
   {
-   "fecha": "2026-12-12",
+   "fecha": "2026-12-13",
    "hora": "16:30",
-   "tipo": "eras"
+   "tipo": "cabezas"
   },
   {
-   "fecha": "2026-12-12",
+   "fecha": "2026-12-13",
    "hora": "18:30",
    "tipo": "split",
    "serie_titulo": "Stop when the faces match! Neymar 🧩 #neymar"
   },
   {
-   "fecha": "2026-12-12",
+   "fecha": "2026-12-13",
    "hora": "20:00",
-   "tipo": "celebridad"
+   "tipo": "dressing"
   },
   {
-   "fecha": "2026-12-12",
+   "fecha": "2026-12-13",
    "hora": "21:30",
    "tipo": "split",
    "serie_titulo": "Stop when the faces match! Neymar 🧩 #neymar"
   },
   {
-   "fecha": "2026-12-12",
+   "fecha": "2026-12-13",
    "hora": "23:30",
-   "tipo": "slot"
+   "tipo": "eras"
   }
  ]
 }
