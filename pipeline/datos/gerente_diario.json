@@ -87,6 +87,17 @@
    "base_vistas": 75931.0,
    "antes": 1.0,
    "estado": "aplicada"
+  },
+  {
+   "accion": "tope_semana",
+   "objetivo": "slot",
+   "valor": 2,
+   "motivo": "Reduzco el tope semanal de slot de 3 a 2 dado que su ratio bajó a 0.58x con 6 videos medidos.",
+   "fecha": "2026-12-12",
+   "origen": "gemini",
+   "base_vistas": 74653.0,
+   "antes": 3,
+   "estado": "aplicada"
   }
  ],
  "ajustes": {
@@ -100,7 +111,9 @@
    "Football Stop Challenge ⚽🛑 Only 1% can stop it 6️⃣7️⃣": 2.0,
    "Fit {n}'s head 🛑 Only 1% can": 0.5
   },
-  "topes": {},
+  "topes": {
+   "slot": 2
+  },
   "pausadas": []
  },
  "partes": [
@@ -128,6 +141,13 @@
     "Gemini: Subimos al máximo el peso de la plantilla de Stop Challenge 67 por su altísimo rendimiento (5.49x).\nReducimos el peso del título de Fit Head por bajo desempeño (0.43x).",
     "APLICADA peso_plantilla Football Stop Challenge ⚽🛑 Only 1% can stop it 6️⃣7️⃣ → 2.0 (Gran desempeño acumulado con un ratio de 5.49x en 3 videos medidos.)",
     "APLICADA peso_plantilla Fit {n}'s head 🛑 Only 1% can → 0.5 (Rendimiento deficiente registrado con un ratio de 0.43x en 3 videos medidos.)"
+   ]
+  },
+  {
+   "fecha": "2026-12-12",
+   "notas": [
+    "Gemini: Buenas. Hoy bajamos la frecuencia semanal del formato slot de 3 a 2 porque su rendimiento cayó a 0,58x en 6 videos.\nSeguimos monitoreando los demás formatos y plantillas sin forzar cambios innecesarios.",
+    "APLICADA tope_semana slot → 2 (Reduzco el tope semanal de slot de 3 a 2 dado que su ratio bajó a 0.58x con 6 videos medidos.)"
    ]
   }
  ]
