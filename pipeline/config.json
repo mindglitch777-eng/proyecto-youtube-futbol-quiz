@@ -223,7 +223,8 @@
  },
  "pruebas": {
   "cabezas": {
-   "listo": true
+   "listo": true,
+   "nota": "12/12 CEO: 2 por día (16:30 y 21:30), mediana 23 K, el mejor formato. Si se cansa como SPLIT, vuelve a 1."
   },
   "cinta": {
    "listo": true,
@@ -244,15 +245,15 @@
    "nota": "18/11 pedido del CEO (formatos nuevos ya, más difíciles). Estreno: 3 lugares asegurados la 1.ª semana."
   },
   "goles": {
-   "listo": true,
+   "listo": false,
    "max_semana": 2,
-   "nota": "19/11 pedido del CEO (idea de la investigación 2.0: un video así hizo 6,45 M). Carrera de goles REALES por edad (Wikipedia) con la línea del año y burbujas +N. Sistema dinámico: goles_catalogo.py (60 escenarios: grupos × estadísticas × 'a la misma edad'), nunca repite hasta agotar el catálogo; varía paleta, música original y ritmo. ~60-70 s. 09/12 CEO (bloque A): máx. 2 por semana (tope duro), nunca a las 23:30: rinde 2-4 K y 77-82 % visto.",
+   "nota": "19/11 pedido del CEO (idea de la investigación 2.0: un video así hizo 6,45 M). Carrera de goles REALES por edad (Wikipedia) con la línea del año y burbujas +N. Sistema dinámico: goles_catalogo.py (60 escenarios: grupos × estadísticas × 'a la misma edad'), nunca repite hasta agotar el catálogo; varía paleta, música original y ritmo. ~60-70 s. 09/12 CEO (bloque A): máx. 2 por semana (tope duro), nunca a las 23:30: rinde 2-4 K y 77-82 % visto. 12/12 CEO: 'sacá GOLES' (mediana 2,3 K del 04 al 12/12, lo más flojo de la grilla).",
    "tope_duro": true
   },
   "split": {
    "listo": true,
-   "max_semana": 14,
-   "nota": "30/11 encargo del CEO (brief_mecanicas_nuevas.md, mecánica 1; Goal Clash 21 M): 4 filas, mitad izquierda de la cara fija y la derecha en un carrusel; las 4 coinciden una vez por loop. Reglas V2. Propuesta con prototipo; entra cuando el CEO apruebe. 02/12: APROBADO por el CEO (#20, 'Aprobado'); 3 filas grandes; estreno hasta el 10/12 (3 lugares asegurados). 09/12 CEO (bloque A): 2 por día fijos (18:30 y 21:30): 25,6 K · 19,8 K · 11,3 K, el mejor estreno del canal.",
+   "max_semana": 7,
+   "nota": "30/11 encargo del CEO (brief_mecanicas_nuevas.md, mecánica 1; Goal Clash 21 M): 4 filas, mitad izquierda de la cara fija y la derecha en un carrusel; las 4 coinciden una vez por loop. Reglas V2. Propuesta con prototipo; entra cuando el CEO apruebe. 02/12: APROBADO por el CEO (#20, 'Aprobado'); 3 filas grandes; estreno hasta el 10/12 (3 lugares asegurados). 09/12 CEO (bloque A): 2 por día fijos (18:30 y 21:30): 25,6 K · 19,8 K · 11,3 K, el mejor estreno del canal. 12/12 CEO: vuelve a 1 por día (18:30): con 2 por día cayó de 21-29 K a 1,3-7 K; el lugar de las 21:30 pasa a HEAD FIT.",
    "estreno_hasta": "2026-12-10"
   },
   "eras": {
