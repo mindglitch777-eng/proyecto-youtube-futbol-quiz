@@ -1,29 +1,29 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "canales_seguidos": 80,
- "canales_nuevos": 31,
- "revisados": 219,
- "fuera_de_serie": 593,
+ "canales_nuevos": 27,
+ "revisados": 211,
+ "fuera_de_serie": 571,
  "interacciones": {
   "comentar": {
-   "videos": 78,
-   "mediana": 2240340
+   "videos": 70,
+   "mediana": 2312273
   },
   "ninguna": {
-   "videos": 33,
-   "mediana": 2352852
+   "videos": 31,
+   "mediana": 2284585
   },
   "elegir": {
    "videos": 14,
    "mediana": 2185741
   },
-  "pausar": {
-   "videos": 4,
-   "mediana": 1716415
-  },
   "adivinar": {
-   "videos": 3,
-   "mediana": 1258771
+   "videos": 5,
+   "mediana": 1624946
+  },
+  "pausar": {
+   "videos": 1,
+   "mediana": 1222866
   }
  },
  "ideas": [
@@ -165,26 +165,26 @@
    "idea_para_nosotros": "Hacer una ruleta rápida de accesorios donde el espectador deba pausar en el segundo exacto para armar el 'look perfecto' de Mbappé vs Haaland."
   },
   {
-   "id": "jEdAC8IMgPs",
-   "canal": "Its Tenu",
-   "subs": 20700,
-   "nuevo": true,
-   "vistas": 10093481,
-   "ratio": 165.4,
-   "puntaje": 44.37,
-   "nombre_formato": "Player Customizer Challenge",
-   "mecanica": "Cristiano Ronaldo y Lamine Yamal son vestidos por etapas agregando cadenas, gafas y peinados. En la última fase se prueban varios cabellos graciosos hasta encajar el definitivo.",
-   "primer_segundo": "Aparecen Ronaldo y Yamal calvos mientras bajan cadenas de oro y un contador de 3 pasos.",
-   "por_que_engancha": "El humor absurdo y la curiosidad visual de ver a futbolistas de élite con looks ridículos.",
+   "id": "Elc8MCiIZ9E",
+   "canal": "HM Fun Fact ",
+   "subs": 11700,
+   "nuevo": false,
+   "vistas": 8351811,
+   "ratio": 179.9,
+   "puntaje": 45.1,
+   "nombre_formato": "Glow Up Transformation",
+   "mecanica": "Lamine Yamal y Cristiano Ronaldo arrancan fuera de forma y atraviesan 4 etapas animadas (ducha, higiene, gym y corte de pelo) hasta quedar fit. Al final reciben las camisetas de sus selecciones nacionales.",
+   "primer_segundo": "Se ve a Yamal y Ronaldo obesos bajo unas duchas y una lista numerada del 1 al 4.",
+   "por_que_engancha": "Genera curiosidad y satisfacción humorística al ver la transformación progresiva de dos superestrellas del fútbol.",
    "interaccion": "elegir",
    "jugadores": [
-    "Cristiano Ronaldo",
-    "Lamine Yamal"
+    "Lamine Yamal",
+    "Cristiano Ronaldo"
    ],
    "usa_clips_reales": false,
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Un reto de pausar en 7 segundos para armar el outfit legendario de un crack (Messi vs Ronaldo) antes de que la animación le ponga un peinado ridículo."
+   "idea_para_nosotros": "Crear un duelo interactivo 'Fit or Fat' donde el usuario debe pausar en el segundo exacto para dejar a Yamal o Ronaldo en su versión muscular con la camiseta correcta."
   },
   {
    "id": "3MrxnHf-0gs",
@@ -254,6 +254,34 @@
    "idea_para_nosotros": "Crear un reto donde dos superestrellas van cambiando a toda velocidad de camisetas históricas y el usuario debe pausar el Short justo cuando ambas camisetas coincidan con sus equipos reales."
   },
   {
+   "id": "T1MPN5pJisY",
+   "canal": "pzhfootball",
+   "subs": 12200,
+   "nuevo": true,
+   "vistas": 4161247,
+   "ratio": 104.8,
+   "puntaje": 40.41,
+   "nombre_formato": "Player Face Mashup Challenge",
+   "mecanica": "Un presentador muestra en una laptop rostros de futbolistas fusionados con Inteligencia Artificial. Mbappé intenta identificar cuáles son los dos jugadores famosos que componen cada imagen.",
+   "primer_segundo": "Se ve la imagen mashup de Haaland y Lewandowski en la laptop mientras Mbappé la analiza con el texto 'THAT?'.",
+   "por_que_engancha": "Reta la percepción del espectador desafiándolo a descifrar la combinación de caras famosas antes que una estrella profesional.",
+   "interaccion": "adivinar",
+   "jugadores": [
+    "Kylian Mbappé",
+    "Erling Haaland",
+    "Robert Lewandowski",
+    "Thierry Henry",
+    "Zlatan Ibrahimović",
+    "Lionel Messi",
+    "N'Golo Kanté",
+    "Bukayo Saka"
+   ],
+   "usa_clips_reales": true,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Generar imágenes fusionadas 2D entre dos leyendas del fútbol y crear un minijuego de animación donde las caras cambian rápidamente; el usuario debe pausar el video para adivinar y comprobar si la combinación elegida es correcta."
+  },
+  {
    "id": "hdz1FS7uMJY",
    "canal": "Minmoy sport T.M",
    "subs": 6800,
@@ -281,27 +309,6 @@
    "idea_para_nosotros": "Crear una ruleta rápida donde el usuario debe pausar en el jugador que logrará la revancha perfecta (ej. Mbappé vs Arsenal o Yamal vs Man City) para acumular puntos de predicción."
   },
   {
-   "id": "O05seTJExBI",
-   "canal": "GoalOrvion",
-   "subs": 4200,
-   "nuevo": true,
-   "vistas": 1878353,
-   "ratio": 40.6,
-   "puntaje": 40.21,
-   "nombre_formato": "Body Match Roulette",
-   "mecanica": "Un círculo de torsos de Cristiano Ronaldo con distintas expresiones gira en el cielo sobre un cuerpo estático. Cada recorte desciende en secuencia buscando encajar perfectamente en el cuerpo vacío.",
-   "primer_segundo": "Un círculo de torsos de Cristiano Ronaldo girando rápidamente sobre un cuerpo decapitado de Al-Nassr.",
-   "por_que_engancha": "El movimiento giratorio continuo y la satisfacción visual de intentar congelar el encaje exacto.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Cristiano Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Crear una ruleta circular con cabezas de varias superestrellas (Messi, Ronaldo, Haaland, Vinicius) girando sobre un cuerpo legendario con el reto 'Pause to assemble the right GOAT'."
-  },
-  {
    "id": "RkgopqPsfEw",
    "canal": "ROCK FCC",
    "subs": 54800,
@@ -324,6 +331,28 @@
    "idea_para_nosotros": "Hacer un duelo directo estilo 1v1 donde el espectador deba pausar para elegir qué carta prefiera llevarse a su equipo ideal."
   },
   {
+   "id": "a-m9i3SUeqQ",
+   "canal": "Rono",
+   "subs": 38400,
+   "nuevo": true,
+   "vistas": 6555661,
+   "ratio": 74.1,
+   "puntaje": 37.4,
+   "nombre_formato": "Outfit Dressing Challenge",
+   "mecanica": "Dos futbolistas famosos prueban distintos outfits numerados del 1 al 4 que se deslizan verticalmente sobre sus cuerpos. Las prendas van cayendo por capas (pantalones, camisetas, calzado) mostrando diferentes estilos.",
+   "primer_segundo": "Se ve a Lamine Yamal y Cristiano Ronaldo en torso desnudo con los números 1-4 a la izquierda mientras caen los primeros pantalones.",
+   "por_que_engancha": "Curiosidad y entretenimiento visual al ver a estrellas del fútbol vestidas con ropa urbana o extravagante en formato de juego.",
+   "interaccion": "elegir",
+   "jugadores": [
+    "Lamine Yamal",
+    "Cristiano Ronaldo"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer un desafío de ruleta rápida de outfits sobre dos astros donde las prendas bajan a gran velocidad y el usuario deba pausar en el momento justo para completar el mejor look."
+  },
+  {
    "id": "-na3vGiUtBM",
    "canal": "FootyMorph ",
    "subs": 26800,
@@ -344,100 +373,78 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Hacer un 'Style Matcher' en bucle rápido donde la ropa desfile como ruleta sobre las fotos de Ronaldo y Messi; el usuario debe pausar el video justo cuando la camiseta icónica encaje perfecto en el jugador correcto."
-  },
-  {
-   "id": "NlkSU3oEEWw",
-   "canal": "VsFootSoc ",
-   "subs": 2150,
-   "nuevo": true,
-   "vistas": 2006003,
-   "ratio": 71.0,
-   "puntaje": 37.03,
-   "nombre_formato": "Glow Up Drop Animation",
-   "mecanica": "Dos personajes de fútbol sucios y con sobrepeso reciben íconos descendentes (bañera, mancuernas, camisetas) para transformar su cuerpo y vestimenta paso a paso. Primero fallan al ponerse camisetas equivocadas y luego se equipan con las camisetas correctas de sus respectivos equipos.",
-   "primer_segundo": "Dos personajes con sobrepeso cubiertos de barro bajo dos íconos de bañera en la parte superior.",
-   "por_que_engancha": "Genera curiosidad y satisfacción visual al ver la transformación progresiva (glow up) de los futbolistas.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Kylian Mbappé",
-    "Jude Bellingham"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Podemos crear un reto interactivo donde caigan diferentes ítems (botines, peinados, camisetas) en velocidad y el espectador deba pausar el video exactamente cuando el ícono correcto pase por el jugador para completarlo."
   }
  ],
  "sin_analizar": [
   {
-   "id": "r5U0gok7zSk",
-   "canal": "Goats Funny Team",
-   "vistas": 4706073,
-   "ratio": 74.0,
-   "titulo": "Mbappe is left in awe of Neymar’s ability to produce sounds #neymar #mbappe #funny #football #shorts"
-  },
-  {
-   "id": "hvJOFvcIvxQ",
-   "canal": "Goats Funny Team",
-   "vistas": 4664776,
-   "ratio": 73.3,
-   "titulo": "Can you guess what Neymar and Mbappé are doing with a Fanta bottle?  #funny  #neymar #mbappe"
-  },
-  {
-   "id": "j_fUnhJ_qeg",
-   "canal": "Nika Ashwild",
-   "vistas": 1345915,
-   "ratio": 102.9,
-   "titulo": "Don't Let Their Voices Become Yours | Kindness Over Cruel Words"
-  },
-  {
-   "id": "_3uiJxaRh4w",
-   "canal": "Nika Ashwild",
-   "vistas": 1248120,
-   "ratio": 95.5,
-   "titulo": "Curling Football Strike Over the Keeper's Dive"
-  },
-  {
-   "id": "ULGdjEJOVJU",
-   "canal": "Rutahe Creator ",
-   "vistas": 2764468,
-   "ratio": 66.7,
-   "titulo": "#football #duet #funny #comedy"
-  },
-  {
-   "id": "-OOYIu-z8pM",
-   "canal": "SMOLDER",
-   "vistas": 281996,
-   "ratio": 122.8,
-   "titulo": "Lamine & Ines❤️ #lamineyamal #lamine #lamineyamaledit #football #footballshorts #footballskills"
+   "id": "MfYm87NndZM",
+   "canal": "kesikfutboll",
+   "vistas": 9354272,
+   "ratio": 141.4,
+   "titulo": "Ranking The Funniest Arda Guler Memes"
   },
   {
    "id": "UvealVCKjXE",
    "canal": "kuchelfbl",
-   "vistas": 1490859,
-   "ratio": 233.1,
+   "vistas": 1578501,
+   "ratio": 246.0,
    "titulo": "That's the sound of Olise Pt. 2 🇫🇷🥷"
   },
   {
-   "id": "a-m9i3SUeqQ",
-   "canal": "Rono",
-   "vistas": 4344038,
-   "ratio": 44.5,
-   "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😮‍💨🔥 #viral #shorts #shortvideo #ronaldo #football"
+   "id": "mTHi6-v7bFU",
+   "canal": "CHI Media",
+   "vistas": 1554471,
+   "ratio": 228.5,
+   "titulo": "The Whole Stadium Laughed at Him, Until This Happened! #football #footballshorts #highlights #soccer"
   },
   {
-   "id": "FNgO-Whoq7s",
-   "canal": "Rutahe Creator ",
-   "vistas": 2156872,
-   "ratio": 52.0,
-   "titulo": "#challenge # #football #comedy #funny"
+   "id": "s6SMRRPAjF8",
+   "canal": "143Sstar",
+   "vistas": 3440829,
+   "ratio": 49.0,
+   "titulo": "Stop time in squid game ⏳ #shorts #babyduck"
   },
   {
-   "id": "311VbOc59zM",
-   "canal": "Rutahe Creator ",
-   "vistas": 2090357,
-   "ratio": 50.4,
-   "titulo": "#football #funny"
+   "id": "76K1VNKrao0",
+   "canal": "Ndiez Player",
+   "vistas": 4272478,
+   "ratio": 146.1,
+   "titulo": "Challenge football"
+  },
+  {
+   "id": "qyktceTh64U",
+   "canal": "Emmydino 10",
+   "vistas": 1433989,
+   "ratio": 183.7,
+   "titulo": "the art of….🪄🎩 #football #soccer #footballskills #footballshorts #viralvideo ##shorts"
+  },
+  {
+   "id": "xdpBdJnGxC0",
+   "canal": "RenderedForNoReason",
+   "vistas": 3134776,
+   "ratio": 44.4,
+   "titulo": "There's No Such Thing as Handball in Football 🖐️⚽ #shorts"
+  },
+  {
+   "id": "9fdZ2DwfXN0",
+   "canal": "Neroo",
+   "vistas": 2925933,
+   "ratio": 127.6,
+   "titulo": "Gareth bale x Free Kick Skills 🔥🤣🥅"
+  },
+  {
+   "id": "mVVMWTnnyYs",
+   "canal": "Bishwash 07",
+   "vistas": 600303,
+   "ratio": 225.4,
+   "titulo": "#football #soccer #mancity #erlinghaaland #challenge #ronaldovshaaland #funny"
+  },
+  {
+   "id": "2CO-7aGm51k",
+   "canal": "Boot Theory",
+   "vistas": 6459199,
+   "ratio": 94.8,
+   "titulo": "Ronaldo Stole The Goalkeeper’s Own Goal In EA FC 💀 #football #funny #soccer"
   }
  ]
 }
