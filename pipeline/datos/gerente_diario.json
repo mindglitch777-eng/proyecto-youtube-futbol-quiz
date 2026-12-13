@@ -9,7 +9,8 @@
    "origen": "gemini",
    "base_vistas": 78190.0,
    "antes": 1.0,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 78,190/día antes → 75,471/día después (x0.97)"
   },
   {
    "accion": "peso_plantilla",
@@ -20,7 +21,8 @@
    "origen": "gemini",
    "base_vistas": 78190.0,
    "antes": 1.0,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 78,190/día antes → 75,471/día después (x0.97)"
   },
   {
    "accion": "peso_plantilla",
@@ -31,7 +33,8 @@
    "origen": "gemini",
    "base_vistas": 78190.0,
    "antes": 1.0,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 78,190/día antes → 75,471/día después (x0.97)"
   },
   {
    "accion": "peso_plantilla",
@@ -98,6 +101,28 @@
    "base_vistas": 74653.0,
    "antes": 3,
    "estado": "aplicada"
+  },
+  {
+   "accion": "tope_semana",
+   "objetivo": "escape",
+   "valor": 5,
+   "motivo": "Buen rendimiento constante con ratio 1.4x en 6 videos medidos; sube de 4 a 5.",
+   "fecha": "2026-12-13",
+   "origen": "gemini",
+   "base_vistas": 75471.0,
+   "antes": 4,
+   "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "{a} vs {b} vs {c}: free your GOAT 🔑🛑",
+   "valor": 1.5,
+   "motivo": "Rendimiento sólido con ratio 1.77x en 5 videos medidos; se premia la plantilla.",
+   "fecha": "2026-12-13",
+   "origen": "gemini",
+   "base_vistas": 75471.0,
+   "antes": 1.0,
+   "estado": "aplicada"
   }
  ],
  "ajustes": {
@@ -109,10 +134,12 @@
    "Fit {n}'s head 🎰 Only 1% hit the jackpot": 0.5,
    "Stop the ball on your favorite player ⚽🛑 {a}, {b} or {c}?": 0.7,
    "Football Stop Challenge ⚽🛑 Only 1% can stop it 6️⃣7️⃣": 2.0,
-   "Fit {n}'s head 🛑 Only 1% can": 0.5
+   "Fit {n}'s head 🛑 Only 1% can": 0.5,
+   "{a} vs {b} vs {c}: free your GOAT 🔑🛑": 1.5
   },
   "topes": {
-   "slot": 2
+   "slot": 2,
+   "escape": 5
   },
   "pausadas": []
  },
@@ -148,6 +175,17 @@
    "notas": [
     "Gemini: Buenas. Hoy bajamos la frecuencia semanal del formato slot de 3 a 2 porque su rendimiento cayó a 0,58x en 6 videos.\nSeguimos monitoreando los demás formatos y plantillas sin forzar cambios innecesarios.",
     "APLICADA tope_semana slot → 2 (Reduzco el tope semanal de slot de 3 a 2 dado que su ratio bajó a 0.58x con 6 videos medidos.)"
+   ]
+  },
+  {
+   "fecha": "2026-12-13",
+   "notas": [
+    "confirmada peso_plantilla 99.9% WILL FAIL the FIT challenge 💀 {n} edition: canal 78,190/día antes → 75,471/día después (x0.97)",
+    "confirmada peso_plantilla {n} vs {a} or {b} stop challenge 🔥🛑: canal 78,190/día antes → 75,471/día después (x0.97)",
+    "confirmada peso_plantilla {n} vs {a} or {b} head slot 🎰🛑: canal 78,190/día antes → 75,471/día después (x0.97)",
+    "Gemini: Subimos el tope semanal de escape a 5 por sostener 1.4x en 6 videos y reforzamos la plantilla de GOAT a peso 1.5.\nNo tocamos slot hoy para respetar los 3 días de enfriamiento tras el ajuste de ayer.",
+    "APLICADA tope_semana escape → 5 (Buen rendimiento constante con ratio 1.4x en 6 videos medidos; sube de 4 a 5.)",
+    "APLICADA peso_plantilla {a} vs {b} vs {c}: free your GOAT 🔑🛑 → 1.5 (Rendimiento sólido con ratio 1.77x en 5 videos medidos; se premia la plantilla.)"
    ]
   }
  ]
