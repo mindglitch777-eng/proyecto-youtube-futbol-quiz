@@ -1,57 +1,32 @@
 {
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "canales_seguidos": 80,
  "canales_nuevos": 27,
- "revisados": 211,
- "fuera_de_serie": 571,
+ "revisados": 203,
+ "fuera_de_serie": 590,
  "interacciones": {
   "comentar": {
-   "videos": 70,
-   "mediana": 2312273
+   "videos": 61,
+   "mediana": 2349630
   },
   "ninguna": {
-   "videos": 31,
-   "mediana": 2284585
+   "videos": 29,
+   "mediana": 2352852
   },
   "elegir": {
-   "videos": 14,
-   "mediana": 2185741
+   "videos": 12,
+   "mediana": 2127917
   },
   "adivinar": {
    "videos": 5,
    "mediana": 1624946
   },
   "pausar": {
-   "videos": 1,
-   "mediana": 1222866
+   "videos": 2,
+   "mediana": 3728950
   }
  },
  "ideas": [
-  {
-   "id": "yxUz2y-EET0",
-   "canal": "b6rs9",
-   "subs": 1080,
-   "nuevo": false,
-   "vistas": 910119,
-   "ratio": 6276.7,
-   "puntaje": 60.76,
-   "nombre_formato": "Top 5 Goal Ranking",
-   "mecanica": "Muestra un ranking interactivo del Top 5 de mejores goles para el Mundial 2026. A medida que avanza el video, se va revelando progresivamente cada jugador desde el puesto 5 hasta descubrir el número 1.",
-   "primer_segundo": "Se ve una jugada de gol en primer plano con el título 'Top 5 World Cup 2026 Goals' y la lista del 1 al 5 vacía.",
-   "por_que_engancha": "Genera curiosidad y debate por descubrir quién ocupará el puesto número 1 y si la audiencia está de acuerdo con el ranking.",
-   "interaccion": "comentar",
-   "jugadores": [
-    "Erling Haaland",
-    "Kylian Mbappé",
-    "Lionel Messi",
-    "Harry Kane",
-    "Jovane Cabral"
-   ],
-   "usa_clips_reales": true,
-   "replicable_con_codigo": 4,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer un ranking top 5 animado en 2D donde el puesto #1 esté oculto detrás de un carrusel veloz de superestrellas para que el espectador tenga que pausar el video y descubrir su ganador."
-  },
   {
    "id": "X8TgsrvPQ44",
    "canal": "SAS Creation",
@@ -76,26 +51,28 @@
    "idea_para_nosotros": "Hacer un minijuego animado donde 3 estrellas suben una cinta de trofeos/goles y el usuario debe pausar el video en el momento exacto para darle la cinta más larga a su jugador favorito."
   },
   {
-   "id": "BVEpZBdNxRU",
-   "canal": "FootyEdits FC",
-   "subs": 48600,
+   "id": "ZRmsvcgkrqI",
+   "canal": "Sideline plus",
+   "subs": 6190,
    "nuevo": true,
-   "vistas": 20890402,
-   "ratio": 459.8,
-   "puntaje": 53.25,
-   "nombre_formato": "FIFA Card Swap Meme",
-   "mecanica": "Un jugador porta el dorsal 10 de Messi con una carta de 94 en pantalla, pero al cambiarse al dorsal 19 de Lamine Yamal su carta pasa a ser de bronce 67 como chiste. Juega con la expectativa del espectador sobre el nivel real y las cartas de EA FC.",
-   "primer_segundo": "Se ve a un jugador con dorsal 10 labeled 'L. Messi' y su carta de FIFA 94 RW.",
-   "por_que_engancha": "Combina el hype actual de la comparación Messi vs Lamine Yamal con humor visual y elementos de EA FC.",
-   "interaccion": "comentar",
+   "vistas": 6235035,
+   "ratio": 122.3,
+   "puntaje": 52.19,
+   "nombre_formato": "Face Slice Pause Challenge",
+   "mecanica": "La pantalla se divide en cuatro cuadrantes con fotos fijas de futbolistas a las que les falta una sección del rostro. Una pieza recortada se desplaza continuamente sobre cada hueco y el usuario debe pausar el video para hacerla encajar a la perfección.",
+   "primer_segundo": "Se lee el texto '99% fail' arriba sobre fondo rojo y se ven cuatro recuadros con Ronaldo, Paz, Olise y Raphinha con piezas faciales en movimiento.",
+   "por_que_engancha": "Genera compulsión por lograr la simetría perfecta y el reto inmediato de intentar pausar a tiempo.",
+   "interaccion": "pausar",
    "jugadores": [
-    "Lionel Messi",
-    "Lamine Yamal"
+    "Cristiano Ronaldo",
+    "Nico Paz",
+    "Michael Olise",
+    "Raphinha"
    ],
-   "usa_clips_reales": true,
+   "usa_clips_reales": false,
    "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Crear un juego animado 2D de ruleta rápida donde las cartas de Messi y Yamal alternan entre stats de bronce 67 y 99 GOAT, desafiando al usuario a pausar en la carta perfecta de 99."
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Mostrar tres delanteros de élite con una franja vacía en la cara y una barra con el recorte faltante oscilando a gran velocidad. El usuario debe elegir a su favorito y pausar justo cuando la cara quede 100% alineada."
   },
   {
    "id": "CY5eTD7VRHk",
@@ -141,28 +118,6 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Un 'Fast Pick' donde dos cartas animadas (ej. Messi vs CR7 o Barça vs Madrid) parpadean a 30 FPS y el usuario debe pausar exactamente para que el medidor decida su verdadera lealtad."
-  },
-  {
-   "id": "0d-DTrpoQaI",
-   "canal": "Its Tenu",
-   "subs": 35700,
-   "nuevo": true,
-   "vistas": 13570996,
-   "ratio": 187.1,
-   "puntaje": 45.44,
-   "nombre_formato": "Dressing Challenge",
-   "mecanica": "Accesorios y peinados bajan desde la parte superior para equipar progresivamente a los dos futbolistas. El juego evalúa cada intento completando un marcador numérico con checks verdes.",
-   "primer_segundo": "Se ven los recortes de Lamine Yamal y Cristiano Ronaldo rapados con un marcador 1-2-3 a la izquierda.",
-   "por_que_engancha": "Genera curiosidad visual al ver la transformación humorística y extravagante de dos estrellas del fútbol.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Lamine Yamal",
-    "Cristiano Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer una ruleta rápida de accesorios donde el espectador deba pausar en el segundo exacto para armar el 'look perfecto' de Mbappé vs Haaland."
   },
   {
    "id": "Elc8MCiIZ9E",
@@ -232,28 +187,6 @@
    "idea_para_nosotros": "Podemos armar un juego interactivo de 'Pausa en el segundo exacto' donde 4 superestrellas cambian velozmente en una rejilla 2x2 y el espectador debe congelar la imagen cuando la combinación o el jugador objetivo coincida."
   },
   {
-   "id": "drCOwM_HCUk",
-   "canal": "VsFootSoc ",
-   "subs": 1960,
-   "nuevo": true,
-   "vistas": 3047822,
-   "ratio": 108.9,
-   "puntaje": 40.74,
-   "nombre_formato": "Player Transformation & Kit Match",
-   "mecanica": "Dos versiones editadas de jugadores pasan por un proceso de limpieza y gimnasio para transformarse. Al final caen camisetas de fútbol que se prueban hasta encontrar el emparejamiento correcto.",
-   "primer_segundo": "Se ve a Lamine Yamal y Neymar en versión obesa y con barro, junto a íconos de bañera en la parte superior.",
-   "por_que_engancha": "Genera satisfacción visual por la transformación física extrema y el juego visual de vestir al jugador correcto.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Lamine Yamal",
-    "Neymar"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Crear un reto donde dos superestrellas van cambiando a toda velocidad de camisetas históricas y el usuario debe pausar el Short justo cuando ambas camisetas coincidan con sus equipos reales."
-  },
-  {
    "id": "T1MPN5pJisY",
    "canal": "pzhfootball",
    "subs": 12200,
@@ -280,33 +213,6 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Generar imágenes fusionadas 2D entre dos leyendas del fútbol y crear un minijuego de animación donde las caras cambian rápidamente; el usuario debe pausar el video para adivinar y comprobar si la combinación elegida es correcta."
-  },
-  {
-   "id": "hdz1FS7uMJY",
-   "canal": "Minmoy sport T.M",
-   "subs": 6800,
-   "nuevo": true,
-   "vistas": 831175,
-   "ratio": 104.3,
-   "puntaje": 40.37,
-   "nombre_formato": "Match Revenge Edit",
-   "mecanica": "Muestra partidos pasados donde un equipo goleó a otro y la etiqueta 'Revenge'. Luego pasa a una pantalla estilizada presentando las revanchas agendadas con las figuras de cada club.",
-   "primer_segundo": "Se ven dos pantallas divididas con resultados de partidos (Arsenal 3-0 Real Madrid / Man City 3-1 Barcelona) y la palabra 'Revenge.'",
-   "por_que_engancha": "Genera expectativa y morbo comparando derrotas dolorosas pasadas con los próximos choques decisivos entre gigantes europeos.",
-   "interaccion": "comentar",
-   "jugadores": [
-    "Jude Bellingham",
-    "Kylian Mbappé",
-    "Vinícius Júnior",
-    "Lamine Yamal",
-    "Pedri",
-    "Raphinha",
-    "Lionel Messi"
-   ],
-   "usa_clips_reales": true,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Crear una ruleta rápida donde el usuario debe pausar en el jugador que logrará la revancha perfecta (ej. Mbappé vs Arsenal o Yamal vs Man City) para acumular puntos de predicción."
   },
   {
    "id": "RkgopqPsfEw",
@@ -373,78 +279,177 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Hacer un 'Style Matcher' en bucle rápido donde la ropa desfile como ruleta sobre las fotos de Ronaldo y Messi; el usuario debe pausar el video justo cuando la camiseta icónica encaje perfecto en el jugador correcto."
+  },
+  {
+   "id": "A_NQPvMPeio",
+   "canal": "Zenvyro",
+   "subs": 5680,
+   "nuevo": true,
+   "vistas": 5016235,
+   "ratio": 67.2,
+   "puntaje": 36.55,
+   "nombre_formato": "Character Dressing Challenge",
+   "mecanica": "Aparecen versiones caricatureadas y calvas de Ronaldo y Neymar mientras bajan accesorios numerados del 1 al 5 desde la parte superior. Conforme caen los objetos (cadenas, gafas y peinados), se van equipando automáticamente en los jugadores para crear estilos graciosos.",
+   "primer_segundo": "Se observa a Cristiano Ronaldo y Neymar calvos con muecas graciosas mientras descienden grandes cadenas de oro sobre ellos.",
+   "por_que_engancha": "Utiliza el humor absurdo y la transformación visual de estrellas mundiales del fútbol para captar la atención de inmediato.",
+   "interaccion": "comentar",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Neymar"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer un 'Build Your Prime' donde accesorios icónicos de camisetas/botas se mueven velozmente y el espectador debe pausar en el milisegundo exacto para equipar a Messi o Ronaldo con su kit legendario correcto."
+  },
+  {
+   "id": "6b7HLVnbYqc",
+   "canal": "#Foryou",
+   "subs": 680,
+   "nuevo": true,
+   "vistas": 928477,
+   "ratio": 63.6,
+   "puntaje": 36.07,
+   "nombre_formato": "Outfit Swap Challenge",
+   "mecanica": "Se muestran recortes de Cristiano Ronaldo y Lamine Yamal mientras descienden tres conjuntos de ropa divertidos sobre sus cuerpos. Las prendas se superponen en animación 2D y desaparecen para dar paso a la siguiente opción.",
+   "primer_segundo": "Aparecen Cristiano Ronaldo y Lamine Yamal en bañador con el texto 'Which outfit is the funniest?' y la lista 1, 2, 3.",
+   "por_que_engancha": "Produce humor visual inmediato al poner ropa ridícula o femenina a superestrellas del fútbol.",
+   "interaccion": "elegir",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Lamine Yamal"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer un minijuego animado por código donde las camisetas de varios clubes caen a gran velocidad y el espectador debe pausar el video en el momento justo para vestir a cada jugador con su uniforme correcto."
+  },
+  {
+   "id": "G_r9HF75OI8",
+   "canal": "Snake Game",
+   "subs": 2800,
+   "nuevo": false,
+   "vistas": 12511848,
+   "ratio": 6203.2,
+   "puntaje": 30.34,
+   "nombre_formato": "Color Pop Switch",
+   "mecanica": "Mbappé presiona los botones de un juguete pop-it que cambia al instante el color del pelo de Haaland y del kiwi que sostiene. Al final gira el juguete rápidamente, Haaland come la fruta y ambos reaccionan con caras graciosas.",
+   "primer_segundo": "Haaland sostiene un kiwi y su pelo cambia a verde brillante mientras Mbappé manipula el juguete.",
+   "por_que_engancha": "Estimulación visual rápida y satisfactoria con cambios de color neón sincronizados al ritmo sonoro.",
+   "interaccion": "ninguna",
+   "jugadores": [
+    "Erling Haaland",
+    "Kylian Mbappé"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 4,
+   "encaja_con_nuestra_logica": 2,
+   "idea_para_nosotros": "Hacer que el peinado o camiseta de Haaland cambie de color a toda velocidad como una ruleta; el usuario debe pausar en el frame exacto que coincide con los colores oficiales de su club o selección."
+  },
+  {
+   "id": "RfG8U_znsYc",
+   "canal": "The Cech FC",
+   "subs": 3110,
+   "nuevo": true,
+   "vistas": 3507626,
+   "ratio": 313.8,
+   "puntaje": 29.96,
+   "nombre_formato": "Winner Stays On",
+   "mecanica": "Le preguntan a Roberto Carlos duelos 1v1 entre leyendas de laterales donde el ganador se queda en pantalla. Cafu arrasa con todos hasta que aparece Maldini, a quien incluso elige por encima de sí mismo.",
+   "primer_segundo": "Roberto Carlos con micrófono y la pregunta en texto: 'CAFU OR MARCELO?' junto a sus cartas de FC Mobile.",
+   "por_que_engancha": "Genera curiosidad ver la lealtad y el respeto entre leyendas, además del debate nostálgico sobre quién es el mejor de la historia.",
+   "interaccion": "elegir",
+   "jugadores": [
+    "Roberto Carlos",
+    "Cafu",
+    "Marcelo",
+    "Philipp Lahm",
+    "Gianluca Zambrotta",
+    "Ashley Cole",
+    "Javier Zanetti",
+    "Kyle Walker",
+    "Andy Robertson",
+    "Patrice Evra",
+    "Lilian Thuram",
+    "Trent Alexander-Arnold",
+    "Paolo Maldini"
+   ],
+   "usa_clips_reales": true,
+   "replicable_con_codigo": 3,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Una ruleta rápida de cartas de laterales donde en un lado queda Cafu fijo y en el otro giran leyendas; el reto es pausar justo cuando aparece el único jugador que puede destronarlo (Maldini)."
   }
  ],
  "sin_analizar": [
   {
    "id": "MfYm87NndZM",
    "canal": "kesikfutboll",
-   "vistas": 9354272,
-   "ratio": 141.4,
+   "vistas": 11507437,
+   "ratio": 163.4,
    "titulo": "Ranking The Funniest Arda Guler Memes"
-  },
-  {
-   "id": "UvealVCKjXE",
-   "canal": "kuchelfbl",
-   "vistas": 1578501,
-   "ratio": 246.0,
-   "titulo": "That's the sound of Olise Pt. 2 🇫🇷🥷"
-  },
-  {
-   "id": "mTHi6-v7bFU",
-   "canal": "CHI Media",
-   "vistas": 1554471,
-   "ratio": 228.5,
-   "titulo": "The Whole Stadium Laughed at Him, Until This Happened! #football #footballshorts #highlights #soccer"
-  },
-  {
-   "id": "s6SMRRPAjF8",
-   "canal": "143Sstar",
-   "vistas": 3440829,
-   "ratio": 49.0,
-   "titulo": "Stop time in squid game ⏳ #shorts #babyduck"
-  },
-  {
-   "id": "76K1VNKrao0",
-   "canal": "Ndiez Player",
-   "vistas": 4272478,
-   "ratio": 146.1,
-   "titulo": "Challenge football"
-  },
-  {
-   "id": "qyktceTh64U",
-   "canal": "Emmydino 10",
-   "vistas": 1433989,
-   "ratio": 183.7,
-   "titulo": "the art of….🪄🎩 #football #soccer #footballskills #footballshorts #viralvideo ##shorts"
   },
   {
    "id": "xdpBdJnGxC0",
    "canal": "RenderedForNoReason",
-   "vistas": 3134776,
-   "ratio": 44.4,
+   "vistas": 3802332,
+   "ratio": 66.3,
    "titulo": "There's No Such Thing as Handball in Football 🖐️⚽ #shorts"
   },
   {
-   "id": "9fdZ2DwfXN0",
-   "canal": "Neroo",
-   "vistas": 2925933,
-   "ratio": 127.6,
-   "titulo": "Gareth bale x Free Kick Skills 🔥🤣🥅"
+   "id": "pTpZTFnHoj8",
+   "canal": "TOP 10 FF",
+   "vistas": 912871,
+   "ratio": 89.7,
+   "titulo": "Best green screen meme template for creators #mbappe #lamineyamal #greenscreen"
   },
   {
-   "id": "mVVMWTnnyYs",
-   "canal": "Bishwash 07",
-   "vistas": 600303,
-   "ratio": 225.4,
-   "titulo": "#football #soccer #mancity #erlinghaaland #challenge #ronaldovshaaland #funny"
+   "id": "mTHi6-v7bFU",
+   "canal": "CHI Media",
+   "vistas": 1636224,
+   "ratio": 271.6,
+   "titulo": "The Whole Stadium Laughed at Him, Until This Happened! #football #footballshorts #highlights #soccer"
   },
   {
-   "id": "2CO-7aGm51k",
-   "canal": "Boot Theory",
-   "vistas": 6459199,
-   "ratio": 94.8,
-   "titulo": "Ronaldo Stole The Goalkeeper’s Own Goal In EA FC 💀 #football #funny #soccer"
+   "id": "PbZyWxhBMJU",
+   "canal": "Nika Ashwild",
+   "vistas": 1129447,
+   "ratio": 83.3,
+   "titulo": "Seven Kicks, One Scoreboard: Street Football Challenge"
+  },
+  {
+   "id": "s6SMRRPAjF8",
+   "canal": "143Sstar",
+   "vistas": 3513510,
+   "ratio": 58.6,
+   "titulo": "Stop time in squid game ⏳ #shorts #babyduck"
+  },
+  {
+   "id": "Ilyig-52G8s",
+   "canal": "Terminator Nascimento",
+   "vistas": 3997984,
+   "ratio": 175.0,
+   "titulo": "Most MOTM awards by each calendar year"
+  },
+  {
+   "id": "qyktceTh64U",
+   "canal": "Emmydino 10",
+   "vistas": 1630551,
+   "ratio": 205.0,
+   "titulo": "the art of….🪄🎩 #football #soccer #footballskills #footballshorts #viralvideo ##shorts"
+  },
+  {
+   "id": "pn-OR7FTEsY",
+   "canal": "SM Battle",
+   "vistas": 717075,
+   "ratio": 76.7,
+   "titulo": "Elon Musk VS Seru Bhai 😈💀 কে জিতবে এই মহাযুদ্ধে? 🔥 #shorts"
+  },
+  {
+   "id": "ZeHVdwNzMoU",
+   "canal": "Fun with keon",
+   "vistas": 652164,
+   "ratio": 77.7,
+   "titulo": "#funny #soccer #haaland #football #soccer #memes #mbappe #ronaldovshaaland #yamal"
   }
  ]
 }
