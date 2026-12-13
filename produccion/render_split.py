@@ -115,7 +115,7 @@ def eventos(g):
         for k in range(f["giros"]):
             filas.append(((g["t_match"] + k * g["dur"] / f["giros"]) % g["dur"], i))
     todas = [g["t_match"] % g["dur"]]
-    if g.get("crudo"):                                                         # giros pares: las 3 filas también coinciden a mitad del ciclo
+    if g.get("crudo") and int(g.get("rapidez", 2)) % 2 == 0:                     # giros pares: las 3 filas también coinciden a mitad del ciclo
         todas.append((g["t_match"] + g["dur"] / 2) % g["dur"])
     return sorted(todas), sorted(filas)
 
@@ -142,10 +142,11 @@ def main(guion):
     global Y0, ALTO, BW, X0
     g = json.loads(Path(guion).read_text())
     if g.get("crudo"):                                                         # 13/12 prueba de 1 semana (CEO): sin carteles, caras ≈70 % de la
-        Y0, ALTO, BW = 250, 1380, 1060                                         # pantalla, el doble de rápido, corte seco (comparacion_virales.json)
+        tam = min(1.0, float(g.get("tam", 1.0)))                               # pantalla, el doble de rápido, corte seco (comparacion_virales.json)
+        ALTO, BW = round(1380 * tam), round(1060 * tam); Y0 = 250 + (1380 - ALTO) // 2   # 13/12: perillas de la receta (tamaño ≤ 1: no entra más)
         X0 = (W - BW) // 2; banda.cache_clear()
         for f in g["filas"]:
-            f["giros"] = f["giros"] * 2
+            f["giros"] = f["giros"] * int(g.get("rapidez", 2))
     out = ROOT / "salida" / g["id"]; out.mkdir(parents=True, exist_ok=True)
     A = armar(g); dur = g["dur"]
     A["textos"] = g.get("textos") or G.elegir("split", g["id"], "")

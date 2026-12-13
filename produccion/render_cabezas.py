@@ -70,7 +70,7 @@ def main(guion):
     dur = g.get("dur", 8.0); vueltas = g.get("vueltas", 2)
     crudo = bool(g.get("crudo"))                                               # 13/12 prueba de 1 semana (CEO): sin carteles, caras grandes,
     if crudo:                                                                  # el doble de rápido, corte seco (datos/comparacion_virales.json)
-        ALTO_CABEZA = 345; vueltas *= 2; cabeza.cache_clear()
+        ALTO_CABEZA = round(345 * float(g.get("tam", 1.0))); vueltas *= int(g.get("rapidez", 2)); cabeza.cache_clear()   # 13/12: perillas de la receta
     fondo = R.fondo(g.get("fondo", "estadio_0")).copy()
     cu, cx_cu = cuerpo_sin_cabeza(g["cuerpo"])
     x_cu = int(W / 2 - cx_cu); y_cu = 1870 - cu.height
@@ -86,7 +86,7 @@ def main(guion):
     piezas = [cabeza(k) for k in g["cabezas"]]
     k_ok = g.get("pos_correcto", 3); piezas.insert(k_ok, cabeza(g["clave"]))
     n = len(piezas); paso = 360 / n
-    r = 335 if crudo else 290
+    r = round(335 * float(g.get("tam", 1.0))) if crudo else 290
     cuello = (W / 2, y_cu + 10)
     centro = (cuello[0], cuello[1] - r - piezas[k_ok][1] + ALTO_CABEZA / 2 - 10)
     vel = g.get("sentido", 1) * 360.0 * vueltas / dur

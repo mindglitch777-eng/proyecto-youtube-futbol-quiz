@@ -1302,6 +1302,11 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
                          vueltas=g.get("vueltas", 4) + 1, pos_correcto=min(g.get("pos_correcto", 3), 5))   # sin contador ni PERFECT!
         if tipo in CRUDO["formatos"] and CRUDO["desde"] <= dia.isoformat() <= CRUDO["hasta"]:
             g["crudo"] = True                                                 # 13/12 CEO: semana de prueba (ver CRUDO)
+        try:                                                                  # 13/12 (hueco 1): receta por video, la anota y aprende sola
+            import receta as RECETA
+            rec = RECETA.aplicar(g, tipo, dia, random.Random(f"{gid}-receta"))   # su propio azar: no cambia títulos ni jugadores
+        except Exception as e:
+            rec = None; print("receta: no se aplicó", e, flush=True)
         ruta.write_text(json.dumps(g, ensure_ascii=False, indent=1))
         desc_completa = (f"{desc}\n\nPhoto credits (Wikimedia Commons). Images were modified; the modified images are shared under CC BY-SA 4.0:\n"
                          f"{creditos(fotos)}")
@@ -1323,7 +1328,8 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
                                **({"exp": sl["exp"]} if sl.get("exp") else {}),
                                **({"limpio": g["limpio"]} if "limpio" in g else {}),
                                **({"imposible": True} if g.get("imposible") else {}),
-                               **({"estilo": g["estilo"]} if g.get("estilo") else {})))      # Fase 2: prueba A/B del cerebro (se mide sola)
+                               **({"estilo": g["estilo"]} if g.get("estilo") else {}),
+                               **({"receta": rec} if rec else {})))      # Fase 2: prueba A/B del cerebro (se mide sola)
         trabajos.append((tipo, ruta))
         filas.append(f"| {n} | {dia.isoformat()} ({DIAS[dia.weekday()]}) | {hora} | {FORMATO[tipo]} | {titulo} | `{gid}` |")
     if not renderizar:                                                          # prueba de humo: solo guiones y títulos (sin video ni memoria)

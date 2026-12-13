@@ -107,6 +107,11 @@ def main():
                  meta_inicial=dict(suscriptores=500, vistas_90d=3_000_000),
                  avance_vistas=f"{v90 / 10_000_000:.0%}", ritmo_semanal=v7,
                  semanas_a_10M=round((10_000_000 - v90) / v7, 1) if v7 and v90 < 10_000_000 else None)
+    try:                                                                       # 13/12 (hueco 5): ritmo REAL, ventana móvil de 90 días + regla del 1/2
+        import ritmo_meta as ritmo
+        monet["ritmo_real"] = ritmo.calcular(); monet["ritmo_real_texto"] = ritmo.texto(monet["ritmo_real"])
+    except Exception as e:
+        monet["ritmo_real_texto"] = f"ritmo: no se pudo medir ({e})"
     # ---- HISTORIA COMPLETA DEL CANAL (desde el primer video, con nuestros datos: no dependemos de nadie)
     historia = {}
     todos = [dict(fecha=v.get("publicado") or "2026-10-20", hora="", tipo=v["tipo"], vistas=v["vistas"],
@@ -223,7 +228,7 @@ def main():
     L = [f"# Números del día · {hoy.isoformat()}", "",
          f"**Monetización:** suscriptores {monet['suscriptores'] if monet['suscriptores'] is not None else 's/d'} / 1.000 · vistas de Shorts 90 días "
          f"{monet['vistas_shorts_90d']:,} / 10.000.000 ({monet['avance_vistas']}) · ritmo de la semana {monet['ritmo_semanal']:,} · "
-         f"semanas para 10 M al ritmo actual: {monet['semanas_a_10M'] or '-'}", "",
+         f"semanas para 10 M al ritmo actual: {monet['semanas_a_10M'] or '-'}", monet.get("ritmo_real_texto", ""), "",
          f"**Originalidad (riesgo de 'contenido inauténtico'):** índice {orig['indice']}/100 · {orig['lectura']} · "
          + ("; ".join(orig["alertas"]) or "sin alertas"), "",
          "**Historia completa (desde el primer video):** " + " · ".join(f"{t} {h['videos']} videos, mediana {h['mediana_48h'] or '-'}"

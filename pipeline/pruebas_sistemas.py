@@ -9,6 +9,8 @@ Corre en la prueba de humo (pruebas.yml) en cada cambio de código. Sale con err
 """
 import copy
 import json
+import statistics as st
+import math
 import random
 import shutil
 import subprocess
@@ -785,6 +787,217 @@ def parte_semanal_una_pagina():
 
 
 # =====================================================================================================
+# =====================================================================================================  13/12: RECETA, OJOS, ARQUITECTO, RITMO
+@prueba
+def receta_no_varia_antes_ni_en_la_prueba_del_crudo():
+    import random
+    import receta as RC
+    g = {"crudo": True}
+    igual(RC.aplicar(g, "cabezas", "2026-12-18", random.Random(1), M={}), {"crudo": True, "rapidez": 2, "tam": 1.0}, "semana crudo:")
+    igual(g, {"crudo": True}, "en la prueba del CEO no se toca el guion:")
+    g = {}
+    igual(RC.aplicar(g, "split", "2026-12-14", random.Random(1), M={}), {"crudo": False}, "antes del 16/12:")
+    igual(g, {}, "antes no se toca el guion:")
+    igual(RC.aplicar({}, "rueda", "2026-12-30", M={}), None, "formato sin perillas:")
+
+
+@prueba
+def receta_varia_despues_dentro_de_rangos():
+    import random
+    import receta as RC
+    rng = random.Random(3); vistos = set()
+    for i in range(300):
+        tipo = ["cabezas", "cinta", "split"][i % 3]; g = {}
+        rec = RC.aplicar(g, tipo, "2026-12-27", rng, M={})
+        assert rec["crudo"] in (True, False)
+        if not rec["crudo"]:
+            igual(set(rec), {"crudo"}, "sin crudo no hay tamaño ni velocidad:")
+        else:
+            assert rec["rapidez"] in (1, 2) and rec["tam"] in RC.PERILLAS[tipo]["tam"]
+            if tipo == "split":
+                assert rec["tam"] <= 1.0, "split nunca más grande que la pantalla"
+            assert g["tam"] == rec["tam"] and g["rapidez"] == rec["rapidez"], "la receta llega al guion"
+        vistos.add(json.dumps(rec, sort_keys=True))
+    assert len(vistos) >= 6, f"explora poco: {len(vistos)} recetas distintas"
+
+
+@prueba
+def receta_aprende_la_que_gana():
+    import random
+    import receta as RC
+    filas = []
+    for i in range(40):                                  # misma semana, mitad crudo (x2 de vistas) y mitad no
+        c = i % 2 == 0
+        filas.append(dict(tipo="cabezas", semana=(2026, 52), y=math.log1p(8000 if c else 4000) + random.Random(i).gauss(0, 0.2),
+                          receta={"crudo": c, "rapidez": 2, "tam": 1.0} if c else {"crudo": False}))
+    grupos = {}
+    for f in filas:
+        grupos.setdefault(1, []).append(f["y"])
+    m = st.fmean(grupos[1])
+    for f in filas:
+        f["r"] = f["y"] - m
+    M = RC.modelo(filas)
+    assert M["fijos"]["crudo"]["true"]["efecto"] > M["fijos"]["crudo"]["false"]["efecto"] + 0.3, M
+    rng = random.Random(5)
+    n = sum(RC.aplicar({}, "cinta", "2026-12-28", rng, M=M)["crudo"] for _ in range(200))
+    assert n > 160, f"la ganadora sale poco: {n}/200"
+
+
+@prueba
+def receta_observa_videos_viejos_por_fecha():
+    import receta as RC
+    pub = [dict(id="a", tipo="cabezas", fecha="2026-12-10", video_id="v1"), dict(id="b", tipo="cabezas", fecha="2026-12-17", video_id="v2"),
+           dict(id="c", tipo="split", fecha="2026-12-24", video_id="v3", receta={"crudo": True, "rapidez": 1, "tam": 0.9}),
+           dict(id="d", tipo="cabezas", fecha="2026-11-20", video_id="v4")]
+    rend = {"videos": [dict(id=f"v{i}", vistas_48h=1000 * i, horas=60) for i in range(1, 5)]}
+    obs = {o["receta"].get("crudo"): o for o in RC.observaciones(pub, rend)}
+    igual(len(RC.observaciones(pub, rend)), 3, "el de noviembre (antes de 'limpio') no entra:")
+    igual(obs[True]["receta"]["rapidez"], 1, "la receta anotada manda:")
+
+
+@prueba
+def receta_apagada_no_toca_nada():
+    import receta as RC
+    viejo = RC.CONFIG.get("receta")
+    RC.CONFIG["receta"] = {"activa": False}
+    try:
+        g = {}
+        igual(RC.aplicar(g, "cabezas", "2027-01-05", M={}), {"crudo": False}, "apagada:")
+        igual(g, {}, "apagada no toca el guion:")
+    finally:
+        RC.CONFIG.pop("receta") if viejo is None else RC.CONFIG.__setitem__("receta", viejo)
+
+
+@prueba
+def ritmo_ventana_movil_y_regla_nueva():
+    import ritmo_meta as ritmo
+    from datetime import date as D, timedelta as T
+    dias = [dict(day=(D(2026, 12, 13) - T(days=i)).isoformat(), views=100_000) for i in range(120)]
+    r = ritmo.calcular(dias)
+    igual(r["vistas_90d"], 9_000_000, "ventana de 90 días:")
+    igual(r["ritmo_diario"], 100_000, "ritmo:")
+    igual(r["para_20M_despues"]["ritmo_diario"], 222_222, "20 M / 90:")
+    assert 100_000 < r["para_10M_antes_del_1_2"]["ritmo_diario"] < 130_000, r
+    igual(ritmo.calcular([]), None, "sin datos:")
+
+
+@prueba
+def ojos_fallan_abiertos():
+    import ojos
+    igual(ojos.mirar("abc", llamar=lambda p: "basura"), None, "respuesta rara:")
+    igual(ojos.comparar("abc", "def", llamar=lambda p: {"hola": 1}), None, "comparación rara:")
+    def explota(p):
+        raise RuntimeError("Gemini caído")
+    igual(ojos.mirar("abc", llamar=explota), None, "Gemini caído:")
+    igual(ojos.parte("dQw4w9WgXcQ"), {"file_data": {"file_uri": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"}}, "id → link:")
+
+
+def arq_falso():
+    """Arquitecto con memoria en RAM y specs en una carpeta temporal (no toca datos reales)."""
+    import arquitecto as A
+    import motor_formatos as M
+    mem = {}
+    A._orig = getattr(A, "_orig", (A.cargar, A.guardar, M.DIR))
+    A.cargar = lambda n, d=None: json.loads(json.dumps(mem.get(n, d)))
+    A.guardar = lambda n, o: mem.__setitem__(n, json.loads(json.dumps(o)))
+    d = TMP / f"formatos_{len(list(TMP.glob('formatos_*')))}"; d.mkdir()
+    for f in A._orig[2].glob("*.json"):
+        (d / f.name).write_text(f.read_text())
+    M.DIR = d
+    return A, M, mem
+
+
+def arq_restaurar(A, M):
+    A.cargar, A.guardar, M.DIR = A._orig
+
+
+SPEC_ARQ = {"id": "selfie_crack", "nombre": "SELFIE WITH THE CRACK", "base": "cabezas", "origen": "viral 5M", "piezas": {},
+           "perillas": {"dur": 7.0, "vueltas": 4}, "perillas_aprender": {"tam": [1.0, 1.15]}, "arranque": {"crudo": True, "tam": 1.0, "rapidez": 2},
+           "titulos": ["{n} head fit challenge 😱 Pause it!", "Can you fit {n}'s head? 🤯", "Stop {n} at the right time 🛑"],
+           "descripcion": "Stop when it fits", "fijado": "How many tries?"}
+
+
+@prueba
+def arquitecto_itera_con_ojos_y_sale_solo():
+    MP = motor_con_piezas_falsas()
+    A, M, mem = arq_falso()
+    try:
+        notas = iter([{"puntaje_nuestro": 52, "misma_mecanica": 8, "defectos": [], "diferencias": [{"que": "faces too small"}]},
+                      {"puntaje_nuestro": 81, "misma_mecanica": 8, "defectos": [], "veredicto": "close"}])
+        vistos = []
+        reg = A.trabajar(dict(id="vid1", familia="fit", vistas=5_000_000), llamar=lambda p: {"decision": "spec", "spec": dict(SPEC_ARQ)},
+                         render=lambda sid, extra, i: vistos.append((sid, extra)) or f"/tmp/{sid}_{i}.mp4",
+                         comparar=lambda a, b: next(notas), mirar=lambda u: {"puntaje": 90}, lecciones=[])
+        assert reg["resultado"].startswith("SALE SOLO"), reg
+        igual(len(reg["vueltas"]), 2, "corta cuando pasa la vara:")
+        igual(vistos[0][1], {"crudo": True, "tam": 1.0, "rapidez": 2}, "la muestra usa el arranque:")
+        s = json.loads((M.DIR / "selfie_crack.json").read_text())
+        igual(s["estado"], "aprobada_por_ojos", "estado:")
+        auto = A.pruebas_automaticas()
+        assert auto["selfie_crack"]["listo"] and auto["selfie_crack"]["prueba_videos"] == 3, auto
+    finally:
+        arq_restaurar(A, M); motor_restaurar(MP)
+
+
+@prueba
+def arquitecto_no_llega_a_la_vara_queda_propuesta():
+    MP = motor_con_piezas_falsas()
+    A, M, mem = arq_falso()
+    try:
+        reg = A.trabajar(dict(id="vid2", familia="fit"), llamar=lambda p: {"decision": "spec", "spec": dict(SPEC_ARQ)},
+                         render=lambda sid, extra, i: "/tmp/x.mp4", mirar=lambda u: {},
+                         comparar=lambda a, b: {"puntaje_nuestro": 60, "misma_mecanica": 9, "defectos": []}, lecciones=[])
+        assert reg["resultado"].startswith("propuesta para el CEO"), reg
+        igual(len(reg["vueltas"]), 3, "intenta 3 veces:")
+        igual(json.loads((M.DIR / "selfie_crack.json").read_text())["estado"], "propuesta", "estado:")
+        igual(A.pruebas_automaticas(), {}, "no sale solo:")
+    finally:
+        arq_restaurar(A, M); motor_restaurar(MP)
+
+
+@prueba
+def arquitecto_un_solo_automatico_y_apagable():
+    MP = motor_con_piezas_falsas()
+    A, M, mem = arq_falso()
+    try:
+        mem["arquitecto.json"] = {"trabajadas": [], "en_prueba": {"celebridad": {"desde": "2099-01-01", "estreno_hasta": "2099-01-05"}}, "historial": []}
+        reg = A.trabajar(dict(id="vid3", familia="fit"), llamar=lambda p: {"decision": "spec", "spec": dict(SPEC_ARQ)},
+                         render=lambda sid, extra, i: "/tmp/x.mp4", mirar=lambda u: {},
+                         comparar=lambda a, b: {"puntaje_nuestro": 95, "misma_mecanica": 9, "defectos": []}, lecciones=[])
+        assert "ya hay un formato automático" in reg["resultado"], reg
+        mem["arquitecto.json"]["en_prueba"] = {}
+        A.CONFIG["arquitecto"] = {"autonomo": False}
+        reg = A.trabajar(dict(id="vid4", familia="fit"), llamar=lambda p: {"decision": "spec", "spec": dict(SPEC_ARQ, id="otro_fit")},
+                         render=lambda sid, extra, i: "/tmp/x.mp4", mirar=lambda u: {},
+                         comparar=lambda a, b: {"puntaje_nuestro": 95, "misma_mecanica": 9, "defectos": []}, lecciones=[])
+        assert reg["resultado"].startswith("propuesta"), reg
+    finally:
+        A.CONFIG.pop("arquitecto", None); arq_restaurar(A, M); motor_restaurar(MP)
+
+
+@prueba
+def arquitecto_mecanica_nueva_va_a_la_cola_y_rangos():
+    MP = motor_con_piezas_falsas()
+    A, M, mem = arq_falso()
+    try:
+        reg = A.trabajar(dict(id="vid5", familia="meme", vistas=8_000_000), mirar=lambda u: {}, lecciones=[],
+                         llamar=lambda p: {"decision": "nueva_mecanica", "nombre": "BALL REACTION", "como_es": "...", "que_hay_que_construir": "..."},
+                         render=lambda *a: 1 / 0, comparar=lambda a, b: None)
+        assert "mecánica nueva" in reg["resultado"], reg
+        igual(mem["tareas_ia.json"]["tareas"][-1]["id"], "arquitecto_vid5", "pedido en la cola:")
+        tiene(A.validar_extra(dict(SPEC_ARQ, perillas_aprender={"tam": [1.0, 2.5]})), "fuera de rango")
+        tiene(A.validar_extra(dict(SPEC_ARQ, arranque={"rapidez": 3})), "fuera de rango")
+        igual(A.validar_extra(SPEC_ARQ), [], "spec buena:")
+        r = A.referencias(2, olas={"7d": {"familias": {
+            "fit": {"canales_chicos_1M": 0, "top": [{"id": "a", "vistas": 9_000_000, "subs": 5_000_000, "dur": 30}]},
+            "meme": {"canales_chicos_1M": 20, "top": [{"id": "b", "vistas": 2_000_000, "subs": 3_000, "dur": 20},
+                                                     {"id": "c", "vistas": 3_000_000, "subs": 3_000, "dur": 20}]},
+            "musica": {"canales_chicos_1M": 50, "top": [{"id": "z", "vistas": 9_000_000, "subs": 10, "dur": 20}]}}}}, ya=["c"])
+        igual([x["id"] for x in r], ["b", "a"], "prioriza canales chicos, una por familia, sin repetir ni salir del nicho:")
+    finally:
+        arq_restaurar(A, M); motor_restaurar(MP)
+
+
 def main():
     filtro = sys.argv[1] if len(sys.argv) > 1 else ""
     fallas = 0

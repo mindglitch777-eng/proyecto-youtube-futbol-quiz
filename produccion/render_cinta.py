@@ -193,8 +193,9 @@ def main(guion):
     g = json.loads(Path(guion).read_text())
     if g.get("crudo"):                                                         # 13/12 prueba de 1 semana (CEO): sin carteles, recortes más grandes,
         global S, PASO, PIE_Y                                                  # el doble de rápido, corte seco (datos/comparacion_virales.json)
-        S, PASO, PIE_Y = 1.62, 720, 1900
-        g["vueltas"] = g.get("vueltas", 2) * 2
+        tam = float(g.get("tam", 1.0))                                         # 13/12: perillas de la receta
+        S, PASO, PIE_Y = 1.62 * tam, round(720 * tam), 1900
+        g["vueltas"] = g.get("vueltas", 2) * int(g.get("rapidez", 2))
     out = ROOT / "salida" / g["id"]; out.mkdir(parents=True, exist_ok=True)
     A = armar(g); dur = g["dur"]; enc = encajes(g)
     import gancho as G

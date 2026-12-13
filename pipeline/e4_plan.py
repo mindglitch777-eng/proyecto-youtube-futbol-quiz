@@ -36,6 +36,13 @@ def _con_ajustes(config):
     for k in aj.get("pausadas") or []:
         if k in c["pruebas"] and k not in fijos:
             c["pruebas"][k]["listo"] = False
+    try:                                                                       # 13/12: formatos que el ARQUITECTO aprobó con ojos (prueba de 3
+        import arquitecto                                                      # videos, 3 por semana, estreno de 4 días; la poda los saca solos)
+        for k, v in arquitecto.pruebas_automaticas().items():
+            if k not in c["pruebas"] and k not in (aj.get("pausadas") or []):
+                c["pruebas"][k] = v
+    except Exception as e:
+        print("arquitecto: no sumé sus formatos al plan:", e)
     return c
 
 

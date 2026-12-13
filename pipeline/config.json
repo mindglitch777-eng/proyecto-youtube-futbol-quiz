@@ -276,5 +276,13 @@
    "estreno_hasta": "2026-12-14",
    "nota": "10/12 CEO: 'sí a DRESSING pero en método de prueba: si en tres videos no consigue lo que necesitamos se va afuera'. Copia del viral Yamal vs Ronaldo (31 M): cadena y lentes quedan, cascada de pelucas que no frena, jugadores pelados. Prueba de 3 videos: si la mediana de los 3 a 48 h queda bajo la mediana del canal, se poda solo (e4_plan.podar)."
   }
+ },
+ "receta": {
+  "activa": true,
+  "nota": "13/12: receta por video (pipeline/receta.py). false = no varía perillas, vuelve a lo de antes."
+ },
+ "arquitecto": {
+  "autonomo": true,
+  "nota": "13/12: el arquitecto con ojos (pipeline/arquitecto.py) puede sacar solo 1 formato a la vez con prueba de 3 videos. false = todo queda como propuesta para el CEO."
  }
 }

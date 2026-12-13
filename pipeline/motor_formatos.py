@@ -120,7 +120,7 @@ def construir(spec, gid, rng, V, fecha, F):
 
 
 # ---------------------------------------------------------------- muestra (render local)
-def muestra(spec_id, semilla=1, salida=None):
+def muestra(spec_id, semilla=1, salida=None, extra=None):
     sys.path.insert(0, str(PROD))
     import subprocess
     import fabrica as F
@@ -131,6 +131,7 @@ def muestra(spec_id, semilla=1, salida=None):
     gid = f"muestra_{spec_id}_{semilla}"
     g, titulo, nombres, desc, fijado = construir(spec, gid, rng, V, "2026-12-31", F)
     g.update(estilo="B", limpio=True, v2=True, texto_fijo="")
+    g.update(extra or {})                                                       # 13/12: el arquitecto prueba perillas (crudo, tam, rapidez)
     ruta = PROD / "salida" / f"{gid}.json"
     ruta.parent.mkdir(parents=True, exist_ok=True)
     ruta.write_text(json.dumps(g, ensure_ascii=False, indent=1))
