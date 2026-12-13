@@ -955,7 +955,7 @@ def endurecer(g):
 # 13/12 CEO (aprobado en la sesión del diagnóstico): 1 semana de prueba en HEAD FIT, SPLIT y CONVEYOR con los 4 cambios de
 # datos/comparacion_virales.json: sin carteles ni cierre con llamado a la acción, caras/recortes ≈70 % de la pantalla, el doble de
 # velocidad y corte seco (loop). Se mide contra la mediana de 48 h de las 2 semanas previas: cabezas 11.668, split 8.039, cinta 6.839.
-CRUDO = dict(formatos={"cabezas", "split", "cinta"}, desde="2026-12-14", hasta="2026-12-20",
+CRUDO = dict(formatos={"cabezas", "split", "cinta"}, desde="2026-12-16", hasta="2026-12-22",   # 14 y 15 ya estaban subidos
              base_48h={"cabezas": 11668, "split": 8039, "cinta": 6839})
 V2_FORMATOS = LIMPIO_PRUEBA | {"anillos", "split", "eras"}
 TIT_V2 = {
