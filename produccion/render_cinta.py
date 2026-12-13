@@ -154,19 +154,21 @@ def cuadro(g, A, t, enc):
         RT.marco(im, (cx - min(ancho, 560) / 2 - 14, A["cint_y"] + 8 - alto - 14, cx + min(ancho, 560) / 2 + 14, A["cint_y"] + 30),
                  tras < q + 0.06)
     d = ImageDraw.Draw(im)
-    if not RT.activo():
+    crudo = bool(g.get("crudo"))
+    if not RT.activo() and not crudo:
         P.texto(d, (110, A["riel_y"] - 110), f"{cerca[0] + 1}.", 150, (255, 255, 255), 13, (230, 30, 30))
     if verde:
         if tras < 0.15 and not RT.activo():                                   # 29/11 v2: sin aviso visual del acierto (hay que pausar)
             im.alpha_composite(Image.new("RGBA", (W, H), (60, 230, 90, int(55 * (1 - tras / 0.15)))))
         chispas(im, tras * 0.55 / (q + 0.06), cx, A["cint_y"])
         d = ImageDraw.Draw(im)
-        if not RT.activo():
+        if not RT.activo() and not crudo:
             P.texto(d, (W / 2, 1860), "PERFECT!", int(110 * min(1, 0.6 + tras * 4)) + 1, (255, 230, 40), 12)
-    elif not RT.activo():                                                      # v2: nada debajo de Y=1450 (lo tapa la interfaz)
+    elif not RT.activo() and not crudo:                                        # v2: nada debajo de Y=1450 (lo tapa la interfaz)
         P.texto(d, (W / 2, 1860), g["nombre"].upper(), 66, (255, 255, 255), 10, (20, 20, 30))
     import gancho as G
-    im = G.capa(im, t, g["dur"], A["textos"], 120, sin_fin=True) or im
+    if not crudo:
+        im = G.capa(im, t, g["dur"], A["textos"], 120, sin_fin=True) or im
     return im.convert("RGB")
 
 
@@ -189,6 +191,10 @@ def audio(g, A, enc, dur):
 
 def main(guion):
     g = json.loads(Path(guion).read_text())
+    if g.get("crudo"):                                                         # 13/12 prueba de 1 semana (CEO): sin carteles, recortes más grandes,
+        global S, PASO, PIE_Y                                                  # el doble de rápido, corte seco (datos/comparacion_virales.json)
+        S, PASO, PIE_Y = 1.62, 720, 1900
+        g["vueltas"] = g.get("vueltas", 2) * 2
     out = ROOT / "salida" / g["id"]; out.mkdir(parents=True, exist_ok=True)
     A = armar(g); dur = g["dur"]; enc = encajes(g)
     import gancho as G

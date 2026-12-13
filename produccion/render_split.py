@@ -103,7 +103,8 @@ def cuadro(g, A, t):
         d.line([(X0, Y0 + i * BH), (X0 + BW, Y0 + i * BH)], fill=(10, 10, 16, 255), width=6)
     d.line([(X0 + BW // 2, Y0), (X0 + BW // 2, Y0 + n * BH)], fill=(255, 255, 255, 200), width=4)
     RT.marco(im, (X0 - 10, Y0 - 10, X0 + BW + 10, Y0 + n * BH + 10), acierto(g, t))   # rojo; verde solo en el acierto (B: sin marco)
-    im = G.capa(im, t, g["dur"], A["textos"], 300, sin_fin=True) or im
+    if not g.get("crudo"):
+        im = G.capa(im, t, g["dur"], A["textos"], 300, sin_fin=True) or im
     return im.convert("RGB")
 
 
@@ -113,7 +114,10 @@ def eventos(g):
     for i, f in enumerate(g["filas"]):
         for k in range(f["giros"]):
             filas.append(((g["t_match"] + k * g["dur"] / f["giros"]) % g["dur"], i))
-    return [g["t_match"] % g["dur"]], sorted(filas)
+    todas = [g["t_match"] % g["dur"]]
+    if g.get("crudo"):                                                         # giros pares: las 3 filas también coinciden a mitad del ciclo
+        todas.append((g["t_match"] + g["dur"] / 2) % g["dur"])
+    return sorted(todas), sorted(filas)
 
 
 def audio(g, todas, filas, dur):
@@ -135,7 +139,13 @@ def armar(g):
 
 
 def main(guion):
+    global Y0, ALTO, BW, X0
     g = json.loads(Path(guion).read_text())
+    if g.get("crudo"):                                                         # 13/12 prueba de 1 semana (CEO): sin carteles, caras ≈70 % de la
+        Y0, ALTO, BW = 250, 1380, 1060                                         # pantalla, el doble de rápido, corte seco (comparacion_virales.json)
+        X0 = (W - BW) // 2; banda.cache_clear()
+        for f in g["filas"]:
+            f["giros"] = f["giros"] * 2
     out = ROOT / "salida" / g["id"]; out.mkdir(parents=True, exist_ok=True)
     A = armar(g); dur = g["dur"]
     A["textos"] = g.get("textos") or G.elegir("split", g["id"], "")

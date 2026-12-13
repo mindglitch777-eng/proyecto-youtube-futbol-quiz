@@ -952,6 +952,11 @@ def endurecer(g):
 # 29/11 RITMO V2 (CEO + auditoría cuadro por cuadro de la IA de YouTube + 50 outliers de 5x-100x del nicho):
 # 6,0 s · cuadro 0 sin el reto resuelto · acelera 1x→2,2x y vuelve suave (loop sin costura) · base instrumental propia en loop
 # (sin la voz en español cortada) · UNA línea fija arriba que provoca al hincha · título corto de reto + #football #shorts.
+# 13/12 CEO (aprobado en la sesión del diagnóstico): 1 semana de prueba en HEAD FIT, SPLIT y CONVEYOR con los 4 cambios de
+# datos/comparacion_virales.json: sin carteles ni cierre con llamado a la acción, caras/recortes ≈70 % de la pantalla, el doble de
+# velocidad y corte seco (loop). Se mide contra la mediana de 48 h de las 2 semanas previas: cabezas 11.668, split 8.039, cinta 6.839.
+CRUDO = dict(formatos={"cabezas", "split", "cinta"}, desde="2026-12-14", hasta="2026-12-20",
+             base_48h={"cabezas": 11668, "split": 8039, "cinta": 6839})
 V2_FORMATOS = LIMPIO_PRUEBA | {"anillos", "split", "eras"}
 TIT_V2 = {
     "rueda": ["99.9% CAN'T find {n}'s body!! 🛑💀", "Can you find {n}'s real body?! 🛑⚽️"],
@@ -1295,6 +1300,8 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             if tipo == "fitall" and g["limpio"]:                               # 23/11 (CEO): FIT ALL limpio = estilo RyukX (12,6 M):
                 g.update(estilo="ryukx", escala=1.7, n_cabezas=6,              # caras ~70 % más grandes, 6 cabezas, giro más rápido,
                          vueltas=g.get("vueltas", 4) + 1, pos_correcto=min(g.get("pos_correcto", 3), 5))   # sin contador ni PERFECT!
+        if tipo in CRUDO["formatos"] and CRUDO["desde"] <= dia.isoformat() <= CRUDO["hasta"]:
+            g["crudo"] = True                                                 # 13/12 CEO: semana de prueba (ver CRUDO)
         ruta.write_text(json.dumps(g, ensure_ascii=False, indent=1))
         desc_completa = (f"{desc}\n\nPhoto credits (Wikimedia Commons). Images were modified; the modified images are shared under CC BY-SA 4.0:\n"
                          f"{creditos(fotos)}")
