@@ -45,7 +45,8 @@
    "origen": "gemini",
    "base_vistas": 77340.0,
    "antes": 1.0,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 77,340/día antes → 79,864/día después (x1.03)"
   },
   {
    "accion": "peso_plantilla",
@@ -56,7 +57,8 @@
    "origen": "gemini",
    "base_vistas": 77340.0,
    "antes": 1.0,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 77,340/día antes → 79,864/día después (x1.03)"
   },
   {
    "accion": "peso_plantilla",
@@ -67,7 +69,8 @@
    "origen": "gemini",
    "base_vistas": 77340.0,
    "antes": 1.0,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 77,340/día antes → 79,864/día después (x1.03)"
   },
   {
    "accion": "peso_plantilla",
@@ -123,6 +126,28 @@
    "base_vistas": 75471.0,
    "antes": 1.0,
    "estado": "aplicada"
+  },
+  {
+   "accion": "tope_semana",
+   "objetivo": "escape",
+   "valor": 6,
+   "motivo": "Mantiene buen rendimiento con ratio 1.32x en 6 videos medidos; subo el tope de 5 a 6.",
+   "fecha": "2026-12-14",
+   "origen": "gemini",
+   "base_vistas": 79864.33333333333,
+   "estado": "rechazada",
+   "rechazo": "escape se tocó hace menos de 3 días"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "Stop the key to free {a} 🔑 Only 1% can",
+   "valor": 0.5,
+   "motivo": "Rendimiento bajo con ratio 0.49x en 3 videos medidos; reduzco su frecuencia.",
+   "fecha": "2026-12-14",
+   "origen": "gemini",
+   "base_vistas": 79864.33333333333,
+   "antes": 1.0,
+   "estado": "aplicada"
   }
  ],
  "ajustes": {
@@ -135,7 +160,8 @@
    "Stop the ball on your favorite player ⚽🛑 {a}, {b} or {c}?": 0.7,
    "Football Stop Challenge ⚽🛑 Only 1% can stop it 6️⃣7️⃣": 2.0,
    "Fit {n}'s head 🛑 Only 1% can": 0.5,
-   "{a} vs {b} vs {c}: free your GOAT 🔑🛑": 1.5
+   "{a} vs {b} vs {c}: free your GOAT 🔑🛑": 1.5,
+   "Stop the key to free {a} 🔑 Only 1% can": 0.5
   },
   "topes": {
    "slot": 2,
@@ -186,6 +212,17 @@
     "Gemini: Subimos el tope semanal de escape a 5 por sostener 1.4x en 6 videos y reforzamos la plantilla de GOAT a peso 1.5.\nNo tocamos slot hoy para respetar los 3 días de enfriamiento tras el ajuste de ayer.",
     "APLICADA tope_semana escape → 5 (Buen rendimiento constante con ratio 1.4x en 6 videos medidos; sube de 4 a 5.)",
     "APLICADA peso_plantilla {a} vs {b} vs {c}: free your GOAT 🔑🛑 → 1.5 (Rendimiento sólido con ratio 1.77x en 5 videos medidos; se premia la plantilla.)"
+   ]
+  },
+  {
+   "fecha": "2026-12-14",
+   "notas": [
+    "confirmada peso_plantilla {n} head fit challenge 😱 Pause it!: canal 77,340/día antes → 79,864/día después (x1.03)",
+    "confirmada peso_plantilla Fit {n}'s head 🎰 Only 1% hit the jackpot: canal 77,340/día antes → 79,864/día después (x1.03)",
+    "confirmada peso_plantilla Stop the ball on your favorite player ⚽🛑 {a}, {b} or {c}?: canal 77,340/día antes → 79,864/día después (x1.03)",
+    "Gemini: Che jefe, subí el tope semanal del formato escape a 6 por su buen rendimiento sostenido (1.32x).\nTambién le bajé el peso a la plantilla de la llave a 0.5 porque viene rindiendo flojo (0.49x).",
+    "rechazada tope_semana escape: escape se tocó hace menos de 3 días",
+    "APLICADA peso_plantilla Stop the key to free {a} 🔑 Only 1% can → 0.5 (Rendimiento bajo con ratio 0.49x en 3 videos medidos; reduzco su frecuencia.)"
    ]
   }
  ]
