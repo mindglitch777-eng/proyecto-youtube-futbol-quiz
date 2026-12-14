@@ -1,17 +1,17 @@
 {
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "canales_seguidos": 80,
- "canales_nuevos": 27,
- "revisados": 203,
- "fuera_de_serie": 590,
+ "canales_nuevos": 32,
+ "revisados": 208,
+ "fuera_de_serie": 598,
  "interacciones": {
   "comentar": {
-   "videos": 61,
-   "mediana": 2349630
+   "videos": 62,
+   "mediana": 2085866
   },
   "ninguna": {
-   "videos": 29,
-   "mediana": 2352852
+   "videos": 22,
+   "mediana": 2548468
   },
   "elegir": {
    "videos": 12,
@@ -22,11 +22,40 @@
    "mediana": 1624946
   },
   "pausar": {
-   "videos": 2,
-   "mediana": 3728950
+   "videos": 3,
+   "mediana": 1222866
   }
  },
  "ideas": [
+  {
+   "id": "wr6vGsfeB5Q",
+   "canal": "The Sony",
+   "subs": 1450,
+   "nuevo": false,
+   "vistas": 578696,
+   "ratio": 2002.4,
+   "puntaje": 66.03,
+   "nombre_formato": "Face Swap Football Edit",
+   "mecanica": "Recortes de cabezas exageradas de futbolistas y creadores se desplazan de lado a lado encajándose en un cuerpo con la camiseta de España. Van cambiando rápidamente al ritmo de una canción dinámica.",
+   "primer_segundo": "Aparece la cara gritando de Cristiano Ronaldo sobre la camiseta de España y la cara de Vini Jr entrando desde la derecha.",
+   "por_que_engancha": "Genera impacto visual rápido con expresiones extremas y transiciones ágiles al ritmo de la música.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Vinicius Jr",
+    "Lamine Yamal",
+    "Neymar",
+    "Erling Haaland",
+    "MrBeast",
+    "Raphinha",
+    "Kylian Mbappé",
+    "IShowSpeed"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer un desafío de 'Pausa para vestir a tu estrella', donde el cuerpo está vacío y la cabeza correcta de la superestrella pasa volando a gran velocidad para alinearse exactamente."
+  },
   {
    "id": "X8TgsrvPQ44",
    "canal": "SAS Creation",
@@ -75,29 +104,6 @@
    "idea_para_nosotros": "Mostrar tres delanteros de élite con una franja vacía en la cara y una barra con el recorte faltante oscilando a gran velocidad. El usuario debe elegir a su favorito y pausar justo cuando la cara quede 100% alineada."
   },
   {
-   "id": "CY5eTD7VRHk",
-   "canal": "Neroo",
-   "subs": 53300,
-   "nuevo": false,
-   "vistas": 2172288,
-   "ratio": 261.1,
-   "puntaje": 48.34,
-   "nombre_formato": "Head Swap Futsal Meme",
-   "mecanica": "Un jugador caracterizado como Ronaldo le patea penales a porteros con caras y cartas de Martínez y Onana superpuestas. Los arqueros cometen fallos graciosos mientras cambian sus cartas de nivel y efectos de sonido.",
-   "primer_segundo": "Se ve al tirador como C. Ronaldo amagando el disparo y a Martínez en la portería con una carta rating 119.",
-   "por_que_engancha": "El humor gráfico de las cartas de FIFA junto con los fallos exagerados de los porteros memetizados.",
-   "interaccion": "comentar",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Emiliano Martínez",
-    "André Onana"
-   ],
-   "usa_clips_reales": true,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Un reto interactivo 2D donde un balón en movimiento rápido va directo al gol y el usuario debe PAUSAR en el milisegundo exacto donde la carta de Martínez tapa el tiro antes de que caiga en la versión meme de Onana."
-  },
-  {
    "id": "URMMu1kS9Iw",
    "canal": "ZeyadXplore",
    "subs": 2640,
@@ -120,6 +126,28 @@
    "idea_para_nosotros": "Un 'Fast Pick' donde dos cartas animadas (ej. Messi vs CR7 o Barça vs Madrid) parpadean a 30 FPS y el usuario debe pausar exactamente para que el medidor decida su verdadera lealtad."
   },
   {
+   "id": "JeIj0ouNnFA",
+   "canal": "Vfx__priya",
+   "subs": 115000,
+   "nuevo": true,
+   "vistas": 1734068,
+   "ratio": 212.5,
+   "puntaje": 46.55,
+   "nombre_formato": "Dressing Transformation Challenge",
+   "mecanica": "Objetos animados (nubes con lluvia, tijeras, gafas de sol y camisetas) caen secuencialmente sobre Haaland y Yamal. Cada objeto los limpia y equipa paso a paso hasta dejarlos vestidos con la camiseta oficial de sus selecciones.",
+   "primer_segundo": "Se ven nubes de lluvia descendiendo sobre Haaland y Yamal cubiertos de barro.",
+   "por_que_engancha": "Es visualmente entretenido y satisfactorio ver la transformación paso a paso mientras se comparan dos superestrellas cara a cara.",
+   "interaccion": "elegir",
+   "jugadores": [
+    "Erling Haaland",
+    "Lamine Yamal"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Transformarlo en un juego de 'Pausa en el momento justo': las camisetas y accesorios van cayendo a alta velocidad y el espectador debe pausar el video justo cuando la indumentaria correcta encaja con Haaland o Yamal."
+  },
+  {
    "id": "Elc8MCiIZ9E",
    "canal": "HM Fun Fact ",
    "subs": 11700,
@@ -140,6 +168,28 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Crear un duelo interactivo 'Fit or Fat' donde el usuario debe pausar en el segundo exacto para dejar a Yamal o Ronaldo en su versión muscular con la camiseta correcta."
+  },
+  {
+   "id": "INMG8Ore83Q",
+   "canal": "Vfx__priya",
+   "subs": 115000,
+   "nuevo": true,
+   "vistas": 1356742,
+   "ratio": 166.2,
+   "puntaje": 44.41,
+   "nombre_formato": "Glow Up Dress Up Transformation",
+   "mecanica": "Dos futbolistas cubiertos de barro van recibiendo objetos animados como duchas, tijeras, camisetas y anteojos que bajan desde arriba. Con cada objeto, sus personajes se limpian y transforman hasta quedar vestidos y peinados por completo.",
+   "primer_segundo": "Se ve a Cristiano Ronaldo y Lamine Yamal sucios con barro, mientras caen duchas animadas sobre sus cabezas.",
+   "por_que_engancha": "Genera satisfacción visual inmediata mediante una transformación gradual estilo 'Glow Up' entre dos estrellas populares.",
+   "interaccion": "comentar",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Lamine Yamal"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer una cinta de accesorios/camisetas cayendo velozmente donde el espectador deba pausar en el milisegundo exacto para 'armar' el outfit perfecto de la estrella elegida."
   },
   {
    "id": "3MrxnHf-0gs",
@@ -323,133 +373,78 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Hacer un minijuego animado por código donde las camisetas de varios clubes caen a gran velocidad y el espectador debe pausar el video en el momento justo para vestir a cada jugador con su uniforme correcto."
-  },
-  {
-   "id": "G_r9HF75OI8",
-   "canal": "Snake Game",
-   "subs": 2800,
-   "nuevo": false,
-   "vistas": 12511848,
-   "ratio": 6203.2,
-   "puntaje": 30.34,
-   "nombre_formato": "Color Pop Switch",
-   "mecanica": "Mbappé presiona los botones de un juguete pop-it que cambia al instante el color del pelo de Haaland y del kiwi que sostiene. Al final gira el juguete rápidamente, Haaland come la fruta y ambos reaccionan con caras graciosas.",
-   "primer_segundo": "Haaland sostiene un kiwi y su pelo cambia a verde brillante mientras Mbappé manipula el juguete.",
-   "por_que_engancha": "Estimulación visual rápida y satisfactoria con cambios de color neón sincronizados al ritmo sonoro.",
-   "interaccion": "ninguna",
-   "jugadores": [
-    "Erling Haaland",
-    "Kylian Mbappé"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 4,
-   "encaja_con_nuestra_logica": 2,
-   "idea_para_nosotros": "Hacer que el peinado o camiseta de Haaland cambie de color a toda velocidad como una ruleta; el usuario debe pausar en el frame exacto que coincide con los colores oficiales de su club o selección."
-  },
-  {
-   "id": "RfG8U_znsYc",
-   "canal": "The Cech FC",
-   "subs": 3110,
-   "nuevo": true,
-   "vistas": 3507626,
-   "ratio": 313.8,
-   "puntaje": 29.96,
-   "nombre_formato": "Winner Stays On",
-   "mecanica": "Le preguntan a Roberto Carlos duelos 1v1 entre leyendas de laterales donde el ganador se queda en pantalla. Cafu arrasa con todos hasta que aparece Maldini, a quien incluso elige por encima de sí mismo.",
-   "primer_segundo": "Roberto Carlos con micrófono y la pregunta en texto: 'CAFU OR MARCELO?' junto a sus cartas de FC Mobile.",
-   "por_que_engancha": "Genera curiosidad ver la lealtad y el respeto entre leyendas, además del debate nostálgico sobre quién es el mejor de la historia.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Roberto Carlos",
-    "Cafu",
-    "Marcelo",
-    "Philipp Lahm",
-    "Gianluca Zambrotta",
-    "Ashley Cole",
-    "Javier Zanetti",
-    "Kyle Walker",
-    "Andy Robertson",
-    "Patrice Evra",
-    "Lilian Thuram",
-    "Trent Alexander-Arnold",
-    "Paolo Maldini"
-   ],
-   "usa_clips_reales": true,
-   "replicable_con_codigo": 3,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Una ruleta rápida de cartas de laterales donde en un lado queda Cafu fijo y en el otro giran leyendas; el reto es pausar justo cuando aparece el único jugador que puede destronarlo (Maldini)."
   }
  ],
  "sin_analizar": [
   {
-   "id": "MfYm87NndZM",
-   "canal": "kesikfutboll",
-   "vistas": 11507437,
-   "ratio": 163.4,
-   "titulo": "Ranking The Funniest Arda Guler Memes"
+   "id": "kOW5YAAM4iE",
+   "canal": "Game For USA🇺🇲",
+   "vistas": 415673,
+   "ratio": 125.0,
+   "titulo": "🤯 Can You Guess the Football Player? ⚽🔥 | Crazy Football Challenge #Shorts"
   },
   {
-   "id": "xdpBdJnGxC0",
-   "canal": "RenderedForNoReason",
-   "vistas": 3802332,
-   "ratio": 66.3,
-   "titulo": "There's No Such Thing as Handball in Football 🖐️⚽ #shorts"
-  },
-  {
-   "id": "pTpZTFnHoj8",
-   "canal": "TOP 10 FF",
-   "vistas": 912871,
-   "ratio": 89.7,
-   "titulo": "Best green screen meme template for creators #mbappe #lamineyamal #greenscreen"
-  },
-  {
-   "id": "mTHi6-v7bFU",
-   "canal": "CHI Media",
-   "vistas": 1636224,
-   "ratio": 271.6,
-   "titulo": "The Whole Stadium Laughed at Him, Until This Happened! #football #footballshorts #highlights #soccer"
+   "id": "w-j1xkx7xs4",
+   "canal": "dregonGoat",
+   "vistas": 2902745,
+   "ratio": 65.5,
+   "titulo": "Normal skill VS King of football💀 |#shorts"
   },
   {
    "id": "PbZyWxhBMJU",
    "canal": "Nika Ashwild",
-   "vistas": 1129447,
-   "ratio": 83.3,
+   "vistas": 1203094,
+   "ratio": 70.9,
    "titulo": "Seven Kicks, One Scoreboard: Street Football Challenge"
   },
   {
-   "id": "s6SMRRPAjF8",
-   "canal": "143Sstar",
-   "vistas": 3513510,
-   "ratio": 58.6,
-   "titulo": "Stop time in squid game ⏳ #shorts #babyduck"
+   "id": "RCpGQk83tU4",
+   "canal": "Sakib Bhai",
+   "vistas": 765455,
+   "ratio": 80.1,
+   "titulo": "Footballers Funny Challenge 😂🔥 | Real Madrid vs Man City vs Bayern vs Barcelona #shorts"
   },
   {
-   "id": "Ilyig-52G8s",
-   "canal": "Terminator Nascimento",
-   "vistas": 3997984,
-   "ratio": 175.0,
-   "titulo": "Most MOTM awards by each calendar year"
+   "id": "OkUvgQXaL-w",
+   "canal": "DAG GAME FT",
+   "vistas": 2269740,
+   "ratio": 57.4,
+   "titulo": "Vinicius vs Neymar vs Ronaldo: Who actually wins?🔥#shorts #ronaldo #neymar #vinicius"
   },
   {
-   "id": "qyktceTh64U",
-   "canal": "Emmydino 10",
-   "vistas": 1630551,
-   "ratio": 205.0,
-   "titulo": "the art of….🪄🎩 #football #soccer #footballskills #footballshorts #viralvideo ##shorts"
+   "id": "pXKiQBC5tNg",
+   "canal": "GoalOrvion",
+   "vistas": 3015236,
+   "ratio": 51.5,
+   "titulo": "Lamine Yamal vs Cristiano Ronaldo 🥶⚽"
+  },
+  {
+   "id": "m3BdHxxCD9A",
+   "canal": "Backyard Athletics",
+   "vistas": 8953560,
+   "ratio": 117.8,
+   "titulo": "Five Star Nick Lennear had T-Bean shook‼️😂🔥 #footballshorts #footballmemes #theu #memes #meme"
+  },
+  {
+   "id": "-mZTyyIFbu0",
+   "canal": "SM Battle",
+   "vistas": 776332,
+   "ratio": 75.5,
+   "titulo": "Ronaldo vs Seru Bhai 😱 | Ultimate Ball Challenge ⚽"
+  },
+  {
+   "id": "fH_YJCpEAWo",
+   "canal": "WhyToby?",
+   "vistas": 1012620,
+   "ratio": 240.2,
+   "titulo": "#frozone my fav 😂 #theincredibles #disney #ai #superheroes #disneymovies #aimemes #aianimation"
   },
   {
    "id": "pn-OR7FTEsY",
    "canal": "SM Battle",
-   "vistas": 717075,
-   "ratio": 76.7,
+   "vistas": 734094,
+   "ratio": 71.4,
    "titulo": "Elon Musk VS Seru Bhai 😈💀 কে জিতবে এই মহাযুদ্ধে? 🔥 #shorts"
-  },
-  {
-   "id": "ZeHVdwNzMoU",
-   "canal": "Fun with keon",
-   "vistas": 652164,
-   "ratio": 77.7,
-   "titulo": "#funny #soccer #haaland #football #soccer #memes #mbappe #ronaldovshaaland #yamal"
   }
  ]
 }
