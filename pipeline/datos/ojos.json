@@ -37,6 +37,44 @@
     }
    ],
    "regla": "Apoyarse en formatos dinámicos y de alto valor visual como carreras de estadísticas animadas o minijuegos multietapa, evitando plantillas simples y repetitivas de recuadros deslizantes."
+  },
+  {
+   "fecha": "2026-12-15",
+   "mejores": [
+    [
+     "s1213_01_dom13_1400_cinta",
+     22415
+    ],
+    [
+     "s1212_03_sab12_1830_split",
+     31921
+    ]
+   ],
+   "peores": [
+    [
+     "s1214_01_lun14_1400_cinta",
+     188
+    ],
+    [
+     "s1210_06_jue10_2330_goles",
+     1311
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Ritmo visual y dinamismo del contenido",
+     "en_los_buenos": "Contenido de ritmo frenético tipo minijuego arcade con cambios rápidos de imágenes, sonido acelerado y feedback en tiempo real.",
+     "en_los_malos": "Ritmo pasivo y lento, dominado por la animación progresiva de una gráfica de estadísticas de larga duración.",
+     "perilla": "rapidez"
+    },
+    {
+     "que": "Formato de reto e interactividad",
+     "en_los_buenos": "Plantean juegos interactivos inmediatos (ajustar la correa en el momento exacto, puzle rápido de caras) con títulos de reto directo ('STOP THE BELT').",
+     "en_los_malos": "Presentan gráficos informativos pasivos ('EUROPEAN CUP GOALS BY AGE') que no estimulan la participación o reflejos del usuario.",
+     "perilla": "titulo"
+    }
+   ],
+   "regla": "Priorizar minijuegos visuales e interactivos de ritmo ultrarrápido y corta duración frente a animaciones de estadísticas pasivas."
   }
  ]
 }
