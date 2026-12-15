@@ -81,7 +81,8 @@
    "origen": "gemini",
    "base_vistas": 75931.0,
    "antes": 1.0,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 75,931/día antes → 78,818/día después (x1.04)"
   },
   {
    "accion": "peso_plantilla",
@@ -92,7 +93,8 @@
    "origen": "gemini",
    "base_vistas": 75931.0,
    "antes": 1.0,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 75,931/día antes → 78,818/día después (x1.04)"
   },
   {
    "accion": "tope_semana",
@@ -223,6 +225,14 @@
     "Gemini: Che jefe, subí el tope semanal del formato escape a 6 por su buen rendimiento sostenido (1.32x).\nTambién le bajé el peso a la plantilla de la llave a 0.5 porque viene rindiendo flojo (0.49x).",
     "rechazada tope_semana escape: escape se tocó hace menos de 3 días",
     "APLICADA peso_plantilla Stop the key to free {a} 🔑 Only 1% can → 0.5 (Rendimiento bajo con ratio 0.49x en 3 videos medidos; reduzco su frecuencia.)"
+   ]
+  },
+  {
+   "fecha": "2026-12-15",
+   "notas": [
+    "confirmada peso_plantilla Football Stop Challenge ⚽🛑 Only 1% can stop it 6️⃣7️⃣: canal 75,931/día antes → 78,818/día después (x1.04)",
+    "confirmada peso_plantilla Fit {n}'s head 🛑 Only 1% can: canal 75,931/día antes → 78,818/día después (x1.04)",
+    "Gemini: No metemos cambios hoy para respetar los enfriamientos recientes y dejar madurar las métricas.\nLa rotación actual se mantiene firme con los formatos fijos y las plantillas ya optimizadas."
    ]
   }
  ]
