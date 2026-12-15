@@ -34,6 +34,21 @@ def gh(ruta):
         return None
 
 
+GENERADAS = {"ALARMA", "CEO", "OLA", "RECAMBIO"}          # las rehace el despertador en cada vuelta; el resto lo pidió otro
+
+
+def conservar(previas, hechas, ya):
+    """Pedidos que dejó otro (gerente, arquitecto…): siguen en la cola, enteros, hasta que figuren en tareas_hechas.json."""
+    out = []
+    for t in previas:
+        if not isinstance(t, dict) or t.get("tipo") in GENERADAS or not t.get("id") or not t.get("que"):
+            continue
+        if t["id"] in hechas or t["id"] in ya:
+            continue
+        out.append(dict(t, prioridad=t.get("prioridad", 2))); ya = ya | {t["id"]}
+    return out
+
+
 def main():
     ahora = datetime.now(ART); hoy = ahora.date()
     hechas = cargar("tareas_hechas.json", {})
@@ -87,10 +102,10 @@ def main():
               "(reports/dossier/) por ideas.", fuertes=fuertes, cansados=cansados)
 
     # 4. (21/11) el mensaje semanal ya no es tarea de Claude: lo escribe el Gerente Gemini (gerente_gemini.yml, lunes).
-    #    La tarea que el Gerente Gemini le deja al ingeniero se conserva hasta que se marque hecha.
-    for t in cargar("tareas_ia.json", {}).get("tareas", []):
-        if t.get("tipo") == "GERENTE":
-            pedir(t["id"], t.get("prioridad", 2), "GERENTE", t["que"])
+    #    15/12: se CONSERVAN todos los pedidos que deja otro (GERENTE, ARQUITECTO, …) hasta que se marquen hechos. Antes solo se
+    #    guardaban los del gerente y cada 2 h se borraban los pedidos de mecánicas nuevas del arquitecto (nadie llegaba a verlos).
+    for t in conservar(cargar("tareas_ia.json", {}).get("tareas", []), hechas, {x["id"] for x in tareas}):
+        tareas.append(t)
 
     tareas.sort(key=lambda t: t["prioridad"])
     out = dict(fecha=ahora.strftime("%Y-%m-%d %H:%M"), tareas=tareas)

@@ -45,6 +45,36 @@ SCRIPT = {"stop": "render_stop.py", "find": "render_find_v2.py", "look": "render
           "pared": "render_pared.py", "circulo": "render_circulo.py", "trayectoria": "render_trayectoria.py",
           "tridente": "render_tridente.py", "q20fichaje": "render_q20.py", "q20costo": "render_q20.py", "q20balon": "render_q20.py",
           "hoyo": "render_hoyo.py", "dress": "render_dress.py", "torre": "render_torre.py"}
+# 15/12 CONSTRUCTOR: mecánicas nuevas dibujadas por código (produccion/mecanicas/<base>.py), hechas por pipeline/constructor.py a partir
+# de los pedidos del arquitecto. Cada una registrada en reglas_canal.json (motor_formatos.bases.<base>.mecanica = true) se dibuja con
+# render_mecanica.py y tiene su guion_<base>; sale al aire solo como spec en prueba (3 videos) o con el sí del CEO, como cualquier formato.
+def _mecanicas():
+    try:
+        sys.path.insert(0, str(ROOT.parent / "pipeline"))
+        import reglas as _reglas
+        bases = _reglas.cargar()["motor_formatos"]["bases"]
+    except Exception as e:                                                    # sin reglas la fábrica sigue igual que antes
+        print("mecánicas nuevas no cargaron:", e, file=sys.stderr); return {}
+    return {b: v for b, v in bases.items() if v.get("mecanica") and (ROOT / "mecanicas" / f"{b}.py").exists()}
+
+
+def _guion_mecanica(base):
+    def guion(gid, rng, V, fecha):
+        import importlib
+        for _p in (str(ROOT), str(ROOT / "mecanicas")):
+            if _p not in sys.path:
+                sys.path.insert(0, _p)
+        g = importlib.import_module(base).guion(rng)
+        g.update(id=gid, mecanica=base)
+        g.setdefault("musica", "propia")
+        return g
+    return guion
+
+
+MECANICAS = _mecanicas()
+for _b in MECANICAS:
+    SCRIPT.setdefault(_b, "render_mecanica.py")
+    globals().setdefault(f"guion_{_b}", _guion_mecanica(_b))
 # 09/12 SISTEMA 4: FORMATOS POR SPEC (pipeline/formatos/*.json, pipeline/motor_formatos.py). Cada spec combina una mecánica
 # ganadora (base) con piezas nuevas (p. ej. una celebridad entre los cracks). Sale al aire solo con "listo": true en el config (sí del CEO).
 try:

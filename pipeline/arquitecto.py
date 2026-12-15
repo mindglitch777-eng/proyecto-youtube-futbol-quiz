@@ -22,12 +22,13 @@ Interruptor: config.json → "arquitecto": {"autonomo": false} hace que nunca sa
 
     python3 pipeline/arquitecto.py            # una corrida completa (necesita GEMINI_API_KEY y el entorno de render)
     python3 pipeline/arquitecto.py referencias
+    python3 pipeline/arquitecto.py ya_corrio  # "si" si hoy (Argentina) ya corrió (el workflow tiene 3 horarios por si GitHub se saltea uno)
 """
 import json
 import os
 import re
 import sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -37,6 +38,18 @@ import reglas  # noqa: E402
 from comun import CONFIG, RAIZ, cargar, guardar  # noqa: E402
 
 UMBRAL, UMBRAL_MECANICA, VUELTAS, REFS_POR_DIA = 70, 6, 3, 2
+ART = timezone(timedelta(hours=-3))
+
+
+def hoy_art():
+    """El día de Argentina (los runners de GitHub están en UTC)."""
+    return datetime.now(ART).date()
+
+
+def ya_corrio(hoy=None):
+    """15/12: GitHub se salteó la corrida programada del 14/12 y no había reintento. Ahora hay 3 horarios por día y el primero que
+    corre de verdad marca el día; los otros terminan en segundos."""
+    return estado().get("ultima_corrida") == (hoy or hoy_art()).isoformat()
 PERILLAS_EXTRA = {"crudo": [True, False], "tam": (0.8, 1.2), "rapidez": [1, 2]}
 FAMILIAS_NUESTRAS = {"wheel", "stop", "fit", "find", "quiz", "dress", "satisfying", "balance", "goat", "meme", "skills", "3d_ia",
                      "transformacion", "otros"}
@@ -97,8 +110,11 @@ def _prompt_spec(ref, vista, lecciones, previa=None, diferencias=None):
         "\"perillas\": {numbers inside the base ranges}, \"perillas_aprender\": {up to 2 knobs to A/B test, each a list of 2-3 values, "
         "e.g. \"tam\": [1.0, 1.15]}, \"arranque\": {\"crudo\": true|false, \"tam\": number, \"rapidez\": 1|2}, \"titulos\": [3-4 English "
         "templates with {n} {a} {b} {c}, modelled on the viral title], \"descripcion\": \"English\", \"fijado\": \"English pinned comment\"}}. "
-        "If it needs a NEW mechanic, answer {\"decision\": \"nueva_mecanica\", \"nombre\": \"...\", \"como_es\": \"second by second what "
-        "the viral shows\", \"que_hay_que_construir\": \"what the renderer must draw and animate\", \"por_que_pega\": \"...\"}.")
+        "If it needs a NEW mechanic that can be drawn 100% by code (our player face/body cut-outs, drawn shapes, synthesized sound), answer "
+        "{\"decision\": \"nueva_mecanica\", \"nombre\": \"...\", \"como_es\": \"second by second what "
+        "the viral shows\", \"que_hay_que_construir\": \"what the renderer must draw and animate\", \"por_que_pega\": \"...\"}. "
+        "If the reference only works with real match footage, TV clips, compilations or filmed people (we never use those: copyright and "
+        "reused-content risk), answer {\"decision\": \"descartar\", \"motivo\": \"...\"}.")
 
 
 def validar_extra(spec):
@@ -173,6 +189,8 @@ def trabajar(ref, llamar=None, render=None, comparar=None, mirar=None, lecciones
         r = llamar([{"text": _prompt_spec(ref, vista, lecciones, spec, difs)}])
         if not isinstance(r, dict):
             reg["resultado"] = "Gemini no respondió"; break
+        if r.get("decision") == "descartar":
+            reg["resultado"] = f"descartada (necesita video real, no se hace con código): {str(r.get('motivo', ''))[:160]}"; break
         if r.get("decision") == "nueva_mecanica":
             pedir_mecanica(ref, r)
             reg["resultado"] = f"mecánica nueva pedida al constructor: {r.get('nombre', '')}"; break
@@ -262,7 +280,8 @@ def main(llamar=None):
         e = estado(); e["trabajadas"] = (e["trabajadas"] + [ref["id"]])[-400:]; e["historial"] = (e["historial"] + [reg])[-100:]
         guardar("arquitecto.json", e)
         print(json.dumps(reg, ensure_ascii=False))
-    L = [f"# Arquitecto · {date.today().isoformat()}", ""]
+    e = estado(); e["ultima_corrida"] = hoy_art().isoformat(); guardar("arquitecto.json", e)
+    L = [f"# Arquitecto · {hoy_art().isoformat()}", ""]
     for r in regs:
         L.append(f"- **{r.get('familia', '')}** · viral https://www.youtube.com/watch?v={r.get('referencia')} "
                  f"({(r.get('vistas') or 0):,} vistas) → {r.get('resultado', '-')}")
@@ -271,13 +290,15 @@ def main(llamar=None):
                                                          f"{v.get('veredicto') or ''}" if "puntaje" in v else json.dumps(v, ensure_ascii=False)))
     d = RAIZ / "reports" / "arquitecto"
     d.mkdir(parents=True, exist_ok=True)
-    (d / f"{date.today().isoformat()}.md").write_text("\n".join(L) + "\n")
+    (d / f"{hoy_art().isoformat()}.md").write_text("\n".join(L) + "\n")
     return regs
 
 
 if __name__ == "__main__":
     if (sys.argv[1] if len(sys.argv) > 1 else "") == "referencias":
         print(json.dumps(referencias(), ensure_ascii=False, indent=1))
+    elif (sys.argv[1] if len(sys.argv) > 1 else "") == "ya_corrio":           # para el workflow: "si" corta las vueltas de reintento
+        print("si" if ya_corrio() and not os.environ.get("FORZAR") else "no")
     else:
         if not os.environ.get("GEMINI_API_KEY"):
             print("arquitecto: sin GEMINI_API_KEY"); sys.exit(0)
