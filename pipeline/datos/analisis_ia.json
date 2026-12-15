@@ -1,10 +1,10 @@
 {
  "fecha": "2026-12-15",
- "autor": "Parte automático (sin IA) · hallazgos del último turno del agente",
+ "autor": "Gerente Gemini (semanal, sin Claude)",
  "veredicto": {
-  "color": "red",
-  "titulo": "1780 de 1.000 suscriptores ✅ · 79 K vistas por día y +33.5 suscriptores por día (promedio de 3 días)",
-  "frase": "Algo necesita atención: publicar_diario.yml no termina bien hace 14 h (máximo 12 h); publicar_diario.yml corrió 3 veces en 24 h (mínimo 4): GitHub está salteando sus horarios"
+  "color": "amber",
+  "titulo": "Llevamos 2.64M de vistas en 90 días (26% de la meta)",
+  "frase": "Los suscriptores ya están sobrados (1.780), pero en vistas venimos a 77.222 por día y necesitamos duplicar para llegar a la meta. Al ritmo actual nos tomaría 16,6 semanas llegar a los 10 millones."
  },
  "numeros_clave": [
   {
@@ -31,43 +31,43 @@
  "hallazgos": [
   {
    "tipo": "funciona",
-   "titulo": "CONVEYOR STOP (cinta)",
-   "dato": "8.108 vistas de mediana a 48 h",
-   "por_que": "Es el formato más consistente del canal y mantiene el rendimiento esperado alto.",
-   "confianza": "alta (20 videos)",
-   "accion": "El sistema lo mantiene como pilar principal de la fábrica diaria."
+   "titulo": "CONVEYOR STOP y SPLIT FACE son los motores principales",
+   "dato": "CONVEYOR STOP tiene 6.321 vistas de mediana a 48h (33 videos); SPLIT FACE tiene 6.388 (9 videos)",
+   "por_que": "Son mecánicas simples con superestrellas que enganchan rápido a la audiencia a pausar en el momento justo.",
+   "confianza": "alta (33 y 9 videos)",
+   "accion": "El sistema mantendrá prioridad alta de producción en estos formatos."
   },
   {
    "tipo": "funciona",
-   "titulo": "GOALS BY AGE (goles)",
-   "dato": "5.048 vistas de mediana a 48 h (pico de 13.127)",
-   "por_que": "Genera muy buen enganche con la evolución de los jugadores.",
-   "confianza": "media (7 videos)",
-   "accion": "El sistema lo promovió el 05/12 para darle más espacio en la grilla."
-  },
-  {
-   "tipo": "funciona",
-   "titulo": "STOP TO ESCAPE",
-   "dato": "6.009 vistas de mediana a 48 h",
-   "por_que": "Responde excelente a la lógica de frenar en el momento justo.",
-   "confianza": "media (8 videos)",
-   "accion": "Se mantiene activo en el grupo de pruebas principales."
+   "titulo": "El formato 'celebridad' arrancó con muchísima fuerza",
+   "dato": "Mediana a 48h de 18.133 vistas",
+   "por_que": "Usar nombres gigantes con mecánicas de pausa rinde muy bien en los primeros intentos.",
+   "confianza": "baja (con solo 2 videos)",
+   "accion": "Probar 2 videos más esta semana para validar si sostiene el rendimiento con más datos."
   },
   {
    "tipo": "ojo",
-   "titulo": "HEAD SLOT (slot)",
-   "dato": "Rendimiento cayó a 0,32 respecto a su tráfico previo",
-   "por_que": "Muestra signos claros de desgaste por repetición, aunque metió un video protector de 12.081 vistas.",
-   "confianza": "alta (12 videos)",
-   "accion": "Fue despromovido y podado, pero reingresó protegido el 07/12."
+   "titulo": "Desgaste detectado en la mecánica SPLIT",
+   "dato": "Ratio de vistas de los últimos 4 videos vs los 4 anteriores cayó a 0.29",
+   "por_que": "La audiencia se satura si la misma plantilla se repite seguido sin variaciones visuales.",
+   "confianza": "alta (9 videos producidos)",
+   "accion": "El sistema bajará la frecuencia diaria de SPLIT e introducirá variantes dinámicas."
   },
   {
    "tipo": "no",
-   "titulo": "STOP CHALLENGE",
-   "dato": "994 vistas de mediana a 48 h",
-   "por_que": "Está totalmente desgastado y rinde muy por debajo del promedio del canal.",
-   "confianza": "alta (38 videos)",
-   "accion": "Se recomienda recortar su frecuencia de producción al mínimo."
+   "titulo": "Poda automática de formatos flojos: GOLES y RUEDA",
+   "dato": "GOLES podado tras registrar últimos videos de 819 a 4.129 vistas vs la mediana del canal (4.190)",
+   "por_que": "No alcanzaron la barra mínima de rendimiento sostenido a las 48 horas.",
+   "confianza": "alta (11 y 31 videos respectivamente)",
+   "accion": "Fueron retirados de la rotación diaria para no desperdiciar cupos de publicación."
+  },
+  {
+   "tipo": "ojo",
+   "titulo": "El canal está publicando 2,14 videos fuertes por día",
+   "dato": "2,14 videos fuertes diarios frente a la meta del canal de 3",
+   "por_que": "Faltan formatos nuevos validados de alto rendimiento en la plantilla activa.",
+   "confianza": "alta (medición de 7 días)",
+   "accion": "El ingeniero debe programar un formato nuevo urgente para sumar al mix diario."
   }
  ],
  "reglas_matematicas": [
@@ -81,7 +81,7 @@
  "acciones": [
   {
    "quien": "Ingeniero (lunes)",
-   "que": "Construir e implementar el nuevo formato «FIFA Card Swap Meme», una ruleta rápida 2D donde las cartas de las estrellas alternan entre stats de bronce 67 y 99 GOAT para pausar."
+   "que": "Construir la mecánica de «Face Slice Pause Challenge»: mostrar tres delanteros de élite con una franja vacía en la cara y un recorte faltante oscilando a gran velocidad para que el usuario pause al alinear."
   }
  ]
 }
