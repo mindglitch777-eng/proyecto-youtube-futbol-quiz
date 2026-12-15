@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-15 05:32",
+ "fecha": "2026-12-15 08:00",
  "tareas": [
   {
    "id": "ceo_mecanicas_3011",
@@ -39,24 +39,23 @@
    "que": "Construir e implementar el nuevo formato «FIFA Card Swap Meme», una ruleta rápida 2D donde las cartas de las estrellas alternan entre stats de bronce 67 y 99 GOAT para pausar."
   },
   {
+   "id": "gemini-2026-12-15",
+   "prioridad": 2,
+   "tipo": "GERENTE",
+   "que": "Construir la mecánica de «Face Slice Pause Challenge»: mostrar tres delanteros de élite con una franja vacía en la cara y un recorte faltante oscilando a gran velocidad para que el usuario pause al alinear."
+  },
+  {
    "id": "recambio-2026-12-15",
    "prioridad": 3,
    "tipo": "RECAMBIO",
-   "que": "Hay 2 formatos fuertes en rotación (celebridad, split) y se cansan balon, split. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
+   "que": "Hay 1 formatos fuertes en rotación (celebridad) y se cansan balon, split. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
    "fuertes": [
-    "celebridad",
-    "split"
+    "celebridad"
    ],
    "cansados": [
     "balon",
     "split"
    ]
-  },
-  {
-   "id": "gemini-2026-12-15",
-   "prioridad": 2,
-   "tipo": "GERENTE",
-   "que": "Construir la mecánica de «Face Slice Pause Challenge»: mostrar tres delanteros de élite con una franja vacía en la cara y un recorte faltante oscilando a gran velocidad para que el usuario pause al alinear."
   }
  ]
 }
