@@ -55,6 +55,20 @@
    "cansados": [
     "balon"
    ]
+  },
+  {
+   "id": "arquitecto_SPqQOhcbuuw",
+   "prioridad": 2,
+   "tipo": "ARQUITECTO",
+   "que": "Mecánica nueva vista por el arquitecto en un viral de 10,893,655 vistas (familia otros): real_clash_story. Cómo es: 0-2s: Hypothetical dramatic intro showing a face-off visual between two rival players. 3-8s: Fast-paced real match footage of their intense physical clash and controversial incident. 8-10s: Slow-motion replay of the key contact moment with zoom-in and freeze-frame sound effects. · Qué construir: A video clip compositing engine capable of cropping real match footage to 9:16 vertical aspect ratio, tracking key action points for dynamic zooms, overlaying player indicators, and syncing audio beats to physical impacts. · Por qué pega: Taps into real fan rivalries and viral match controversies, triggering strong emotional reactions and driving high comment engagement and shares.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
+   "referencia": "https://www.youtube.com/watch?v=SPqQOhcbuuw"
+  },
+  {
+   "id": "arquitecto_RfG8U_znsYc",
+   "prioridad": 2,
+   "tipo": "ARQUITECTO",
+   "que": "Mecánica nueva vista por el arquitecto en un viral de 6,234,086 vistas (familia goat): winner_stays_on_bracket. Cómo es: 0-2s: Visual and audio hook asks a legend (e.g. Roberto Carlos) to pick the ultimate player in their position. 2-4s: First matchup appears (Cafu vs Marcelo), Cafu wins and stays as King. 4-12s: Rapid-fire challengers slide in on the right (Lahm, Zambrotta, Cole, Zanetti, Walker, Robertson, Evra, Thuram, Alexander-Arnold) with Cafu continuously winning and card-swap sound effects driving the speed. 13-15s: Final boss challenger appears (Paolo Maldini), beating Cafu and then beating the host legend for the final title. · Qué construir: A dual-card faceoff renderer supporting a 'King vs Challenger' layout. Needs automated card sliding transitions where the winner remains on the left while new challenger cards rapidly slide in on the right. Requires sound effect triggers on selection, checkmark/border glow animations for the winner, and dynamic player name/photo card graphics. · Por qué pega: It drives massive comment section debates and arguments over player rankings, keeps viewers watching to the end through win-streak escalation, and provides high replay value to re-examine controversial picks.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
+   "referencia": "https://www.youtube.com/watch?v=RfG8U_znsYc"
   }
  ]
 }
