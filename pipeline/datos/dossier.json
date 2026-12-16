@@ -1,21 +1,21 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "canales_seguidos": 80,
- "canales_nuevos": 21,
- "revisados": 227,
+ "canales_nuevos": 26,
+ "revisados": 211,
  "fuera_de_serie": 561,
  "interacciones": {
   "comentar": {
-   "videos": 66,
-   "mediana": 1895560
+   "videos": 55,
+   "mediana": 2113664
   },
   "ninguna": {
-   "videos": 21,
-   "mediana": 3018188
+   "videos": 20,
+   "mediana": 3521493
   },
   "elegir": {
    "videos": 13,
-   "mediana": 2365479
+   "mediana": 3507626
   },
   "adivinar": {
    "videos": 5,
@@ -23,10 +23,35 @@
   },
   "pausar": {
    "videos": 3,
-   "mediana": 1222866
+   "mediana": 578696
   }
  },
  "ideas": [
+  {
+   "id": "kOW5YAAM4iE",
+   "canal": "Game For USA🇺🇲",
+   "subs": 834,
+   "nuevo": true,
+   "vistas": 417767,
+   "ratio": 612.1,
+   "puntaje": 69.67,
+   "nombre_formato": "Spinning Head Body Fit",
+   "mecanica": "Una rueda con cabezas recortadas gira continuamente sobre un cuerpo de futbolista en posición vertical. Cuando la rueda se frena, la cabeza que queda abajo se une al cuerpo mostrando una X si no coincide o acertando si es la correcta.",
+   "primer_segundo": "Se observa una rueda de caras girando rápidamente sobre el cuerpo de Lionel Messi con la camiseta de Argentina.",
+   "por_que_engancha": "Genera curiosidad e impulso visual inmediato de esperar a ver si la cabeza encaja correctamente con el cuerpo.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Lionel Messi",
+    "Cristiano Ronaldo",
+    "Erling Haaland",
+    "Lamine Yamal",
+    "IShowSpeed"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer una rueda veloz de escudos o camisetas sobre el cuerpo de una superestrella donde el usuario tenga que pausar el video justo cuando pasa el equipamiento correcto de su selección."
+  },
   {
    "id": "wr6vGsfeB5Q",
    "canal": "The Sony",
@@ -57,27 +82,26 @@
    "idea_para_nosotros": "Hacer un desafío de 'Pausa para vestir a tu estrella', donde el cuerpo está vacío y la cabeza correcta de la superestrella pasa volando a gran velocidad para alinearse exactamente."
   },
   {
-   "id": "X8TgsrvPQ44",
-   "canal": "SAS Creation",
-   "subs": 15600,
+   "id": "d4RqP-R4BIU",
+   "canal": "Vfx__priya",
+   "subs": 126000,
    "nuevo": true,
-   "vistas": 1062173,
-   "ratio": 719.4,
-   "puntaje": 57.14,
-   "nombre_formato": "AI Candy Pull Challenge",
-   "mecanica": "Tres jugadores en versión IA eligen un vaso con golosinas y tiran hacia arriba para descubrir la longitud de su premio. Mientras los dos primeros compiten por la tira más larga, el último saca una tira gigante inesperada como remate cómico.",
-   "primer_segundo": "Se observa a Mbappé, Lamine Yamal y Vinícius Jr. (en versión IA) posando frente a tres recipientes de golosinas.",
-   "por_que_engancha": "La expectativa y curiosidad por descubrir qué jugador sacará el premio más grande genera retención hasta el desenlace.",
-   "interaccion": "ninguna",
+   "vistas": 6589541,
+   "ratio": 414.7,
+   "puntaje": 52.35,
+   "nombre_formato": "Player transformation challenge",
+   "mecanica": "Dos jugadores famosos van cambiando de ropa, accesorios y cuerpo en paralelo según los ítems que caen. Gana el que queda con mejor estilo al final.",
+   "primer_segundo": "Aparecen Cristiano Ronaldo y Lamine Yamal con los torsos manchados de barro mientras caen duchas de agua encima.",
+   "por_que_engancha": "Genera curiosidad inmediata por ver cómo evoluciona cada jugador y en qué aspecto terminan al transformarse.",
+   "interaccion": "elegir",
    "jugadores": [
-    "Lamine Yamal",
-    "Kylian Mbappé",
-    "Vinícius Jr."
+    "Cristiano Ronaldo",
+    "Lamine Yamal"
    ],
    "usa_clips_reales": false,
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer un minijuego animado donde 3 estrellas suben una cinta de trofeos/goles y el usuario debe pausar el video en el momento exacto para darle la cinta más larga a su jugador favorito."
+   "idea_para_nosotros": "Hacer un versus de evolución donde los espectadores tengan que pausar justo cuando cae un elemento misterioso para adivinar el peinado o accesorio que les toca."
   },
   {
    "id": "ZRmsvcgkrqI",
@@ -214,51 +238,6 @@
    "idea_para_nosotros": "Hacer caer objetos en movimiento rápido sobre dos superestrellas y pedir al usuario pausar en el milisegundo exacto donde el objeto perfecto completa el 'glow up' del jugador."
   },
   {
-   "id": "3MrxnHf-0gs",
-   "canal": "rk shorts ",
-   "subs": 2880,
-   "nuevo": true,
-   "vistas": 849816,
-   "ratio": 152.7,
-   "puntaje": 43.68,
-   "nombre_formato": "Head-to-Head Dressing Challenge",
-   "mecanica": "Se muestran los cuerpos/rostros de Lamine Yamal y Cristiano Ronaldo mientras descienden secuencialmente diferentes elementos de ropa y accesorios (trajes, gafas, cadenas, peinados). Cada elemento se ajusta a los personajes para completar su transformación visual paso a paso.",
-   "primer_segundo": "Aparecen trajes de etiqueta vacíos etiquetados con números y abajo los rostros de Yamal y Ronaldo con sus camisetas de fútbol.",
-   "por_que_engancha": "La satisfacción visual progresiva de ver la transformación estética y comparar el estilo final entre dos figuras populares del fútbol.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Lamine Yamal",
-    "Cristiano Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer un 'Stop the Fit Challenge' donde accesorios y trajes emblemáticos caen velozmente en un bucle y el usuario debe pausar el Short en el fotograma preciso para vestir perfectamente a su superestrella preferida."
-  },
-  {
-   "id": "WsHaHFf9wSw",
-   "canal": "NetVantaZ",
-   "subs": 1480,
-   "nuevo": true,
-   "vistas": 1222866,
-   "ratio": 124.5,
-   "puntaje": 41.9,
-   "nombre_formato": "Find The Player Grid Quiz",
-   "mecanica": "Presenta una cuadrícula de 25 caras recortadas de un mismo futbolista con leves variaciones visuales o expresiones. El espectador tiene unos segundos mientras baja una barra de tiempo para encontrar la opción correcta o diferente antes de que una flecha roja la señale.",
-   "primer_segundo": "Se observa una rejilla de 25 rostros de Lamine Yamal con el título 'FIND YAMINE YAMAL' y una barra verde de progreso arriba.",
-   "por_que_engancha": "Genera un reto visual directo a contrarreloj que obliga al espectador a escanear rápidamente la pantalla o pausar para resolver el acertijo.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Lamine Yamal",
-    "Erling Haaland",
-    "Cristiano Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Podemos armar un juego interactivo de 'Pausa en el segundo exacto' donde 4 superestrellas cambian velozmente en una rejilla 2x2 y el espectador debe congelar la imagen cuando la combinación o el jugador objetivo coincida."
-  },
-  {
    "id": "T1MPN5pJisY",
    "canal": "pzhfootball",
    "subs": 12200,
@@ -285,6 +264,34 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Generar imágenes fusionadas 2D entre dos leyendas del fútbol y crear un minijuego de animación donde las caras cambian rápidamente; el usuario debe pausar el video para adivinar y comprobar si la combinación elegida es correcta."
+  },
+  {
+   "id": "FqlQugZqngA",
+   "canal": "TheFrameFX",
+   "subs": 2700,
+   "nuevo": true,
+   "vistas": 4404830,
+   "ratio": 95.6,
+   "puntaje": 39.61,
+   "nombre_formato": "Player Perfume Battle",
+   "mecanica": "Aparecen jugadores de Barcelona y Real Madrid intercalados, mientras un contador de porcentaje sube según el perfume que llevan. Gana el equipo que llega al 100% al final del video.",
+   "primer_segundo": "Aparece Lewandowski celebrando con la camiseta del Barcelona, con el logo del club, el rival Real Madrid y el porcentaje inicial de 15%.",
+   "por_que_engancha": "Genera expectativa y rivalidad entre dos de los equipos más grandes del mundo, obligando al usuario a ver quién gana.",
+   "interaccion": "elegir",
+   "jugadores": [
+    "Robert Lewandowski",
+    "Eduardo Camavinga",
+    "Lamine Yamal",
+    "Vinicius Jr",
+    "Raphinha",
+    "Kylian Mbappé",
+    "Jude Bellingham",
+    "Gavi"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer una batalla de accesorios o estilo entre jugadores usando recortes estáticos y barras de progreso animadas por código, pidiendo adivinar quién tiene mejor estilo."
   },
   {
    "id": "RkgopqPsfEw",
@@ -353,98 +360,98 @@
    "idea_para_nosotros": "Hacer un 'Style Matcher' en bucle rápido donde la ropa desfile como ruleta sobre las fotos de Ronaldo y Messi; el usuario debe pausar el video justo cuando la camiseta icónica encaje perfecto en el jugador correcto."
   },
   {
-   "id": "6b7HLVnbYqc",
-   "canal": "#Foryou",
-   "subs": 680,
+   "id": "5HhkT_DKTJ0",
+   "canal": "Vfx__priya",
+   "subs": 126000,
    "nuevo": true,
-   "vistas": 928477,
-   "ratio": 63.6,
-   "puntaje": 36.07,
-   "nombre_formato": "Outfit Swap Challenge",
-   "mecanica": "Se muestran recortes de Cristiano Ronaldo y Lamine Yamal mientras descienden tres conjuntos de ropa divertidos sobre sus cuerpos. Las prendas se superponen en animación 2D y desaparecen para dar paso a la siguiente opción.",
-   "primer_segundo": "Aparecen Cristiano Ronaldo y Lamine Yamal en bañador con el texto 'Which outfit is the funniest?' y la lista 1, 2, 3.",
-   "por_que_engancha": "Produce humor visual inmediato al poner ropa ridícula o femenina a superestrellas del fútbol.",
-   "interaccion": "elegir",
+   "vistas": 4626778,
+   "ratio": 291.2,
+   "puntaje": 36.96,
+   "nombre_formato": "Glow Up Dress Up Challenge",
+   "mecanica": "Cristiano Ronaldo y Lamine Yamal aparecen en versión caricaturizada con sobrepeso y barro. A través de varios objetos animados (nubes de lluvia, pesas, tijeras, cadenas y lentes), van transformando su aspecto paso a paso.",
+   "primer_segundo": "Se observa a Ronaldo y Yamal con sobrepeso y sucios debajo de nubes de lluvia animadas.",
+   "por_que_engancha": "Genera curiosidad e hipnosis visual ver la transformación extrema y cómica de dos estrellas del fútbol.",
+   "interaccion": "comentar",
    "jugadores": [
     "Cristiano Ronaldo",
     "Lamine Yamal"
    ],
    "usa_clips_reales": false,
    "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer un minijuego animado por código donde las camisetas de varios clubes caen a gran velocidad y el espectador debe pausar el video en el momento justo para vestir a cada jugador con su uniforme correcto."
+   "encaja_con_nuestra_logica": 3,
+   "idea_para_nosotros": "Hacer una ruleta o cinta en movimiento con recortes de peinados y accesorios de superestrellas donde el espectador deba pausar exactamente cuando el look coincide con el futbolista."
   }
  ],
  "sin_analizar": [
   {
-   "id": "yMAxqFUuHsw",
-   "canal": "Lavi",
-   "vistas": 5548734,
-   "ratio": 406.1,
-   "titulo": "who is?..#memes #meme #foryou"
-  },
-  {
-   "id": "-hCaiiz4gfY",
-   "canal": "Universo Merengue IA",
-   "vistas": 2236723,
-   "ratio": 572.3,
-   "titulo": "Lamine Yamal: le roban las llaves de casa… ¿quién era el ancianito? 😱🔑 #Shorts"
-  },
-  {
-   "id": "d9Vtp0TNZjU",
-   "canal": "𝌆 𝕶 𝟗 𝕰 𝕯 𝌆",
-   "vistas": 1513114,
-   "ratio": 493.3,
-   "titulo": "That's a bummer man 🥀😞 #football"
-  },
-  {
-   "id": "rdiChOX89zw",
-   "canal": "3RM Arena",
-   "vistas": 3540482,
-   "ratio": 347.4,
-   "titulo": "Lamine Yamal  vs Top 10 Free Yamal #shorts #pes #efootball2027 #efootball #yamal"
-  },
-  {
-   "id": "kOW5YAAM4iE",
-   "canal": "Game For USA🇺🇲",
-   "vistas": 416556,
-   "ratio": 186.9,
-   "titulo": "🤯 Can You Guess the Football Player? ⚽🔥 | Crazy Football Challenge #Shorts"
-  },
-  {
    "id": "PbZyWxhBMJU",
    "canal": "Nika Ashwild",
-   "vistas": 1331898,
-   "ratio": 114.3,
+   "vistas": 1607004,
+   "ratio": 136.3,
    "titulo": "Seven Kicks, One Scoreboard: Street Football Challenge"
   },
   {
    "id": "p_YVSVK4T0A",
    "canal": "Mr Vicky",
-   "vistas": 5331655,
-   "ratio": 74.6,
+   "vistas": 5371949,
+   "ratio": 74.7,
    "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😱🔥#viral #shorts #hairstyle #challenge #reelschallenge"
   },
   {
-   "id": "Agf7d4TMaqg",
+   "id": "-mZTyyIFbu0",
+   "canal": "SM Battle",
+   "vistas": 954419,
+   "ratio": 90.2,
+   "titulo": "Ronaldo vs Seru Bhai 😱 | Ultimate Ball Challenge ⚽"
+  },
+  {
+   "id": "x83ITRb4hsY",
+   "canal": "Explains Files",
+   "vistas": 2066855,
+   "ratio": 69.4,
+   "titulo": "This Is Why They Call It “Fatherless Football”! 😱"
+  },
+  {
+   "id": "XN4H5zQhAf4",
    "canal": "Spidey",
-   "vistas": 694205,
-   "ratio": 502.0,
-   "titulo": "All that just to lose 💔 | #sad #mbappe #edit #kahoot #filmmaker"
+   "vistas": 607941,
+   "ratio": 394.6,
+   "titulo": "Bro carried his team like 2014 neymar💔😢 | #edit #football #shorts #kahoot #filmmaker"
   },
   {
-   "id": "aH0zbHl6QyM",
-   "canal": "XyZftShort_07",
-   "vistas": 3397068,
-   "ratio": 71.9,
-   "titulo": "Messi vs Ronaldo ⚽️ Who Is The Real Goat ? 🐐#ronaldo #messi #cr7 #shorts #ishowspeed"
+   "id": "FxsoXoZ8HAk",
+   "canal": "Dani4x official",
+   "vistas": 7185971,
+   "ratio": 143.8,
+   "titulo": "#food #funny #lifeisbutadream #subscribe #duet #whowillbemylifepartnerta #memes"
   },
   {
-   "id": "w-j1xkx7xs4",
-   "canal": "dregonGoat",
-   "vistas": 3166053,
-   "ratio": 70.8,
-   "titulo": "Normal skill VS King of football💀 |#shorts"
+   "id": "JkQAde4WeN4",
+   "canal": "Uzi D. Luffy",
+   "vistas": 6870919,
+   "ratio": 143.8,
+   "titulo": "chill bro😭 #fyp  #ishowspeed #mrbeast #shorts #shortsfeed #usa"
+  },
+  {
+   "id": "IHfQiDHjiek",
+   "canal": "Caughtlivesport",
+   "vistas": 3999301,
+   "ratio": 157.5,
+   "titulo": "Ronaldo x Messi x Neymar x L.Yamal x mbappe skills #football #ronaldo #messi #neymar #mbappe #yamal"
+  },
+  {
+   "id": "B2Q4g4ft7vY",
+   "canal": "ES_FOOTBALL",
+   "vistas": 1201391,
+   "ratio": 238.9,
+   "titulo": "Barca's Epic Build-up Goal🔥🥶 #shorts #football #yamal"
+  },
+  {
+   "id": "h7pObO2vnT4",
+   "canal": "Sheikh__Valverde",
+   "vistas": 1737620,
+   "ratio": 59.3,
+   "titulo": "Messi or ronaldo  who will win 24 hours 🤩🔥 #ronaldo #realmadrid #foryoupage #fypシ゚viral #shorts"
   }
  ]
 }
