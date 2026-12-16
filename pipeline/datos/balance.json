@@ -1,95 +1,100 @@
 {
- "fecha": "2026-12-02",
+ "fecha": "2026-12-16",
  "veredicto": "SIN DATOS SUFICIENTES (falta la quincena anterior completa)",
  "cambio_vistas": null,
  "quincena": {
-  "vistas_dia": 65031,
-  "subs_dia": 31.5,
-  "dias": 9.2
+  "vistas_dia": 78784,
+  "subs_dia": 35.7,
+  "dias": 9.0
  },
  "anterior": null,
- "fuertes_por_dia": 1.08,
- "fuertes_por_dia_anterior": 0.0,
- "semanas_a_10M": 18.2,
+ "fuertes_por_dia": 1.38,
+ "fuertes_por_dia_anterior": 0.29,
+ "semanas_a_10M": 13.2,
  "dias_a_1000_subs": 0,
  "ranking": [
   [
-   "cinta",
-   11205,
-   11
-  ],
-  [
-   "goles",
-   9295,
-   3
-  ],
-  [
-   "escape",
-   7410,
-   3
-  ],
-  [
-   "slot",
-   7207,
-   7
-  ],
-  [
-   "rueda",
-   2957,
-   12
+   "celebridad",
+   10746,
+   2
   ],
   [
    "cabezas",
-   2349,
+   10621,
+   10
+  ],
+  [
+   "cinta",
+   8312,
+   20
+  ],
+  [
+   "split",
+   5801,
+   11
+  ],
+  [
+   "slot",
+   4535,
    6
+  ],
+  [
+   "escape",
+   3067,
+   10
+  ],
+  [
+   "eras",
+   2373,
+   2
   ]
  ],
  "cambios": [
   {
-   "fecha": "2026-11-19",
-   "formato": "cabezas",
-   "cambio": "promovido",
-   "motivo": "mediana 3,349 vs canal 1,948"
-  },
-  {
-   "fecha": "2026-11-20",
-   "formato": "balon",
-   "cambio": "promovido",
-   "motivo": "mediana 4,262 vs canal 1,844"
-  },
-  {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-04",
    "formato": "slot",
+   "cambio": "deja de ser promovido",
+   "motivo": "mediana de sus últimos 4: 3,519 vs canal 3,851"
+  },
+  {
+   "fecha": "2026-12-05",
+   "formato": "slot",
+   "cambio": "podado",
+   "motivo": "últimos 3: 1,182, 1,984, 2,731 vs canal 4,266"
+  },
+  {
+   "fecha": "2026-12-05",
+   "formato": "goles",
    "cambio": "promovido",
-   "motivo": "mediana 8,460 vs canal 2,188"
+   "motivo": "mediana 13,127 vs canal 4,266"
   },
   {
-   "fecha": "2026-11-26",
-   "formato": "balon",
-   "cambio": "deja de ser promovido",
-   "motivo": "mediana de sus últimos 4: 1,458 vs canal 2,013"
+   "fecha": "2026-12-07",
+   "formato": "slot",
+   "cambio": "vuelve",
+   "motivo": "tiene un video de 12,081 entre sus últimos 4 (protegido)"
   },
   {
-   "fecha": "2026-11-27",
-   "formato": "cabezas",
-   "cambio": "deja de ser promovido",
-   "motivo": "mediana de sus últimos 4: 1,969 vs canal 2,203"
-  },
-  {
-   "fecha": "2026-11-28",
-   "formato": "balon",
+   "fecha": "2026-12-08",
+   "formato": "rueda",
    "cambio": "podado",
-   "motivo": "últimos 3: 680, 31, 1,057 vs canal 2,272"
+   "motivo": "últimos 3: 4,349, 1,221, 3,138 vs canal 4,731"
   },
   {
-   "fecha": "2026-11-29",
-   "formato": "cano",
+   "fecha": "2026-12-08",
+   "formato": "goles",
+   "cambio": "deja de ser promovido",
+   "motivo": "mediana de sus últimos 4: 3,852 vs canal 4,731"
+  },
+  {
+   "fecha": "2026-12-09",
+   "formato": "goles",
    "cambio": "podado",
-   "motivo": "últimos 3: 1,033, 822, 1,289 vs canal 2,741"
+   "motivo": "últimos 3: 819, 2,132, 4,129 vs canal 4,190"
   }
  ],
  "recomendaciones": [
   "Pocos videos de 10 K por día: el Ingeniero tiene que traer formatos nuevos de las familias que pegan (WHEEL, CABEZAS) y el Gerente darles estreno.",
-  "Darle más lugar a cinta (mediana 11,205 a 48 h) y vigilar a cabezas (2,349)."
+  "Darle más lugar a celebridad (mediana 10,746 a 48 h) y vigilar a eras (2,373)."
  ]
 }
