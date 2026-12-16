@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-15 23:58",
+ "fecha": "2026-12-16 01:34",
  "tareas": [
   {
    "id": "ceo_mecanicas_3011",
@@ -45,7 +45,7 @@
    "que": "Construir la mecánica de «Face Slice Pause Challenge»: mostrar tres delanteros de élite con una franja vacía en la cara y un recorte faltante oscilando a gran velocidad para que el usuario pause al alinear."
   },
   {
-   "id": "recambio-2026-12-15",
+   "id": "recambio-2026-12-16",
    "prioridad": 3,
    "tipo": "RECAMBIO",
    "que": "Hay 2 formatos fuertes en rotación (cinta, celebridad) y se cansan balon. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
@@ -56,13 +56,6 @@
    "cansados": [
     "balon"
    ]
-  },
-  {
-   "id": "arquitecto_cv1e7wvW-t4",
-   "prioridad": 2,
-   "tipo": "ARQUITECTO",
-   "que": "Mecánica nueva vista por el arquitecto en un viral de 6,245,383 vistas (familia meme): prank_lookalike_reaction. Cómo es: 0-2s: Close-up of Valverde lookalike pouring hot tea near Arda Güler lookalike. 2-4s: Accidental spill trigger creating sudden drama and exaggerated reaction face. 4-6s: Freeze frame reaction with funny zoom on player face and comedic sound effect. · Qué construir: A video generation and clip stitching pipeline that handles realistic player lookalike video clips, applying dynamic camera zooms, comedic sound effects, and auto-framing visual hooks on player reactions. · Por qué pega: High visual hook from recognizable star faces (Valverde, Güler, Real Madrid context) in unexpected comedic real-life situations, triggering high engagement, comments, and re-watches.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
-   "referencia": "https://www.youtube.com/watch?v=cv1e7wvW-t4"
   }
  ]
 }
