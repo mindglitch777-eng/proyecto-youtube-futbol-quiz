@@ -75,6 +75,50 @@
     }
    ],
    "regla": "Priorizar minijuegos visuales e interactivos de ritmo ultrarrápido y corta duración frente a animaciones de estadísticas pasivas."
+  },
+  {
+   "fecha": "2026-12-16",
+   "mejores": [
+    [
+     "s1212_03_sab12_1830_split",
+     26200
+    ],
+    [
+     "s1213_02_dom13_1630_cabezas",
+     29030
+    ]
+   ],
+   "peores": [
+    [
+     "s1215_03_mar15_1830_split",
+     54
+    ],
+    [
+     "s1214_06_lun14_2330_eras",
+     86
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Instrucciones del reto y títulos en pantalla",
+     "en_los_buenos": "Incluyen textos explicativos claros ('FIT RONALDO'S HEAD', 'TARGET') y contadores numéricos de intentos (1 a 8) que guían la interacción del usuario.",
+     "en_los_malos": "Carecen de títulos con instrucciones directas o etiquetas claras de objetivo en el reto.",
+     "perilla": "titulo"
+    },
+    {
+     "que": "Protagonista y dinámica del desafío",
+     "en_los_buenos": "Utilizan a súper estrellas como Cristiano Ronaldo con cuerpo completo animado y un juego dinámico de encajar la cabeza correcta.",
+     "en_los_malos": "Se basan en combinaciones estáticas o ruedas de años menos atractivas visualmente.",
+     "perilla": "jugadores"
+    },
+    {
+     "que": "Duración y desarrollo de la secuencia",
+     "en_los_buenos": "Tienen mayor duración y desarrollo paso a paso, dando tiempo al espectador para jugar y comentar antes del resultado.",
+     "en_los_malos": "Son clips muy cortos y apresurados que no generan suspenso ni retienen la atención.",
+     "perilla": "dur"
+    }
+   ],
+   "regla": "Diseñar retos interactivos de mayor duración con superestrellas (como Cristiano Ronaldo), marcando claramente las instrucciones del objetivo y contadores de intentos en pantalla."
   }
  ]
 }
