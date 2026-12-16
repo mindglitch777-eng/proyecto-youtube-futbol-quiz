@@ -1,30 +1,17 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-16",
  "recomendaciones": [
   {
    "familia": "wheel",
    "nuestros": [
     "cinta"
    ],
-   "mercado_mediana": 73858,
+   "mercado_mediana": 2509022,
    "mercado_1M": 2,
    "subiendo": false,
-   "nuestra_mediana_48h": 6491,
-   "videos": 33,
-   "vs_canal": 1.59,
-   "accion": "SUBIR: nos rinde más que la mediana del canal"
-  },
-  {
-   "familia": "stop",
-   "nuestros": [
-    "escape"
-   ],
-   "mercado_mediana": 32430,
-   "mercado_1M": 1,
-   "subiendo": false,
-   "nuestra_mediana_48h": 4046,
-   "videos": 14,
-   "vs_canal": 0.99,
+   "nuestra_mediana_48h": 6274,
+   "videos": 35,
+   "vs_canal": 1.47,
    "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
   },
   {
@@ -32,12 +19,25 @@
    "nuestros": [
     "cabezas"
    ],
-   "mercado_mediana": 30357,
+   "mercado_mediana": 5850,
    "mercado_1M": 0,
    "subiendo": false,
-   "nuestra_mediana_48h": 3750,
-   "videos": 26,
-   "vs_canal": 0.92,
+   "nuestra_mediana_48h": 3870,
+   "videos": 28,
+   "vs_canal": 0.91,
+   "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
+  },
+  {
+   "familia": "stop",
+   "nuestros": [
+    "escape"
+   ],
+   "mercado_mediana": 35993,
+   "mercado_1M": 0,
+   "subiendo": false,
+   "nuestra_mediana_48h": 3775,
+   "videos": 14,
+   "vs_canal": 0.89,
    "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
   },
   {
@@ -45,12 +45,12 @@
    "nuestros": [
     "slot"
    ],
-   "mercado_mediana": 30357,
+   "mercado_mediana": 5850,
    "mercado_1M": 0,
    "subiendo": false,
-   "nuestra_mediana_48h": 3450,
+   "nuestra_mediana_48h": 3016,
    "videos": 16,
-   "vs_canal": 0.84,
+   "vs_canal": 0.71,
    "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
   },
   {
@@ -58,38 +58,38 @@
    "nuestros": [
     "rueda"
    ],
-   "mercado_mediana": 73858,
+   "mercado_mediana": 2509022,
    "mercado_1M": 2,
    "subiendo": false,
-   "nuestra_mediana_48h": 2239,
+   "nuestra_mediana_48h": 2080,
    "videos": 31,
-   "vs_canal": 0.55,
-   "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
+   "vs_canal": 0.49,
+   "accion": "BAJAR: no nos rinde (con 4 o más videos propios)"
   },
   {
    "familia": "dress",
    "nuestros": [
     "dress"
    ],
-   "mercado_mediana": 157261,
-   "mercado_1M": 15,
-   "subiendo": false,
-   "nuestra_mediana_48h": 1784,
+   "mercado_mediana": 132765,
+   "mercado_1M": 10,
+   "subiendo": true,
+   "nuestra_mediana_48h": 1715,
    "videos": 3,
-   "vs_canal": 0.44,
-   "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
+   "vs_canal": 0.4,
+   "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos · ola en subida"
   },
   {
    "familia": "stop",
    "nuestros": [
     "penal"
    ],
-   "mercado_mediana": 32430,
-   "mercado_1M": 1,
+   "mercado_mediana": 35993,
+   "mercado_1M": 0,
    "subiendo": false,
-   "nuestra_mediana_48h": 1149,
+   "nuestra_mediana_48h": 1108,
    "videos": 2,
-   "vs_canal": 0.28,
+   "vs_canal": 0.26,
    "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
   },
   {
@@ -97,12 +97,12 @@
    "nuestros": [
     "stop"
    ],
-   "mercado_mediana": 32430,
-   "mercado_1M": 1,
+   "mercado_mediana": 35993,
+   "mercado_1M": 0,
    "subiendo": false,
-   "nuestra_mediana_48h": 902,
+   "nuestra_mediana_48h": 878,
    "videos": 38,
-   "vs_canal": 0.22,
+   "vs_canal": 0.21,
    "accion": "BAJAR: no nos rinde (con 4 o más videos propios)"
   },
   {
@@ -110,12 +110,12 @@
    "nuestros": [
     "piernas"
    ],
-   "mercado_mediana": 73858,
+   "mercado_mediana": 2509022,
    "mercado_1M": 2,
    "subiendo": false,
-   "nuestra_mediana_48h": 883,
+   "nuestra_mediana_48h": 852,
    "videos": 2,
-   "vs_canal": 0.22,
+   "vs_canal": 0.2,
    "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
   },
   {
@@ -123,12 +123,12 @@
    "nuestros": [
     "circulo"
    ],
-   "mercado_mediana": 417492,
-   "mercado_1M": 11,
+   "mercado_mediana": 422497,
+   "mercado_1M": 20,
    "subiendo": false,
-   "nuestra_mediana_48h": 868,
+   "nuestra_mediana_48h": 837,
    "videos": 6,
-   "vs_canal": 0.21,
+   "vs_canal": 0.2,
    "accion": "BAJAR: no nos rinde (con 4 o más videos propios)"
   },
   {
@@ -136,12 +136,12 @@
    "nuestros": [
     "fitall"
    ],
-   "mercado_mediana": 30357,
+   "mercado_mediana": 5850,
    "mercado_1M": 0,
    "subiendo": false,
-   "nuestra_mediana_48h": 605,
+   "nuestra_mediana_48h": 588,
    "videos": 10,
-   "vs_canal": 0.15,
+   "vs_canal": 0.14,
    "accion": "BAJAR: no nos rinde (con 4 o más videos propios)"
   },
   {
@@ -149,12 +149,12 @@
    "nuestros": [
     "balon"
    ],
-   "mercado_mediana": 32430,
-   "mercado_1M": 1,
+   "mercado_mediana": 35993,
+   "mercado_1M": 0,
    "subiendo": false,
-   "nuestra_mediana_48h": 586,
+   "nuestra_mediana_48h": 566,
    "videos": 11,
-   "vs_canal": 0.14,
+   "vs_canal": 0.13,
    "accion": "BAJAR: no nos rinde (con 4 o más videos propios)"
   },
   {
@@ -162,25 +162,38 @@
    "nuestros": [
     "find"
    ],
-   "mercado_mediana": 36129,
+   "mercado_mediana": 46116,
    "mercado_1M": 6,
-   "subiendo": true,
-   "nuestra_mediana_48h": 584,
+   "subiendo": false,
+   "nuestra_mediana_48h": 568,
    "videos": 4,
-   "vs_canal": 0.14,
-   "accion": "BAJAR: no nos rinde (con 4 o más videos propios) · ola en subida"
+   "vs_canal": 0.13,
+   "accion": "BAJAR: no nos rinde (con 4 o más videos propios)"
   },
   {
    "familia": "stop",
    "nuestros": [
     "cano"
    ],
-   "mercado_mediana": 32430,
-   "mercado_1M": 1,
+   "mercado_mediana": 35993,
+   "mercado_1M": 0,
    "subiendo": false,
-   "nuestra_mediana_48h": 510,
+   "nuestra_mediana_48h": 483,
    "videos": 3,
-   "vs_canal": 0.12,
+   "vs_canal": 0.11,
+   "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
+  },
+  {
+   "familia": "balance",
+   "nuestros": [
+    "pared"
+   ],
+   "mercado_mediana": 19642,
+   "mercado_1M": 0,
+   "subiendo": false,
+   "nuestra_mediana_48h": 414,
+   "videos": 2,
+   "vs_canal": 0.1,
    "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
   },
   {
@@ -188,25 +201,12 @@
    "nuestros": [
     "tridente"
    ],
-   "mercado_mediana": 112759,
-   "mercado_1M": 4,
-   "subiendo": true,
-   "nuestra_mediana_48h": 401,
-   "videos": 1,
-   "vs_canal": 0.1,
-   "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos · ola en subida"
-  },
-  {
-   "familia": "balance",
-   "nuestros": [
-    "pared"
-   ],
-   "mercado_mediana": 44448,
-   "mercado_1M": 0,
+   "mercado_mediana": 224526,
+   "mercado_1M": 7,
    "subiendo": false,
-   "nuestra_mediana_48h": 424,
-   "videos": 2,
-   "vs_canal": 0.1,
+   "nuestra_mediana_48h": 390,
+   "videos": 1,
+   "vs_canal": 0.09,
    "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
   },
   {
@@ -214,10 +214,10 @@
    "nuestros": [
     "siuu"
    ],
-   "mercado_mediana": 32430,
-   "mercado_1M": 1,
+   "mercado_mediana": 35993,
+   "mercado_1M": 0,
    "subiendo": false,
-   "nuestra_mediana_48h": 330,
+   "nuestra_mediana_48h": 321,
    "videos": 1,
    "vs_canal": 0.08,
    "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
@@ -225,268 +225,268 @@
   {
    "familia": "quiz",
    "nuestros": [
-    "q20costo"
+    "trayectoria"
    ],
-   "mercado_mediana": 112759,
-   "mercado_1M": 4,
-   "subiendo": true,
-   "nuestra_mediana_48h": 327,
+   "mercado_mediana": 224526,
+   "mercado_1M": 7,
+   "subiendo": false,
+   "nuestra_mediana_48h": 291,
    "videos": 1,
-   "vs_canal": 0.08,
-   "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos · ola en subida"
+   "vs_canal": 0.07,
+   "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
   },
   {
    "familia": "quiz",
    "nuestros": [
-    "trayectoria"
+    "q20costo"
    ],
-   "mercado_mediana": 112759,
-   "mercado_1M": 4,
-   "subiendo": true,
-   "nuestra_mediana_48h": 300,
+   "mercado_mediana": 224526,
+   "mercado_1M": 7,
+   "subiendo": false,
+   "nuestra_mediana_48h": 317,
    "videos": 1,
    "vs_canal": 0.07,
-   "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos · ola en subida"
+   "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
   },
   {
    "familia": "quiz",
    "nuestros": [
     "q20fichaje"
    ],
-   "mercado_mediana": 112759,
-   "mercado_1M": 4,
-   "subiendo": true,
-   "nuestra_mediana_48h": 46,
+   "mercado_mediana": 224526,
+   "mercado_1M": 7,
+   "subiendo": false,
+   "nuestra_mediana_48h": 45,
    "videos": 1,
    "vs_canal": 0.01,
-   "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos · ola en subida"
+   "accion": "MANTENER: rinde parecido al canal o todavía hay pocos videos"
   }
  ],
  "canal": {
   "goles": {
    "videos": 11,
-   "mediana_48h": 2561,
-   "mejor": 51622,
+   "mediana_48h": 2222,
+   "mejor": 51626,
    "pct_visto": 80,
    "mas_10k": 3,
    "imposible": {
     "videos": 11,
-    "mediana_48h": 2561
+    "mediana_48h": 2222
    }
   },
   "cinta": {
-   "videos": 33,
-   "mediana_48h": 6491,
-   "mejor": 37430,
-   "pct_visto": 162,
-   "mas_10k": 24,
+   "videos": 35,
+   "mediana_48h": 6274,
+   "mejor": 37437,
+   "pct_visto": 163,
+   "mas_10k": 26,
    "imposible": {
-    "videos": 33,
-    "mediana_48h": 6491
+    "videos": 35,
+    "mediana_48h": 6274
    }
   },
   "rueda": {
    "videos": 31,
-   "mediana_48h": 2239,
+   "mediana_48h": 2080,
    "mejor": 33614,
-   "pct_visto": 179,
+   "pct_visto": 180,
    "mas_10k": 12,
    "imposible": {
     "videos": 24,
-    "mediana_48h": 1905
+    "mediana_48h": 1818
    }
   },
   "split": {
-   "videos": 9,
-   "mediana_48h": 7213,
-   "mejor": 31896,
-   "pct_visto": 184,
-   "mas_10k": 4,
+   "videos": 13,
+   "mediana_48h": 5747,
+   "mejor": 32114,
+   "pct_visto": 180,
+   "mas_10k": 5,
    "imposible": {
-    "videos": 9,
-    "mediana_48h": 7213
+    "videos": 13,
+    "mediana_48h": 5747
    }
   },
   "stop": {
    "videos": 38,
-   "mediana_48h": 902,
+   "mediana_48h": 878,
    "mejor": 29951,
-   "pct_visto": 181,
+   "pct_visto": 183,
    "mas_10k": 9,
    "imposible": {
     "videos": 12,
-    "mediana_48h": 550
+    "mediana_48h": 534
    }
   },
   "cabezas": {
-   "videos": 26,
-   "mediana_48h": 3750,
+   "videos": 28,
+   "mediana_48h": 3870,
    "mejor": 29819,
-   "pct_visto": 181,
-   "mas_10k": 13,
+   "pct_visto": 182,
+   "mas_10k": 15,
    "imposible": {
-    "videos": 25,
-    "mediana_48h": 3423
+    "videos": 27,
+    "mediana_48h": 3781
    }
   },
   "slot": {
    "videos": 16,
-   "mediana_48h": 3450,
-   "mejor": 23982,
+   "mediana_48h": 3016,
+   "mejor": 23985,
    "pct_visto": 166,
    "mas_10k": 7,
    "imposible": {
     "videos": 16,
-    "mediana_48h": 3450
+    "mediana_48h": 3016
    }
   },
   "dress": {
    "videos": 3,
-   "mediana_48h": 1784,
-   "mejor": 23556,
+   "mediana_48h": 1715,
+   "mejor": 23560,
    "pct_visto": 137,
    "mas_10k": 1,
    "imposible": {
     "videos": 2,
-    "mediana_48h": 1048
+    "mediana_48h": 1007
    }
   },
   "escape": {
    "videos": 14,
-   "mediana_48h": 4046,
+   "mediana_48h": 3775,
    "mejor": 21294,
-   "pct_visto": 161,
+   "pct_visto": 164,
    "mas_10k": 7,
    "imposible": {
     "videos": 14,
-    "mediana_48h": 4046
+    "mediana_48h": 3775
    }
   },
   "fitall": {
    "videos": 10,
-   "mediana_48h": 605,
-   "mejor": 21255,
-   "pct_visto": 219,
+   "mediana_48h": 588,
+   "mejor": 21256,
+   "pct_visto": 224,
    "mas_10k": 2,
    "imposible": {
     "videos": 10,
-    "mediana_48h": 605
-   }
-  },
-  "favorito": {
-   "videos": 14,
-   "mediana_48h": 2242,
-   "mejor": 17460,
-   "pct_visto": 150,
-   "mas_10k": 5,
-   "imposible": {
-    "videos": 14,
-    "mediana_48h": 2242
-   }
-  },
-  "balon": {
-   "videos": 11,
-   "mediana_48h": 586,
-   "mejor": 17399,
-   "pct_visto": 151,
-   "mas_10k": 3,
-   "imposible": {
-    "videos": 10,
-    "mediana_48h": 569
-   }
-  },
-  "circulo": {
-   "videos": 6,
-   "mediana_48h": 868,
-   "mejor": 13931,
-   "pct_visto": 147,
-   "mas_10k": 1,
-   "imposible": {
-    "videos": 6,
-    "mediana_48h": 868
+    "mediana_48h": 588
    }
   },
   "celebridad": {
    "videos": 2,
-   "mediana_48h": 10254,
-   "mejor": 13400,
-   "pct_visto": 163,
+   "mediana_48h": 10630,
+   "mejor": 20821,
+   "pct_visto": 182,
    "mas_10k": 1,
    "imposible": {
     "videos": 2,
-    "mediana_48h": 10254
+    "mediana_48h": 10630
+   }
+  },
+  "favorito": {
+   "videos": 14,
+   "mediana_48h": 2114,
+   "mejor": 17463,
+   "pct_visto": 151,
+   "mas_10k": 5,
+   "imposible": {
+    "videos": 14,
+    "mediana_48h": 2114
+   }
+  },
+  "balon": {
+   "videos": 11,
+   "mediana_48h": 566,
+   "mejor": 17400,
+   "pct_visto": 151,
+   "mas_10k": 3,
+   "imposible": {
+    "videos": 10,
+    "mediana_48h": 548
+   }
+  },
+  "circulo": {
+   "videos": 6,
+   "mediana_48h": 837,
+   "mejor": 13933,
+   "pct_visto": 147,
+   "mas_10k": 1,
+   "imposible": {
+    "videos": 6,
+    "mediana_48h": 837
    }
   },
   "vs": {
    "videos": 3,
-   "mediana_48h": 2440,
-   "mejor": 9544,
+   "mediana_48h": 2339,
+   "mejor": 9545,
    "pct_visto": 159,
    "mas_10k": 0,
    "imposible": {
     "videos": 3,
-    "mediana_48h": 2440
+    "mediana_48h": 2339
    }
   },
   "anillos": {
    "videos": 4,
-   "mediana_48h": 735,
-   "mejor": 6666,
-   "pct_visto": 134,
+   "mediana_48h": 691,
+   "mejor": 6668,
+   "pct_visto": 136,
    "mas_10k": 0,
    "imposible": {
     "videos": 4,
-    "mediana_48h": 735
+    "mediana_48h": 691
    }
   },
   "penal": {
    "videos": 2,
-   "mediana_48h": 1149,
+   "mediana_48h": 1108,
    "mejor": 6490,
    "pct_visto": 140,
    "mas_10k": 0,
    "imposible": {
     "videos": 2,
-    "mediana_48h": 1149
+    "mediana_48h": 1108
    }
   },
   "find": {
    "videos": 4,
-   "mediana_48h": 584,
+   "mediana_48h": 568,
    "mejor": 3864,
    "pct_visto": 119,
    "mas_10k": 0,
    "imposible": {
     "videos": 1,
-    "mediana_48h": 732
+    "mediana_48h": 710
    }
   },
   "piernas": {
    "videos": 2,
-   "mediana_48h": 883,
-   "mejor": 3485,
+   "mediana_48h": 852,
+   "mejor": 3489,
    "pct_visto": 161,
    "mas_10k": 0,
    "imposible": {
     "videos": 2,
-    "mediana_48h": 883
+    "mediana_48h": 852
    }
   },
   "eras": {
-   "videos": 1,
-   "mediana_48h": 2762,
-   "mejor": 2762,
-   "pct_visto": null,
+   "videos": 3,
+   "mediana_48h": 2180,
+   "mejor": 2909,
+   "pct_visto": 170,
    "mas_10k": 0,
    "imposible": {
-    "videos": 1,
-    "mediana_48h": 2762
+    "videos": 3,
+    "mediana_48h": 2180
    }
   },
   "pared": {
    "videos": 2,
-   "mediana_48h": 424,
-   "mejor": 2367,
+   "mediana_48h": 414,
+   "mejor": 2369,
    "pct_visto": 137,
    "mas_10k": 0,
    "imposible": {
@@ -494,11 +494,22 @@
     "mediana_48h": null
    }
   },
+  "dressing": {
+   "videos": 2,
+   "mediana_48h": 1924,
+   "mejor": 2203,
+   "pct_visto": null,
+   "mas_10k": 0,
+   "imposible": {
+    "videos": 2,
+    "mediana_48h": 1924
+   }
+  },
   "otros": {
    "videos": 2,
-   "mediana_48h": 350,
+   "mediana_48h": 342,
    "mejor": 2198,
-   "pct_visto": 65,
+   "pct_visto": null,
    "mas_10k": 0,
    "imposible": {
     "videos": 0,
@@ -507,9 +518,9 @@
   },
   "ring": {
    "videos": 1,
-   "mediana_48h": 429,
+   "mediana_48h": 420,
    "mejor": 2074,
-   "pct_visto": 75,
+   "pct_visto": null,
    "mas_10k": 0,
    "imposible": {
     "videos": 0,
@@ -518,7 +529,7 @@
   },
   "carrera": {
    "videos": 2,
-   "mediana_48h": 330,
+   "mediana_48h": 323,
    "mejor": 1972,
    "pct_visto": null,
    "mas_10k": 0,
@@ -529,18 +540,18 @@
   },
   "cano": {
    "videos": 3,
-   "mediana_48h": 510,
+   "mediana_48h": 483,
    "mejor": 1888,
    "pct_visto": null,
    "mas_10k": 0,
    "imposible": {
     "videos": 3,
-    "mediana_48h": 510
+    "mediana_48h": 483
    }
   },
   "cabeza": {
    "videos": 1,
-   "mediana_48h": 358,
+   "mediana_48h": 350,
    "mejor": 1669,
    "pct_visto": null,
    "mas_10k": 0,
@@ -551,8 +562,8 @@
   },
   "tridente": {
    "videos": 1,
-   "mediana_48h": 401,
-   "mejor": 1665,
+   "mediana_48h": 390,
+   "mejor": 1666,
    "pct_visto": null,
    "mas_10k": 0,
    "imposible": {
@@ -562,7 +573,7 @@
   },
   "plinko": {
    "videos": 1,
-   "mediana_48h": 340,
+   "mediana_48h": 333,
    "mejor": 1636,
    "pct_visto": null,
    "mas_10k": 0,
@@ -573,100 +584,100 @@
   },
   "q20balon": {
    "videos": 3,
-   "mediana_48h": 263,
+   "mediana_48h": 255,
    "mejor": 1525,
    "pct_visto": null,
    "mas_10k": 0,
    "imposible": {
     "videos": 3,
-    "mediana_48h": 263
+    "mediana_48h": 255
    }
   },
   "siuu": {
    "videos": 1,
-   "mediana_48h": 330,
-   "mejor": 1352,
+   "mediana_48h": 321,
+   "mejor": 1353,
    "pct_visto": null,
    "mas_10k": 0,
    "imposible": {
     "videos": 1,
-    "mediana_48h": 330
+    "mediana_48h": 321
    }
   },
   "q20costo": {
    "videos": 1,
-   "mediana_48h": 327,
-   "mejor": 1296,
+   "mediana_48h": 317,
+   "mejor": 1297,
    "pct_visto": null,
    "mas_10k": 0,
    "imposible": {
     "videos": 1,
-    "mediana_48h": 327
+    "mediana_48h": 317
    }
   },
   "trayectoria": {
    "videos": 1,
-   "mediana_48h": 300,
-   "mejor": 1174,
+   "mediana_48h": 291,
+   "mejor": 1175,
    "pct_visto": null,
    "mas_10k": 0,
    "imposible": {
     "videos": 1,
-    "mediana_48h": 300
+    "mediana_48h": 291
    }
   },
   "q20fichaje": {
    "videos": 1,
-   "mediana_48h": 46,
-   "mejor": 187,
+   "mediana_48h": 45,
+   "mejor": 188,
    "pct_visto": null,
    "mas_10k": 0,
    "imposible": {
     "videos": 1,
-    "mediana_48h": 46
+    "mediana_48h": 45
    }
   }
  },
  "nuevas": [
   {
-   "id": "G_r9HF75OI8",
-   "titulo": "🤣 Mbappé’s Crazy Spinner Prank on Haaland! #shorts #football",
-   "vistas": 12717077
+   "id": "3p_vq7RkO-E",
+   "titulo": "Arsenal vs Real Madrid big Highlights match⚽🔥 #shorts #football #arsenal #realmadrid #trending",
+   "vistas": 5644669
   },
   {
-   "id": "UckT_fdxrSA",
-   "titulo": "CR7 VS Messi voice game challenge P1 OR P2 | Funny Animation",
-   "vistas": 4982801
+   "id": "p_YVSVK4T0A",
+   "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😱🔥#viral #shorts #hairstyle #challenge #reelschallenge",
+   "vistas": 5362883
   },
   {
-   "id": "MfSB_LaApI0",
-   "titulo": "Cristiano Ronaldo COOKS Sadio Mané in 1v1 Training & Hits the SIUUU! 🐐🔥",
-   "vistas": 4482047
+   "id": "E6FkjRlA1m4",
+   "titulo": "Ronaldo x Yamal x CR Jr x IShowSpeed 💀🔥🤯  #Shorts #futbol #viralvideo #football #ronaldo",
+   "vistas": 5327812
   },
   {
-   "id": "6wwvEyyGvSg",
-   "titulo": "ISHOWSPEED MEETS A GIANT RONALDO! 😭⚽ #ishowspeed #ronaldo #shorts",
-   "vistas": 3947588
+   "id": "6k5ytdPc-Os",
+   "titulo": "🎄💡Find Yamal 🤓 Ronaldo🤫 Modric🤔 #footballplayers #shorts #trending #football #funny #viral #worldcup",
+   "vistas": 5139117
   },
   {
-   "id": "wYVnXFV4WV4",
-   "titulo": "Lamine Yamal's Little Brother Keyne Yamal #19 Spain Kit & Nike Sneakers High-End Breakdown! 🇪🇸👟",
-   "vistas": 3807929
+   "id": "uYJxH2UeYRs",
+   "titulo": "Is this the craziest WR build ever? 🤯 #football #sports #shorts",
+   "vistas": 5025824
   },
   {
-   "id": "n-OPdWg7SQA",
-   "titulo": "RONALDO Siuuu VS Messi voice game challenge Part3 |Funny Animation",
-   "vistas": 3744538
+   "id": "s6-lfEco328",
+   "titulo": "Rudiger Knows His Best Friend Too Well 😭",
+   "vistas": 3725026
   }
  ],
  "comentarios": {
-  "total": 34,
-  "facil": 6,
+  "total": 37,
+  "facil": 7,
   "dificil": 0
  },
  "preguntas_ia": [
   "Hacé una tabla con mis videos de los últimos 7 días: título, vistas, porcentaje que eligió ver (visto vs. descartado), % promedio visto y suscriptores. Ordenala por porcentaje que eligió ver.",
-  "Comparame mis formatos celebridad, split, cinta: ¿cuál tiene mejor 'eligió ver' en el primer segundo y por qué? Dame 3 cambios concretos para el cuadro 0.",
+  "Comparame mis formatos celebridad, cinta, split: ¿cuál tiene mejor 'eligió ver' en el primer segundo y por qué? Dame 3 cambios concretos para el cuadro 0.",
   "Mis videos desde el 9/11 son más difíciles (modo imposible). ¿Subió la cantidad de repeticiones y el % visto respecto de la semana anterior?",
   "¿En qué momento exacto se van los espectadores en mis 3 videos con menos % visto de esta semana?",
   "¿Qué formatos interactivos de fútbol (pausar, encajar, adivinar) están creciendo esta semana en canales chicos? Dame 5 ideas nuevas de menos de 8 segundos que mi audiencia también mire.",
@@ -675,60 +686,60 @@
  ],
  "horas": {
   "00": {
-   "mediana": 1152,
+   "mediana": 1125,
    "videos": 1
   },
   "09": {
-   "mediana": 1014,
+   "mediana": 982,
    "videos": 11
   },
   "11": {
-   "mediana": 1546,
+   "mediana": 1490,
    "videos": 3
   },
   "12": {
-   "mediana": 4060,
+   "mediana": 3953,
    "videos": 1
   },
   "13": {
-   "mediana": 1516,
+   "mediana": 1466,
    "videos": 27
   },
   "14": {
-   "mediana": 8603,
-   "videos": 13
+   "mediana": 8735,
+   "videos": 15
   },
   "15": {
-   "mediana": 1874,
+   "mediana": 1805,
    "videos": 21
   },
   "16": {
-   "mediana": 9147,
-   "videos": 12
+   "mediana": 9930,
+   "videos": 14
   },
   "17": {
-   "mediana": 768,
+   "mediana": 740,
    "videos": 25
   },
   "18": {
-   "mediana": 3003,
-   "videos": 19
+   "mediana": 2672,
+   "videos": 21
   },
   "20": {
-   "mediana": 1990,
-   "videos": 31
+   "mediana": 1864,
+   "videos": 33
   },
   "21": {
-   "mediana": 3612,
-   "videos": 36
+   "mediana": 3640,
+   "videos": 38
   },
   "22": {
-   "mediana": 799,
+   "mediana": 766,
    "videos": 9
   },
   "23": {
-   "mediana": 1784,
-   "videos": 36
+   "mediana": 1710,
+   "videos": 38
   }
  }
 }
