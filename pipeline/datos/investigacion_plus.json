@@ -1,8 +1,23 @@
 {
  "olas": [
   {
-   "nombre": "Parallel Glow Up Drop",
-   "mecanica": "Elementos caen secuencialmente sobre personajes para transformarlos y vestirlos de selecciones.",
+   "nombre": "outfit_swap_challenge",
+   "mecanica": "Conjuntos de ropa divertidos descienden verticalmente para vestirse sobre recortes de futbolistas.",
+   "canales": 4,
+   "videos": 4,
+   "vistas": 23382729,
+   "confirmada": true,
+   "encaje": 3.5,
+   "codigo": 5.0,
+   "ejemplos": [
+    "https://www.youtube.com/shorts/-na3vGiUtBM",
+    "https://www.youtube.com/shorts/a-m9i3SUeqQ",
+    "https://www.youtube.com/shorts/3Inz8mJSv5E"
+   ]
+  },
+  {
+   "nombre": "parallel_glow_up_drop",
+   "mecanica": "Elementos caen secuencialmente sobre personajes para limpiarlos y transformarlos con ropa deportiva.",
    "canales": 3,
    "videos": 7,
    "vistas": 33023096,
@@ -16,38 +31,37 @@
    ]
   },
   {
-   "nombre": "Outfit Swap Challenge",
-   "mecanica": "Recortes de futbolistas a los que les caen diferentes conjuntos de ropa en animación 2D.",
+   "nombre": "ai_football_comedy_skit",
+   "mecanica": "Sketches cómicos protagonizados por futbolistas generados o imitados en situaciones absurdas.",
    "canales": 3,
-   "videos": 3,
-   "vistas": 22159422,
+   "videos": 5,
+   "vistas": 13149018,
    "confirmada": true,
-   "encaje": 4.0,
-   "codigo": 5.0,
-   "ejemplos": [
-    "https://www.youtube.com/shorts/-na3vGiUtBM",
-    "https://www.youtube.com/shorts/a-m9i3SUeqQ",
-    "https://www.youtube.com/shorts/6b7HLVnbYqc"
-   ]
-  },
-  {
-   "nombre": "AI Football Comedy Skit",
-   "mecanica": "Sketch cómico generado por IA con futbolistas famosos en situaciones absurdas y musicales.",
-   "canales": 2,
-   "videos": 4,
-   "vistas": 11236082,
-   "confirmada": false,
-   "encaje": 1.5,
+   "encaje": 1.6,
    "codigo": 1.8,
    "ejemplos": [
     "https://www.youtube.com/shorts/QLUUuyAFk5A",
     "https://www.youtube.com/shorts/rUnZMplFZrs",
-    "https://www.youtube.com/shorts/-E0lydKJOFk"
+    "https://www.youtube.com/shorts/b3Y5HOJInXA"
    ]
   },
   {
-   "nombre": "IRL Football Meme with Card Overlays",
-   "mecanica": "Actuaciones humorísticas en la cancha real usando superposiciones de cartas de videojuego.",
+   "nombre": "viral_tv_meme_remix",
+   "mecanica": "Remix de un niño en televisión fingiendo llorar al enterarse de que no ganaron nada.",
+   "canales": 2,
+   "videos": 2,
+   "vistas": 18901131,
+   "confirmada": false,
+   "encaje": 2.5,
+   "codigo": 3.0,
+   "ejemplos": [
+    "https://www.youtube.com/shorts/_ClwH9LwQk4",
+    "https://www.youtube.com/shorts/Rq3CXvPhRoE"
+   ]
+  },
+  {
+   "nombre": "irl_football_meme_cards",
+   "mecanica": "Actores en una cancha recrean memes superponiendo cartas de videojuegos en sus espaldas.",
    "canales": 2,
    "videos": 3,
    "vistas": 9973289,
@@ -61,8 +75,23 @@
    ]
   },
   {
-   "nombre": "Real Life Meme Skit",
-   "mecanica": "Actores interpretando memes virales o situaciones graciosas entre futbolistas conocidos.",
+   "nombre": "who_invited_him_meme",
+   "mecanica": "Tablas insólitas de clasificación acompañadas de memes de dinosaurios y audios virales.",
+   "canales": 2,
+   "videos": 3,
+   "vistas": 6540629,
+   "confirmada": false,
+   "encaje": 2.0,
+   "codigo": 4.7,
+   "ejemplos": [
+    "https://www.youtube.com/shorts/KZvhMRY8ZZ4",
+    "https://www.youtube.com/shorts/hYY9hIsW6D4",
+    "https://www.youtube.com/shorts/jhYELc7vjQ4"
+   ]
+  },
+  {
+   "nombre": "real_life_meme_skit",
+   "mecanica": "Sketches de actores imitando situaciones virales y cómicas entre futbolistas famosos.",
    "canales": 2,
    "videos": 2,
    "vistas": 5838477,
@@ -75,8 +104,8 @@
    ]
   },
   {
-   "nombre": "Goal Line Clearance Challenge",
-   "mecanica": "Compilación de jugadas donde salvan goles justo en la línea de meta.",
+   "nombre": "goal_line_clearance_challenge",
+   "mecanica": "Compilación de jugadas donde salvan goles en la línea de meta con efectos visuales.",
    "canales": 1,
    "videos": 1,
    "vistas": 19743322,
@@ -88,8 +117,8 @@
    ]
   },
   {
-   "nombre": "Color Pop Switch",
-   "mecanica": "Presionar botones de un juguete pop-it cambia instantáneamente el color de cabello y frutas.",
+   "nombre": "color_pop_switch",
+   "mecanica": "Presionar un juguete pop-it cambia instantáneamente el color de objetos y cabello en pantalla.",
    "canales": 1,
    "videos": 1,
    "vistas": 12511848,
@@ -101,7 +130,7 @@
    ]
   },
   {
-   "nombre": "Top Meme Ranking",
+   "nombre": "top_meme_ranking",
    "mecanica": "Presenta una lista del 5 al 1 con los momentos y memes más virales de un jugador.",
    "canales": 1,
    "videos": 1,
@@ -114,8 +143,8 @@
    ]
   },
   {
-   "nombre": "Split-Screen Story and Puzzle",
-   "mecanica": "Una animación con historia dividida en pantalla junto a la resolución paralela de un rompecabezas.",
+   "nombre": "split_screen_story_puzzle",
+   "mecanica": "Relata una historia cruzada mientras al lado se forma una figura con un juguete al ritmo del video.",
    "canales": 1,
    "videos": 1,
    "vistas": 9585413,
@@ -127,8 +156,8 @@
    ]
   },
   {
-   "nombre": "Green Screen Trap Meme",
-   "mecanica": "Personajes caen uno tras otro en una trampa absurda en un entorno de croma.",
+   "nombre": "green_screen_trap_meme",
+   "mecanica": "Personajes caen secuencialmente en un hoyo de barro simulado con efectos visuales.",
    "canales": 1,
    "videos": 1,
    "vistas": 8297527,
@@ -140,8 +169,8 @@
    ]
   },
   {
-   "nombre": "Age Time Travel Grid Comparison",
-   "mecanica": "Cuadrícula de edades proyectadas al futuro que retrocede abruptamente a fotos de su infancia.",
+   "nombre": "age_time_travel_meme_grid",
+   "mecanica": "Compara las edades proyectadas para el futuro con fotos graciosas del pasado en una cuadrícula.",
    "canales": 1,
    "videos": 2,
    "vistas": 7852211,
@@ -154,8 +183,8 @@
    ]
   },
   {
-   "nombre": "Lookalike Comedy Skit",
-   "mecanica": "Dobles de futbolistas famosos realizan retos cómicos cotidianos con resultados dispares.",
+   "nombre": "lookalike_comedy_skit",
+   "mecanica": "Dobles de futbolistas realizan pruebas cómicas fallidas frente a tareas cotidianas.",
    "canales": 1,
    "videos": 1,
    "vistas": 6604377,
@@ -167,8 +196,8 @@
    ]
   },
   {
-   "nombre": "Player Transformation Challenge",
-   "mecanica": "Dos jugadores cambian su aspecto en paralelo según los ítems que caen para ver quién mejora.",
+   "nombre": "player_transformation_challenge",
+   "mecanica": "Dos jugadores cambian de ropa y aspecto en paralelo según los ítems que caen.",
    "canales": 1,
    "videos": 1,
    "vistas": 6589541,
@@ -180,8 +209,8 @@
    ]
   },
   {
-   "nombre": "Face Slice Pause Challenge",
-   "mecanica": "El usuario debe pausar el video justo cuando una pieza recortada encaja en el rostro correcto.",
+   "nombre": "face_slice_pause_challenge",
+   "mecanica": "Una pieza recortada se desplaza sobre rostros incompletos para que el usuario pause y encaje.",
    "canales": 1,
    "videos": 1,
    "vistas": 6235035,
@@ -193,8 +222,8 @@
    ]
   },
   {
-   "nombre": "Player Comparison Split",
-   "mecanica": "Pantalla dividida comparando el rendimiento o estilo de dos jugadores con cartas y corazones.",
+   "nombre": "player_comparison_split",
+   "mecanica": "Divide la pantalla para comparar reacciones o estadísticas de dos jugadores con corazones.",
    "canales": 1,
    "videos": 1,
    "vistas": 5762774,
@@ -206,8 +235,21 @@
    ]
   },
   {
-   "nombre": "Funny Background Moment Highlight",
-   "mecanica": "Resalta con elementos gráficos un momento gracioso que ocurre de fondo en un partido.",
+   "nombre": "find_the_real_face_grid",
+   "mecanica": "Presenta una cuadrícula de versiones caricaturizadas donde solo una cara es la real.",
+   "canales": 1,
+   "videos": 1,
+   "vistas": 5678625,
+   "confirmada": false,
+   "encaje": 3.0,
+   "codigo": 5.0,
+   "ejemplos": [
+    "https://www.youtube.com/shorts/P2_7S0kNYL8"
+   ]
+  },
+  {
+   "nombre": "funny_moment_highlight",
+   "mecanica": "Resalta con círculos rojos y música cómica un detalle absurdo en segundo plano durante un partido.",
    "canales": 1,
    "videos": 1,
    "vistas": 5604555,
@@ -219,8 +261,8 @@
    ]
   },
   {
-   "nombre": "Miniature Player Slime Trap",
-   "mecanica": "Personajes disfrazados caen en trampas de slime y son devorados en miniatura.",
+   "nombre": "miniature_player_slime_trap",
+   "mecanica": "Mini futbolistas caen en trampas de slime y son devorados por sujetos gigantes.",
    "canales": 1,
    "videos": 1,
    "vistas": 5557096,
@@ -232,8 +274,8 @@
    ]
   },
   {
-   "nombre": "Emotional Tribute Edit",
-   "mecanica": "Homenaje emotivo con subtítulos narrativos y música dramática dedicado a un futbolista.",
+   "nombre": "emotional_tribute_edit",
+   "mecanica": "Homenaje emotivo a un jugador con subtítulos narrativos y música dramática.",
    "canales": 1,
    "videos": 1,
    "vistas": 5520716,
@@ -245,22 +287,21 @@
    ]
   },
   {
-   "nombre": "Standings Meme Animation",
-   "mecanica": "Tabla de posiciones insólita acompañada de animaciones de dinosaurios y audios virales.",
+   "nombre": "avatar_dressing_challenge",
+   "mecanica": "Personajes animados reciben accesorios numerados que caen para armar su look final.",
    "canales": 1,
-   "videos": 2,
-   "vistas": 5449397,
+   "videos": 1,
+   "vistas": 5410858,
    "confirmada": false,
-   "encaje": 2.0,
-   "codigo": 4.5,
+   "encaje": 4.0,
+   "codigo": 5.0,
    "ejemplos": [
-    "https://www.youtube.com/shorts/KZvhMRY8ZZ4",
-    "https://www.youtube.com/shorts/hYY9hIsW6D4"
+    "https://www.youtube.com/shorts/p_YVSVK4T0A"
    ]
   },
   {
-   "nombre": "ASMR Sound Match Parody",
-   "mecanica": "Un personaje hace ruidos cotidianos y otro los imita de forma absurda con objetos extraños.",
+   "nombre": "asmr_sound_match_parody",
+   "mecanica": "Un personaje imita ruidos cotidianos usando objetos absurdos para hacer parodias ASMR.",
    "canales": 1,
    "videos": 1,
    "vistas": 4804731,
@@ -272,8 +313,8 @@
    ]
   },
   {
-   "nombre": "Superstar Lifehack Challenge",
-   "mecanica": "Futbolistas imitan un tutorial de redes sociales para fabricar slime con botellas.",
+   "nombre": "superstar_lifehack_challenge",
+   "mecanica": "Imitadores de futbolistas replican experimentos virales o tutoriales de internet paso a paso.",
    "canales": 1,
    "videos": 1,
    "vistas": 4759347,
@@ -285,8 +326,8 @@
    ]
   },
   {
-   "nombre": "Skill Comparison Montage",
-   "mecanica": "Seguidilla de personas haciendo trucos con la pelota en diferentes lugares culminando en uno épico.",
+   "nombre": "skill_comparison",
+   "mecanica": "Seguidilla de personas haciendo trucos con el balón en diferentes locaciones urbanas.",
    "canales": 1,
    "videos": 1,
    "vistas": 4586109,
@@ -298,8 +339,8 @@
    ]
   },
   {
-   "nombre": "Player Perfume Battle",
-   "mecanica": "Contador de porcentaje que sube según el perfume que llevan jugadores de distintos equipos.",
+   "nombre": "player_perfume_battle",
+   "mecanica": "Muestra jugadores intercalados mientras un contador de porcentaje sube según el perfume.",
    "canales": 1,
    "videos": 1,
    "vistas": 4404830,
@@ -311,8 +352,8 @@
    ]
   },
   {
-   "nombre": "Player Face Mashup Challenge",
-   "mecanica": "Un presentador muestra rostros fusionados con IA para que otro intente adivinar los jugadores.",
+   "nombre": "player_face_mashup_challenge",
+   "mecanica": "Un presentador muestra rostros de futbolistas fusionados por IA para que adivinen los nombres.",
    "canales": 1,
    "videos": 1,
    "vistas": 4161247,
@@ -324,8 +365,8 @@
    ]
   },
   {
-   "nombre": "Injury Showcase",
-   "mecanica": "Muestra una lesión física en primer plano seguida del clip de la jugada del partido.",
+   "nombre": "injury_showcase",
+   "mecanica": "Muestra una lesión física reciente seguida del clip de la jugada exacta sin interactividad.",
    "canales": 1,
    "videos": 1,
    "vistas": 3661234,
@@ -337,8 +378,8 @@
    ]
   },
   {
-   "nombre": "Card Comparison Meme",
-   "mecanica": "Usa un meme de seguridad donde distintas versiones de cartas evalúan a los personajes que pasan.",
+   "nombre": "card_comparison_meme",
+   "mecanica": "Usa un meme de guardia evaluando versiones de cartas de un jugador según su nivel.",
    "canales": 1,
    "videos": 1,
    "vistas": 3563423,
@@ -350,8 +391,8 @@
    ]
   },
   {
-   "nombre": "Winner Stays On Bracket",
-   "mecanica": "Duelos 1v1 eliminatorios donde el ganador se queda en pantalla según las elecciones.",
+   "nombre": "winner_stays_on",
+   "mecanica": "Duelos eliminatorios 1v1 entre leyendas donde el ganador se queda hasta la elección final.",
    "canales": 1,
    "videos": 1,
    "vistas": 3507626,
@@ -363,8 +404,8 @@
    ]
   },
   {
-   "nombre": "GTA Obstacle Elimination Challenge",
-   "mecanica": "Simulador 3D donde vehículos intentan pasar por un callejón estrecho y algunos chocan.",
+   "nombre": "gta_obstacle_elimination_challenge",
+   "mecanica": "Vehículos conducidos por celebridades intentan pasar por un callejón estrecho en simulador.",
    "canales": 1,
    "videos": 1,
    "vistas": 3407476,
@@ -376,8 +417,8 @@
    ]
   },
   {
-   "nombre": "Technique Comparison Tutorial",
-   "mecanica": "Explica la forma correcta e incorrecta de ejecutar una técnica de tiro libre.",
+   "nombre": "technique_comparison_tutorial",
+   "mecanica": "Explica la forma correcta e incorrecta de ejecutar un tiro libre y muestra el resultado exitoso.",
    "canales": 1,
    "videos": 1,
    "vistas": 3381752,
@@ -389,8 +430,8 @@
    ]
   },
   {
-   "nombre": "Now vs Then Nostalgia Edit",
-   "mecanica": "Edición festiva que contrasta el presente de un equipo con sus momentos históricos y nostálgicos.",
+   "nombre": "now_vs_then_nostalgia_edit",
+   "mecanica": "Compara festejos actuales de un equipo con videos nostálgicos de planteles de otra época.",
    "canales": 1,
    "videos": 1,
    "vistas": 3185600,
@@ -402,8 +443,8 @@
    ]
   },
   {
-   "nombre": "Player Couple Lifestyle Edit",
-   "mecanica": "Montaje de clips estilo lifestyle de un futbolista junto a su pareja con música romántica.",
+   "nombre": "player_couple_lifestyle_edit",
+   "mecanica": "Montaje musical de estilo de vida mostrando a un jugador junto a su pareja.",
    "canales": 1,
    "videos": 1,
    "vistas": 3130080,
@@ -415,8 +456,8 @@
    ]
   },
   {
-   "nombre": "Football Anime Meme Skit",
-   "mecanica": "Jugadores recrean técnicas de anime exageradas durante un partido callejero.",
+   "nombre": "football_anime_meme_skit",
+   "mecanica": "Simula ataques y jutsus de anime aplicados entre futbolistas durante un partido.",
    "canales": 1,
    "videos": 1,
    "vistas": 3051295,
@@ -428,21 +469,21 @@
    ]
   },
   {
-   "nombre": "Rolling Object Elimination",
-   "mecanica": "Objetos que representan a jugadores bajan por una pendiente donde solo uno llega intacto.",
+   "nombre": "ball_drop_challenge_to_superstar",
+   "mecanica": "Participantes sueltan pelotas en tubos seguidos de fotos pidiendo interacciones en redes.",
    "canales": 1,
    "videos": 1,
-   "vistas": 2448026,
+   "vistas": 2554468,
    "confirmada": false,
-   "encaje": 4.0,
-   "codigo": 2.0,
+   "encaje": 3.0,
+   "codigo": 4.0,
    "ejemplos": [
-    "https://www.youtube.com/shorts/QdhBMuQKXVc"
+    "https://www.youtube.com/shorts/-zohN5p_Q2w"
    ]
   },
   {
-   "nombre": "AI Narrative Skit with Plot Twist",
-   "mecanica": "Historia generada por IA donde un anciano resulta ser un jugador disfrazado que roba un auto.",
+   "nombre": "ai_narrative_skit",
+   "mecanica": "Sketches narrativos con IA donde un personaje roba objetos de valor de manera insólita.",
    "canales": 1,
    "videos": 1,
    "vistas": 2237207,
@@ -454,8 +495,8 @@
    ]
   },
   {
-   "nombre": "Luggage Carousel Race",
-   "mecanica": "Jugadores compiten intentando atrapar su maleta en una cinta de equipaje.",
+   "nombre": "luggage_carousel_race",
+   "mecanica": "Un jugador intenta atrapar su maleta en movimiento mientras el entrenador interviene.",
    "canales": 1,
    "videos": 1,
    "vistas": 2164273,
@@ -467,8 +508,8 @@
    ]
   },
   {
-   "nombre": "Highlight Montage and Match Recap",
-   "mecanica": "Recopila las mejores jugadas de un equipo o los goles recientes de un clásico con resultados.",
+   "nombre": "highlight_montage",
+   "mecanica": "Recopila jugadas, regates y goles destacados acompañados de música rítmica.",
    "canales": 1,
    "videos": 2,
    "vistas": 2118074,
@@ -481,8 +522,8 @@
    ]
   },
   {
-   "nombre": "Mystery String Pull",
-   "mecanica": "Futbolistas tiran de una tira de caramelo para ver quién saca la porción más grande.",
+   "nombre": "mystery_string_pull",
+   "mecanica": "Futbolistas tiran de tiras de caramelo para ver quién saca la mayor cantidad de dulces.",
    "canales": 1,
    "videos": 1,
    "vistas": 2005833,
@@ -494,8 +535,8 @@
    ]
   },
   {
-   "nombre": "Face Mask Bubble Gum Prank",
-   "mecanica": "Futbolistas se quitan mascarillas e intentan hacer bombas de chicle con un final cómico.",
+   "nombre": "face_mask_bubble_gum_prank",
+   "mecanica": "Futbolistas se quitan mascarillas e intentan hacer globos de chicle con un desenlace cómico.",
    "canales": 1,
    "videos": 1,
    "vistas": 1978627,
@@ -507,20 +548,20 @@
    ]
   },
   {
-   "nombre": "AI Football Story Skit",
-   "mecanica": "Historia narrativa generada por IA donde un jugador sufre un accidente y busca consuelo.",
+   "nombre": "face_to_face_poll",
+   "mecanica": "Dos futbolistas hacen gestos mientras compiten contadores de likes en tiempo real.",
    "canales": 1,
    "videos": 1,
-   "vistas": 1912936,
+   "vistas": 1739768,
    "confirmada": false,
-   "encaje": 2.0,
+   "encaje": 3.0,
    "codigo": 2.0,
    "ejemplos": [
-    "https://www.youtube.com/shorts/b3Y5HOJInXA"
+    "https://www.youtube.com/shorts/h7pObO2vnT4"
    ]
   },
   {
-   "nombre": "Footballers WAG Ranking",
+   "nombre": "footballers_wag_ranking",
    "mecanica": "Presenta un ranking inverso de parejas de futbolistas con imágenes y texto narrativo.",
    "canales": 1,
    "videos": 1,
@@ -533,8 +574,8 @@
    ]
   },
   {
-   "nombre": "Mom vs Dad Challenge",
-   "mecanica": "Hijos eligen repetidamente a su madre antes que a su padre, sumando puntos con tono triste.",
+   "nombre": "mom_vs_dad_challenge",
+   "mecanica": "Hijos eligen repetidamente a su madre antes que a su padre sumando puntos tristes.",
    "canales": 1,
    "videos": 1,
    "vistas": 1622483,
@@ -546,8 +587,21 @@
    ]
   },
   {
-   "nombre": "AI Face Swap Meme Sketch",
-   "mecanica": "Skits cómicos con rostros intercambiados donde personajes reaccionan de manera eufórica.",
+   "nombre": "mystery_box_penalty",
+   "mecanica": "Patean un balón hacia casilleros numerados para abrir cajas sorpresa con camisetas.",
+   "canales": 1,
+   "videos": 1,
+   "vistas": 1452939,
+   "confirmada": false,
+   "encaje": 1.0,
+   "codigo": 2.0,
+   "ejemplos": [
+    "https://www.youtube.com/shorts/3IMC7CR22-c"
+   ]
+  },
+  {
+   "nombre": "ai_face_swap_meme_sketch",
+   "mecanica": "Personajes modelan prendas extravagantes mientras otros los filman y festejan al final.",
    "canales": 1,
    "videos": 2,
    "vistas": 1438759,
@@ -560,8 +614,8 @@
    ]
   },
   {
-   "nombre": "Football Speed POV Edit",
-   "mecanica": "Compilación de clips enfatizando la alta velocidad y aceleración de un delantero en cancha.",
+   "nombre": "football_speed_pov_edit",
+   "mecanica": "Compilación de clips centrada en la velocidad de aceleración de un delantero con efectos.",
    "canales": 1,
    "videos": 1,
    "vistas": 1398816,
@@ -573,8 +627,8 @@
    ]
   },
   {
-   "nombre": "Player Signature Move Parody",
-   "mecanica": "Un futbolista imita en broma el regate de otro en entrenamiento antes de ver la jugada real.",
+   "nombre": "player_signature_move_parody",
+   "mecanica": "Un futbolista imita torpemente el regate de un colega antes de mostrar la jugada real.",
    "canales": 1,
    "videos": 1,
    "vistas": 1398702,
@@ -586,8 +640,8 @@
    ]
   },
   {
-   "nombre": "Real Life Goal Challenge",
-   "mecanica": "Demostración de un tiro libre con efecto directo hacia el ángulo superior del arco.",
+   "nombre": "real_life_goal_challenge",
+   "mecanica": "Jugadores reales ejecutan tiros libres con efecto buscando el ángulo exacto del arco.",
    "canales": 1,
    "videos": 1,
    "vistas": 1306998,
@@ -599,8 +653,8 @@
    ]
   },
   {
-   "nombre": "Highlight Compilation",
-   "mecanica": "Muestra jugadas reales de partidos alternando entre asistencias y definiciones de gol.",
+   "nombre": "highlight_compilation",
+   "mecanica": "Recopila jugadas reales de partidos alternando entre asistencias y definiciones de gol.",
    "canales": 1,
    "videos": 1,
    "vistas": 1295271,
@@ -612,8 +666,8 @@
    ]
   },
   {
-   "nombre": "Shaolin Soccer CGI Battle",
-   "mecanica": "Un partido de fútbol transformado en una batalla CGI con poderes de artes marciales.",
+   "nombre": "shaolin_soccer_cgi_battle",
+   "mecanica": "Un partido de fútbol se transforma en una batalla con poderes sobrenaturales y CGI.",
    "canales": 1,
    "videos": 1,
    "vistas": 1271366,
@@ -625,8 +679,8 @@
    ]
   },
   {
-   "nombre": "Celebrity Lookalike Challenge",
-   "mecanica": "Intercala videos de jugadas con primeros planos de un parecido notable frente a monumentos.",
+   "nombre": "celebrity_lookalike_challenge",
+   "mecanica": "Muestra a personas bailando y comparando su parecido físico notable con futbolistas.",
    "canales": 1,
    "videos": 1,
    "vistas": 1258771,
@@ -638,8 +692,8 @@
    ]
   },
   {
-   "nombre": "IRL Skill Challenge",
-   "mecanica": "Un joven recibe un balón desde la altura y realiza un control perfecto de primer toque.",
+   "nombre": "irl_skill_challenge",
+   "mecanica": "Un joven recibe un balón desde las alturas y realiza un control perfecto de un toque.",
    "canales": 1,
    "videos": 1,
    "vistas": 1255748,
@@ -651,8 +705,8 @@
    ]
   },
   {
-   "nombre": "Animated Stat Battle",
-   "mecanica": "Compara métricas de goles y asistencias entre dos leyendas mediante animación 2D.",
+   "nombre": "animated_stat_battle",
+   "mecanica": "Compara métricas de goles y títulos entre dos jugadores usando animación 2D.",
    "canales": 1,
    "videos": 1,
    "vistas": 1241696,
@@ -664,8 +718,8 @@
    ]
   },
   {
-   "nombre": "Player Consensus Interview",
-   "mecanica": "Recopilación de entrevistas donde diferentes figuras eligen siempre al mismo jugador ideal.",
+   "nombre": "messi_vs_ronaldo_consensus",
+   "mecanica": "Recopila múltiples entrevistas donde deportistas eligen entre dos leyendas del fútbol.",
    "canales": 1,
    "videos": 1,
    "vistas": 1153739,
@@ -677,8 +731,21 @@
    ]
   },
   {
-   "nombre": "Fail Compilation",
-   "mecanica": "Recopilación de jugadas cómicas, faltas absurdas y caídas en partidos aficionados.",
+   "nombre": "vs_fan_voting_comparison",
+   "mecanica": "Comparan a un futbolista con un meme pidiendo likes o comentarios para votar.",
+   "canales": 1,
+   "videos": 1,
+   "vistas": 1071755,
+   "confirmada": false,
+   "encaje": 4.0,
+   "codigo": 5.0,
+   "ejemplos": [
+    "https://www.youtube.com/shorts/-mZTyyIFbu0"
+   ]
+  },
+  {
+   "nombre": "fail_compilation",
+   "mecanica": "Recopilación de jugadas cómicas, faltas absurdas y caídas de aficionados en partidos.",
    "canales": 1,
    "videos": 1,
    "vistas": 1066458,
@@ -690,8 +757,8 @@
    ]
   },
   {
-   "nombre": "Blind Target Kick Challenge",
-   "mecanica": "Un jugador se coloca de espaldas mientras otro patea una pelota para golpear o ser adivinada.",
+   "nombre": "blind_target_kick_challenge",
+   "mecanica": "Un jugador de espaldas debe adivinar qué pelota numerada fue pateada hacia su cuerpo.",
    "canales": 1,
    "videos": 1,
    "vistas": 996159,
@@ -703,8 +770,8 @@
    ]
   },
   {
-   "nombre": "IRL Robot Player Debate",
-   "mecanica": "Interacción callejera preguntándole a una persona disfrazada de robot su preferencia entre leyendas.",
+   "nombre": "irl_robot_player_debate",
+   "mecanica": "Pregunta a una persona disfrazada de robot para elegir entre dos leyendas del fútbol.",
    "canales": 1,
    "videos": 1,
    "vistas": 960878,
@@ -716,8 +783,8 @@
    ]
   },
   {
-   "nombre": "CGI Metaphor Meme",
-   "mecanica": "Animación metafórica donde un gigante protege a una aldea pero termina siendo traicionado.",
+   "nombre": "cgi_metaphor_meme",
+   "mecanica": "Animación metafórica con gigantes de piedra defendiendo aldeas de ataques externos.",
    "canales": 1,
    "videos": 1,
    "vistas": 903105,
@@ -729,8 +796,8 @@
    ]
   },
   {
-   "nombre": "Player VS Player Matchup",
-   "mecanica": "Muestra una jugada real de partido entre dos futbolistas y pregunta a la audiencia quién lo hizo mejor.",
+   "nombre": "player_versus_player_matchup",
+   "mecanica": "Compara jugadas reales de dos futbolistas pidiendo a la audiencia que elija al mejor.",
    "canales": 1,
    "videos": 1,
    "vistas": 844732,
@@ -742,8 +809,8 @@
    ]
   },
   {
-   "nombre": "Opinion Edit and Celebration Imitation",
-   "mecanica": "Jugadores opinan sobre un festejo en entrevista y luego se muestran clips imitándolo.",
+   "nombre": "opinion_edit",
+   "mecanica": "Muestra entrevistas donde opinan sobre celebraciones de futbolistas y cómo otros las imitan.",
    "canales": 1,
    "videos": 1,
    "vistas": 718909,
@@ -755,8 +822,8 @@
    ]
   },
   {
-   "nombre": "Hard Carry Meme Edit",
-   "mecanica": "Compara un resultado fallido de grupo en videojuego escolar con cargar un equipo en final del mundo.",
+   "nombre": "hard_carry_meme_edit",
+   "mecanica": "Compara resultados fallidos grupales con el esfuerzo individual de una estrella en finales.",
    "canales": 1,
    "videos": 1,
    "vistas": 701740,
@@ -768,8 +835,8 @@
    ]
   },
   {
-   "nombre": "3D Animated Minecraft Challenge",
-   "mecanica": "Futbolistas compiten bajando niveles y rompiendo bloques en una animación estilo Minecraft.",
+   "nombre": "animated_minecraft_challenge",
+   "mecanica": "Futbolistas animados compiten bajando niveles y rompiendo bloques al estilo del juego.",
    "canales": 1,
    "videos": 1,
    "vistas": 631545,
@@ -781,7 +848,7 @@
    ]
   },
   {
-   "nombre": "Car Crash Survival Challenge",
+   "nombre": "car_crash_survival_challenge",
    "mecanica": "Autos tematizados avanzan por una carretera para comprobar si cruzan a salvo o chocan.",
    "canales": 1,
    "videos": 1,
@@ -794,8 +861,8 @@
    ]
   },
   {
-   "nombre": "Player Edit Montage",
-   "mecanica": "Montaje rítmico con recopilación de atajadas, festejos y momentos virales de un jugador.",
+   "nombre": "player_edit",
+   "mecanica": "Montaje rítmico con música que recopila atajadas, festejos y momentos virales de un jugador.",
    "canales": 1,
    "videos": 1,
    "vistas": 601225,
@@ -807,8 +874,8 @@
    ]
   },
   {
-   "nombre": "Face Swap Football Edit",
-   "mecanica": "Recortes de cabezas exageradas que se desplazan dinámicamente sobre cuerpos con camisetas.",
+   "nombre": "face_swap_football_edit",
+   "mecanica": "Recortes de cabezas exageradas se desplazan rápidamente encajándose en cuerpos con camisetas.",
    "canales": 1,
    "videos": 1,
    "vistas": 578696,
@@ -820,8 +887,8 @@
    ]
   },
   {
-   "nombre": "Street Quiz Football Edit",
-   "mecanica": "Entrevista callejera sobre futbolistas que da pie a un edit rápido de sus mejores jugadas.",
+   "nombre": "street_quiz_football_edit",
+   "mecanica": "Un entrevistador califica a un jugador y la respuesta desencadena un edit de sus mejores jugadas.",
    "canales": 1,
    "videos": 1,
    "vistas": 566034,
@@ -833,8 +900,8 @@
    ]
   },
   {
-   "nombre": "This or That Comparison",
-   "mecanica": "Cortes rápidos mostrando opciones opuestas en texto sobre jugadas al ritmo de la música.",
+   "nombre": "this_or_that_comparison",
+   "mecanica": "Cortes rápidos mostrando pares de opciones en texto sobre jugadas para comparar preferencias.",
    "canales": 1,
    "videos": 1,
    "vistas": 525908,
@@ -846,8 +913,8 @@
    ]
   },
   {
-   "nombre": "Celebrity Dance Trend",
-   "mecanica": "Coreografía sincronizada frente a la cámara de un futbolista y su acompañante.",
+   "nombre": "celebrity_dance_trend",
+   "mecanica": "Una pareja realiza una coreografía sincronizada frente a la cámara riéndose al final.",
    "canales": 1,
    "videos": 1,
    "vistas": 420639,
@@ -859,8 +926,8 @@
    ]
   },
   {
-   "nombre": "Spinning Head Body Fit",
-   "mecanica": "Una rueda con cabezas gira sobre un cuerpo hasta frenar para comprobar si coincide.",
+   "nombre": "spinning_head_body_fit",
+   "mecanica": "Una rueda con cabezas gira sobre un cuerpo y se detiene para comprobar si coincide.",
    "canales": 1,
    "videos": 1,
    "vistas": 417767,
@@ -872,8 +939,8 @@
    ]
   },
   {
-   "nombre": "Fan Cam Pitch Celebration",
-   "mecanica": "Video grabado desde la tribuna por un fan donde los jugadores celebran cerca del público.",
+   "nombre": "fan_cam_pitch_celebration",
+   "mecanica": "Grabación desde la tribuna donde un jugador se acerca a festejar con los aficionados.",
    "canales": 1,
    "videos": 1,
    "vistas": 407984,
@@ -934,26 +1001,26 @@
    ]
   },
   "cinta": {
-   "fecha": "2026-12-10",
+   "fecha": "2026-12-16",
    "formato": "CONVEYOR STOP",
    "mejor": {
-    "id": "fETwhJrbMKc",
-    "vistas": 17890
+    "id": "QVljEcGbgHI",
+    "vistas": 22716
    },
    "peor": {
-    "id": "7jI2MEtZ6qY",
-    "vistas": 2081
+    "id": "nOHHrDHVoKc",
+    "vistas": 1032
    },
    "diferencias": [
-    "El primer Short inicia con un acierto completo visual ('PERFECT!') de un jugador muy popular (Yamal), generando satisfacción inmediata.",
-    "El texto inicial del primer Short es una orden clara ('FIND YAMAL'S BODY'), mientras que el segundo plantea una pregunta más abstracta.",
-    "El primer Short mantiene una saturación de color y ritmo de cambio de marcos más dinámico que el segundo."
+    "El segundo video incluye texto llamativo en el primer cuadro ('99.9% FAIL ON 1st TRY NEYMAR OR YAMAL?').",
+    "Los jugadores mostrados en la ruleta del primer segundo varían en los dos videos.",
+    "El ritmo del segundo video utiliza más cortes visuales y genera mayor intriga en comparación con el primero."
    ],
-   "primer_segundo": "Mostrar el personaje completado correctamente con una etiqueta de éxito brillante ('PERFECT!') para enganchar al espectador de inmediato.",
+   "primer_segundo": "Asegúrate de mostrar una pregunta directa en el primer fotograma (ej. un reto viral) junto a un personaje icónico para retener la atención desde el segundo cero.",
    "cambios": [
-    "Comenzar los Shorts mostrando un emparejamiento perfecto durante el primer segundo.",
-    "Usar consignas cortas y directas tipo 'BUSCA A [JUGADOR]' en lugar de preguntas complejas.",
-    "Priorizar futbolistas en tendencia actual con vestimentas de alto contraste de color."
+    "Añadir texto gancho en el primer segundo que plantee un reto directo al espectador.",
+    "Utilizar personajes más virales o polémicos en la ruleta inicial para incrementar los clics.",
+    "Mejorar la sincronización del ritmo de los cortes musicales con la aparición de cada jugador."
    ]
   },
   "favorito": {
@@ -1145,96 +1212,93 @@
  "jugadores": [
   {
    "jugador": "Ronaldo",
-   "videos": 566,
-   "vistas": 368948072,
-   "vph": 5023123
+   "videos": 542,
+   "vistas": 389550838,
+   "vph": 6741055
   },
   {
    "jugador": "Yamal",
-   "videos": 320,
-   "vistas": 202842869,
-   "vph": 3308940
+   "videos": 288,
+   "vistas": 260586342,
+   "vph": 5310593
   },
   {
    "jugador": "Mbappé",
-   "videos": 269,
-   "vistas": 176721964,
-   "vph": 2278360
-  },
-  {
-   "jugador": "Haaland",
-   "videos": 172,
-   "vistas": 122187512,
-   "vph": 1622152
-  },
-  {
-   "jugador": "Neymar",
-   "videos": 183,
-   "vistas": 135973280,
-   "vph": 1577915
+   "videos": 253,
+   "vistas": 156463722,
+   "vph": 1911868
   },
   {
    "jugador": "Messi",
-   "videos": 268,
-   "vistas": 105691710,
-   "vph": 1465465
+   "videos": 256,
+   "vistas": 97722595,
+   "vph": 1406533
+  },
+  {
+   "jugador": "Haaland",
+   "videos": 173,
+   "vistas": 94122845,
+   "vph": 1361519
+  },
+  {
+   "jugador": "Neymar",
+   "videos": 170,
+   "vistas": 99149989,
+   "vph": 1246535
   },
   {
    "jugador": "Güler",
-   "videos": 14,
-   "vistas": 53042092,
-   "vph": 396033
-  },
-  {
-   "jugador": "Bellingham",
-   "videos": 33,
-   "vistas": 43972050,
-   "vph": 390273
+   "videos": 19,
+   "vistas": 18273410,
+   "vph": 360039
   },
   {
    "jugador": "Vinícius",
-   "videos": 25,
-   "vistas": 17963316,
-   "vph": 223001
+   "videos": 29,
+   "vistas": 14449256,
+   "vph": 238491
+  },
+  {
+   "jugador": "Bellingham",
+   "videos": 30,
+   "vistas": 18302147,
+   "vph": 203272
+  },
+  {
+   "jugador": "Modrić",
+   "videos": 5,
+   "vistas": 6243027,
+   "vph": 86408
+  },
+  {
+   "jugador": "Pedri",
+   "videos": 2,
+   "vistas": 976522,
+   "vph": 86273
   },
   {
    "jugador": "Raphinha",
-   "videos": 11,
-   "vistas": 29237213,
-   "vph": 222694
-  },
-  {
-   "jugador": "Henry",
-   "videos": 3,
-   "vistas": 2691926,
-   "vph": 34883
-  },
-  {
-   "jugador": "Olise",
-   "videos": 8,
-   "vistas": 2200901,
-   "vph": 34204
+   "videos": 10,
+   "vistas": 4209729,
+   "vph": 54537
   }
  ],
  "publico": {
-  "comentarios": 44,
+  "comentarios": 48,
   "pedidos": [
-   "Yamal",
-   "Mbappé",
-   "Marque a Copa do Mundo de 2027",
-   "Neymar Jr",
-   "Henry",
-   "Ronaldinho",
-   "Cr7"
+   "Desafíos o videos sobre Lamine Yamal",
+   "Contenido centrado en Mbappé, Cristiano Ronaldo (CR7), Messi y Ronaldinho",
+   "Menciones de Neymar Jr y Thierry Henry"
   ],
   "quejas": [
-   "What is this supposed to be about"
+   "Confusión sobre la temática del juego/video ('What is this supposed to be about')",
+   "Críticas a usuarios que afirman haber completado el reto cuando no es verdad"
   ],
-  "dificultad": "La mayoría dice que es fácil (Ezz, 1st try), aunque mencionan que Ronaldinho es difícil.",
+  "dificultad": "Variada: algunos comentan que es muy fácil ('Ezz', Mbappé fácil), pero señalan que acertar con Ronaldinho es difícil.",
   "ideas": [
-   "Desafíos con Yamal y Mbappé",
-   "Reto de Ronaldinho (marcado como difícil)",
-   "Trivia sobre la Copa del Mundo 2027"
+   "Hacer un juego o filtro de la Copa del Mundo 2027",
+   "Crear un nivel o video de alta dificultad con Ronaldinho",
+   "Ediciones especiales dedicadas a Messi o Lamine Yamal"
   ]
  },
  "fecha": "2026-12-16"

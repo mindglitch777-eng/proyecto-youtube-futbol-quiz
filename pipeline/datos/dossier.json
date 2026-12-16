@@ -2,23 +2,23 @@
  "fecha": "2026-12-16",
  "canales_seguidos": 80,
  "canales_nuevos": 26,
- "revisados": 211,
- "fuera_de_serie": 561,
+ "revisados": 216,
+ "fuera_de_serie": 595,
  "interacciones": {
   "comentar": {
-   "videos": 55,
-   "mediana": 2113664
+   "videos": 58,
+   "mediana": 2175435
   },
   "ninguna": {
-   "videos": 20,
-   "mediana": 3521493
+   "videos": 23,
+   "mediana": 3381752
   },
   "elegir": {
-   "videos": 13,
+   "videos": 17,
    "mediana": 3507626
   },
   "adivinar": {
-   "videos": 5,
+   "videos": 7,
    "mediana": 1624946
   },
   "pausar": {
@@ -266,6 +266,27 @@
    "idea_para_nosotros": "Generar imágenes fusionadas 2D entre dos leyendas del fútbol y crear un minijuego de animación donde las caras cambian rápidamente; el usuario debe pausar el video para adivinar y comprobar si la combinación elegida es correcta."
   },
   {
+   "id": "-mZTyyIFbu0",
+   "canal": "SM Battle",
+   "subs": 224000,
+   "nuevo": true,
+   "vistas": 1071755,
+   "ratio": 99.5,
+   "puntaje": 39.96,
+   "nombre_formato": "Vs Fan Voting Comparison",
+   "mecanica": "Dos creadores comparan en pantalla a Cristiano Ronaldo contra un personaje meme (Seru Bhai). Muestran imágenes arriba y piden suscribirse por Ronaldo o dar like/comentar por Seru Bhai.",
+   "primer_segundo": "Dos jóvenes frente a la cámara gritan introduciendo a Ronaldo y Seru Bhai con sus fotos arriba.",
+   "por_que_engancha": "Provoca debate y tribalismo pidiendo al usuario elegir su bando entre una figura real y un meme.",
+   "interaccion": "elegir",
+   "jugadores": [
+    "Cristiano Ronaldo"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer un duelo interactivo de 7 segundos Ronaldo vs Messi/Mbappé donde una ruleta rápida gira y el usuario debe pausar en el momento justo para descubrir a quién apoya."
+  },
+  {
    "id": "FqlQugZqngA",
    "canal": "TheFrameFX",
    "subs": 2700,
@@ -338,17 +359,17 @@
    "idea_para_nosotros": "Hacer un desafío de ruleta rápida de outfits sobre dos astros donde las prendas bajan a gran velocidad y el usuario deba pausar en el momento justo para completar el mejor look."
   },
   {
-   "id": "-na3vGiUtBM",
-   "canal": "FootyMorph ",
-   "subs": 26800,
+   "id": "p_YVSVK4T0A",
+   "canal": "Mr Vicky",
+   "subs": 18500,
    "nuevo": true,
-   "vistas": 14675284,
-   "ratio": 73.0,
-   "puntaje": 37.27,
-   "nombre_formato": "Outfit Dressing Challenge VS",
-   "mecanica": "Cristiano Ronaldo y Lamine Yamal aparecen en pantalla dividida probándose 4 atuendos diferentes que caen sobre sus cuerpos. En cada ronda se muestra un estilo distinto para que la audiencia decida quién tiene mejor outfit.",
-   "primer_segundo": "Se ve la ropa cayendo sobre las siluetas de Ronaldo y Yamal con números del 1 al 4 a la izquierda.",
-   "por_que_engancha": "La curiosidad de comparar el estilo visual extravagante de dos superestrellas de distintas generaciones.",
+   "vistas": 5410858,
+   "ratio": 73.4,
+   "puntaje": 37.31,
+   "nombre_formato": "Item Dressing Challenge",
+   "mecanica": "Caen distintos accesorios y peinados sobre las caras animadas de Ronaldo y Lamine Yamal. A medida que bajan los elementos, se van equipando progresivamente hasta completar un outfit divertido.",
+   "primer_segundo": "Aparecen Cristiano Ronaldo y Lamine Yamal calvos llorando, con el texto '1 2 3 100% faild' arriba y cadenas de oro cayendo.",
+   "por_que_engancha": "Genera humor y curiosidad visual al ver la transformación ridícula de futbolistas famosos paso a paso.",
    "interaccion": "elegir",
    "jugadores": [
     "Cristiano Ronaldo",
@@ -357,101 +378,79 @@
    "usa_clips_reales": false,
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer un 'Style Matcher' en bucle rápido donde la ropa desfile como ruleta sobre las fotos de Ronaldo y Messi; el usuario debe pausar el video justo cuando la camiseta icónica encaje perfecto en el jugador correcto."
-  },
-  {
-   "id": "5HhkT_DKTJ0",
-   "canal": "Vfx__priya",
-   "subs": 126000,
-   "nuevo": true,
-   "vistas": 4626778,
-   "ratio": 291.2,
-   "puntaje": 36.96,
-   "nombre_formato": "Glow Up Dress Up Challenge",
-   "mecanica": "Cristiano Ronaldo y Lamine Yamal aparecen en versión caricaturizada con sobrepeso y barro. A través de varios objetos animados (nubes de lluvia, pesas, tijeras, cadenas y lentes), van transformando su aspecto paso a paso.",
-   "primer_segundo": "Se observa a Ronaldo y Yamal con sobrepeso y sucios debajo de nubes de lluvia animadas.",
-   "por_que_engancha": "Genera curiosidad e hipnosis visual ver la transformación extrema y cómica de dos estrellas del fútbol.",
-   "interaccion": "comentar",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Lamine Yamal"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 3,
-   "idea_para_nosotros": "Hacer una ruleta o cinta en movimiento con recortes de peinados y accesorios de superestrellas donde el espectador deba pausar exactamente cuando el look coincide con el futbolista."
+   "idea_para_nosotros": "Hacer un desafío de equipar el mejor outfit/botas a dos superestrellas usando un selector giratorio rápido donde el espectador deba pausar en el segundo exacto para darle el accesorio correcto a su jugador favorito."
   }
  ],
  "sin_analizar": [
   {
-   "id": "PbZyWxhBMJU",
-   "canal": "Nika Ashwild",
-   "vistas": 1607004,
-   "ratio": 136.3,
-   "titulo": "Seven Kicks, One Scoreboard: Street Football Challenge"
+   "id": "da9L3KmhMOc",
+   "canal": "Footnix clips",
+   "vistas": 1278554,
+   "ratio": 335.2,
+   "titulo": "Subscribe for help Ronaldo😭😭❤️"
   },
   {
-   "id": "p_YVSVK4T0A",
-   "canal": "Mr Vicky",
-   "vistas": 5371949,
-   "ratio": 74.7,
-   "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😱🔥#viral #shorts #hairstyle #challenge #reelschallenge"
-  },
-  {
-   "id": "-mZTyyIFbu0",
-   "canal": "SM Battle",
-   "vistas": 954419,
-   "ratio": 90.2,
-   "titulo": "Ronaldo vs Seru Bhai 😱 | Ultimate Ball Challenge ⚽"
+   "id": "03CxymqivJ8",
+   "canal": "Footnix clips",
+   "vistas": 834965,
+   "ratio": 218.9,
+   "titulo": "1%-1000% energy football player🤯🤯"
   },
   {
    "id": "x83ITRb4hsY",
    "canal": "Explains Files",
-   "vistas": 2066855,
-   "ratio": 69.4,
+   "vistas": 2095178,
+   "ratio": 70.8,
    "titulo": "This Is Why They Call It “Fatherless Football”! 😱"
   },
   {
-   "id": "XN4H5zQhAf4",
-   "canal": "Spidey",
-   "vistas": 607941,
-   "ratio": 394.6,
-   "titulo": "Bro carried his team like 2014 neymar💔😢 | #edit #football #shorts #kahoot #filmmaker"
+   "id": "7TFD_0nLRlY",
+   "canal": "Capivara Futebol Clube ",
+   "vistas": 3862710,
+   "ratio": 193.0,
+   "titulo": "Lamine Yamal Vibesss🔥😎💎🇪🇸 | #football #edit #viral #lamineyamal #barcelona"
   },
   {
-   "id": "FxsoXoZ8HAk",
+   "id": "hpjAgbjq9Rk",
    "canal": "Dani4x official",
-   "vistas": 7185971,
-   "ratio": 143.8,
+   "vistas": 4417729,
+   "ratio": 184.1,
    "titulo": "#food #funny #lifeisbutadream #subscribe #duet #whowillbemylifepartnerta #memes"
   },
   {
-   "id": "JkQAde4WeN4",
-   "canal": "Uzi D. Luffy",
-   "vistas": 6870919,
-   "ratio": 143.8,
-   "titulo": "chill bro😭 #fyp  #ishowspeed #mrbeast #shorts #shortsfeed #usa"
+   "id": "nZB_chy1dmc",
+   "canal": "Dani4x official",
+   "vistas": 4358595,
+   "ratio": 181.6,
+   "titulo": "#food #subscribe #funny #lifeisbutadream #ishowspeed #whowillbemylifepartnerta #football"
+  },
+  {
+   "id": "xe9xKD7brMU",
+   "canal": "Sports Prodz",
+   "vistas": 2291233,
+   "ratio": 214.0,
+   "titulo": "Top scorers for Portugal 🇵🇹 #football #premierleague"
+  },
+  {
+   "id": "6k5ytdPc-Os",
+   "canal": "Find_Player",
+   "vistas": 5141114,
+   "ratio": 49.3,
+   "titulo": "🎄💡Find Yamal 🤓 Ronaldo🤫 Modric🤔 #footballplayers #shorts #trending #football #funny #viral #worldcup"
   },
   {
    "id": "IHfQiDHjiek",
    "canal": "Caughtlivesport",
-   "vistas": 3999301,
-   "ratio": 157.5,
+   "vistas": 4067906,
+   "ratio": 159.4,
    "titulo": "Ronaldo x Messi x Neymar x L.Yamal x mbappe skills #football #ronaldo #messi #neymar #mbappe #yamal"
   },
   {
-   "id": "B2Q4g4ft7vY",
-   "canal": "ES_FOOTBALL",
-   "vistas": 1201391,
-   "ratio": 238.9,
-   "titulo": "Barca's Epic Build-up Goal🔥🥶 #shorts #football #yamal"
-  },
-  {
-   "id": "h7pObO2vnT4",
-   "canal": "Sheikh__Valverde",
-   "vistas": 1737620,
-   "ratio": 59.3,
-   "titulo": "Messi or ronaldo  who will win 24 hours 🤩🔥 #ronaldo #realmadrid #foryoupage #fypシ゚viral #shorts"
+   "id": "2CO-7aGm51k",
+   "canal": "Boot Theory",
+   "vistas": 6928203,
+   "ratio": 124.4,
+   "titulo": "Ronaldo Stole The Goalkeeper’s Own Goal In EA FC 💀 #football #funny #soccer"
   }
  ]
 }
