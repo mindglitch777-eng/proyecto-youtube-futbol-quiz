@@ -62,6 +62,20 @@
    "cansados": [
     "balon"
    ]
+  },
+  {
+   "id": "arquitecto_w9Ugt5lDxHs",
+   "prioridad": 2,
+   "tipo": "ARQUITECTO",
+   "que": "Mecánica nueva vista por el arquitecto en un viral de 8,077,146 vistas (familia meme): sillas_neumaticas_meme. Cómo es: 00:00-00:02: Haaland salta y desinfla/revienta su silla cilíndrica al caer. 00:03-00:04: Haaland reacciona con enojo al quedar abajo. 00:05-00:10: De la rabia, desinfla los cilindros de Yamal y Mbappé para empujarlos hacia abajo. 00:11-00:15: Haaland infla su propia silla neumática para volver a la cima y celebrar victorioso. · Qué construir: Un renderizador de animación 2D/3D basado en físicas y estados de personajes que gestione: 1) Avatares articulados de futbolistas (Haaland, Mbappé, Yamal) con cambio de expresiones faciales (neutral, enojado, victorioso). 2) Mecánica de cilindros/sillas neumáticas que se desinflan/inflan con rebote visual. 3) Interacciones de empuje entre personajes y ajuste dinámico de cámara vertical. · Por qué pega: El formato utiliza narrativa cómica visual directa y rivalidad de superestrellas sin necesidad de texto. Presenta un gancho fuerte en los primeros 2 segundos con movimiento físico exagerado, tensión por venganza y una resolución satisfactoria que fomenta alta retención y compartibilidad.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
+   "referencia": "https://www.youtube.com/watch?v=w9Ugt5lDxHs"
+  },
+  {
+   "id": "arquitecto_NwD8QIy8kNQ",
+   "prioridad": 2,
+   "tipo": "ARQUITECTO",
+   "que": "Mecánica nueva vista por el arquitecto en un viral de 14,465,238 vistas (familia skills): blind_ball_touch. Cómo es: 0-2s: Player stands with back to camera while 5 numbered footballs (1-5) line up behind them. 2-5s: One ball is kicked, striking the player in the back with dynamic collision/sound effect. 5-8s: Visual prompt overlay asks viewers to guess which numbered ball hit the player before revealing the answer. · Qué construir: Renderer module that generates a physical blind-kick challenge: animates 5 numbered balls, renders trajectory and back impact onto player torso asset, overlays interactive score/guessing tracker (1-5 choices), and plays timed reveal. · Por qué pega: High visual curiosity and physical comedy drive fast hook retention, while the numbered guessing mechanic forces users to pause, rewatch, and comment their predictions.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
+   "referencia": "https://www.youtube.com/watch?v=NwD8QIy8kNQ"
   }
  ]
 }
