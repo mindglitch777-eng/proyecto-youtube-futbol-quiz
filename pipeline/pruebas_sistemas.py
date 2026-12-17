@@ -998,6 +998,166 @@ def arquitecto_mecanica_nueva_va_a_la_cola_y_rangos():
         arq_restaurar(A, M); motor_restaurar(MP)
 
 
+
+# =====================================================================================================  15/12: LA COLA DE TAREAS
+@prueba
+def cola_el_despertador_conserva_los_pedidos_del_arquitecto():
+    import despertador as D
+    previas = [dict(id="alarma_x", tipo="ALARMA", que="vieja"), dict(id="arquitecto_a", tipo="ARQUITECTO", que="mecánica A", referencia="u"),
+               dict(id="arquitecto_b", tipo="ARQUITECTO", que="mecánica B"), dict(id="gerente_1", tipo="GERENTE", que="g", prioridad=1),
+               dict(id="arquitecto_a", tipo="ARQUITECTO", que="repetida"), dict(tipo="ARQUITECTO", que="sin id")]
+    out = D.conservar(previas, {"arquitecto_b": "2026-12-15"}, {"gerente_1"})
+    igual([t["id"] for t in out], ["arquitecto_a"], "quedan los pedidos sin hacer, sin repetir y sin las que rehace el despertador:")
+    igual(out[0]["referencia"], "u", "el pedido queda entero:")
+
+
+@prueba
+def cola_guardar_avance_no_pierde_pedidos_en_paralelo():
+    import guardar_avance as G
+    mio = {"tareas": [dict(id="alarma_1", tipo="ALARMA"), dict(id="gerente_1", tipo="GERENTE")]}
+    suyo = {"tareas": [dict(id="alarma_0", tipo="ALARMA"), dict(id="arquitecto_z", tipo="ARQUITECTO"), dict(id="gerente_1", tipo="GERENTE")]}
+    igual([t["id"] for t in G.combinar("tareas_ia.json", mio, suyo)["tareas"]], ["alarma_1", "gerente_1", "arquitecto_z"])
+
+
+@prueba
+def cola_arquitecto_descarta_lo_que_necesita_video_real_y_corre_una_vez_por_dia():
+    MP = motor_con_piezas_falsas()
+    A, M, mem = arq_falso()
+    try:
+        reg = A.trabajar(dict(id="vid9", familia="meme", vistas=3_000_000), mirar=lambda u: {}, lecciones=[],
+                         llamar=lambda p: {"decision": "descartar", "motivo": "compilation of real match clips"},
+                         render=lambda *a: 1 / 0, comparar=lambda a, b: None)
+        assert reg["resultado"].startswith("descartada"), reg
+        assert "tareas_ia.json" not in mem, "no pide construir algo que no se dibuja"
+        igual(A.ya_corrio(), False, "sin marca:")
+        mem["arquitecto.json"] = {"trabajadas": [], "en_prueba": {}, "historial": [], "ultima_corrida": A.hoy_art().isoformat()}
+        igual(A.ya_corrio(), True, "con la marca de hoy:")
+        igual(A.ya_corrio(A.hoy_art() + __import__("datetime").timedelta(days=1)), False, "al otro día:")
+    finally:
+        arq_restaurar(A, M); motor_restaurar(MP)
+
+
+EJEMPLO_MEC = (Path(__file__).resolve().parents[1] / "produccion" / "mecanicas" / "_ejemplo.py")
+
+
+@prueba
+def constructor_revisor_de_codigo():
+    import constructor as C
+    igual(C.revisar_codigo(EJEMPLO_MEC.read_text()), [], "el ejemplo pasa:")
+    malo = "import os\nimport kit as K\nNOMBRE='x'\nPERILLAS={'dur':[5,8]}\nTITULOS=[]\ndef guion(rng): return K._fab()\ndef render(g, c): open('a')"
+    p = C.revisar_codigo(malo)
+    for t in ("import no permitido: os", "atributo privado", "no se puede usar open"):
+        tiene(p, t)
+    tiene(C.revisar_codigo("import kit as K\nx = K.ROOT"), "el kit no tiene ROOT")
+    tiene(C.revisar_codigo("from PIL import Image\nImage.new('RGB',(1,1)).save('x.png')"), ".save")
+    tiene(C.revisar_codigo("import numpy as np\nnp.load('a')"), ".load")
+    tiene(C.revisar_codigo("x = '../pipeline/datos/config.json'"), "rutas")
+    tiene(C.revisar_codigo("def guion(rng):\n  return getattr(rng, 'x')"), "getattr")
+    tiene(C.revisar_codigo("x = (1).__class__"), "privado")
+    tiene(C.revisar_codigo("def f(:"), "sintaxis")
+
+
+def constructor_falso():
+    """Constructor con memoria, specs, reglas y mecánicas en carpetas temporales (no toca nada real)."""
+    import constructor as C
+    import reglas as R
+    A, M, mem = arq_falso()
+    C._orig = getattr(C, "_orig", (C.cargar, C.guardar, C.MEC, R.RUTA, A._autonomo, C.revisar_video, C.REPORTES))
+    C.REPORTES = TMP / "reportes_constructor"
+    C.cargar, C.guardar = A.cargar, A.guardar
+    d = TMP / f"mecanicas_{len(list(TMP.glob('mecanicas_*')))}"; d.mkdir()
+    for f in ("kit.py", "_ejemplo.py"):
+        (d / f).write_text((C._orig[2] / f).read_text())
+    C.MEC = d
+    r = TMP / f"reglas_{len(list(TMP.glob('reglas_*')))}.json"; r.write_text(C._orig[3].read_text())
+    R.RUTA = r; R.cargar(recargar=True)
+    A._autonomo = lambda: True
+    C.revisar_video = lambda mp4: []
+    return C, A, M, mem
+
+
+def constructor_restaurar(C, A, M):
+    import reglas as R
+    C.cargar, C.guardar, C.MEC, R.RUTA, A._autonomo, C.revisar_video, C.REPORTES = C._orig
+    R.cargar(recargar=True)
+    arq_restaurar(A, M)
+
+
+@prueba
+def constructor_atiende_la_cola_de_punta_a_punta():
+    import reglas as R
+    MP = motor_con_piezas_falsas()
+    C, A, M, mem = constructor_falso()
+    try:
+        mem["tareas_ia.json"] = {"tareas": [
+            dict(id="arquitecto_aaa", tipo="ARQUITECTO", que="Mecánica nueva vista por el arquitecto en un viral de 8,080,000 vistas: sillas",
+                 referencia="https://www.youtube.com/watch?v=aaa"),
+            dict(id="arquitecto_bbb", tipo="ARQUITECTO", que="Mecánica nueva vista por el arquitecto en un viral de 14,470,000 vistas: "
+                 "a compilation of real match highlights", referencia="https://www.youtube.com/watch?v=bbb"),
+            dict(id="gerente_1", tipo="GERENTE", que="otra cosa")]}
+        igual([t["id"] for t in C.pendientes()], ["arquitecto_bbb", "arquitecto_aaa"], "solo pedidos del arquitecto, más vistas primero:")
+        llamadas = []
+        def llamar(partes):
+            llamadas.append(partes); return None
+        reg = C.main(llamar=llamar)
+        assert reg["resultado"].startswith("descartada"), reg
+        igual(llamadas, [], "lo que necesita video real se descarta sin gastar Gemini:")
+        assert "arquitecto_bbb" in mem["tareas_hechas.json"], "queda hecha"
+        codigo = EJEMPLO_MEC.read_text()
+        vueltas = []
+        def llamar2(partes):
+            vueltas.append(partes)
+            if len(vueltas) == 1:
+                return {"decision": "construir", "id": "toque_final", "codigo": "import os\n" + codigo}   # 1.ª vuelta: el revisor la frena
+            return {"decision": "construir", "id": "otro_id", "codigo": codigo}
+        reg = C.construir(C.pendientes()[0], llamar=llamar2, render=lambda b, c: ("x.mp4", None), muestra=lambda sid, i: "m.mp4",
+                          comparar=lambda a, b: {"puntaje_nuestro": 82, "misma_mecanica": 8, "defectos": []})
+        assert reg["resultado"].startswith("SALE SOLO"), reg
+        igual(reg["spec"], "toque_final", "el id queda fijo desde la primera vuelta:")
+        assert "import os" in vueltas[1][0]["text"] and "FIX THESE PROBLEMS" in vueltas[1][0]["text"], "la 2.ª vuelta corrige lo que vio el revisor"
+        igual(vueltas[0][1], {"file_data": {"file_uri": "https://www.youtube.com/watch?v=aaa"}}, "Gemini mira el viral:")
+        base = R.cargar(recargar=True)["motor_formatos"]["bases"]["toque_final"]
+        igual((base["script"], base["mecanica"], base["piezas"]), ("render_mecanica.py", True, "ninguna"), "base nueva del motor:")
+        spec = json.loads((M.DIR / "toque_final.json").read_text())
+        igual(spec["estado"], "aprobada_por_ojos", "spec:")
+        igual(M.validar(spec), [], "la spec pasa las reglas:")
+        assert "toque_final" in mem["arquitecto.json"]["en_prueba"], "entra en la prueba de 3 videos"
+        assert (C.MEC / "toque_final.py").exists()
+        reg = C.construir(dict(id="arquitecto_ccc", tipo="ARQUITECTO", que="otra", referencia="https://www.youtube.com/watch?v=ccc"),
+                          llamar=lambda p: {"decision": "construir", "id": "roto", "codigo": "import os"}, render=lambda b, c: 1 / 0,
+                          muestra=lambda sid, i: 1 / 0, comparar=lambda a, b: None)
+        assert reg["resultado"].startswith("ninguna versión"), reg
+        igual(len(reg["vueltas"]), C.VUELTAS, "lo intenta 4 veces:")
+        assert "roto" not in R.cargar(recargar=True)["motor_formatos"]["bases"] and not (C.MEC / "roto.py").exists(), "no deja restos"
+        reg = C.construir(dict(id="arquitecto_ddd", tipo="ARQUITECTO", que="otra", referencia="https://www.youtube.com/watch?v=ddd"),
+                          llamar=lambda p: {"decision": "construir", "id": "flojo", "codigo": codigo}, render=lambda b, c: ("x.mp4", None),
+                          muestra=lambda sid, i: "m.mp4", comparar=lambda a, b: {"puntaje_nuestro": 50, "misma_mecanica": 5, "defectos": []})
+        assert reg["resultado"].startswith("propuesta para el CEO"), reg
+        igual(json.loads((M.DIR / "flojo.json").read_text())["estado"], "propuesta", "sin la vara queda para el CEO:")
+    finally:
+        constructor_restaurar(C, A, M); motor_restaurar(MP)
+
+
+
+@prueba
+def constructor_kit_dibuja_de_verdad():
+    """Render real del ejemplo con el kit y el camino de la fábrica (guion_<base>). Necesita el entorno de render (cairo, ffmpeg)."""
+    try:
+        import cairocffi  # noqa: F401
+    except ImportError:
+        print("       (sin cairo en esta máquina: se prueba en GitHub)"); return
+    import constructor as C
+    sys.path.insert(0, str(C.PROD))
+    import fabrica as F
+    g = F._guion_mecanica("_ejemplo")("prueba_kit", random.Random(3), None, "2026-12-31")
+    igual((g["id"], g["mecanica"], g["musica"]), ("prueba_kit", "_ejemplo", "propia"), "guion por la fábrica:")
+    assert g["nombre"] and len(g["otros"]) == 3, g
+    mp4, error = C.render_prueba("_ejemplo", TMP / "kit_ejemplo")
+    assert not error, error
+    igual(C.revisar_video(mp4), [], "el video dura lo que tiene que durar y se mueve:")
+    assert (TMP / "kit_ejemplo" / "short_solo_efectos.mp4").exists(), "también la versión con solo efectos"
+
+
 def main():
     filtro = sys.argv[1] if len(sys.argv) > 1 else ""
     fallas = 0

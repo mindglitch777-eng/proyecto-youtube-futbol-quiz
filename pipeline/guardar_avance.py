@@ -46,6 +46,11 @@ def combinar(nombre, mio, suyo):
         return sorted(por.values(), key=lambda x: x.get("subido") or "")
     if nombre == "analytics_historia.json":
         return {**suyo, **mio}
+    if nombre == "tareas_ia.json":                                             # 15/12: si el arquitecto y la vigilancia guardan a la vez,
+        ids = {t.get("id") for t in mio.get("tareas", [])}
+        extra = [t for t in suyo.get("tareas", []) if t.get("tipo") not in ("ALARMA", "CEO", "OLA", "RECAMBIO")   # las del despertador
+                 and t.get("id") not in ids]                                   # se rehacen; las del gerente y el arquitecto no se pierden
+        return {**mio, "tareas": mio.get("tareas", []) + extra}
     return mio
 
 
