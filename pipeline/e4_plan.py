@@ -55,14 +55,14 @@ CONFIG = _con_ajustes(CONFIG)
 # días; STOP ON YOUR FAVORITE (17 K) también; WHEEL y HEAD FIT (cansados) se turnan: un día cada uno. 3 lugares de prueba para lo
 # que rinde + estrenos de formatos nuevos (lo nuevo pega más: CONVEYOR, FAVORITE y HEAD FIT hicieron sus mejores números al debut).
 GRILLA = [("14:00", "cinta", None), ("16:30", "cabezas", None), ("18:30", "split", None),
-          ("20:00", "prueba", None), ("21:30", "cabezas", None), ("23:30", "prueba", None)]   # 12/12 CEO: SPLIT 1 por día (con 2 por día cayó de 26 K a 1-7 K) y HEAD FIT 2 (23 K de mediana)   # 09/12 CEO (bloque A): CONVEYOR 1 (14:00, rinde el doble que a las 21:30), SPLIT FACE 2 por día; ESCAPE y HEAD FIT al cerebro   # 29/11 IA de YouTube: horarios EE. UU. (14-20 h) + Indonesia (21:30 y 23:30); CONVEYOR 2 por día, ESCAPE 1 por día   # 29/11 CEO: WHEEL deja de ser fijo (1,24x, se cansó); el cerebro elige   # WHEEL aguanta (mediana 7,3 K después del debut); HEAD FIT pasa a prueba   # 07/11: la noche rinde 4-7 veces más   # 06/11: HEAD FIT fijo (23.514 vistas en su 1.er video)
-FIJOS = {"cinta", "split", "cabezas"}   # 10/12: HEAD FIT fijo (23 K de mediana, 2.º mejor; los estrenos lo dejaron en 0 el 11 y 12/12)                                                 # 29/11: WHEEL pasa a rotación                                         # 18/11: lugar fijo todos los días
+          ("20:00", "prueba", None), ("21:30", "celebridad", None), ("23:30", "prueba", None)]   # 17/12 CEO: el 2.º HEAD FIT (21:30) rendía 3,9-5 K → CRACK VS CELEBRITY (15-18 K)   # 12/12 CEO: SPLIT 1 por día (con 2 por día cayó de 26 K a 1-7 K) y HEAD FIT 2 (23 K de mediana)   # 09/12 CEO (bloque A): CONVEYOR 1 (14:00, rinde el doble que a las 21:30), SPLIT FACE 2 por día; ESCAPE y HEAD FIT al cerebro   # 29/11 IA de YouTube: horarios EE. UU. (14-20 h) + Indonesia (21:30 y 23:30); CONVEYOR 2 por día, ESCAPE 1 por día   # 29/11 CEO: WHEEL deja de ser fijo (1,24x, se cansó); el cerebro elige   # WHEEL aguanta (mediana 7,3 K después del debut); HEAD FIT pasa a prueba   # 07/11: la noche rinde 4-7 veces más   # 06/11: HEAD FIT fijo (23.514 vistas en su 1.er video)
+FIJOS = {"cinta", "split", "cabezas", "celebridad"}   # 10/12: HEAD FIT fijo (23 K de mediana, 2.º mejor; los estrenos lo dejaron en 0 el 11 y 12/12)                                                 # 29/11: WHEEL pasa a rotación                                         # 18/11: lugar fijo todos los días
 VARIANTES = {"cinta", "piernas", "slot"}
 # 15/11 (auditoría B2): FAMILIAS. El público se cansa de la MECÁNICA, no solo del formato: máximo 2 por familia por día.
 FAMILIAS = {"rueda": "WHEEL", "piernas": "WHEEL", "cinta": "WHEEL",
             "cabezas": "CABEZAS", "slot": "CABEZAS", "fitall": "CABEZAS",
             "favorito": "ELEGI", "circulo": "ELEGI",
-            "balon": "MOMENTO", "siuu": "MOMENTO", "penal": "MOMENTO", "vs": "DUELO", "dress": "MOMENTO", "escape": "ESCAPE", "cano": "SKILL", "goles": "STATS", "split": "SPLIT", "dressing": "DRESSING"}
+            "balon": "MOMENTO", "siuu": "MOMENTO", "penal": "MOMENTO", "vs": "DUELO", "dress": "MOMENTO", "escape": "ESCAPE", "cano": "SKILL", "goles": "STATS", "split": "SPLIT", "dressing": "DRESSING", "vasos": "VASOS", "celebridad": "WHEEL"}
 MAX_FAMILIA_DIA = 2
 # 15/11 (auditoría B1 + CEO: "arranquemos ya"): SEMANA DE VOLUMEN 16-22/11 (16 y 17 con extras): 8 videos por día. Los 2 lugares extra van SOLO a familias que ya dieron
 # videos de 10 K (WHEEL, CABEZAS, ELEGÍ). Se compara contra la semana de 6 (videos de 10 K por día y vistas por día).

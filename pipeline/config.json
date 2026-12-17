@@ -224,7 +224,7 @@
  "pruebas": {
   "cabezas": {
    "listo": true,
-   "nota": "12/12 CEO: 2 por día (16:30 y 21:30), mediana 23 K, el mejor formato. Si se cansa como SPLIT, vuelve a 1."
+   "nota": "17/12 CEO: vuelve a 1 por día (16:30): el 2.º de las 21:30 rendía 3,9-5 K; ese lugar pasa a CRACK VS CELEBRITY. (12/12: 2 por día)."
   },
   "cinta": {
    "listo": true,
@@ -257,15 +257,15 @@
    "estreno_hasta": "2026-12-10"
   },
   "eras": {
-   "listo": true,
+   "listo": false,
    "max_semana": 7,
-   "nota": "03/12 encargo del CEO (brief_mecanicas_nuevas.md, mecánica 2): el mismo crack en 8 épocas (fotos con fecha elegidas a ojo); parar cuando la cara del año pedido pasa por la casilla de arriba. Reglas V2. Propuesta con prototipo; entra cuando el CEO apruebe. 09/12: APROBADO por el CEO (#27, 'sí a ERAS'). Estreno 1 por día hasta el 16/12; se mide con CRACK VS CELEBRITY.",
+   "nota": "03/12 encargo del CEO (brief_mecanicas_nuevas.md, mecánica 2): el mismo crack en 8 épocas (fotos con fecha elegidas a ojo); parar cuando la cara del año pedido pasa por la casilla de arriba. Reglas V2. Propuesta con prototipo; entra cuando el CEO apruebe. 09/12: APROBADO por el CEO (#27, 'sí a ERAS'). Estreno 1 por día hasta el 16/12; se mide con CRACK VS CELEBRITY. 17/12 CEO: sale ERAS (2,8 K · 2,6 K · 0,2 K · 1,3 K); su lugar va a TROPHY SHUFFLE.",
    "estreno_hasta": "2026-12-16"
   },
   "celebridad": {
    "listo": true,
    "max_semana": 7,
-   "nota": "09/12 CEO: formato de la semana = CRACK VS CELEBRITY (viral 11,7 M 'Ronaldo vs MrBeast or Mbappé stop challenge'), en lugar de DRESSING. Primer formato del MOTOR POR SPEC (pipeline/formatos/celebridad.json): CONVEYOR con MrBeast / IShowSpeed / Khaby Lame en la cinta. Propuesta con muestra; entra con el sí del CEO (listo: true). 09/12: APROBADO por el CEO (#35, 'sí, aprobado'). Estreno hasta el 14/12 (lugares asegurados); después se mide y lo maneja la poda / el gerente. Celebridades: Khaby Lame (recortes PNG), MrBeast e IShowSpeed (recortes desde fotos libres de Wikimedia con crédito).",
+   "nota": "09/12 CEO: formato de la semana = CRACK VS CELEBRITY (viral 11,7 M 'Ronaldo vs MrBeast or Mbappé stop challenge'), en lugar de DRESSING. Primer formato del MOTOR POR SPEC (pipeline/formatos/celebridad.json): CONVEYOR con MrBeast / IShowSpeed / Khaby Lame en la cinta. Propuesta con muestra; entra con el sí del CEO (listo: true). 09/12: APROBADO por el CEO (#35, 'sí, aprobado'). Estreno hasta el 14/12 (lugares asegurados); después se mide y lo maneja la poda / el gerente. Celebridades: Khaby Lame (recortes PNG), MrBeast e IShowSpeed (recortes desde fotos libres de Wikimedia con crédito). 17/12 CEO: lugar fijo diario a las 21:30 (15-18 K).",
    "estreno_hasta": "2026-12-14"
   },
   "dressing": {
@@ -275,6 +275,14 @@
    "prueba_videos": 3,
    "estreno_hasta": "2026-12-14",
    "nota": "10/12 CEO: 'sí a DRESSING pero en método de prueba: si en tres videos no consigue lo que necesitamos se va afuera'. Copia del viral Yamal vs Ronaldo (31 M): cadena y lentes quedan, cascada de pelucas que no frena, jugadores pelados. Prueba de 3 videos: si la mediana de los 3 a 48 h queda bajo la mediana del canal, se poda solo (e4_plan.podar)."
+  },
+  "vasos": {
+   "listo": true,
+   "max_semana": 7,
+   "tope_duro": true,
+   "prueba_videos": 3,
+   "estreno_hasta": "2026-12-23",
+   "nota": "17/12 CEO ('hacé otro formato… todo lo otro sí'): TROPHY SHUFFLE, el juego de los vasos con trofeos dados vuelta (Where's Ronaldo? Only 1% can track it). Ocupa el lugar de ERAS. Prueba de 3 videos: si la mediana de los 3 queda bajo la del canal, sale sola."
   }
  },
  "receta": {

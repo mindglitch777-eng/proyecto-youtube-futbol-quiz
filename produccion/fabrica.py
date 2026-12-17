@@ -35,12 +35,12 @@ LOOKS = ["corona", "anteojos", "payaso", "cowboy", "cuernos", "aureola", "cadena
 DIAS = ["lun", "mar", "mie", "jue", "vie", "sab", "dom"]
 HORAS = {"stopA": "09:00", "find": "13:00", "look": "17:00", "noche": "21:00"}   # hora de Argentina
 FORMATO = {"stop": "STOP", "find": "FIND", "look": "¿CUÁL LOOK?", "cabeza": "CATCH THE RIGHT HEAD", "plinko": "PLINKO GOAT",
-           "hoyo": "BALL TO THE HOLE", "dress": "DRESS UP", "torre": "BALL TOWER", "rueda": "WHEEL STOP", "piernas": "LEGS WHEEL", "favorito": "STOP ON YOUR FAVORITE", "escape": "STOP TO ESCAPE", "goles": "GOALS BY AGE", "cinta": "CONVEYOR STOP", "vs": "VS STOP", "cano": "SKILL STOP", "anillos": "FACE SPIN", "split": "SPLIT FACE", "eras": "ERAS WHEEL", "dressing": "DRESSING CHALLENGE", "slot": "HEAD SLOT", "siuu": "SIUUU 67",
+           "hoyo": "BALL TO THE HOLE", "dress": "DRESS UP", "torre": "BALL TOWER", "rueda": "WHEEL STOP", "piernas": "LEGS WHEEL", "favorito": "STOP ON YOUR FAVORITE", "escape": "STOP TO ESCAPE", "goles": "GOALS BY AGE", "cinta": "CONVEYOR STOP", "vs": "VS STOP", "cano": "SKILL STOP", "anillos": "FACE SPIN", "split": "SPLIT FACE", "eras": "ERAS WHEEL", "dressing": "DRESSING CHALLENGE", "vasos": "TROPHY SHUFFLE", "slot": "HEAD SLOT", "siuu": "SIUUU 67",
            "penal": "PENALTY 100", "balon": "BALLON D'OR 100%", "cabezas": "HEAD FIT", "fitall": "FIT ALL", "pared": "WALL BALANCE",
            "circulo": "GOAT CIRCLE", "trayectoria": "GUESS BY CAREER", "tridente": "TRIDENT €150M",
            "q20fichaje": "HIDDEN TRANSFER", "q20costo": "WHO COST MORE", "q20balon": "BALLON D'OR PICKS"}
 SCRIPT = {"stop": "render_stop.py", "find": "render_find_v2.py", "look": "render_look.py", "cabeza": "render_cabeza.py",
-          "plinko": "render_plinko.py", "rueda": "render_rueda.py", "piernas": "render_piernas.py", "favorito": "render_favorito.py", "escape": "render_escape.py", "goles": "render_goles.py", "cinta": "render_cinta.py", "vs": "render_vs.py", "cano": "render_cano.py", "anillos": "render_anillos.py", "split": "render_split.py", "eras": "render_eras.py", "dressing": "render_dressing.py", "slot": "render_slot.py", "siuu": "render_siuu.py",
+          "plinko": "render_plinko.py", "rueda": "render_rueda.py", "piernas": "render_piernas.py", "favorito": "render_favorito.py", "escape": "render_escape.py", "goles": "render_goles.py", "cinta": "render_cinta.py", "vs": "render_vs.py", "cano": "render_cano.py", "anillos": "render_anillos.py", "split": "render_split.py", "eras": "render_eras.py", "dressing": "render_dressing.py", "vasos": "render_vasos.py", "slot": "render_slot.py", "siuu": "render_siuu.py",
           "penal": "render_penal.py", "balon": "render_balon.py", "cabezas": "render_cabezas.py", "fitall": "render_fitall.py",
           "pared": "render_pared.py", "circulo": "render_circulo.py", "trayectoria": "render_trayectoria.py",
           "tridente": "render_tridente.py", "q20fichaje": "render_q20.py", "q20costo": "render_q20.py", "q20balon": "render_q20.py",
@@ -61,6 +61,8 @@ TIT_DRESS = ["Pause when it fits 😂 {a} & {b} drip challenge", "Dress them up 
              "Make {a} and {b} DRIP 🥶 Pause it!", "{a} & {b} bald edition 😂 Pause to dress them", "Stop it when it fits 🛑😂 {a} vs {b}"]
 TIT_DRESSING = ["{a} vs {b} Dressing Challenge 😱🔥", "{a} vs {b} 👑 Who wears it better? Dressing Challenge",
                 "Dressing Challenge: {a} vs {b} 😂🔥 Who won?", "{a} vs {b} drip check 💎😱 Dressing Challenge"]
+TIT_VASOS = ["Where's {a}? 🏆 Only 1% can track it", "Find {a} under the trophy 🏆👀 1, 2 or 3?",
+             "Keep your eyes on {a} 👀🏆 Where is he?", "Trophy shuffle 🏆 Where did {a} go? 1% get it"]
 TIT_TORRE = ["Whose country is this? 🏳️ {a}, {b} or {c} 👇", "Guess the flag before it's revealed 😳 {a}, {b} or {c}?",
              "Satisfying ball tower ⚽ whose country? {a}, {b} or {c}", "Only real fans get this 🤯 {a}, {b} or {c}?",
              "Wait for the colors... 👀 {a}, {b} or {c}?"]
@@ -868,6 +870,19 @@ def guion_dressing(gid, rng, V, fecha):
                 pasos=pasos, fondo=list(rng.choice(DRESS_FONDOS)), musica=V.musica(rng), t_falla=1.0, cola=0.6, final=False, pelados=True)
 
 
+VASOS_ESTRELLA = ["cristiano_ronaldo", "lionel_messi", "kylian_mbapp", "lamine_yamal", "erling_haaland"]   # 17/12: sin Neymar/Vinícius de estrella (rinden la mitad)
+
+
+def guion_vasos(gid, rng, V, fecha):
+    """TROPHY SHUFFLE (17/12, CEO: formato nuevo en lugar de ERAS): juego de los vasos con trofeos; la estrella rota sin repetirse."""
+    ult = V.contadores.setdefault("vasos_ult", [])
+    est = sorted(VASOS_ESTRELLA, key=lambda c: (ult[-4:].count(c), rng.random()))[0]
+    ult.append(est); del ult[:-12]
+    otros = rng.sample([c for c in SUPERESTRELLAS if c != est], 2)
+    return dict(id=gid, clave=est, nombre=nombre_de(est), otros=otros, semilla=rng.randint(1, 10 ** 6),
+                cambios=rng.choice([13, 14, 15]), musica="propia", fondo="estadio_0")
+
+
 def guion_torre(gid, rng, V, fecha):
     import cartas
     import render_torre as RT
@@ -957,6 +972,28 @@ def endurecer(g):
 # velocidad y corte seco (loop). Se mide contra la mediana de 48 h de las 2 semanas previas: cabezas 11.668, split 8.039, cinta 6.839.
 CRUDO = dict(formatos={"cabezas", "split", "cinta"}, desde="2026-12-16", hasta="2026-12-22",   # 14 y 15 ya estaban subidos
              base_48h={"cabezas": 11668, "split": 8039, "cinta": 6839})
+
+
+def crudo_cortado(tipo):
+    """17/12 CEO ("sí"): corte anticipado. Si los 2 primeros videos crudos de un formato quedan a las 48 h por debajo de la MITAD
+    de su base, ese formato vuelve a la versión normal sin esperar al 25/12. Lee vivo.json (rama datos-vivos)."""
+    from datetime import datetime, timedelta
+    try:
+        r = subprocess.run(["git", "show", "origin/datos-vivos:vivo.json"], capture_output=True, text=True, cwd=ROOT.parent, timeout=60)
+        vivo = json.loads(r.stdout or "{}")
+    except Exception:
+        return False
+    ahora = datetime.fromisoformat(vivo.get("actualizado", "2000-01-01T00:00:00")[:19])
+    medidos = []
+    for v in sorted(vivo.get("videos", []), key=lambda v: v["publicado"]):
+        pub = datetime.fromisoformat(v["publicado"][:19])
+        if v.get("tipo") != tipo or (pub - timedelta(hours=3)).date().isoformat() < CRUDO["desde"]:
+            continue
+        if ahora - pub < timedelta(hours=48):
+            break
+        a48 = [n for t, n in v.get("serie", []) if datetime.fromisoformat(t[:19]) <= pub + timedelta(hours=48)]
+        medidos.append(a48[-1] if a48 else v.get("vistas", 0))
+    return len(medidos) >= 2 and all(n < CRUDO["base_48h"][tipo] / 2 for n in medidos[:2])
 V2_FORMATOS = LIMPIO_PRUEBA | {"anillos", "split", "eras"}
 TIT_V2 = {
     "rueda": ["99.9% CAN'T find {n}'s body!! 🛑💀", "Can you find {n}'s real body?! 🛑⚽️"],
@@ -1040,6 +1077,14 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             desc = ("Who wears it better? 👑 Comment the winner 👇\n" + " ".join(tag(n) for n in ns)
                     + " #football #dressingchallenge #shorts")
             fijado = f"{ns[0]} or {ns[1]}? Who has the better drip 💎👇"
+            fotos = []; nombres = ns
+        elif tipo == "vasos":
+            g = guion_vasos(gid, rng, V, sl["fecha"])
+            ns = [g["nombre"]] + [nombre_de(c) for c in g["otros"]]
+            titulo = V.titulo("vasos", TIT_VASOS, rng).format(a=ns[0]) + " " + " ".join(tag(n) for n in ns)
+            desc = (f"Keep your eyes on {ns[0]} 👀 Pause and comment 1, 2 or 3 👇\n" + " ".join(tag(n) for n in ns)
+                    + " #football #shellgame #challenge #shorts")
+            fijado = f"Did you find {ns[0]}? Be honest 👀🏆"
             fotos = []; nombres = ns
         elif tipo == "torre":
             g = guion_torre(gid, rng, V, sl["fecha"])
@@ -1300,7 +1345,7 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             if tipo == "fitall" and g["limpio"]:                               # 23/11 (CEO): FIT ALL limpio = estilo RyukX (12,6 M):
                 g.update(estilo="ryukx", escala=1.7, n_cabezas=6,              # caras ~70 % más grandes, 6 cabezas, giro más rápido,
                          vueltas=g.get("vueltas", 4) + 1, pos_correcto=min(g.get("pos_correcto", 3), 5))   # sin contador ni PERFECT!
-        if tipo in CRUDO["formatos"] and CRUDO["desde"] <= dia.isoformat() <= CRUDO["hasta"]:
+        if tipo in CRUDO["formatos"] and CRUDO["desde"] <= dia.isoformat() <= CRUDO["hasta"] and not crudo_cortado(tipo):
             g["crudo"] = True                                                 # 13/12 CEO: semana de prueba (ver CRUDO)
         try:                                                                  # 13/12 (hueco 1): receta por video, la anota y aprende sola
             import receta as RECETA

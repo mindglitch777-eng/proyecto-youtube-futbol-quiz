@@ -41,6 +41,8 @@ jobs:
           cd produccion/runner && npm install --no-audit --no-fund three@0.169.0 playwright@1.48.0 && npx playwright install --with-deps chromium && cd ../..
           curl -sSL -o produccion/assets/modelos/face_detection_yunet_2023mar.onnx https://github.com/opencv/opencv_zoo/raw/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx
           curl -sSL -o produccion/assets/modelos/lbfmodel.yaml https://raw.githubusercontent.com/kurnianggoro/GSOC2017/master/data/lbfmodel.yaml
+      - name: Datos en vivo (corte anticipado de la prueba crudo)
+        run: git fetch -q origin datos-vivos || true
       - name: Detector de olas (API de YouTube)
         run: cd pipeline && python investigar_olas.py
         continue-on-error: true
