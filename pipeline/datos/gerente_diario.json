@@ -117,7 +117,8 @@
    "origen": "gemini",
    "base_vistas": 75471.0,
    "antes": 4,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 75,471/día antes → 76,020/día después (x1.01)"
   },
   {
    "accion": "peso_plantilla",
@@ -128,7 +129,8 @@
    "origen": "gemini",
    "base_vistas": 75471.0,
    "antes": 1.0,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 75,471/día antes → 76,020/día después (x1.01)"
   },
   {
    "accion": "tope_semana",
@@ -241,6 +243,14 @@
    "notas": [
     "confirmada tope_semana slot: canal 74,653/día antes → 82,904/día después (x1.11)",
     "Gemini: No metí cambios hoy porque todas las plantillas atípicas ya están ajustadas y los formatos rinden estables.\nEl canal viene firme tras el pico de ayer; dejamos correr las métricas sin tocar nada para no meter ruido."
+   ]
+  },
+  {
+   "fecha": "2026-12-17",
+   "notas": [
+    "confirmada tope_semana escape: canal 75,471/día antes → 76,020/día después (x1.01)",
+    "confirmada peso_plantilla {a} vs {b} vs {c}: free your GOAT 🔑🛑: canal 75,471/día antes → 76,020/día después (x1.01)",
+    "Gemini: Las vistas sufrieron una caída severa el 16 y 17 de diciembre llegando a 42K. Mantengo una postura conservadora sin cambios hoy para analizar la estabilización del canal."
    ]
   }
  ]
