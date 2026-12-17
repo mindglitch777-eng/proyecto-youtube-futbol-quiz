@@ -1,25 +1,25 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "canales_seguidos": 80,
- "canales_nuevos": 26,
- "revisados": 216,
- "fuera_de_serie": 595,
+ "canales_nuevos": 27,
+ "revisados": 230,
+ "fuera_de_serie": 617,
  "interacciones": {
   "comentar": {
-   "videos": 58,
-   "mediana": 2175435
+   "videos": 53,
+   "mediana": 2113664
   },
   "ninguna": {
    "videos": 23,
-   "mediana": 3381752
+   "mediana": 3661234
   },
   "elegir": {
    "videos": 17,
    "mediana": 3507626
   },
   "adivinar": {
-   "videos": 7,
-   "mediana": 1624946
+   "videos": 6,
+   "mediana": 2807093
   },
   "pausar": {
    "videos": 3,
@@ -126,6 +126,51 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Mostrar tres delanteros de élite con una franja vacía en la cara y una barra con el recorte faltante oscilando a gran velocidad. El usuario debe elegir a su favorito y pausar justo cuando la cara quede 100% alineada."
+  },
+  {
+   "id": "jbgD-2zTFRI",
+   "canal": "Vfx__priya",
+   "subs": 141000,
+   "nuevo": true,
+   "vistas": 40864538,
+   "ratio": 1774.8,
+   "puntaje": 48.74,
+   "nombre_formato": "2D Body Transformation Challenge",
+   "mecanica": "Cristiano Ronaldo y Lamine Yamal sufren transformaciones físicas y de estilo al caerles distintos objetos animados en la cabeza. Pasan por estar sucios, engordar con hamburguesas, muscularse con pesas, quedar calvos con tijeras y ponerse accesorios.",
+   "primer_segundo": "Se ve a Ronaldo y Lamine Yamal cubiertos de barro bajo nubes de lluvia animadas.",
+   "por_que_engancha": "Genera curiosidad visual constante al mostrar cambios estéticos absurdos y rápidos en futbolistas superestrellas.",
+   "interaccion": "ninguna",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Lamine Yamal"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 3,
+   "idea_para_nosotros": "Hacer un juego de 'Pausa en el momento exacto' donde caen ítems a toda velocidad sobre dos futbolistas rivales y el espectador debe pausar para armar el 'Outfit/Físico Prime' de su jugador favorito."
+  },
+  {
+   "id": "oaenoCVl8YQ",
+   "canal": "SoccerXtraS",
+   "subs": 413,
+   "nuevo": true,
+   "vistas": 694490,
+   "ratio": 245.1,
+   "puntaje": 47.79,
+   "nombre_formato": "Find The Real Player Grid",
+   "mecanica": "Se muestra una grilla de 9 caras distorsionadas de un jugador famoso donde solo una es correcta. El espectador tiene pocos segundos para encontrar el número real antes de que la pantalla lo resalte.",
+   "primer_segundo": "Se ve el título 'FIND CRISTIANO RONALDO' y una grilla con 9 caras alteradas del jugador.",
+   "por_que_engancha": "Reta la percepción visual del usuario en formato trivia rápida generando el impulso inmediato de adivinar o pausar.",
+   "interaccion": "adivinar",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Erling Haaland",
+    "Lamine Yamal"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer un quiz de ritmo rápido donde una superestrella seleccionada pasa por filtros distorsionados en bucle y el usuario debe pausar justo en el fotograma 100% real."
   },
   {
    "id": "URMMu1kS9Iw",
@@ -287,6 +332,28 @@
    "idea_para_nosotros": "Hacer un duelo interactivo de 7 segundos Ronaldo vs Messi/Mbappé donde una ruleta rápida gira y el usuario debe pausar en el momento justo para descubrir a quién apoya."
   },
   {
+   "id": "5bs_jc7L5jw",
+   "canal": "Shorts Sake ",
+   "subs": 15200,
+   "nuevo": true,
+   "vistas": 3554123,
+   "ratio": 98.4,
+   "puntaje": 39.86,
+   "nombre_formato": "Glow Up Item Drop Challenge",
+   "mecanica": "Dos futbolistas embarrados se van transformando a medida que bajan diferentes objetos (ducha, cepillado, corte de pelo, camiseta y gafas). Cada objeto limpia o cambia su apariencia hasta lograr la versión final arreglada.",
+   "primer_segundo": "Aparecen Cristiano Ronaldo y Lamine Yamal cubiertos de barro y despeinados bajo gotas de agua con números en el lateral.",
+   "por_que_engancha": "Genera satisfacción visual por el proceso de transformación (glow up) paso a paso de futbolistas populares.",
+   "interaccion": "comentar",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Lamine Yamal"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer un 'Outfit Roulette Glow Up' donde las camisetas y accesorios pasan volando a gran velocidad y el usuario debe pausar en el segundo exacto para vestir correctamente a la leyenda."
+  },
+  {
    "id": "FqlQugZqngA",
    "canal": "TheFrameFX",
    "subs": 2700,
@@ -313,144 +380,78 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Hacer una batalla de accesorios o estilo entre jugadores usando recortes estáticos y barras de progreso animadas por código, pidiendo adivinar quién tiene mejor estilo."
-  },
-  {
-   "id": "RkgopqPsfEw",
-   "canal": "ROCK FCC",
-   "subs": 54800,
-   "nuevo": false,
-   "vistas": 5762774,
-   "ratio": 95.5,
-   "puntaje": 39.6,
-   "nombre_formato": "Player Comparison Split",
-   "mecanica": "Primero se muestra a Yamal haciendo una jugada con una carta de videojuego y un corazón roto. Luego aparece Vini Jr con un estilo similar pero con un corazón lleno de amor.",
-   "primer_segundo": "Aparece un jugador joven imitando a Yamal en una cancha de fútbol con interfaz de videojuego y estadísticas flotantes.",
-   "por_que_engancha": "Genera debate y comparación directa entre dos cracks mundiales actuales utilizando elementos visuales atractivos de videojuegos.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Lamine Yamal",
-    "Vini Jr"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer un duelo directo estilo 1v1 donde el espectador deba pausar para elegir qué carta prefiera llevarse a su equipo ideal."
-  },
-  {
-   "id": "a-m9i3SUeqQ",
-   "canal": "Rono",
-   "subs": 38400,
-   "nuevo": true,
-   "vistas": 6555661,
-   "ratio": 74.1,
-   "puntaje": 37.4,
-   "nombre_formato": "Outfit Dressing Challenge",
-   "mecanica": "Dos futbolistas famosos prueban distintos outfits numerados del 1 al 4 que se deslizan verticalmente sobre sus cuerpos. Las prendas van cayendo por capas (pantalones, camisetas, calzado) mostrando diferentes estilos.",
-   "primer_segundo": "Se ve a Lamine Yamal y Cristiano Ronaldo en torso desnudo con los números 1-4 a la izquierda mientras caen los primeros pantalones.",
-   "por_que_engancha": "Curiosidad y entretenimiento visual al ver a estrellas del fútbol vestidas con ropa urbana o extravagante en formato de juego.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Lamine Yamal",
-    "Cristiano Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer un desafío de ruleta rápida de outfits sobre dos astros donde las prendas bajan a gran velocidad y el usuario deba pausar en el momento justo para completar el mejor look."
-  },
-  {
-   "id": "p_YVSVK4T0A",
-   "canal": "Mr Vicky",
-   "subs": 18500,
-   "nuevo": true,
-   "vistas": 5410858,
-   "ratio": 73.4,
-   "puntaje": 37.31,
-   "nombre_formato": "Item Dressing Challenge",
-   "mecanica": "Caen distintos accesorios y peinados sobre las caras animadas de Ronaldo y Lamine Yamal. A medida que bajan los elementos, se van equipando progresivamente hasta completar un outfit divertido.",
-   "primer_segundo": "Aparecen Cristiano Ronaldo y Lamine Yamal calvos llorando, con el texto '1 2 3 100% faild' arriba y cadenas de oro cayendo.",
-   "por_que_engancha": "Genera humor y curiosidad visual al ver la transformación ridícula de futbolistas famosos paso a paso.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Lamine Yamal"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer un desafío de equipar el mejor outfit/botas a dos superestrellas usando un selector giratorio rápido donde el espectador deba pausar en el segundo exacto para darle el accesorio correcto a su jugador favorito."
   }
  ],
  "sin_analizar": [
   {
-   "id": "da9L3KmhMOc",
-   "canal": "Footnix clips",
-   "vistas": 1278554,
-   "ratio": 335.2,
-   "titulo": "Subscribe for help Ronaldo😭😭❤️"
+   "id": "_eJJOGnFEH8",
+   "canal": "football story",
+   "vistas": 923202,
+   "ratio": 1127.2,
+   "titulo": "Player lost control #football #soccer #madrid #barcelona #shorts"
   },
   {
-   "id": "03CxymqivJ8",
-   "canal": "Footnix clips",
-   "vistas": 834965,
-   "ratio": 218.9,
-   "titulo": "1%-1000% energy football player🤯🤯"
+   "id": "wx1sIvk3wlw",
+   "canal": "GAMMA GAMING",
+   "vistas": 2182576,
+   "ratio": 2661.7,
+   "titulo": "narendra modi #memes #memesdaily #shorts #football"
   },
   {
-   "id": "x83ITRb4hsY",
-   "canal": "Explains Files",
-   "vistas": 2095178,
-   "ratio": 70.8,
-   "titulo": "This Is Why They Call It “Fatherless Football”! 😱"
+   "id": "JIe5JqVlGzA",
+   "canal": "football story",
+   "vistas": 207937,
+   "ratio": 253.9,
+   "titulo": "Intense moments involving Pepe, Ramos, and DiegoCosta#football  #soccer #realmadrid #atleticomadrid"
+  },
+  {
+   "id": "i8nW4IYMIxk",
+   "canal": "Rahul Roy",
+   "vistas": 984444,
+   "ratio": 564.0,
+   "titulo": "Barca 💀 #shorts #edit #soccer #barcelona #barca #football"
+  },
+  {
+   "id": "n5qS6v_Mbrk",
+   "canal": "DH LiveArena",
+   "vistas": 14688409,
+   "ratio": 179.0,
+   "titulo": "Help me ! #shorts #football #ronaldo"
+  },
+  {
+   "id": "p7BPW4gMQtY",
+   "canal": "Cricket Wala",
+   "vistas": 1342334,
+   "ratio": 384.6,
+   "titulo": "Ponting Reads Game 🤯 #shorts"
   },
   {
    "id": "7TFD_0nLRlY",
    "canal": "Capivara Futebol Clube ",
-   "vistas": 3862710,
-   "ratio": 193.0,
+   "vistas": 4736898,
+   "ratio": 231.8,
    "titulo": "Lamine Yamal Vibesss🔥😎💎🇪🇸 | #football #edit #viral #lamineyamal #barcelona"
   },
   {
-   "id": "hpjAgbjq9Rk",
-   "canal": "Dani4x official",
-   "vistas": 4417729,
-   "ratio": 184.1,
-   "titulo": "#food #funny #lifeisbutadream #subscribe #duet #whowillbemylifepartnerta #memes"
+   "id": "x83ITRb4hsY",
+   "canal": "Explains Files",
+   "vistas": 2193338,
+   "ratio": 74.1,
+   "titulo": "This Is Why They Call It “Fatherless Football”! 😱"
   },
   {
    "id": "nZB_chy1dmc",
    "canal": "Dani4x official",
-   "vistas": 4358595,
-   "ratio": 181.6,
+   "vistas": 4900779,
+   "ratio": 200.4,
    "titulo": "#food #subscribe #funny #lifeisbutadream #ishowspeed #whowillbemylifepartnerta #football"
   },
   {
-   "id": "xe9xKD7brMU",
-   "canal": "Sports Prodz",
-   "vistas": 2291233,
-   "ratio": 214.0,
-   "titulo": "Top scorers for Portugal 🇵🇹 #football #premierleague"
-  },
-  {
-   "id": "6k5ytdPc-Os",
-   "canal": "Find_Player",
-   "vistas": 5141114,
-   "ratio": 49.3,
-   "titulo": "🎄💡Find Yamal 🤓 Ronaldo🤫 Modric🤔 #footballplayers #shorts #trending #football #funny #viral #worldcup"
-  },
-  {
-   "id": "IHfQiDHjiek",
-   "canal": "Caughtlivesport",
-   "vistas": 4067906,
-   "ratio": 159.4,
-   "titulo": "Ronaldo x Messi x Neymar x L.Yamal x mbappe skills #football #ronaldo #messi #neymar #mbappe #yamal"
-  },
-  {
-   "id": "2CO-7aGm51k",
-   "canal": "Boot Theory",
-   "vistas": 6928203,
-   "ratio": 124.4,
-   "titulo": "Ronaldo Stole The Goalkeeper’s Own Goal In EA FC 💀 #football #funny #soccer"
+   "id": "vlq637CVW04",
+   "canal": "Vornix7",
+   "vistas": 3183784,
+   "ratio": 62.5,
+   "titulo": "BRAZILIAN KIDS HAVE A SECRET WAY OF MAKING FOOTBALLS! #shorts #shortsfeed #football"
   }
  ]
 }
