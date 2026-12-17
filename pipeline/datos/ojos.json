@@ -157,6 +157,44 @@
     }
    ],
    "regla": "Priorizar minijuegos dinámicos de ritmo rápido que incluyan a varias leyendas del fútbol en el mismo Short."
+  },
+  {
+   "fecha": "2026-12-17",
+   "mejores": [
+    [
+     "s1214_05_lun14_2130_split",
+     24581
+    ],
+    [
+     "s1215_02_mar15_1630_cabezas",
+     29015
+    ]
+   ],
+   "peores": [
+    [
+     "s1214_06_lun14_2330_eras",
+     160
+    ],
+    [
+     "s1211_05_vie11_2130_split",
+     974
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Formato del juego visual",
+     "en_los_buenos": "Cuadrícula de rostros divididos (split-face) en 6 mitades con encaje directo y gran impacto visual.",
+     "en_los_malos": "Rueda circular de años y fotos periféricas menos directa y más difícil de seguir visualmente.",
+     "perilla": "vueltas"
+    },
+    {
+     "que": "Dinámica y velocidad del desafío",
+     "en_los_buenos": "Ritmo ágil con cambios rápidos de imágenes que generan retención e interacción inmediata del usuario.",
+     "en_los_malos": "Ritmo más pausado con menor contraste entre opciones, reduciendo el interés del espectador.",
+     "perilla": "rapidez"
+    }
+   ],
+   "regla": "Utilizar el formato de cuadrícula dividida a ritmo rápido y evitar ruletas circulares de años poco dinámicas."
   }
  ]
 }
