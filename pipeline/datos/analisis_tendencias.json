@@ -25732,5 +25732,878 @@
     "Añadir efecto de congelado de pantalla con voz en off cómica en el momento exacto del disparo."
    ]
   }
+ },
+ {
+  "id": "_ClwH9LwQk4",
+  "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😱🔥#viral",
+  "canal": "Mr Ashu",
+  "subs": 39600,
+  "creado": "2026-10-31",
+  "vistas": 19523676,
+  "horas": 48,
+  "vph": 405331,
+  "dur": 13,
+  "likes": 122256,
+  "coment": 210,
+  "familia": "dress",
+  "analisis": {
+   "nombre_formato": "Dressing Challenge Drop",
+   "mecanica": "Dos personajes idénticos (Lamine Yamal y Ronaldo) a la derecha, mientras arriba van apareciendo accesorios numerados (1, 2, 3) con un tick verde en la lista, y de inmediato caen o aparecen sobre las cabezas/cuellos de los personajes, sincronizados con el ritmo de la música.",
+   "que_hace_el_espectador": "Mira cómo se visten los personajes paso a paso al ritmo de la música y comenta cuál combinación fue su favorita.",
+   "cuadro_0": "Fondo amarillo liso (#FFF7A1). Abajo, dos avatares casi idénticos de futbolistas (Lamine Yamal a la izquierda con camisa negra y cadenas de oro; Ronaldo a la derecha con campera blanca y collar rectangular), ambos guiñando el ojo y sacando la lengua. Arriba a la izquierda, los números 1, 2, 3 en verde fuerte, acompañados de múltiples cadenas de oro flotando arriba.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Aparecen cadenas de oro grandes arriba (número 1 con opción seleccionada). Avatares con cadenas.",
+     "sonido": "Beat electrónico con voz cantando 'rankiti kinking kang'"
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Cadenas bajan sobre los cuellos de los avatares.",
+     "sonido": "Golpe de bajo (drop)"
+    },
+    {
+     "t": "1.0",
+     "pantalla": "El número 2 recibe tick verde. Arriba aparecen lentes de sol negros.",
+     "sonido": "Voz 'y qué fue?'"
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Lentes de sol negros se colocan sobre los ojos de ambos avatares.",
+     "sonido": "Efecto de colocación rápida (whoosh)"
+    },
+    {
+     "t": "2.0",
+     "pantalla": "El número 3 recibe tick verde. Arriba aparece una peluca marrón con volumen.",
+     "sonido": "Ritmo continua"
+    },
+    {
+     "t": "2.5",
+     "pantalla": "La peluca marrón se coloca sobre la cabeza de ambos avatares.",
+     "sonido": "Efecto de sonido gracioso / estallido"
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Peluca marrón es reemplazada por una peluca rosa fucsia largo.",
+     "sonido": "Música rítmica constante"
+    },
+    {
+     "t": "3.5",
+     "pantalla": "La peluca rosa fucsia se coloca sobre las cabezas.",
+     "sonido": "Cambio de estilo musical"
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Peluca rosa reemplazada por peluca azul punky.",
+     "sonido": "Ritmo acelerado"
+    },
+    {
+     "t": "4.5",
+     "pantalla": "La peluca azul punky se coloca sobre las cabezas.",
+     "sonido": "Whoosh"
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Peluca azul reemplazada por peluca rubia con trenzas rojas (estilo Y2K/Yoggies).",
+     "sonido": "Transición musical"
+    },
+    {
+     "t": "5.5",
+     "pantalla": "Peluca rubia con trenzas se coloca sobre las cabezas.",
+     "sonido": "Sonido de aplauso/drop"
+    },
+    {
+     "t": "6.0",
+     "pantalla": "Peluca rubia reemplazada por pelo corto marrón con puntas hacia arriba (Coco).",
+     "sonido": "Último golpe del beat"
+    },
+    {
+     "t": "6.5",
+     "pantalla": "Pelo corto marrón se coloca sobre las cabezas, finalizando el look.",
+     "sonido": "Cierre de canción"
+    }
+   ],
+   "duracion_s": 6.5,
+   "loop": "si, vuelve al cuadro 0 instantáneamente al terminar las cadenas de oro iniciales",
+   "gancho": "La velocidad del cambio de accesorios combinada con rostros icónicos de futbolistas haciendo muecas graciosas al ritmo exacto del beat.",
+   "dopamina": [
+    "Aparición del check verde cada 1 segundo exacto",
+    "Efecto de caída instantánea de accesorios sobre las cabezas",
+    "Sincronización milimétrica entre beat musical y cambio visual"
+   ],
+   "audio": "Remix viral de reggaetón con base pesada y voz característica cantando 'rankiti kinking kang' con efectos de whoosh en cada cambio.",
+   "por_que_comentan": "Los usuarios debaten cuál de todos los looks fue el mejor, cuál jugador se ve más gracioso o piden una segunda parte con más accesorios.",
+   "assets_necesarios": [
+    "Fondo amarillo (#FFF7A1)",
+    "Avatar recortado de Lamine Yamal",
+    "Avatar recortado de Ronaldo",
+    "Números 1, 2, 3 en verde",
+    "Ticks verdes",
+    "Accesorio 1: Cadenas de oro",
+    "Accesorio 2: Lentes de sol negros",
+    "Accesorio 3: Peluca marrón voluminosa",
+    "Accesorio 4: Peluca rosa fucsia",
+    "Accesorio 5: Peluca azul punky",
+    "Accesorio 6: Peluca rubia con trenzas",
+    "Accesorio 7: Pelo marrón corto con puntas"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 2,
+   "receta_para_programarlo": [
+    "1. Configurar un canvas vertical de 1080x1920 con color de fondo #FFF7A1.",
+    "2. Posicionar estáticamente las imágenes de los dos avatares en la mitad inferior de la pantalla.",
+    "3. Crear una lista/array con los PNGs de los accesorios (cadenas, lentes, pelucas) y sus coordenadas exactas de destino sobre las cabezas/cuellos.",
+    "4. Programar un bucle temporal (usando Pygame o MoviePy) que cada 0.5s actualice el accesorio activo y dibuje el check verde al lado del número correspondiente.",
+    "5. Sincronizar la pista de audio con los cambios de índice de los accesorios.",
+    "6. Renderizar el video final a 30 FPS."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Agregar reacciones faciales aleatorias (cambiar de guiño a sonrisa) en momentos clave para aumentar la retención.",
+    "Incluir un contador dinámico de puntos o reacciones en pantalla en tiempo real.",
+    "Permitir que en los últimos 2 segundos aparezca una encuesta interactiva simulada en el video."
+   ]
+  }
+ },
+ {
+  "id": "P2_7S0kNYL8",
+  "titulo": "Find Yamal🤓 Ronaldo😳 Guler🤩  #footballplayers #shorts #trending",
+  "canal": "Find_Player",
+  "subs": 9390,
+  "creado": "2026-10-03",
+  "vistas": 5739252,
+  "horas": 154,
+  "vph": 37281,
+  "dur": 16,
+  "likes": 31652,
+  "coment": 263,
+  "familia": "find",
+  "analisis": {
+   "nombre_formato": "Find Player Face Morph / Find Yamal",
+   "mecanica": "Se presenta un tablero de 12 fotos numéricas donde la mayoría son la misma cara deformada/caricaturizada (tipo meme con mejillas hinchadas) y solo una celda contiene el rostro real del jugador objetivo indicado arriba. Suena música bailable con ritmo y un efecto de acierto al final de cada ronda.",
+   "que_hace_el_espectador": "Mira la consigna inicial ('Find Yamal', 'Find Ronaldo', etc.), escanea rápidamente el tablero de 12 fotos numéricas, identifica la celda correcta antes de que una flecha roja gigante la señale con un efecto de sonido satisfactorio, y compara su acierto.",
+   "cuadro_0": "Fondo celeste cielo superior y césped verde en la base inferior. Arriba: icono de pensamiento 🤔 y texto 'Find Yamal' en fuente bold gruesa blanca con bordes oscuros. Al centro: grid de 3x4 (12 fotos numeradas del 1 al 12 con números verdes brillantes). En la esquina inferior: barra de progreso verde decreciente y texto 'FIND PLAYER'.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Inicio de ronda 1: tablero 3x4 de Yamal con números del 1 al 12. Barra de progreso al máximo.",
+     "sonido": "Música bailable en loop con percusión fuerte."
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Tablero estático con los rostros deformes.",
+     "sonido": "Ritmo de batería constante."
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Tablero estático con los rostros deformes.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Tablero estático con los rostros deformes.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Tablero estático con los rostros deformes.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Barra de progreso al 50%.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Tablero estático con los rostros deformes.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Tablero estático con los rostros deformes.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Aparece círculo rojo punteado y flecha roja apuntando al número 1 (Yamal real).",
+     "sonido": "Efecto de sonido de acierto/ding vibrante."
+    },
+    {
+     "t": "4.5",
+     "pantalla": "Transición rápida a Ronda 2: Cambio de texto a 'Find Ronaldo', nuevo grid con fotos de Ronaldo.",
+     "sonido": "Corte de música y continuación del ritmo."
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Tablero 3x4 de Ronaldo con números del 1 al 12.",
+     "sonido": "Música bailable."
+    },
+    {
+     "t": "5.5",
+     "pantalla": "Tablero estático de Ronaldo.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "6.0",
+     "pantalla": "Tablero estático de Ronaldo.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "6.5",
+     "pantalla": "Tablero estático de Ronaldo.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "7.0",
+     "pantalla": "Tablero estático de Ronaldo.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "7.5",
+     "pantalla": "Tablero estático de Ronaldo.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "8.0",
+     "pantalla": "Tablero estático de Ronaldo.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "8.5",
+     "pantalla": "Tablero estático de Ronaldo.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "9.0",
+     "pantalla": "Aparece círculo rojo y flecha apuntando al número 9 (Ronaldo real).",
+     "sonido": "Efecto de acierto/ding."
+    },
+    {
+     "t": "9.5",
+     "pantalla": "Transición rápida a Ronda 3: Cambio de texto a 'Find Guler', nuevo grid con fotos de Arda Güler.",
+     "sonido": "Continuación de música."
+    },
+    {
+     "t": "10.0",
+     "pantalla": "Tablero 3x4 de Guler con números del 1 al 12.",
+     "sonido": "Música bailable."
+    },
+    {
+     "t": "10.5",
+     "pantalla": "Tablero estático de Guler.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "11.0",
+     "pantalla": "Tablero estático de Guler.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "11.5",
+     "pantalla": "Tablero estático de Guler.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "12.0",
+     "pantalla": "Tablero estático de Guler.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "12.5",
+     "pantalla": "Tablero estático de Guler.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "13.0",
+     "pantalla": "Tablero estático de Guler.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "13.5",
+     "pantalla": "Tablero estático de Guler.",
+     "sonido": "Música de fondo."
+    },
+    {
+     "t": "14.0",
+     "pantalla": "Aparece círculo rojo y flecha apuntando al número 9 (Guler real).",
+     "sonido": "Efecto de acierto/ding final y bucle."
+    }
+   ],
+   "duracion_s": 14.5,
+   "loop": "si, el último ding de acierto empalma perfectamente con el golpe de percusión inicial de la siguiente ronda.",
+   "gancho": "El reto visual inmediato combinado con caras graciosas (memes deformados) genera curiosidad instantánea en los primeros 0.5s.",
+   "dopamina": [
+    "Reto cognitivo rápido antes de la revelación",
+    "Efecto de sonido 'ding' al revelar la respuesta correcta",
+    "Cambio rápido de jugador cada 4.5 segundos para mantener alta la retención"
+   ],
+   "audio": "Ritmo de reggaetón/funk brasileño en tendencia con efectos de sonido (SFX) de acierto tipo 'ding' o 'pop'.",
+   "por_que_comentan": "Los usuarios comentan cuántas veces acertaron antes de la flecha roja o se rien de los memes de las caras deformadas.",
+   "assets_necesarios": [
+    "Fondo de estadio de fútbol con cielo y césped",
+    "Caras deformadas en IA (estilo filtro de mejillas hinchadas) para cada jugador",
+    "Foto real de Lamine Yamal, Cristiano Ronaldo y Arda Güler",
+    "Números 1 al 12 en placa circular verde",
+    "Flecha roja animada y círculo rojo",
+    "Audio de música bailable y SFX de acierto"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 2,
+   "receta_para_programarlo": [
+    "1. Configurar un script en Python con OpenCV o MoviePy con resolución vertical 1080x1920 a 30 FPS.",
+    "2. Crear una función para renderizar el fondo de estadio, el título superior con la pregunta y la barra de progreso inferior.",
+    "3. Generar una grilla de 3x4 recortando y posicionando las 12 imágenes (1 real, 11 deformes) con sus respectivos números numerados en la esquina superior izquierda de cada celda.",
+    "4. Programar la animación de aparición de la flecha roja y el círculo en las coordenadas exactas de la celda ganadora a los 4.0s, 9.0s y 14.0s.",
+    "5. Sincronizar los cortes de pista de audio y efectos de sonido con cada cambio de ronda."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Añadir un contador de puntos en pantalla (Streak) para aumentar la competitividad del espectador.",
+    "Incluir una vibración de pantalla (screen shake) justo en el momento en que aparece la flecha roja.",
+    "Rotar los jugadores a nivel mundial con futbolistas virales actuales para maximizar comentarios."
+   ]
+  }
+ },
+ {
+  "id": "AArtOhYn61k",
+  "titulo": "Ronaldinho Made Marcelo Look Like a Beginner! 😈🇧🇷#shortvideo",
+  "canal": "RM EDITx",
+  "subs": 3590,
+  "creado": "2023-09-11",
+  "vistas": 5025481,
+  "horas": 112,
+  "vph": 44993,
+  "dur": 15,
+  "likes": 19892,
+  "coment": 164,
+  "familia": "otros",
+  "analisis": {
+   "nombre_formato": "duelo_leyendas_cartas_fc_mobile",
+   "mecanica": "Dos jugadores icónicos interactúan y se agregan cartas animadas de FC Mobile con estadísticas exageradas sobre las imágenes de los futbolistas.",
+   "que_hace_el_espectador": "solo mirar y asombrarse por el duelo de dribbling y las cartas coleccionables.",
+   "cuadro_0": "Fondo de césped verde brillante de cancha de fútbol. En primer plano el jugador Marcelo con camiseta blanca número 12 de espaldas, enfrentando a Ronaldinho con camiseta azulgrana de Barcelona.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Marcelo y Ronaldinho forcejean en el césped.",
+     "sonido": "Música trap/phonk base fuerte con graves marcados."
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Ronaldinho gesticula reclamando con los brazos abiertos.",
+     "sonido": "Beat continúa con eco."
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Marcelo domina el balón con los pies en el césped.",
+     "sonido": "Golpe sutil de balón."
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Marcelo se agacha sobre la pelota.",
+     "sonido": "Efecto de swoosh."
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Marcelo de espaldas preparado con el balón.",
+     "sonido": "Sube el volumen del beat."
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Ronaldinho se acerca desafiante.",
+     "sonido": "Efecto de tensión sonora."
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Aparecen cartas flotantes de FC Mobile 117 OVR de Ronaldinho y Marcelo con efectos de brillo.",
+     "sonido": "Sonido brillante de carta épica al aparecer."
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Marcelo cae al suelo tras la finta de Ronaldinho.",
+     "sonido": "Efecto de caída y golpe seco."
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Ronaldinho festeja alejándose con una sonrisa.",
+     "sonido": "Risas o sonido triunfal de beat."
+    },
+    {
+     "t": "4.5",
+     "pantalla": "Ronaldinho y Marcelo cara a cara con cartas grandes de fondo.",
+     "sonido": "Clímax de la música phonk."
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Corte rápido al forcejeo inicial con cartas superpuestas.",
+     "sonido": "Impacto final del beat."
+    },
+    {
+     "t": "5.5",
+     "pantalla": "Ronaldinho empuja levemente a Marcelo.",
+     "sonido": "Sonido de roce físico."
+    },
+    {
+     "t": "6.0",
+     "pantalla": "Marcelo controla de nuevo el balón en el césped.",
+     "sonido": "Cierre con eco del beat principal."
+    }
+   ],
+   "duracion_s": 6.0,
+   "loop": "si, el último frame corta directo al cuadro 0 reiniciando el beat",
+   "gancho": "La combinación de fútbol real con cartas estilo FIFA/FC Mobile de alta media (117) y música phonk agresiva.",
+   "dopamina": [
+    "Aparición imprevista de cartas brillantes con estadísticas altas",
+    "Caída del jugador en cámara lenta",
+    "Sincronización exacta entre golpes de música y acciones"
+   ],
+   "audio": "Phonk agresivo con graves profundos y efectos de sonido de UI de videojuegos (cartas, apertura, golpes).",
+   "por_que_comentan": "Debaten sobre quién es mejor o si la caída fue exagerada, mencionando la época dorada del fútbol.",
+   "assets_necesarios": [
+    "Césped de fondo en loop",
+    "Recorte PNG de Marcelo",
+    "Recorte PNG de Ronaldinho",
+    "Plantilla de carta FC Mobile dorada/morada con valor 117",
+    "Efectos de sonido de cartas y golpes phonk"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 3,
+   "receta_para_programarlo": [
+    "1. Configurar video vertical 1080x1920 a 60fps con fondo de césped verde.",
+    "2. Animar la posición de los recortes PNG de Marcelo y Ronaldinho simulando el forcejeo y la caída en t=3.5s.",
+    "3. Superponer las cartas de FC Mobile con animación de escala (zoom in) desde t=3.0s con brillo alfa.",
+    "4. Sincronizar el audio phonk cortando los golpes de bajo exactamente en los segundos clave (0.0, 3.0, 4.5)."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Agregar partículas de brillo flotantes estilo videojuego alrededor de las cartas.",
+    "Incluir una barra de energía o skill moves en la pantalla superior.",
+    "Poner efectos de pantalla roja o flash en el momento exacto en que Marcelo cae."
+   ]
+  }
+ },
+ {
+  "id": "rdiChOX89zw",
+  "titulo": "Lamine Yamal  vs Top 10 Free Yamal #shorts #pes #efootball2027 #efootball #yamal",
+  "canal": "3RM Arena",
+  "subs": 25600,
+  "creado": "2022-09-15",
+  "vistas": 3601768,
+  "horas": 131,
+  "vph": 27401,
+  "dur": 16,
+  "likes": 0,
+  "coment": 158,
+  "familia": "otros",
+  "analisis": {
+   "nombre_formato": "Slap Battle Card Comparison",
+   "mecanica": "Un personaje fijo a la izquierda (tarjeta de 103 RWF) abofetea/elimina a otros personajes caminando por un pasillo que llevan diferentes cartas de Lamine Yamal a la derecha. La tarjeta final (103 RWF España) resiste y sonríe.",
+   "que_hace_el_espectador": "Comparar valoraciones de cartas, adivinar cuál es la mejor versión gratuita y comentar sobre cuál prefieren.",
+   "cuadro_0": "Arriba: Texto 'Yamal Best Free Card' sobre fondo rojo. Fondo: Pasillo de oficina. Izquierda: Hombre de espaldas con la carta 103 RWF (España). Derecha: Persona caminando con la carta 104 RWF.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Pasillo. Carta 103 RWF a la izquierda frente a persona con carta 104 RWF a la derecha.",
+     "sonido": "Vocalización triste de fondo."
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Aparece persona con carta 105 RWF a la derecha.",
+     "sonido": "Música melancólica continuada."
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Pasa persona con carta 102 RWF verde (POTW).",
+     "sonido": "Música melancólica."
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Pasa persona con carta 104 RWF.",
+     "sonido": "Música melancólica."
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Pasa otra variante de carta 104 RWF.",
+     "sonido": "Música melancólica."
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Pasa persona con carta 103 RWF.",
+     "sonido": "Música melancólica."
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Pasa persona con carta 102 RWF RMF.",
+     "sonido": "Música melancólica."
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Pasa persona con carta 102 RWF.",
+     "sonido": "Transición de audio con impacto de graves."
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Aparece el oponente definitivo con la carta 103 RWF de España (Estilo comic).",
+     "sonido": "Beat de baile acelerado (phonk/remix)."
+    },
+    {
+     "t": "4.5",
+     "pantalla": "El sujeto de la izquierda intenta abofetear al oponente de la carta 103 RWF.",
+     "sonido": "Beat de baile activo."
+    },
+    {
+     "t": "5.0",
+     "pantalla": "El oponente resiste la bofetada sin inmutarse.",
+     "sonido": "Beat constante."
+    },
+    {
+     "t": "5.5",
+     "pantalla": "El oponente sonríe de forma burlona a la cámara.",
+     "sonido": "Beat continuo con ritmo fuerte."
+    },
+    {
+     "t": "6.0",
+     "pantalla": "Mano amigable en el hombro, el oponente celebra.",
+     "sonido": "Beat activo."
+    },
+    {
+     "t": "6.5",
+     "pantalla": "Primer plano de la cara sonriente del ganador.",
+     "sonido": "Beat activo."
+    },
+    {
+     "t": "7.0",
+     "pantalla": "Ambos avanzan juntos en el pasillo.",
+     "sonido": "Beat en loop."
+    },
+    {
+     "t": "7.5",
+     "pantalla": "Continúa la caminata triunfal por el pasillo.",
+     "sonido": "Beat continuo."
+    },
+    {
+     "t": "8.0",
+     "pantalla": "Caminata triunfal y choque de manos.",
+     "sonido": "Beat continuo."
+    },
+    {
+     "t": "8.5",
+     "pantalla": "Primer plano del personaje victorioso sonriendo.",
+     "sonido": "Beat activo."
+    },
+    {
+     "t": "9.0",
+     "pantalla": "Ambos siguen caminando juntos.",
+     "sonido": "Beat continuo."
+    },
+    {
+     "t": "9.5",
+     "pantalla": "El victorioso mira a la cámara.",
+     "sonido": "Beat en loop."
+    },
+    {
+     "t": "10.0",
+     "pantalla": "Continúa el recorrido en el pasillo.",
+     "sonido": "Beat en loop."
+    },
+    {
+     "t": "10.5",
+     "pantalla": "Vista frontal del personaje victorioso con la carta 103 RWF.",
+     "sonido": "Beat continuo."
+    },
+    {
+     "t": "11.0",
+     "pantalla": "Caminata hacia la cámara.",
+     "sonido": "Beat activo."
+    },
+    {
+     "t": "11.5",
+     "pantalla": "Abrazo / gesto de camaradería.",
+     "sonido": "Beat continuo."
+    },
+    {
+     "t": "12.0",
+     "pantalla": "Continúa la toma del pasillo.",
+     "sonido": "Beat continuo."
+    },
+    {
+     "t": "12.5",
+     "pantalla": "Sonrisa a la cámara.",
+     "sonido": "Beat en loop."
+    },
+    {
+     "t": "13.0",
+     "pantalla": "Caminata triunfal continua.",
+     "sonido": "Beat continuo."
+    },
+    {
+     "t": "13.5",
+     "pantalla": "Gesto de celebración final.",
+     "sonido": "Beat continuo."
+    },
+    {
+     "t": "14.0",
+     "pantalla": "Acercamiento a la cara del ganador.",
+     "sonido": "Beat continuo."
+    },
+    {
+     "t": "14.5",
+     "pantalla": "Choque de manos en el pasillo.",
+     "sonido": "Beat en loop."
+    },
+    {
+     "t": "15.0",
+     "pantalla": "Cierre de caminata.",
+     "sonido": "Beat reduciendo intensidad."
+    },
+    {
+     "t": "15.5",
+     "pantalla": "Cuadro final antes de reiniciar.",
+     "sonido": "Corte de audio / empalme."
+    }
+   ],
+   "duracion_s": 16.0,
+   "loop": "Sí, empalma la caminata final con el inicio de la pasarela en el pasillo.",
+   "gancho": "La curiosidad de saber qué carta de Lamine Yamal ganará el duelo de bofetadas.",
+   "dopamina": [
+    "Cambio rápido de cartas (0.0-3.5s)",
+    "Drop de la música y resistencia inesperada (4.0s)",
+    "Recompensa de victoria y ritmo continuo (5.0s-16.0s)"
+   ],
+   "audio": "Transición de melodrama ambiental a remix de baile/phonk rápido.",
+   "por_que_comentan": "Debaten si la carta 103 RWF de España es realmente la mejor opción gratuita de eFootball.",
+   "assets_necesarios": [
+    "Video plantilla 'Slap Championship Walking Meme'",
+    "PNG recortados de cartas eFootball de Lamine Yamal",
+    "Overlay de texto 'Yamal Best Free Card'",
+    "Audio meme con drop de ritmo"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 2,
+   "receta_para_programarlo": [
+    "Cargar video base del meme de bofetadas en el pasillo con MoviePy/OpenCV.",
+    "Superponer PNG estático de carta 103 RWF a la izquierda sobre el hombro del atacante.",
+    "Remplazar mediante tracking las cartas de la derecha en cada cambio de personaje (0 a 3.5s).",
+    "Sincronizar el audio triste inicial y el drop de música a los 4.0s.",
+    "Exportar en formato 9:16 vertical 1080x1920 a 30 FPS."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Agregar estadísticas emergentes de la carta ganadora al momento de resistir el golpe.",
+    "Añadir efectos de vibración de pantalla (screen shake) en el drop de los 4.0s.",
+    "Incluir una encuesta interactiva visual al final para incentivar comentarios sobre otras cartas."
+   ]
+  }
+ },
+ {
+  "id": "qyqMqHg6VLs",
+  "titulo": "Apple Forget To Remove The Evidence 📱💀",
+  "canal": "BRAND BRAWL",
+  "subs": 3060,
+  "creado": "2026-10-20",
+  "vistas": 3348180,
+  "horas": 150,
+  "vph": 22280,
+  "dur": 6,
+  "likes": 0,
+  "coment": 34,
+  "familia": "otros",
+  "analisis": {
+   "nombre_formato": "meme_enfrentamiento_marcas",
+   "mecanica": "Dos cuentas de Twitter (Apple y Nokia) discuten con tweets de prueba de resistencia y luego se muestran dos reacciones meme abajo en split-screen",
+   "que_hace_el_espectador": "solo mirar y reírse del remate",
+   "cuadro_0": "Arriba dos tweets oscuros con iconos de Apple y Nokia sobre fondo negro. Abajo imagen de Steve Carell (Apple) con bolsa de hielo en la cabeza en un set de Dr Pepper",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Tweets de Apple y Nokia arriba, Steve Carell abajo con bolsa de hielo",
+     "sonido": "Música chill de fondo con ritmo rápido"
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Primer plano de Steve Carell triste en Apple",
+     "sonido": "Continúa beat rítmico"
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Señalizador de Nokia abajo con Ryan Gosling sonriendo",
+     "sonido": "Cambio de plano en el audio"
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Nokia sonriente reaccionando",
+     "sonido": "Sonido de risa sutil"
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Vuelve la cara de frustración de Apple",
+     "sonido": "Música en loop"
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Cierre del short con la cara de derrota de Apple",
+     "sonido": "Fin del beat"
+    }
+   ],
+   "duracion_s": 3,
+   "loop": "si, vuelve al tweet inicial sin corte brusco",
+   "gancho": "El choque de marcas tecnológicas famosas usando memes virales conocidos",
+   "dopamina": [
+    "cambio rápido de caras a los 1.0s",
+    "humor absurdo de corporaciones peleando"
+   ],
+   "audio": "Remix de phonk suave con efectos de corte de escena",
+   "por_que_comentan": "Para defender a Apple o burlarse del Nokia indestructible",
+   "assets_necesarios": [
+    "tweet_apple.png",
+    "tweet_nokia.png",
+    "steve_carell_drpepper.png",
+    "ryan_gosling_smiling.png"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 2,
+   "receta_para_programarlo": [
+    "Crear ventana vertical 1080x1920 en Python con Pillow o Pygame",
+    "Colocar los tweets recortados en la mitad superior con fondo oscuro",
+    "Dividir la mitad inferior para alternar las fotos de los actores cada 1 segundo",
+    "Agregar texto dinámico 'Apple:' y 'Nokia:' con tipografía sans-serif gruesa",
+    "Exportar como MP4 a 30fps usando MoviePy"
+   ],
+   "como_lo_hacemos_mejor": [
+    "Agregar subtítulos automáticos animados estilo karaoke",
+    "Incluir efectos de glitch en los tweets cuando hay cambio de turno",
+    "Poner barras de vida estilo videojuego de pelea arriba y abajo"
+   ]
+  }
+ },
+ {
+  "id": "q4xcwDqXizM",
+  "titulo": "Ranking Best First Touches Moments! #usa #football #soccer",
+  "canal": "MrAura!",
+  "subs": 105000,
+  "creado": "2026-02-25",
+  "vistas": 3327360,
+  "horas": 106,
+  "vph": 31406,
+  "dur": 16,
+  "likes": 40185,
+  "coment": 86,
+  "familia": "goat",
+  "analisis": {
+   "nombre_formato": "ranking_primer_toque_loco",
+   "mecanica": "Ranking de nivel de habilidad en primeros toques futboleros exagerados o absurdos (del 4 al 1) con transiciones rápidas y humorísticas.",
+   "que_hace_el_espectador": "Mira la progresión humorística y el truco final inesperado, se queda hasta el final para ver el #1.",
+   "cuadro_0": "Arriba texto amarillo con borde negro 'RANKING BEST FIRST TOUCHES MOMENETS'. A la izquierda lista numerada amarilla y roja del 1 al 4. Fondo verde de cancha o exteriores, un jugador preparando la jugada.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Título amarillo arriba, lista 1-4 a la izquierda, jugador en cancha de fútbol.",
+     "sonido": "Música pop movida y efecto de bajo fuerte."
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Jugador recibe balón de forma extraña/cómica (nivel 4).",
+     "sonido": "Efecto 'bruh' de voz."
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Texto 'THE' aparece sobre la acción.",
+     "sonido": "Música sigue con ritmo constante."
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Jugador realiza truco fallido o cómico con el balón.",
+     "sonido": "Golpe seco de comedia."
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Zoom o corte a escena de toque de balón en entrenamiento.",
+     "sonido": "Sonido de patada al balón."
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Aparece texto flotante cómico 'OH MY GOD'.",
+     "sonido": "Reacción exagerada de audio."
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Transición rápida a otro escenario al aire libre.",
+     "sonido": "Silbido o efecto de aire."
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Niño pequeño jugando en cancha sintética.",
+     "sonido": "Música rítmica alegre."
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Texto 'DID YOU SEE THE LIKE BUTTON...' en pantalla.",
+     "sonido": "Efecto de interfaz o clic."
+    },
+    {
+     "t": "4.5",
+     "pantalla": "Niño cae de espaldas de forma graciosa.",
+     "sonido": "Sonido de caída caricaturesca 'boing'."
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Texto 'BEST TOUCH EVER' aparece como logro desbloqueado.",
+     "sonido": "Sonido de videojuego 'level up'."
+    },
+    {
+     "t": "5.5",
+     "pantalla": "Transición nocturna en cancha sintética con ciudad de fondo.",
+     "sonido": "Ambiente nocturno urbano."
+    },
+    {
+     "t": "6.0",
+     "pantalla": "Texto 'THIS IS HOW I IGNORE MY EX'.",
+     "sonido": "Tono musical melancólico pero irónico."
+    },
+    {
+     "t": "6.5",
+     "pantalla": "Jugador recibe un balón alto con control perfecto de pecho/cabeza.",
+     "sonido": "Sonido limpio de toque de balón."
+    },
+    {
+     "t": "7.0",
+     "pantalla": "Corte a una bolera (bowling) con pista profesional.",
+     "sonido": "Sonido de bola de bowling rodando."
+    },
+    {
+     "t": "7.5",
+     "pantalla": "Persona en la bolera controlando la bola de bowling como si fuera un balón de fútbol.",
+     "sonido": "Risas grabadas o asombro."
+    }
+   ],
+   "duracion_s": 8.0,
+   "loop": "si, el final con la bola de bowling conecta visualmente con la patada inicial del nivel 4.",
+   "gancho": "El texto superior llamativo y la promesa de un ranking con momentos absurdos en los primeros 2 segundos.",
+   "dopamina": [
+    "Logro desbloqueado a los 5s",
+    "Cambios de escenario cada 2 segundos",
+    "Remate humorístico al final con la bola de bowling"
+   ],
+   "audio": "Música pop rítmica y enérgica de fondo con efectos de sonido de memes ('bruh', 'level up', sonidos de caricatura).",
+   "por_que_comentan": "Por lo absurdo y gracioso del último toque con la bola de bowling y la evolución del ranking.",
+   "assets_necesarios": [
+    "png_ranking_texto",
+    "png_numeros_1_4",
+    "sfx_bruh",
+    "sfx_level_up",
+    "sfx_caida"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 2,
+   "receta_para_programarlo": [
+    "1. Crear lienzo vertical 1080x1920 en Python (PIL o MoviePy).",
+    "2. Superponer texto superior 'RANKING BEST FIRST TOUCHES' con fuente gruesa amarilla.",
+    "3. Añadir la lista lateral izquierda con números 1 a 4 y niveles de dificultad.",
+    "4. Programar 4 clips de video cortos con transiciones de corte directo cada 2 segundos.",
+    "5. Incrustar efectos de sonido sincronizados con los momentos clave (caída, logro, bola de bowling)."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Añadir gráficos animados estilo videojuego flotando en pantalla.",
+    "Incluir una barra de progreso inferior que muestre el nivel de locura del toque.",
+    "Hacer que el número 1 sea un toque completamente imposible generado por IA o animación 3D."
+   ]
+  }
  }
 ]
