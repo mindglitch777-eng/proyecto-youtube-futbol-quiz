@@ -195,6 +195,50 @@
     }
    ],
    "regla": "Utilizar el formato de cuadrícula dividida a ritmo rápido y evitar ruletas circulares de años poco dinámicas."
+  },
+  {
+   "fecha": "2026-12-18",
+   "mejores": [
+    [
+     "s1215_06_mar15_2330_escape",
+     20738
+    ],
+    [
+     "s1215_02_mar15_1630_cabezas",
+     25817
+    ]
+   ],
+   "peores": [
+    [
+     "s1214_06_lun14_2330_eras",
+     142
+    ],
+    [
+     "s1216_01_mie16_1400_cinta",
+     1177
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Ritmo y velocidad del minijuego",
+     "en_los_buenos": "Acción rápida con conteo regresivo, efectos de sonido dinámicos y cambios continuos de pantalla.",
+     "en_los_malos": "Desplazamientos lentos y estáticos sin dinamismo ni tensión visual.",
+     "perilla": "rapidez"
+    },
+    {
+     "que": "Mecánica interactiva y reto",
+     "en_los_buenos": "Incluye objetivos claros ('TARGET', números de intento, liberar personajes de celdas).",
+     "en_los_malos": "Mecánicas simples y pasivas sin sensación de logro o reto claro.",
+     "perilla": "vueltas"
+    },
+    {
+     "que": "Edición de audio y efectos de sonido",
+     "en_los_buenos": "Efectos sonoros sincronizados con cada fallo/acierto y voces expresivas.",
+     "en_los_malos": "Música de fondo repetitiva sin efectos de sonido de respuesta al juego.",
+     "perilla": "crudo"
+    }
+   ],
+   "regla": "Priorizar minijuegos de ritmo rápido con mecánicas de reto visual claro (conteo/target) y efectos de sonido dinámicos en los primeros segundos."
   }
  ]
 }
