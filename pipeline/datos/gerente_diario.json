@@ -152,13 +152,47 @@
    "origen": "gemini",
    "base_vistas": 79864.33333333333,
    "antes": 1.0,
+   "estado": "confirmada",
+   "evaluacion": "canal 79,864/día antes → 73,673/día después (x0.92)"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "{n} vs {a} or {b} stop challenge 🔥🛑",
+   "valor": 2.0,
+   "motivo": "Excelente desempeño acumulado con ratio 2.73x en 5 videos medidos; subo peso a 2.0.",
+   "fecha": "2026-12-18",
+   "origen": "gemini",
+   "base_vistas": 73673.0,
+   "antes": 1.5,
+   "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "Football Stop Challenge ⚽🛑 Pause at the perfect moment",
+   "valor": 1.5,
+   "motivo": "Buen rendimiento constante con ratio 1.95x en 4 videos medidos; asigno peso 1.5.",
+   "fecha": "2026-12-18",
+   "origen": "gemini",
+   "base_vistas": 73673.0,
+   "antes": 1.0,
+   "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "Football Stop Challenge ⚽🛑 Only 1% can stop {a} 6️⃣7️⃣",
+   "valor": 0.5,
+   "motivo": "Rendimiento flojo con ratio 0.69x en 3 videos medidos; reduzco peso a 0.5.",
+   "fecha": "2026-12-18",
+   "origen": "gemini",
+   "base_vistas": 73673.0,
+   "antes": 1.0,
    "estado": "aplicada"
   }
  ],
  "ajustes": {
   "pesos_plantilla": {
    "99.9% WILL FAIL the FIT challenge 💀 {n} edition": 1.5,
-   "{n} vs {a} or {b} stop challenge 🔥🛑": 1.5,
+   "{n} vs {a} or {b} stop challenge 🔥🛑": 2.0,
    "{n} vs {a} or {b} head slot 🎰🛑": 1.5,
    "{n} head fit challenge 😱 Pause it!": 1.5,
    "Fit {n}'s head 🎰 Only 1% hit the jackpot": 0.5,
@@ -166,7 +200,9 @@
    "Football Stop Challenge ⚽🛑 Only 1% can stop it 6️⃣7️⃣": 2.0,
    "Fit {n}'s head 🛑 Only 1% can": 0.5,
    "{a} vs {b} vs {c}: free your GOAT 🔑🛑": 1.5,
-   "Stop the key to free {a} 🔑 Only 1% can": 0.5
+   "Stop the key to free {a} 🔑 Only 1% can": 0.5,
+   "Football Stop Challenge ⚽🛑 Pause at the perfect moment": 1.5,
+   "Football Stop Challenge ⚽🛑 Only 1% can stop {a} 6️⃣7️⃣": 0.5
   },
   "topes": {
    "slot": 2,
@@ -251,6 +287,16 @@
     "confirmada tope_semana escape: canal 75,471/día antes → 76,020/día después (x1.01)",
     "confirmada peso_plantilla {a} vs {b} vs {c}: free your GOAT 🔑🛑: canal 75,471/día antes → 76,020/día después (x1.01)",
     "Gemini: Las vistas sufrieron una caída severa el 16 y 17 de diciembre llegando a 42K. Mantengo una postura conservadora sin cambios hoy para analizar la estabilización del canal."
+   ]
+  },
+  {
+   "fecha": "2026-12-18",
+   "notas": [
+    "confirmada peso_plantilla Stop the key to free {a} 🔑 Only 1% can: canal 79,864/día antes → 73,673/día después (x0.92)",
+    "Gemini: Ajusté pesos de tres plantillas respaldadas por 3+ videos medidos para optimizar rendimiento.\nSubí las de ratio alto (2.73x y 1.95x) y reduje la de ratio flojo (0.69x) sin alterar formatos ni enfriamientos.",
+    "APLICADA peso_plantilla {n} vs {a} or {b} stop challenge 🔥🛑 → 2.0 (Excelente desempeño acumulado con ratio 2.73x en 5 videos medidos; subo peso a 2.0.)",
+    "APLICADA peso_plantilla Football Stop Challenge ⚽🛑 Pause at the perfect moment → 1.5 (Buen rendimiento constante con ratio 1.95x en 4 videos medidos; asigno peso 1.5.)",
+    "APLICADA peso_plantilla Football Stop Challenge ⚽🛑 Only 1% can stop {a} 6️⃣7️⃣ → 0.5 (Rendimiento flojo con ratio 0.69x en 3 videos medidos; reduzco peso a 0.5.)"
    ]
   }
  ]
