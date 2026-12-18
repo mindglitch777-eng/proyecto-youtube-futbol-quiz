@@ -219,6 +219,22 @@
      ]
     },
     "piezas": "caras"
+   },
+   "blind_ball_touch": {
+    "script": "render_mecanica.py",
+    "perillas": {
+     "dur": [
+      6.5,
+      9.0
+     ],
+     "ball_chosen": [
+      1,
+      5
+     ]
+    },
+    "piezas": "ninguna",
+    "mecanica": true,
+    "origen": "arquitecto_NwD8QIy8kNQ"
    }
   },
   "pieza_especial": [
