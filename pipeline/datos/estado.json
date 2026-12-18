@@ -1,5 +1,5 @@
 {
- "semana": "2026-12-19",
+ "semana": "2026-12-20",
  "etapas": {
   "radar": {
    "estado": "ok",
@@ -111,13 +111,14 @@
   "plan": {
    "estado": "ok",
    "resumen": {
-    "semana": "2026-12-19 → 2026-12-19",
+    "semana": "2026-12-20 → 2026-12-20",
     "cupos": {
      "cinta": 1,
-     "cabezas": 2,
+     "cabezas": 1,
      "split": 1,
-     "escape": 1,
-     "celebridad": 1
+     "vasos": 1,
+     "celebridad": 1,
+     "escape": 1
     },
     "podadas": [
      "find",
@@ -125,12 +126,13 @@
      "cano",
      "rueda",
      "goles",
-     "eras"
+     "eras",
+     "dressing"
     ],
     "promovidas": []
    },
-   "inicio": "2026-12-17T12:59:30+00:00",
-   "fin": "2026-12-17T12:59:30+00:00"
+   "inicio": "2026-12-18T12:41:30+00:00",
+   "fin": "2026-12-18T12:41:30+00:00"
   },
   "produccion": {
    "estado": "ok",
@@ -138,17 +140,17 @@
     "videos": 6,
     "errores": 0
    },
-   "inicio": "2026-12-17T12:59:30+00:00",
-   "fin": "2026-12-17T13:00:20+00:00"
+   "inicio": "2026-12-18T12:41:30+00:00",
+   "fin": "2026-12-18T12:42:17+00:00"
   },
   "control": {
    "estado": "ok",
    "resumen": {
     "pasan": "2 de 6",
-    "rehechos": 9
+    "rehechos": 11
    },
-   "inicio": "2026-12-17T13:00:20+00:00",
-   "fin": "2026-12-17T13:27:12+00:00"
+   "inicio": "2026-12-18T12:42:17+00:00",
+   "fin": "2026-12-18T13:04:54+00:00"
   },
   "publicacion": {
    "estado": "ok",
@@ -196,5 +198,5 @@
  },
  "publicados": [],
  "historial": [],
- "actualizado": "2026-12-18T08:09:20+00:00"
+ "actualizado": "2026-12-18T13:04:54+00:00"
 }

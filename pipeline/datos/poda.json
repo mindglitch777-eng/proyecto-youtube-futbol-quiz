@@ -29,6 +29,12 @@
    "fecha": "2026-12-17",
    "rinde": "últimos 3: 1,946, 2,215, 160 vs canal 5,251",
    "videos": 3
+  },
+  "dressing": {
+   "fecha": "2026-12-18",
+   "rinde": "prueba de 3: 1,246, 1,731, 1,603 vs canal 5,093",
+   "videos": 3,
+   "prueba": true
   }
  },
  "promovidas": {},
@@ -128,8 +134,14 @@
    "formato": "eras",
    "cambio": "podado",
    "motivo": "últimos 3: 1,946, 2,215, 160 vs canal 5,251"
+  },
+  {
+   "fecha": "2026-12-18",
+   "formato": "dressing",
+   "cambio": "afuera (prueba fallida)",
+   "motivo": "prueba de 3: 1,246, 1,731, 1,603 vs canal 5,093"
   }
  ],
- "mediana_canal": 5251,
+ "mediana_canal": 5093,
  "fijos_caidos": {}
 }
