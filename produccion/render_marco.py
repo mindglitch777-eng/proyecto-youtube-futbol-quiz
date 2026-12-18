@@ -47,7 +47,7 @@ DUOS = [("lionel_messi", "neymar"), ("lionel_messi", "luis_su_rez"), ("cristiano
         ("ronaldinho", "lionel_messi"), ("kylian_mbapp", "ousmane_demb_l"), ("jude_bellingham", "vin_cius_j_nior")]
 MARCOS = {"oro": ((212, 170, 60), (255, 225, 120)), "madera": ((120, 72, 35), (170, 110, 60)),
           "blanco": ((245, 245, 245), (255, 255, 255)), "neon": ((20, 20, 30), (0, 255, 200)), "rojo": ((180, 20, 40), (255, 80, 90))}
-TITULOS = ["Who completes the photo? 📸 {a} + ??? #shorts", "Wait for the PERFECT FIT 😍📸 {a} needs the duo",
+TITULOS = ["Who completes the photo? 📸 {a} + ???", "Wait for the PERFECT FIT 😍📸 {a} needs the duo",
            "Only one fits next to {a} 📸 Who is it?", "{a}'s perfect duo 📸 Guess before the end!"]
 
 # geometría
@@ -57,9 +57,11 @@ ALTO = 840                                        # alto de cada persona dentro 
 XS = (290, 715)                                   # centro de A y de la silueta (coordenadas de pantalla)
 
 
-def guion_nuevo(semilla=None):
+def guion_nuevo(semilla=None, usados=None):
+    """usados: firmas ya salidas (la fábrica pasa las suyas, guardadas en variedad.json); si no, el archivo local."""
     rnd = random.Random(semilla)
-    usados = set(json.loads(USADOS.read_text())) if USADOS.exists() else set()
+    if usados is None:
+        usados = set(json.loads(USADOS.read_text())) if USADOS.exists() else set()
     for _ in range(300):
         a, b = rnd.choice(DUOS)
         if rnd.random() < 0.5:
@@ -212,6 +214,12 @@ def render(g, salida):
 
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1].endswith(".json"):          # modo fábrica: python3 render_x.py guion.json
+        g = json.loads(Path(sys.argv[1]).read_text())
+        out = ROOT / "salida" / g["id"] / "short.mp4"
+        render(g, out)
+        print(out)
+        sys.exit(0)
     out = sys.argv[1] if len(sys.argv) > 1 else "salida/marco_prueba.mp4"
     sem = int(sys.argv[2]) if len(sys.argv) > 2 else None
     g = guion_nuevo(sem)

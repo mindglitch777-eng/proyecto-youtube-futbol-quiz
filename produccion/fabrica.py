@@ -35,12 +35,12 @@ LOOKS = ["corona", "anteojos", "payaso", "cowboy", "cuernos", "aureola", "cadena
 DIAS = ["lun", "mar", "mie", "jue", "vie", "sab", "dom"]
 HORAS = {"stopA": "09:00", "find": "13:00", "look": "17:00", "noche": "21:00"}   # hora de Argentina
 FORMATO = {"stop": "STOP", "find": "FIND", "look": "¿CUÁL LOOK?", "cabeza": "CATCH THE RIGHT HEAD", "plinko": "PLINKO GOAT",
-           "hoyo": "BALL TO THE HOLE", "dress": "DRESS UP", "torre": "BALL TOWER", "rueda": "WHEEL STOP", "piernas": "LEGS WHEEL", "favorito": "STOP ON YOUR FAVORITE", "escape": "STOP TO ESCAPE", "goles": "GOALS BY AGE", "cinta": "CONVEYOR STOP", "vs": "VS STOP", "cano": "SKILL STOP", "anillos": "FACE SPIN", "split": "SPLIT FACE", "eras": "ERAS WHEEL", "dressing": "DRESSING CHALLENGE", "vasos": "TROPHY SHUFFLE", "slot": "HEAD SLOT", "siuu": "SIUUU 67",
+           "hoyo": "BALL TO THE HOLE", "dress": "DRESS UP", "torre": "BALL TOWER", "rueda": "WHEEL STOP", "piernas": "LEGS WHEEL", "favorito": "STOP ON YOUR FAVORITE", "escape": "STOP TO ESCAPE", "goles": "GOALS BY AGE", "cinta": "CONVEYOR STOP", "vs": "VS STOP", "cano": "SKILL STOP", "anillos": "FACE SPIN", "split": "SPLIT FACE", "eras": "ERAS WHEEL", "dressing": "DRESSING CHALLENGE", "vasos": "TROPHY SHUFFLE", "glowup": "GLOW UP CHALLENGE", "marco": "PERFECT FIT PHOTO", "slot": "HEAD SLOT", "siuu": "SIUUU 67",
            "penal": "PENALTY 100", "balon": "BALLON D'OR 100%", "cabezas": "HEAD FIT", "fitall": "FIT ALL", "pared": "WALL BALANCE",
            "circulo": "GOAT CIRCLE", "trayectoria": "GUESS BY CAREER", "tridente": "TRIDENT €150M",
            "q20fichaje": "HIDDEN TRANSFER", "q20costo": "WHO COST MORE", "q20balon": "BALLON D'OR PICKS"}
 SCRIPT = {"stop": "render_stop.py", "find": "render_find_v2.py", "look": "render_look.py", "cabeza": "render_cabeza.py",
-          "plinko": "render_plinko.py", "rueda": "render_rueda.py", "piernas": "render_piernas.py", "favorito": "render_favorito.py", "escape": "render_escape.py", "goles": "render_goles.py", "cinta": "render_cinta.py", "vs": "render_vs.py", "cano": "render_cano.py", "anillos": "render_anillos.py", "split": "render_split.py", "eras": "render_eras.py", "dressing": "render_dressing.py", "vasos": "render_vasos.py", "slot": "render_slot.py", "siuu": "render_siuu.py",
+          "plinko": "render_plinko.py", "rueda": "render_rueda.py", "piernas": "render_piernas.py", "favorito": "render_favorito.py", "escape": "render_escape.py", "goles": "render_goles.py", "cinta": "render_cinta.py", "vs": "render_vs.py", "cano": "render_cano.py", "anillos": "render_anillos.py", "split": "render_split.py", "eras": "render_eras.py", "dressing": "render_dressing.py", "vasos": "render_vasos.py", "glowup": "render_glowup.py", "marco": "render_marco.py", "slot": "render_slot.py", "siuu": "render_siuu.py",
           "penal": "render_penal.py", "balon": "render_balon.py", "cabezas": "render_cabezas.py", "fitall": "render_fitall.py",
           "pared": "render_pared.py", "circulo": "render_circulo.py", "trayectoria": "render_trayectoria.py",
           "tridente": "render_tridente.py", "q20fichaje": "render_q20.py", "q20costo": "render_q20.py", "q20balon": "render_q20.py",
@@ -913,6 +913,28 @@ def guion_vasos(gid, rng, V, fecha):
                 cambios=rng.choice([13, 14, 15]), musica="propia", fondo="estadio_0")
 
 
+
+def _guion_replica(mod, clave, gid, rng, V):
+    """18/12 CEO ('Pasalos a la fábrica'): formatos replicados de los virales de diciembre (render_glowup / render_marco).
+    Las firmas (pareja + perillas) quedan en variedad.json: ningún video sale igual a otro."""
+    usadas = V.contadores.setdefault(f"{clave}_firmas", [])
+    g = mod.guion_nuevo(rng.randrange(10 ** 9), set(usadas))
+    usadas.append(g["firma"]); del usadas[:-600]
+    g["id"] = gid
+    return g
+
+
+def guion_glowup(gid, rng, V, fecha):
+    """GLOW UP CHALLENGE (ola de diciembre: 29 virales, 178 M): 2 cracks arrancan sucios, gordos y despeinados; ducha, gym, corte y drip."""
+    import render_glowup as RG
+    return _guion_replica(RG, "glowup", gid, rng, V)
+
+
+def guion_marco(gid, rng, V, fecha):
+    """PERFECT FIT PHOTO ('Wait for the PERFECT FIT', 1,8 M): ¿quién completa la foto del dúo? Señuelos con X (a veces una celebridad)."""
+    import render_marco as RM
+    return _guion_replica(RM, "marco", gid, rng, V)
+
 def guion_torre(gid, rng, V, fecha):
     import cartas
     import render_torre as RT
@@ -1107,6 +1129,24 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             desc = ("Who wears it better? 👑 Comment the winner 👇\n" + " ".join(tag(n) for n in ns)
                     + " #football #dressingchallenge #shorts")
             fijado = f"{ns[0]} or {ns[1]}? Who has the better drip 💎👇"
+            fotos = []; nombres = ns
+        elif tipo in ("glowup", "marco"):
+            g = (guion_glowup if tipo == "glowup" else guion_marco)(gid, rng, V, sl["fecha"])
+            if tipo == "glowup":
+                ns = [g["na"].title(), g["nb"].title()]
+                desc = ("Shower, gym, haircut and drip 🔥 Who glowed up more? Comment the winner 👇\n" + " ".join(tag(n) for n in ns)
+                        + " #football #glowup #shorts")
+                fijado = f"{ns[0]} or {ns[1]}? Who glowed up more 🔥👇"
+            else:
+                import replicas_base as RB
+                ns = [RB.nombre(g["a"]).title(), RB.nombre(g["b"]).title()]
+                desc = (f"Only one completes the photo with {ns[0]} 📸 Did you guess before the end? Comment 👇\n"
+                        + " ".join(tag(n) for n in ns) + " #football #perfectfit #shorts")
+                fijado = f"Who did you think fits next to {ns[0]}? Be honest 👀📸"
+            titulo = g["titulo"]
+            for x in ns:
+                if len(titulo) + len(tag(x)) + 1 <= 100:
+                    titulo += " " + tag(x)
             fotos = []; nombres = ns
         elif tipo == "vasos":
             g = guion_vasos(gid, rng, V, sl["fecha"])
