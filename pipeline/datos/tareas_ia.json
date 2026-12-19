@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-19 10:16",
+ "fecha": "2026-12-19 12:14",
  "tareas": [
   {
    "id": "ceo_mecanicas_3011",
@@ -52,6 +52,13 @@
    "referencia": "https://www.youtube.com/watch?v=w9Ugt5lDxHs"
   },
   {
+   "id": "arquitecto_IJVH3AvoHpg",
+   "prioridad": 2,
+   "tipo": "ARQUITECTO",
+   "que": "Mecánica nueva vista por el arquitecto en un viral de 36,599,041 vistas (familia meme): MUKBANG TASTE TEST. Cómo es: 0:00-0:03: First superstar (Mbappé) is shown with an absurd chocolate pairing (e.g. chocolate + raw ginger). The food item moves to his mouth, jaw opens and chews with crunch SFX, followed by an immediate funny reaction (green checkmark or gag/spit VFX). 0:03-0:06: Second superstar (Haaland) receives a weird combo (chocolate + soap/wasabi), chews, eyes bulge, and he dramatically spits it out with a comical splat SFX and red X mark. 0:06-0:09: Third superstar (Lamine Yamal) gets the ultimate mystery combo with intense suspense sound, eats it, and has an unexpected celebration or explosion react · Qué construir: A Python renderer (e.g. render_taste_test.py) that loads superstar cutouts with animated mouth/jaw pivots for chewing, translates 2D food/ingredient sprites into the player's mouth, overlays comic reaction sprites (hearts, vomit/poison smoke, sweat drops, green tick / red cross), and synchronizes crunch, chew, gag, and ding sound effects with trending background audio. · Por qué pega: Combines football superstars with the hyper-viral mukbang/gross-food reaction format. The rapid 3-act sequence creates non-stop micro-curiosity (will they love it or spit it out?), driving high average view duration and strong meme engagement in the comments.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
+   "referencia": "https://www.youtube.com/watch?v=IJVH3AvoHpg"
+  },
+  {
    "id": "recambio-2026-12-19",
    "prioridad": 3,
    "tipo": "RECAMBIO",
@@ -69,13 +76,6 @@
    "tipo": "ARQUITECTO",
    "que": "Mecánica nueva vista por el arquitecto en un viral de 14,465,238 vistas (familia skills): blind_ball_touch. Cómo es: 0-2s: Player stands with back to camera while 5 numbered footballs (1-5) line up behind them. 2-5s: One ball is kicked, striking the player in the back with dynamic collision/sound effect. 5-8s: Visual prompt overlay asks viewers to guess which numbered ball hit the player before revealing the answer. · Qué construir: Renderer module that generates a physical blind-kick challenge: animates 5 numbered balls, renders trajectory and back impact onto player torso asset, overlays interactive score/guessing tracker (1-5 choices), and plays timed reveal. · Por qué pega: High visual curiosity and physical comedy drive fast hook retention, while the numbered guessing mechanic forces users to pause, rewatch, and comment their predictions.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
    "referencia": "https://www.youtube.com/watch?v=NwD8QIy8kNQ"
-  },
-  {
-   "id": "arquitecto_IJVH3AvoHpg",
-   "prioridad": 2,
-   "tipo": "ARQUITECTO",
-   "que": "Mecánica nueva vista por el arquitecto en un viral de 36,599,041 vistas (familia meme): MUKBANG TASTE TEST. Cómo es: 0:00-0:03: First superstar (Mbappé) is shown with an absurd chocolate pairing (e.g. chocolate + raw ginger). The food item moves to his mouth, jaw opens and chews with crunch SFX, followed by an immediate funny reaction (green checkmark or gag/spit VFX). 0:03-0:06: Second superstar (Haaland) receives a weird combo (chocolate + soap/wasabi), chews, eyes bulge, and he dramatically spits it out with a comical splat SFX and red X mark. 0:06-0:09: Third superstar (Lamine Yamal) gets the ultimate mystery combo with intense suspense sound, eats it, and has an unexpected celebration or explosion react · Qué construir: A Python renderer (e.g. render_taste_test.py) that loads superstar cutouts with animated mouth/jaw pivots for chewing, translates 2D food/ingredient sprites into the player's mouth, overlays comic reaction sprites (hearts, vomit/poison smoke, sweat drops, green tick / red cross), and synchronizes crunch, chew, gag, and ding sound effects with trending background audio. · Por qué pega: Combines football superstars with the hyper-viral mukbang/gross-food reaction format. The rapid 3-act sequence creates non-stop micro-curiosity (will they love it or spit it out?), driving high average view duration and strong meme engagement in the comments.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
-   "referencia": "https://www.youtube.com/watch?v=IJVH3AvoHpg"
   }
  ]
 }
