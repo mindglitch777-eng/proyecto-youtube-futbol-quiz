@@ -26605,5 +26605,687 @@
     "Hacer que el número 1 sea un toque completamente imposible generado por IA o animación 3D."
    ]
   }
+ },
+ {
+  "id": "H_GGSGPk6rc",
+  "titulo": "Beta Squad Hole In The Wall...",
+  "canal": "Aj Plays",
+  "subs": 304000,
+  "creado": "2021-10-05",
+  "vistas": 10102575,
+  "horas": 116,
+  "vph": 86744,
+  "dur": 13,
+  "likes": 51720,
+  "coment": 94,
+  "familia": "balance",
+  "analisis": {
+   "nombre_formato": "Hueco en la Pared",
+   "mecanica": "Dos jugadores compiten eligiendo posiciones para atravesar un muro con formas recortadas antes de ser empujados a una piscina.",
+   "que_hace_el_espectador": "Adivinar si lograrán pasar o caerán al agua.",
+   "cuadro_0": "Arriba texto 'Cue The Wall' con borde negro. Al fondo pared verde con siluetas recortadas en rojo y blanco. A la derecha dos hombres con cascos rojos y remeras rojas preparándose.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Dos hombres frente al muro verde con siluetas recortadas.",
+     "sonido": "Voz gritando 'Cue the wall!'"
+    },
+    {
+     "t": "0.5",
+     "pantalla": "El muro empieza a moverse hacia ellos.",
+     "sonido": "Efecto de motor y tensión"
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Primer plano de los jugadores discutiendo qué silueta elegir.",
+     "sonido": "Risas y charla rápida"
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Señalando el hueco con las manos.",
+     "sonido": "Música alegre de fondo"
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Decisión tomada, se posicionan.",
+     "sonido": "Golpe seco de aprobación"
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Preparados para correr hacia el obstáculo.",
+     "sonido": "Cuenta regresiva rápida"
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Empiezan a correr hacia el muro.",
+     "sonido": "Pisadas aceleradas"
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Acercándose peligrosamente al panel.",
+     "sonido": "Tensión en aumento"
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Impacto inminente con el muro.",
+     "sonido": "Golpe fuerte"
+    },
+    {
+     "t": "4.5",
+     "pantalla": "Uno choca mal y empieza a caer.",
+     "sonido": "Grito de sorpresa"
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Cayendo hacia atrás de espaldas.",
+     "sonido": "Chapuzón en el agua"
+    },
+    {
+     "t": "5.5",
+     "pantalla": "Salpicadura grande y caída completa.",
+     "sonido": "Sonido de agua y risas"
+    },
+    {
+     "t": "6.0",
+     "pantalla": "Corte rápido al equipo contrario riéndose (cascos azules).",
+     "sonido": "Carcajadas fuertes"
+    },
+    {
+     "t": "6.5",
+     "pantalla": "Acercamiento a la cara de burla del equipo azul.",
+     "sonido": "Música festiva"
+    },
+    {
+     "t": "7.0",
+     "pantalla": "Fin de la escena del choque.",
+     "sonido": "Aplausos"
+    }
+   ],
+   "duracion_s": 7.0,
+   "loop": "No loop directo, pero reinicia con la adrenalina del muro.",
+   "gancho": "El caos y la inminencia del golpe contra la pared.",
+   "dopamina": [
+    "Suspenso del choque",
+    "Caída graciosa al agua",
+    "Reacción burlona del rival"
+   ],
+   "audio": "Voces aceleradas, efectos de golpe seco, agua y música de concurso humorístico.",
+   "por_que_comentan": "Debaten quién eligió peor la pose o se burlan de la caída.",
+   "assets_necesarios": [
+    "Fondo de estudio tipo concurso",
+    "Muro móvil con recortes PNG",
+    "Avatares 2D o PNG de los jugadores con cascos",
+    "Efecto de agua y salpicadura PNG",
+    "Efectos de sonido de golpes y agua"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 3,
+   "receta_para_programarlo": [
+    "1. Crear un canvas vertical de 1080x1920 con fondo de estudio verde y rojo.",
+    "2. Animar la entrada de los avatares desde la derecha con scale y position.",
+    "3. Hacer que el muro con el hueco se desplace de izquierda a derecha usando lerp en t=2s a t=4s.",
+    "4. Detectar la colisión visual entre la silueta y el personaje.",
+    "5. En t=4.5s aplicar animación de caída con rotación y desplazamiento hacia abajo.",
+    "6. Mostrar splash de agua en PNG y cambiar a la escena de risas del equipo azul."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Agregar un mini marcador de aciertos en tiempo real.",
+    "Incluir efectos de pantalla temblando (screen shake) al momento del impacto.",
+    "Poner subtítulos animados palabra por palabra estilo TikTok."
+   ]
+  }
+ },
+ {
+  "id": "7hspmgBJiRE",
+  "titulo": "LAMINE YAMAL VS  MBAPPE  🫶🥰 DRESSING CHALLENGE🎯 #shorts #viral #trending",
+  "canal": "Sportsdata20",
+  "subs": 145000,
+  "creado": "2023-11-01",
+  "vistas": 4786826,
+  "horas": 98,
+  "vph": 48810,
+  "dur": 15,
+  "likes": 22418,
+  "coment": 34,
+  "familia": "dress",
+  "analisis": {
+   "nombre_formato": "Dressing & Glow Up Challenge",
+   "mecanica": "Dos personajes idénticos (jugadores de fútbol) reciben mejoras progresivas superpuestas cada 1 segundo: ducha, pesas/corte de pelo, vestimenta de clubes y accesorios, transformando su aspecto físico y estilo de manera humorística y dinámica.",
+   "que_hace_el_espectador": "Mira la evolución acelerada y compara el cambio físico y de vestuario de ambos jugadores hasta el resultado final.",
+   "cuadro_0": "Fondo amarillo liso, dos jugadores sin camiseta con manchas de barro, parados uno al lado del otro haciendo un gesto con las manos. Arriba gotas de agua cayendo.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Fondo amarillo, jugadores sucios con barro, gotas de agua arriba.",
+     "sonido": "Ritmo urbano rápido y enérgico, efecto de agua."
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Aparecen cabezales de ducha sobre las cabezas de ambos jugadores.",
+     "sonido": "Efecto de agua fluyendo."
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Los jugadores limpios, sin barro, listos para la siguiente transformación.",
+     "sonido": "Cambio de beat."
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Pesas flotantes de 5kg aparecen arriba y abajo.",
+     "sonido": "Efecto metálico de pesas."
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Cuerpos más tonificados digitalmente.",
+     "sonido": "Sonido de músculos/fuerza."
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Máquinas de cortar pelo flotando sobre las cabezas.",
+     "sonido": "Zumbido de cortadora de pelo."
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Cabezas rapadas.",
+     "sonido": "Clip de transición rápido."
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Camisetas oficiales de Barcelona y Real Madrid caen sobre los torsos.",
+     "sonido": "Sonido de tela al vestirse."
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Gafas de sol flotando arriba.",
+     "sonido": "Efecto 'thug life' o estilo."
+    },
+    {
+     "t": "4.5",
+     "pantalla": "Gafas colocadas y pelucas de pelo oscuro aparecen arriba.",
+     "sonido": "Sonido final de completado."
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Look final completo con gafas y nuevo peinado estilo anime.",
+     "sonido": "Cierre musical del beat."
+    }
+   ],
+   "duracion_s": 5.0,
+   "loop": "si",
+   "gancho": "La transformación rápida y humorística de jugadores famosos con elementos flotantes.",
+   "dopamina": [
+    "Cambio visual cada 0.5 - 1 segundo",
+    "Efectos de sonido sincronizados con cada accesorio"
+   ],
+   "audio": "Beat urbano en bucle con efectos de sonido (agua, pesas, tijeras, tela).",
+   "por_que_comentan": "Debaten sobre los clubes de fútbol (Barcelona vs Real Madrid) y el meme del cambio físico.",
+   "assets_necesarios": [
+    "Fondo amarillo (#FFD700)",
+    "Imagen base de Lamine Yamal y Mbappé con barro",
+    "PNGs: duchas, gotas, pesas 5kg, cortadoras de pelo, camisetas de fútbol, gafas de sol, pelucas",
+    "Efectos de sonido (SFX)"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 2,
+   "receta_para_programarlo": [
+    "1. Configurar pantalla vertical (1080x1920) con fondo amarillo.",
+    "2. Cargar imagen base de los jugadores centrada en la parte inferior.",
+    "3. Programar eventos de superposición de PNGs en los timestamps exactos (0.5s, 1.5s, 2.5s, 3.5s, 4.5s).",
+    "4. Aplicar reemplazo de imagen base para reflejar los cambios corporales y de cabello.",
+    "5. Sincronizar la pista de audio con los cambios visuales."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Agregar animaciones de rebote (tweening) al aparecer los objetos flotantes",
+    "Incluir reacciones de texto flotante estilo meme (+10 XP, Glow Up)",
+    "Permitir votación en pantalla sobre qué jugador tuvo mejor transformación"
+   ]
+  }
+ },
+ {
+  "id": "1Y_b8b6dnKo",
+  "titulo": "Surah Al-Fatiha ✨💞 Prayer for Guidance #quranshorts #surahalfatiha #quran #shortfeed #shorts",
+  "canal": "SM1 shotse",
+  "subs": 23300,
+  "creado": "2026-12-07",
+  "vistas": 3542563,
+  "horas": 122,
+  "vph": 29135,
+  "dur": 10,
+  "likes": 14065,
+  "coment": 12,
+  "familia": "otros",
+  "analisis": {
+   "nombre_formato": "Atraco de Comida a Futbolistas",
+   "mecanica": "Un jugador (Mbappé) pasa con una bandeja pidiendo comida a otros futbolistas sentados que abrazan almohadones con formas de comida. Al final se los roba y se escapa.",
+   "que_hace_el_espectador": "solo mirar y entretenerse con la comedia física y las reacciones",
+   "cuadro_0": "Arriba a la izquierda Mbappe con camiseta del PSG y bandeja plateada pidiendo comida; abajo a la izquierda jugador sentado con almohadón naranja; abajo a la derecha un hombre mirando y riendo en PIP.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Mbappé pide comida a jugador 1 con almohadón.",
+     "sonido": "Música rítmica rápida y efectos vocales graciosos."
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Aparece jugador 2 con almohadón de pollo frito.",
+     "sonido": "Continúa música con beat alegre."
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Aparece jugador 3 con almohadón de pizza gigante.",
+     "sonido": "Efecto de sonido tonto/gracioso."
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Los tres jugadores abrazan sus almohadones.",
+     "sonido": "Música con ritmo constante."
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Mbappé se acerca amenazante con la bandeja.",
+     "sonido": "Efecto de tensión musical."
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Mbappé arrebata el primer almohadón.",
+     "sonido": "Golpe seco (slap)."
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Mbappé roba el segundo almohadón.",
+     "sonido": "Segundo golpe seco."
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Mbappé roba el último y sale corriendo.",
+     "sonido": "Sonido de corrida y risas."
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Jugadores lamentándose y Mbappé escapando.",
+     "sonido": "Música finaliza con acorde divertido."
+    }
+   ],
+   "duracion_s": 4.5,
+   "loop": "si, el último cuadro corta directo al inicio donde vuelve a pedir la comida",
+   "gancho": "Ver caras famosas de futbolistas en situaciones absurdas y comedia física rápida",
+   "dopamina": [
+    "anticipación del robo",
+    "humor visual",
+    "reacción exagerada final"
+   ],
+   "audio": "Música viral acelerada con efectos de sonido de golpes y risas",
+   "por_que_comentan": "Etiquetan amigos o comentan sobre las expresiones de los jugadores y el meme",
+   "assets_necesarios": [
+    "PNG recortados de Mbappe (varias poses)",
+    "PNG recortados de jugadores sentados",
+    "PNG de almohadones con forma de pizza y pollo",
+    "Video PIP de reacción inferior derecha",
+    "Efectos de sonido de golpes y música viral"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 3,
+   "receta_para_programarlo": [
+    "Configurar canvas vertical 9:16 a 30fps.",
+    "Posicionar fondo de habitación y colocar sprites de futbolistas sentados en coordenadas fijas.",
+    "Animar a Mbappe interpolando su posición X/Y de izquierda a derecha con gestos de cabeza.",
+    "A los 2.5s animar los almohadones para que salten hacia la bandeja de Mbappe mediante físicas o tween.",
+    "Añadir PIP de video de reacción abajo a la derecha en todas las escenas."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Agregar subtítulos automáticos dinámicos con emojis flotantes cada vez que roba un plato",
+    "Incluir una barra de progreso estilo videojuego que indique 'Comida robada: 3/3'",
+    "Añadir efectos de partículas de enojo (gotas de sudor o venas) en las cabezas de los futbolistas al robarles"
+   ]
+  }
+ },
+ {
+  "id": "8kMs53NS2ME",
+  "titulo": "Selfish Moments 🤯🔥 #shorts #football",
+  "canal": "Football Editz",
+  "subs": 5480,
+  "creado": "2016-06-07",
+  "vistas": 3517245,
+  "horas": 162,
+  "vph": 21667,
+  "dur": 20,
+  "likes": 0,
+  "coment": 46,
+  "familia": "otros",
+  "analisis": {
+   "nombre_formato": "Selfish Moments",
+   "mecanica": "Secuencia rápida de 3 jugadas de fútbol donde un jugador estrella (Mane, Neymar, Ronaldinho) prefiere definir individualmente dentro del área en vez de pasarla, culminando en gol con cámara lenta y zoom.",
+   "que_hace_el_espectador": "Solo mirar y asombrarse con los regates y definiciones.",
+   "cuadro_0": "Césped verde brillante de estadio, tribunas amarillas llenas de hinchas arriba a la izquierda, línea de gol amarilla y blanca, un jugador con dorsal 10 en círculo amarillo, y marcador digital lateral.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Vista cenital de campo de fútbol, jugador 10 en círculo amarillo corriendo hacia el arco.",
+     "sonido": "Música pop movida y efecto whoosh."
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Cámara acerca al jugador conduciendo el balón.",
+     "sonido": "Beat drop de la música."
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Jugador realiza regate esquivando defensa.",
+     "sonido": "Golpe seco de balón."
+    },
+    {
+     "t": "1.5",
+     "pantalla": "El jugador se acomoda para disparar al arco.",
+     "sonido": "Música sube de intensidad."
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Disparo al arco, el arquero vuela pero no llega.",
+     "sonido": "Sonido de red inflando."
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Segundo clip: Neymar con dorsal 10 en círculo amarillo encarando rivales.",
+     "sonido": "Transición rápida zumbido."
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Neymar gambetea dentro del área chica.",
+     "sonido": "Efecto de viento/whoosh."
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Neymar define al segundo palo.",
+     "sonido": "Golpe seco de chute."
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Pelota entra rozando el poste, celebración rápida.",
+     "sonido": "Red de arco sonando."
+    },
+    {
+     "t": "4.5",
+     "pantalla": "Tercer clip: Ronaldinho con dorsal de espaldas gambeteando defensor.",
+     "sonido": "Transición rápida zumbido."
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Ronaldinho amaga hacia afuera en el área.",
+     "sonido": "Aplausos de tribuna."
+    },
+    {
+     "t": "5.5",
+     "pantalla": "Remate elegante al ángulo superior.",
+     "sonido": "Disparo potente."
+    },
+    {
+     "t": "6.0",
+     "pantalla": "Golazo en cámara lenta y zoom final en la pelota entrando.",
+     "sonido": "Eco y cierre de música festivo."
+    }
+   ],
+   "duracion_s": 6.0,
+   "loop": "si, el último cuadro funde directo al verde cenital del inicio",
+   "gancho": "Acción individual impresionante en el segundo 1 con círculo amarillo señalando al protagonista.",
+   "dopamina": [
+    "Círculo amarillo inicial de foco",
+    "Zoom en cámara lenta en los goles",
+    "Efectos de sonido agudos en cada regate"
+   ],
+   "audio": "Remix de canción pop enérgica con graves marcados y efectos SFX de swoosh y red de gol",
+   "por_que_comentan": "Debaten si el jugador fue egoísta o si hizo bien en no pasarla",
+   "assets_necesarios": [
+    "Cancha de fútbol 3D cenital y en ángulo",
+    "PNGs recortados de jugadores (Mane, Neymar, Ronaldinho)",
+    "PNGs de pelota de fútbol",
+    "Efecto de círculo amarillo animado",
+    "Audio de música pop y efectos SFX"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 4,
+   "receta_para_programarlo": [
+    "Paso 1: Generar fondo de cancha verde con líneas blancas usando un canvas 2D/3D (Pygame o Manim).",
+    "Paso 2: Animar la posición (x, y) de los PNGs de los jugadores simulando carrera y regate.",
+    "Paso 3: Superponer círculo amarillo pulsante sobre el jugador principal en t=0.0 a t=1.0.",
+    "Paso 4: Aplicar escala (zoom in) y reducción de velocidad de frame rate (cámara lenta) en los momentos de gol (t=2.0, t=4.0, t=6.0).",
+    "Paso 5: Sincronizar efectos de sonido con los impactos de balón y transiciones."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Incluir una barra de porcentaje de egoísmo que suba con cada regate.",
+    "Agregar comparativa en texto flotante con las asistencias que pudo haber dado.",
+    "Finalizar con una encuesta interactiva superpuesta sobre si debió pasarla o definir."
+   ]
+  }
+ },
+ {
+  "id": "wXuBU_X40G4",
+  "titulo": "Lamine Yamal 🆚 Cristiano Ronaldo 🐐🔥 Who Wins? 👑 #shorts",
+  "canal": "FootyZorvan",
+  "subs": 10300,
+  "creado": "2026-11-12",
+  "vistas": 3108927,
+  "horas": 45,
+  "vph": 69107,
+  "dur": 18,
+  "likes": 12393,
+  "coment": 30,
+  "familia": "goat",
+  "analisis": {
+   "nombre_formato": "comparacion_evolucion_futbolistas",
+   "mecanica": "Dos personajes lado a lado van recibiendo mejoras o cambios estéticos al mismo ritmo mediante transiciones con íconos que caen desde arriba.",
+   "que_hace_el_espectador": "solo mirar y comparar la transformación",
+   "cuadro_0": "Fondo azul texturizado. Dos hombres muy delgados y sin camisa lado a lado frente a cámara con una ducha digital pixelada flotando arriba.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Dos hombres delgados bajo duchas en pantalla azul",
+     "sonido": "Música rítmica bailable y sonido de agua"
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Entran duchas flotantes sobre las cabezas",
+     "sonido": "Efecto de agua"
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Se mantienen bajo la ducha",
+     "sonido": "Ritmo constante"
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Aparecen hamburguesas gigantes arriba",
+     "sonido": "Efecto de caída"
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Hamburguesas se posicionan sobre los abdómenes",
+     "sonido": "Efecto de comer/impacto"
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Aparecen mancuernas de pesas arriba",
+     "sonido": "Efecto de peso"
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Cuerpo pasa de delgado a musculoso marcado",
+     "sonido": "Redoble o drop musical"
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Aparecen máquinas de afeitar arriba",
+     "sonido": "Zumbido de máquina"
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Ambos personajes quedan calvos",
+     "sonido": "Efecto de corte"
+    },
+    {
+     "t": "4.5",
+     "pantalla": "Aparecen camisetas de fútbol arriba",
+     "sonido": "Efecto textil"
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Visten camisetas del Barcelona y Portugal",
+     "sonido": "Aplausos o sonido de estadio"
+    },
+    {
+     "t": "5.5",
+     "pantalla": "Aparecen coronas egipcias doradas arriba",
+     "sonido": "Efecto mágico"
+    },
+    {
+     "t": "6.0",
+     "pantalla": "Ambos llevan coronas doradas puestas, fin del video",
+     "sonido": "Clímax musical y loop"
+    }
+   ],
+   "duracion_s": 6.0,
+   "loop": "si, el final con las coronas funde o reinicia al cuadro 0 de forma fluida",
+   "gancho": "La transformación física exagerada y rápida de figuras reconocidas del fútbol",
+   "dopamina": [
+    "Cambios estéticos drásticos cada 1.5 segundos",
+    "Efectos de sonido en cada transformación"
+   ],
+   "audio": "Música remix bailable en loop con efectos de sonido sincronizados a cada caída de objeto",
+   "por_que_comentan": "Debaten sobre quién de los dos se ve mejor o critican la calidad de la edición",
+   "assets_necesarios": [
+    "Fondo azul texturizado",
+    "PNG rostro/cuerpo Lamine Yamal (delgado, musculoso, calvo)",
+    "PNG rostro/cuerpo Cristiano Ronaldo (delgado, musculoso, calvo)",
+    "PNG ducha",
+    "PNG hamburguesa",
+    "PNG mancuernas",
+    "PNG máquina de afeitar",
+    "PNG camisetas (Barcelona, Portugal)",
+    "PNG coronas doradas"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 3,
+   "receta_para_programarlo": [
+    "1. Configurar lienzo vertical de 1080x1920 con fondo azul.",
+    "2. Cargar imágenes PNG de los cuerpos en sus diferentes estados de transformación (delgado, musculoso, calvo).",
+    "3. Programar animaciones de caída desde Y=-200 hasta Y=100 para los íconos (duchas, hamburguesas, pesas, etc.).",
+    "4. Sincronizar cambios de sprite de los personajes cada 1.5 segundos exactos con los beats de la música.",
+    "5. Exportar a 60 FPS verificando que el cuadro final conecte visualmente con el inicial."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Agregar un contador de nivel o poder que suba con cada transformación estilo videojuego",
+    "Incluir expresiones faciales más graciosas o memes intermedios",
+    "Añadir partículas de brillo o fuego en el momento del cambio a musculoso"
+   ]
+  }
+ },
+ {
+  "id": "B9P-zhlTmkA",
+  "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😱🔥#viral​ #dressupchallenge",
+  "canal": "GoalOrvion",
+  "subs": 11600,
+  "creado": "2026-11-13",
+  "vistas": 3037941,
+  "horas": 71,
+  "vph": 42527,
+  "dur": 13,
+  "likes": 14083,
+  "coment": 29,
+  "familia": "dress",
+  "analisis": {
+   "nombre_formato": "dressing_challenge_versus",
+   "mecanica": "Dos personajes idénticos y sucios aparecen abajo. Arriba descienden secuencialmente accesorios y ropa numerados del 1 al 4, vistiéndolos automáticamente al compás de la música.",
+   "que_hace_el_espectador": "Mira la transformación paso a paso y espera el resultado final con los uniformes nacionales completos.",
+   "cuadro_0": "Fondo degradado vertical azul a rosado. Arriba números 1 al 4 en vertical a la izquierda y gotas de agua cayendo. Abajo dos futbolistas sin camisa cubiertos de barro (Haaland y Lamine Yamal), mirando al frente con puños apretados.",
+   "linea_de_tiempo": [
+    {
+     "t": "0.0",
+     "pantalla": "Dos futbolistas cubiertos de barro, duchas arriba y números 1-4.",
+     "sonido": "Música rítmica con efecto de agua cayendo"
+    },
+    {
+     "t": "0.5",
+     "pantalla": "Las duchas bajan sobre las cabezas de los jugadores.",
+     "sonido": "Ritmo pegadizo de fondo"
+    },
+    {
+     "t": "1.0",
+     "pantalla": "Los jugadores quedan limpios tras la ducha.",
+     "sonido": "Efecto de agua"
+    },
+    {
+     "t": "1.5",
+     "pantalla": "Aparecen cepillos de dientes en la fila 2.",
+     "sonido": "Ritmo instrumental"
+    },
+    {
+     "t": "2.0",
+     "pantalla": "Los jugadores tienen cepillos en la boca.",
+     "sonido": "Efecto cepillado"
+    },
+    {
+     "t": "2.5",
+     "pantalla": "Aparecen tijeras en la fila 3.",
+     "sonido": "Ritmo instrumental"
+    },
+    {
+     "t": "3.0",
+     "pantalla": "Tijeras sobre el cabello de ambos.",
+     "sonido": "Efecto tijera"
+    },
+    {
+     "t": "3.5",
+     "pantalla": "Aparecen camisetas de fútbol en la fila 4 (Noruega y España).",
+     "sonido": "Ritmo acelerado"
+    },
+    {
+     "t": "4.0",
+     "pantalla": "Jugadores vestidos con camisetas oficiales completas.",
+     "sonido": "Cierre musical"
+    },
+    {
+     "t": "4.5",
+     "pantalla": "Aparecen gafas futuristas arriba.",
+     "sonido": "Efecto futurista"
+    },
+    {
+     "t": "5.0",
+     "pantalla": "Jugadores con gafas puestos, look final completo.",
+     "sonido": "Fanfarria final"
+    }
+   ],
+   "duracion_s": 5.0,
+   "loop": "si, reinicia al primer cuadro con los personajes sucios y la música vuelve a empezar",
+   "gancho": "La transformación radical de personajes sucios a futbolistas famosos con música pegadiza",
+   "dopamina": [
+    "Efectos de sonido sincronizados con cada paso",
+    "Cambio visual instantáneo al ritmo de la música",
+    "Revelación de uniformes icónicos al final"
+   ],
+   "audio": "Remix rítmico con beat continuo y efectos de sonido en cada acción (agua, cepillo, tijera)",
+   "por_que_comentan": "Debaten sobre quién se ve mejor con el uniforme y apoyan a su jugador favorito",
+   "assets_necesarios": [
+    "Fondo degradado azul a rosado",
+    "PNG de Haaland cubierto de barro",
+    "PNG de Lamine Yamal cubierto de barro",
+    "PNG de ducha",
+    "PNG de cepillo de dientes",
+    "PNG de tijeras",
+    "PNG de camisetas de Noruega y España",
+    "PNG de gafas de sol"
+   ],
+   "replicable_con_codigo": true,
+   "dificultad_1a5": 2,
+   "receta_para_programarlo": [
+    "Configurar canvas vertical de 1080x1920 con fondo degradado.",
+    "Ubicar los PNGs de los jugadores abajo en y=1200.",
+    "Crear una función de animación basada en fotogramas clave para que los iconos bajen en x, y según el tiempo t.",
+    "Reemplazar las texturas de barro por limpias y añadir ropa usando transiciones alfa."
+   ],
+   "como_lo_hacemos_mejor": [
+    "Incluir una encuesta interactiva en pantalla sobre quién gana el duelo de estilo",
+    "Añadir efectos de partículas de agua y chispas al cambiar de ropa",
+    "Incorporar celebraciones animadas al final con movimiento de brazos"
+   ]
+  }
  }
 ]
