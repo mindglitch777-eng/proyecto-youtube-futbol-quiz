@@ -239,6 +239,50 @@
     }
    ],
    "regla": "Priorizar minijuegos de ritmo rápido con mecánicas de reto visual claro (conteo/target) y efectos de sonido dinámicos en los primeros segundos."
+  },
+  {
+   "fecha": "2026-12-19",
+   "mejores": [
+    [
+     "s1217_01_jue17_1400_cinta",
+     23044
+    ],
+    [
+     "s1217_02_jue17_1630_cabezas",
+     24122
+    ]
+   ],
+   "peores": [
+    [
+     "s1214_06_lun14_2330_eras",
+     129
+    ],
+    [
+     "s1216_01_mie16_1400_cinta",
+     1053
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Diversidad de futbolistas estrella",
+     "en_los_buenos": "Aparece un choque/mix de múltiples figuras de élite (Messi, Cristiano Ronaldo, Vinícius, Mbappé, Yamal, Ronaldinho)",
+     "en_los_malos": "Se centran exclusivamente en un único jugador (Neymar en distintas épocas o poses)",
+     "perilla": "jugadores"
+    },
+    {
+     "que": "Audio meme viral y humorístico",
+     "en_los_buenos": "Utilizan el audio de tendencia cómica ('Préstame tu caballo') con gestos graciosos sincronizados",
+     "en_los_malos": "Utilizan pistas de música electrónica/phonk genéricas sin gancho vocal ni elemento cómico",
+     "perilla": "ninguna"
+    },
+    {
+     "que": "Expresividad y muecas en el gancho inicial",
+     "en_los_buenos": "Inician con caras exageradas, muecas (Vinicius sacando la lengua, cabezas girando con risas) que retienen la atención",
+     "en_los_malos": "Comienzan con fotos neutras de archivo o renders estáticos sin factor sorpresa ni humor",
+     "perilla": "crudo"
+    }
+   ],
+   "regla": "Apostar siempre por audios de memes virales combinando a varias superestrellas rivales con expresiones cómicas en lugar de tributos individuales a un solo jugador con música genérica."
   }
  ]
 }
