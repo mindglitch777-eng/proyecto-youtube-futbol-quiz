@@ -1,6 +1,7 @@
 {
  "intentos": {
-  "arquitecto_NwD8QIy8kNQ": 1
+  "arquitecto_NwD8QIy8kNQ": 1,
+  "arquitecto_IJVH3AvoHpg": 1
  },
  "historial": [
   {
@@ -21,7 +22,44 @@
    "resultado": "propuesta para el CEO: BLIND BALL TOUCH (48/100), no llegó a la vara de 70",
    "spec": "blind_ball_touch",
    "cola": "hecha"
+  },
+  {
+   "fecha": "2026-12-19",
+   "tarea": "arquitecto_IJVH3AvoHpg",
+   "referencia": "https://www.youtube.com/watch?v=IJVH3AvoHpg",
+   "vueltas": [
+    {
+     "vuelta": 1,
+     "puntaje": null,
+     "mecanica": null,
+     "defectos": null
+    },
+    {
+     "vuelta": 2,
+     "puntaje": 62,
+     "mecanica": 6,
+     "defectos": [
+      "Estética visual 2D demasiado básica.",
+      "Ausencia de música de fondo envolvente."
+     ]
+    },
+    {
+     "vuelta": 3,
+     "fabrica": [
+      "la fábrica no la pudo producir: el render falló: Traceback (most recent call last):\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/render_mecanica.py\", line 41, in <module>\n    main()\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/render_mecanica.py\", line 37, in main\n    m.render(g, ROOT / \"salida\" / g[\"id\"])\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/mecanicas/mukbang_taste.py\", line 92, in render\n    outcomes = g[\"outcome\"]\n               ~^^^^^^^^^^^\nKeyError: 'outcome'\n"
+     ]
+    },
+    {
+     "vuelta": 4,
+     "fabrica": [
+      "la fábrica no la pudo producir: el render falló: Traceback (most recent call last):\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/render_mecanica.py\", line 41, in <module>\n    main()\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/render_mecanica.py\", line 37, in main\n    m.render(g, ROOT / \"salida\" / g[\"id\"])\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/mecanicas/mukbang_taste.py\", line 92, in render\n    outcomes = g[\"outcomes\"]\n               ~^^^^^^^^^^^^\nKeyError: 'outcomes'\n"
+     ]
+    }
+   ],
+   "resultado": "propuesta para el CEO: MUKBANG TASTE TEST (62/100), no llegó a la vara de 70",
+   "spec": "mukbang_taste",
+   "cola": "hecha"
   }
  ],
- "ultima_corrida": "2026-12-18"
+ "ultima_corrida": "2026-12-19"
 }
