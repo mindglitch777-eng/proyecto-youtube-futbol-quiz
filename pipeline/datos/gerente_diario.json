@@ -187,6 +187,17 @@
    "base_vistas": 73673.0,
    "antes": 1.0,
    "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "Who had more? {s} {y} 📊",
+   "valor": 1.5,
+   "motivo": "Buen rendimiento con ratio 2.03 en 4 videos medidos; subimos el peso a 1.5.",
+   "fecha": "2026-12-19",
+   "origen": "gemini",
+   "base_vistas": 71024.0,
+   "antes": 1.0,
+   "estado": "aplicada"
   }
  ],
  "ajustes": {
@@ -202,7 +213,8 @@
    "{a} vs {b} vs {c}: free your GOAT 🔑🛑": 1.5,
    "Stop the key to free {a} 🔑 Only 1% can": 0.5,
    "Football Stop Challenge ⚽🛑 Pause at the perfect moment": 1.5,
-   "Football Stop Challenge ⚽🛑 Only 1% can stop {a} 6️⃣7️⃣": 0.5
+   "Football Stop Challenge ⚽🛑 Only 1% can stop {a} 6️⃣7️⃣": 0.5,
+   "Who had more? {s} {y} 📊": 1.5
   },
   "topes": {
    "slot": 2,
@@ -297,6 +309,13 @@
     "APLICADA peso_plantilla {n} vs {a} or {b} stop challenge 🔥🛑 → 2.0 (Excelente desempeño acumulado con ratio 2.73x en 5 videos medidos; subo peso a 2.0.)",
     "APLICADA peso_plantilla Football Stop Challenge ⚽🛑 Pause at the perfect moment → 1.5 (Buen rendimiento constante con ratio 1.95x en 4 videos medidos; asigno peso 1.5.)",
     "APLICADA peso_plantilla Football Stop Challenge ⚽🛑 Only 1% can stop {a} 6️⃣7️⃣ → 0.5 (Rendimiento flojo con ratio 0.69x en 3 videos medidos; reduzco peso a 0.5.)"
+   ]
+  },
+  {
+   "fecha": "2026-12-19",
+   "notas": [
+    "Gemini: Che, metimos una sola acción para premiar la plantilla de estadísticas que viene rindiendo joya.\nCuidamos el canal tras la baja de ayer manteniendo la prudencia.",
+    "APLICADA peso_plantilla Who had more? {s} {y} 📊 → 1.5 (Buen rendimiento con ratio 2.03 en 4 videos medidos; subimos el peso a 1.5.)"
    ]
   }
  ]
