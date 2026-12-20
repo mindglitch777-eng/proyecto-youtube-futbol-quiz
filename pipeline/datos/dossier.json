@@ -1,32 +1,54 @@
 {
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "canales_seguidos": 80,
- "canales_nuevos": 27,
- "revisados": 202,
- "fuera_de_serie": 498,
+ "canales_nuevos": 25,
+ "revisados": 224,
+ "fuera_de_serie": 576,
  "interacciones": {
-  "comentar": {
-   "videos": 59,
-   "mediana": 1565550
-  },
   "ninguna": {
+   "videos": 60,
+   "mediana": 2139641
+  },
+  "comentar": {
    "videos": 54,
-   "mediana": 2031237
+   "mediana": 1571575
   },
   "elegir": {
-   "videos": 17,
-   "mediana": 3114502
+   "videos": 15,
+   "mediana": 3093253
   },
   "pausar": {
-   "videos": 7,
-   "mediana": 2906381
+   "videos": 10,
+   "mediana": 3105759
   },
   "adivinar": {
-   "videos": 7,
-   "mediana": 1452939
+   "videos": 5,
+   "mediana": 1440015
   }
  },
  "ideas": [
+  {
+   "id": "fmY3fxAwj3I",
+   "canal": "LHxvanshislive🔥",
+   "subs": 101000,
+   "nuevo": false,
+   "vistas": 3398224,
+   "ratio": 1073.0,
+   "puntaje": 75.76,
+   "nombre_formato": "Player Choice Battery Race",
+   "mecanica": "Dos personajes compiten eligiendo carriles de carga de batería para avanzar hacia la meta. El jugador se ve obligado a pausar el video para elegir qué personaje ganará y salvará a la mujer.",
+   "primer_segundo": "Se ve a una pareja caminando en la cima de una pista, mientras abajo un personaje musculoso se debate entre dos carriles de batería con luces verde y roja.",
+   "por_que_engancha": "Genera alta retención e interacción porque obliga al usuario a pausar el video rápidamente para adivinar o elegir el resultado correcto.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "IShowSpeed"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Podríamos hacer una ruleta o carril donde el espectador deba pausar para que Ronaldo elija la batería dorada y gane superpoderes antes de llegar a la meta."
+  },
   {
    "id": "kOW5YAAM4iE",
    "canal": "Game For USA🇺🇲",
@@ -51,6 +73,30 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer una rueda veloz de escudos o camisetas sobre el cuerpo de una superestrella donde el usuario tenga que pausar el video justo cuando pasa el equipamiento correcto de su selección."
+  },
+  {
+   "id": "NUKsVkNZfSw",
+   "canal": "LHxvanshislive🔥",
+   "subs": 101000,
+   "nuevo": false,
+   "vistas": 1504155,
+   "ratio": 474.9,
+   "puntaje": 66.92,
+   "nombre_formato": "Player Trivia Choice",
+   "mecanica": "Cuatro personajes virtuales eligen entre dos opciones deslizantes en una pantalla dividida. El video avanza haciendo preguntas rápidas con imágenes de camisetas o rostros y muestra quién acierta o falla.",
+   "primer_segundo": "Se ve a los cuatro avatares en la parte inferior y una pregunta sobre el dorsal número 10 con dos opciones (camiseta 10 o cruz roja) arriba.",
+   "por_que_engancha": "Genera curiosidad inmediata y obliga al espectador a pausar en el momento justo para adivinar la respuesta correcta junto a los personajes.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Ronaldo",
+    "Neymar",
+    "Mbappé",
+    "Messi"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer un quiz rápido donde el usuario deba pausar para elegir al ganador de un cara a cara clásico entre Ronaldo y Messi según estadísticas o récords."
   },
   {
    "id": "wr6vGsfeB5Q",
@@ -218,6 +264,27 @@
    "idea_para_nosotros": "Hacer un quiz de ritmo rápido donde una superestrella seleccionada pasa por filtros distorsionados en bucle y el usuario debe pausar justo en el fotograma 100% real."
   },
   {
+   "id": "T5QKOMRpM-0",
+   "canal": "GoalOrvion",
+   "subs": 15400,
+   "nuevo": true,
+   "vistas": 6264783,
+   "ratio": 74.4,
+   "puntaje": 46.79,
+   "nombre_formato": "IShowSpeed Stars Puzzle Challenge",
+   "mecanica": "Un personaje central con múltiples copias flotando alrededor rota formando un círculo. El espectador debe pausar el video en el momento exacto para encajar las piezas.",
+   "primer_segundo": "Se ve a múltiples avatares recortados de IShowSpeed en círculo alrededor de una figura central sobre un fondo de estadio.",
+   "por_que_engancha": "Desafía la precisión del usuario mediante un juego de pausa rápida con una figura viral muy conocida.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "IShowSpeed"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer girar camisetas de leyendas como Messi y CR7 alrededor de una silueta vacía y pedir al usuario que pause justo cuando coincida con la correcta."
+  },
+  {
    "id": "JeIj0ouNnFA",
    "canal": "Vfx__priya",
    "subs": 115000,
@@ -238,28 +305,6 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Transformarlo en un juego de 'Pausa en el momento justo': las camisetas y accesorios van cayendo a alta velocidad y el espectador debe pausar el video justo cuando la indumentaria correcta encaja con Haaland o Yamal."
-  },
-  {
-   "id": "Elc8MCiIZ9E",
-   "canal": "HM Fun Fact ",
-   "subs": 11700,
-   "nuevo": false,
-   "vistas": 8351811,
-   "ratio": 179.9,
-   "puntaje": 45.1,
-   "nombre_formato": "Glow Up Transformation",
-   "mecanica": "Lamine Yamal y Cristiano Ronaldo arrancan fuera de forma y atraviesan 4 etapas animadas (ducha, higiene, gym y corte de pelo) hasta quedar fit. Al final reciben las camisetas de sus selecciones nacionales.",
-   "primer_segundo": "Se ve a Yamal y Ronaldo obesos bajo unas duchas y una lista numerada del 1 al 4.",
-   "por_que_engancha": "Genera curiosidad y satisfacción humorística al ver la transformación progresiva de dos superestrellas del fútbol.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Lamine Yamal",
-    "Cristiano Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Crear un duelo interactivo 'Fit or Fat' donde el usuario debe pausar en el segundo exacto para dejar a Yamal o Ronaldo en su versión muscular con la camiseta correcta."
   },
   {
    "id": "INMG8Ore83Q",
@@ -306,34 +351,6 @@
    "idea_para_nosotros": "Hacer caer objetos en movimiento rápido sobre dos superestrellas y pedir al usuario pausar en el milisegundo exacto donde el objeto perfecto completa el 'glow up' del jugador."
   },
   {
-   "id": "T1MPN5pJisY",
-   "canal": "pzhfootball",
-   "subs": 12200,
-   "nuevo": true,
-   "vistas": 4161247,
-   "ratio": 104.8,
-   "puntaje": 40.41,
-   "nombre_formato": "Player Face Mashup Challenge",
-   "mecanica": "Un presentador muestra en una laptop rostros de futbolistas fusionados con Inteligencia Artificial. Mbappé intenta identificar cuáles son los dos jugadores famosos que componen cada imagen.",
-   "primer_segundo": "Se ve la imagen mashup de Haaland y Lewandowski en la laptop mientras Mbappé la analiza con el texto 'THAT?'.",
-   "por_que_engancha": "Reta la percepción del espectador desafiándolo a descifrar la combinación de caras famosas antes que una estrella profesional.",
-   "interaccion": "adivinar",
-   "jugadores": [
-    "Kylian Mbappé",
-    "Erling Haaland",
-    "Robert Lewandowski",
-    "Thierry Henry",
-    "Zlatan Ibrahimović",
-    "Lionel Messi",
-    "N'Golo Kanté",
-    "Bukayo Saka"
-   ],
-   "usa_clips_reales": true,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Generar imágenes fusionadas 2D entre dos leyendas del fútbol y crear un minijuego de animación donde las caras cambian rápidamente; el usuario debe pausar el video para adivinar y comprobar si la combinación elegida es correcta."
-  },
-  {
    "id": "-mZTyyIFbu0",
    "canal": "SM Battle",
    "subs": 224000,
@@ -353,100 +370,78 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Hacer un duelo interactivo de 7 segundos Ronaldo vs Messi/Mbappé donde una ruleta rápida gira y el usuario debe pausar en el momento justo para descubrir a quién apoya."
-  },
-  {
-   "id": "5bs_jc7L5jw",
-   "canal": "Shorts Sake ",
-   "subs": 15200,
-   "nuevo": true,
-   "vistas": 3554123,
-   "ratio": 98.4,
-   "puntaje": 39.86,
-   "nombre_formato": "Glow Up Item Drop Challenge",
-   "mecanica": "Dos futbolistas embarrados se van transformando a medida que bajan diferentes objetos (ducha, cepillado, corte de pelo, camiseta y gafas). Cada objeto limpia o cambia su apariencia hasta lograr la versión final arreglada.",
-   "primer_segundo": "Aparecen Cristiano Ronaldo y Lamine Yamal cubiertos de barro y despeinados bajo gotas de agua con números en el lateral.",
-   "por_que_engancha": "Genera satisfacción visual por el proceso de transformación (glow up) paso a paso de futbolistas populares.",
-   "interaccion": "comentar",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Lamine Yamal"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer un 'Outfit Roulette Glow Up' donde las camisetas y accesorios pasan volando a gran velocidad y el usuario debe pausar en el segundo exacto para vestir correctamente a la leyenda."
   }
  ],
  "sin_analizar": [
   {
-   "id": "EVH4LlYChCs",
-   "canal": "Armftbl7 ",
-   "vistas": 861768,
-   "ratio": 151.4,
-   "titulo": "Messi owns them 💀 #trend #football #edit"
+   "id": "T680ug90ag4",
+   "canal": "THE X AKKU",
+   "vistas": 5127260,
+   "ratio": 112.6,
+   "titulo": "🎈🏸 parkour stick se balloon fod diye 🎈🤬 #ytshorts #football #running #parkour #viral #shorts"
   },
   {
-   "id": "vsmkiSTbtRk",
-   "canal": "BADSHAH CUBER ",
-   "vistas": 4278703,
-   "ratio": 87.3,
-   "titulo": "#ronaldo #messi #worldcup2026 #shorts #fyp #football #trending #usa #cr7 #viral"
+   "id": "oBgIx8xuT1U",
+   "canal": "LHxvanshislive🔥",
+   "vistas": 1021867,
+   "ratio": 322.7,
+   "titulo": "Ronaldo 🐐 vs Messi 🐐 Who Is The Real GOAT? 😱🔥 | Football Challenge ⚽ #comedy #youtubeshorts"
   },
   {
-   "id": "yvkNsZ9Mhkw",
-   "canal": "Shorts Sake ",
-   "vistas": 1457279,
-   "ratio": 40.4,
-   "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 🔥😂#shorts #shortvideo #ronaldo #football"
+   "id": "GgCo2ch0LTg",
+   "canal": "Fun with keon",
+   "vistas": 236801,
+   "ratio": 122.1,
+   "titulo": "Haaland is a happy #haaland #football #funny #funny #mbappe #soccer #viral #greenscreen"
   },
   {
    "id": "t9KHvUL6ia0",
    "canal": "GameBounce890",
-   "vistas": 1401933,
-   "ratio": 40.1,
+   "vistas": 1591720,
+   "ratio": 45.6,
    "titulo": "#shorts #viral"
+  },
+  {
+   "id": "qBTGAWynHlM",
+   "canal": "SHISIU7 ",
+   "vistas": 821961,
+   "ratio": 181.6,
+   "titulo": "Ronaldo Real Madrid Celebration ☠️. #ronaldo #football #edit #realmadrid #game #footballshorts"
+  },
+  {
+   "id": "oCE-njp_jyk",
+   "canal": "GAMMA GAMING",
+   "vistas": 523497,
+   "ratio": 210.7,
+   "titulo": "Narendra Modi #memes #memesdaily #shorts #football"
   },
   {
    "id": "QKmav4vIt18",
    "canal": "N 3 Y T Я _ C A P",
-   "vistas": 549520,
-   "ratio": 170.0,
+   "vistas": 618119,
+   "ratio": 191.0,
    "titulo": "NOSTALGIA😭 #neymar #football #dribles #neymardribles #edit #music #viral #futebol #santos #nostalgia"
   },
   {
-   "id": "TaBRghd0MQc",
-   "canal": "SkhotFc",
-   "vistas": 684976,
-   "ratio": 48.3,
-   "titulo": "Great football players 1 in billion🔥or 1 in million #football #messi #soccer#ronaldo #edit"
+   "id": "AFtlQ9SiAww",
+   "canal": "THE X AKKU",
+   "vistas": 1865638,
+   "ratio": 41.0,
+   "titulo": "🎈🏸 parkour stick se balloon fod diye 🎈🤬 #ytshorts #football #running #parkour #viral #shorts"
   },
   {
-   "id": "O7Yq_wVkAn4",
-   "canal": "Boot Theory",
-   "vistas": 3743252,
-   "ratio": 85.2,
-   "titulo": "The Fastest Red Card Ever? 💀 #football #soccer #shorts"
+   "id": "wMN3InEqEnI",
+   "canal": "FutSphere",
+   "vistas": 1497546,
+   "ratio": 42.8,
+   "titulo": "Everyone Underestimated Mitchell's Football Skills! #shorts #football"
   },
   {
-   "id": "P4LuoXYjIh0",
-   "canal": "CAPTAIN_X",
-   "vistas": 1118093,
-   "ratio": 40.4,
-   "titulo": "TRAP 🪤 SKILL 🌀⚽ Tutorial #football #soccer #skills #shorts"
-  },
-  {
-   "id": "UDZUI1_1fLw",
-   "canal": "MrLev Gaming",
-   "vistas": 359773,
-   "ratio": 54.4,
-   "titulo": "😱 Chelsea vs Barcelona 2005 #shorts #barcelona #chelsea #viral"
-  },
-  {
-   "id": "fXLoFuDTXVA",
-   "canal": "TIFOO",
-   "vistas": 1828052,
-   "ratio": 94.4,
-   "titulo": "Yamal, Mbappé, Hakimi & Neymar Only ONE Played for 3 of These Clubs! 🤯⚽ #shorts"
+   "id": "vsmkiSTbtRk",
+   "canal": "BADSHAH CUBER ",
+   "vistas": 4279105,
+   "ratio": 91.6,
+   "titulo": "#ronaldo #messi #worldcup2026 #shorts #fyp #football #trending #usa #cr7 #viral"
   }
  ]
 }
