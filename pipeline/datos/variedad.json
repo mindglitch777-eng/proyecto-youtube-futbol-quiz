@@ -3911,6 +3911,16 @@
    ],
    [
     "cristiano_ronaldo_14",
+    "1",
+    "neymar_2",
+    "erling_haaland_1",
+    "lionel_messi_0",
+    "kylian_mbapp_0",
+    "lamine_yamal_0",
+    "vin_cius_j_nior_0"
+   ],
+   [
+    "cristiano_ronaldo_14",
     "2",
     "kylian_mbapp_0",
     "lionel_messi_0",
@@ -4170,6 +4180,16 @@
     "erling_haaland_3",
     "2",
     "kylian_mbapp_0",
+    "neymar_2",
+    "cristiano_ronaldo_0",
+    "lamine_yamal_0",
+    "lionel_messi_0",
+    "vin_cius_j_nior_0"
+   ],
+   [
+    "erling_haaland_3",
+    "2",
+    "kylian_mbapp_0",
     "vin_cius_j_nior_3",
     "neymar_2",
     "cristiano_ronaldo_0",
@@ -4438,6 +4458,16 @@
     "kylian_mbapp_12",
     "2",
     "cristiano_ronaldo_0",
+    "lamine_yamal_0",
+    "neymar_2",
+    "vin_cius_j_nior_3",
+    "lionel_messi_0",
+    "erling_haaland_1"
+   ],
+   [
+    "kylian_mbapp_12",
+    "2",
+    "cristiano_ronaldo_0",
     "vin_cius_j_nior_3",
     "neymar_2",
     "erling_haaland_1",
@@ -4792,6 +4822,16 @@
    ],
    [
     "lamine_yamal_10",
+    "3",
+    "neymar_2",
+    "lionel_messi_0",
+    "cristiano_ronaldo_0",
+    "erling_haaland_1",
+    "kylian_mbapp_0",
+    "vin_cius_j_nior_0"
+   ],
+   [
+    "lamine_yamal_10",
     "4",
     "cristiano_ronaldo_0",
     "lionel_messi_0",
@@ -5344,6 +5384,16 @@
     "lamine_yamal_0",
     "vin_cius_j_nior_3",
     "lionel_messi_0"
+   ],
+   [
+    "neymar_1",
+    "3",
+    "kylian_mbapp_0",
+    "vin_cius_j_nior_3",
+    "lionel_messi_0",
+    "cristiano_ronaldo_0",
+    "lamine_yamal_0",
+    "erling_haaland_1"
    ],
    [
     "neymar_1",
@@ -5531,6 +5581,16 @@
     "lionel_messi_0",
     "kylian_mbapp_0",
     "neymar_2"
+   ],
+   [
+    "vin_cius_j_nior_14",
+    "2",
+    "cristiano_ronaldo_0",
+    "lamine_yamal_0",
+    "lionel_messi_0",
+    "kylian_mbapp_0",
+    "neymar_2",
+    "erling_haaland_1"
    ],
    [
     "vin_cius_j_nior_14",
@@ -6889,9 +6949,6 @@
    5
   ],
   "cabezas": [
-   2,
-   0,
-   2,
    1,
    2,
    1,
@@ -6988,7 +7045,10 @@
    3,
    0,
    3,
-   1
+   1,
+   0,
+   2,
+   5
   ],
   "circulo": [
    0,
@@ -7185,9 +7245,6 @@
    0
   ],
   "cinta": [
-   0,
-   4,
-   2,
    6,
    5,
    3,
@@ -7284,7 +7341,10 @@
    5,
    7,
    0,
-   7
+   7,
+   5,
+   0,
+   3
   ],
   "favorito": [
    3,
@@ -7539,7 +7599,10 @@
    0,
    1,
    2,
-   3
+   3,
+   2,
+   3,
+   0
   ],
   "eras": [
    1,
@@ -7572,6 +7635,9 @@
   "vasos": [
    0,
    3,
+   1,
+   2,
+   0,
    1
   ]
  },
@@ -7724,6 +7790,7 @@
    "kylian_mbapp_12"
   ],
   "cinta_ult": [
+   "neymar_1",
    "kylian_mbapp_12",
    "vin_cius_j_nior_14",
    "lamine_yamal_10",
@@ -7734,8 +7801,7 @@
    "kylian_mbapp_12",
    "vin_cius_j_nior_14",
    "lamine_yamal_10",
-   "erling_haaland_3",
-   "lionel_messi_3"
+   "erling_haaland_3"
   ],
   "favorito_ult": [
    "kylian_mbapp",
@@ -7752,9 +7818,6 @@
    "neymar"
   ],
   "fit_ult": [
-   "neymar",
-   "kylian_mbapp",
-   "cristiano_ronaldo",
    "lamine_yamal",
    "kylian_mbapp",
    "lionel_messi",
@@ -7763,7 +7826,10 @@
    "kylian_mbapp",
    "lamine_yamal",
    "neymar",
-   "kylian_mbapp"
+   "kylian_mbapp",
+   "lionel_messi",
+   "lamine_yamal",
+   "cristiano_ronaldo"
   ],
   "vs_ult": [
    "cristiano_ronaldo_14|kylian_mbapp_12",
@@ -7967,30 +8033,27 @@
    "estadio_6~calido",
    "estadio_0"
   ],
-  "limpio_cabezas": 62,
+  "limpio_cabezas": 65,
   "imp_slot": 3,
   "imp_favorito": 1,
   "imp_escape": 3,
   "imp_cinta": 3,
   "imp_anillos": 1,
   "split_ult": [
+   "lionel_messi",
+   "kylian_mbapp",
+   "vin_cius_j_nior",
+   "cristiano_ronaldo",
    "neymar",
    "erling_haaland",
-   "lamine_yamal",
    "vin_cius_j_nior",
    "lionel_messi",
-   "kylian_mbapp",
-   "erling_haaland",
-   "cristiano_ronaldo",
    "lamine_yamal",
-   "lionel_messi",
+   "neymar",
    "kylian_mbapp",
-   "vin_cius_j_nior"
+   "erling_haaland"
   ],
   "split_fondo": [
-   "estadio_6~espejo~frio",
-   "estadio_6~frio",
-   "estadio_0~espejo",
    "estadio_0~espejo~calido",
    "estadio_0~frio",
    "estadio_6~espejo~calido",
@@ -7999,12 +8062,12 @@
    "estadio_6~espejo~calido",
    "estadio_0~frio",
    "estadio_6~frio",
-   "estadio_0"
+   "estadio_0",
+   "estadio_0~espejo",
+   "estadio_6~espejo~calido",
+   "estadio_6~espejo~calido"
   ],
   "celebridad_celeb": [
-   "ishowspeed",
-   "khaby_lame",
-   "mrbeast",
    "mrbeast",
    "khaby_lame",
    "ishowspeed",
@@ -8013,7 +8076,10 @@
    "mrbeast",
    "mrbeast",
    "ishowspeed",
-   "khaby_lame"
+   "khaby_lame",
+   "khaby_lame",
+   "ishowspeed",
+   "mrbeast"
   ],
   "eras_ult": [
    "cristiano_ronaldo",
@@ -8074,12 +8140,18 @@
   "vasos_ult": [
    "lionel_messi",
    "kylian_mbapp",
-   "cristiano_ronaldo"
+   "cristiano_ronaldo",
+   "lamine_yamal",
+   "erling_haaland",
+   "lionel_messi"
   ],
   "glowup_firmas": [
    "neymar_3|lionel_messi_3|(120, 220, 90)|ducha-pesas-tijera-drip|peluca_rosa|barro",
    "neymar_3|lionel_messi_3|(120, 220, 90)|pesas-ducha-tijera-drip|peluca_morada|slime",
-   "kylian_mbapp_0|lamine_yamal_10|(255, 120, 170)|ducha-tijera-pesas-drip|peluca_roja|slime"
+   "kylian_mbapp_0|lamine_yamal_10|(255, 120, 170)|ducha-tijera-pesas-drip|peluca_roja|slime",
+   "kylian_mbapp_10|cristiano_ronaldo_0|(175, 120, 255)|ducha-tijera-pesas-drip|peluca_roja|barro",
+   "erling_haaland_1|lionel_messi_3|(255, 205, 0)|pesas-ducha-tijera-drip|peluca_anime|barro",
+   "kylian_mbapp_0|jude_bellingham_1|(255, 120, 170)|ducha-pesas-tijera-drip|peluca_violeta|barro"
   ],
   "marco_firmas": [
    "erling_haaland|kevin_de_bruyne|jude_bellingham,ronaldinho,ousmane_demb_l,toni_kroos|blanco",
