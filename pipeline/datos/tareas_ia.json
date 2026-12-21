@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-21 14:09",
+ "fecha": "2026-12-21 16:34",
  "tareas": [
   {
    "id": "ceo_mecanicas_3011",
@@ -45,6 +45,13 @@
    "que": "Construir la mecánica de «Face Slice Pause Challenge»: mostrar tres delanteros de élite con una franja vacía en la cara y un recorte faltante oscilando a gran velocidad para que el usuario pause al alinear."
   },
   {
+   "id": "arquitecto_IGbNZFkO48U",
+   "prioridad": 2,
+   "tipo": "ARQUITECTO",
+   "que": "Mecánica nueva vista por el arquitecto en un viral de 4,612,217 vistas (familia otros): CLUB_DUEL_COUNTER. Cómo es: 0-1s: Pantalla dividida con cabecera superior de dos clubes rivales (Real Madrid vs Barcelona) y contadores en 0-0. Suena beat enérgico. 1-3s: Aparece el primer recorte de jugador del Madrid a la izquierda con su insignia de hat-tricks (+X) y el marcador izquierdo suma con efecto sonoro punchy. 3-5s: Entra el rival de Barcelona por la derecha con su número y el marcador derecho sube. 5-8s: Ráfaga rápida alternada de leyendas de ambos clubes aumentando la tensión y alternando la delantera en el marcador. 8-10s: Cierre con las superestrellas máximas (Ronaldo vs Messi), el marcador total define a · Qué construir: Un script de renderizado ('render_duel_counter.py') que dibuje: 1) Cabecera superior con nombres/escudos de ambos clubes y dos contadores numéricos acumulativos que animan con interpolación de enteros. 2) Sistema de entrada alternada de recortes de jugadores (izquierda/derecha) con cartel de estadística individual (+N). 3) Sincronización de efectos de sonido (impacto de conteo) en cada aparición. 4) Fondo dinámico con temática de los clubes enfrentados. · Por qué pega: La rivalidad histórica Real Madrid vs Barcelona genera fanatismo y polarización inmediata en comentarios. El formato de conteo acumulativo genera retención total ('watch-time') porque el espectador necesita quedarse hasta el último segundo para ver qué equipo gana el duelo de hat-tricks.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
+   "referencia": "https://www.youtube.com/watch?v=IGbNZFkO48U"
+  },
+  {
    "id": "recambio-2026-12-21",
    "prioridad": 3,
    "tipo": "RECAMBIO",
@@ -76,13 +83,6 @@
    "tipo": "ARQUITECTO",
    "que": "Mecánica nueva vista por el arquitecto en un viral de 8,077,146 vistas (familia meme): sillas_neumaticas_meme. Cómo es: 00:00-00:02: Haaland salta y desinfla/revienta su silla cilíndrica al caer. 00:03-00:04: Haaland reacciona con enojo al quedar abajo. 00:05-00:10: De la rabia, desinfla los cilindros de Yamal y Mbappé para empujarlos hacia abajo. 00:11-00:15: Haaland infla su propia silla neumática para volver a la cima y celebrar victorioso. · Qué construir: Un renderizador de animación 2D/3D basado en físicas y estados de personajes que gestione: 1) Avatares articulados de futbolistas (Haaland, Mbappé, Yamal) con cambio de expresiones faciales (neutral, enojado, victorioso). 2) Mecánica de cilindros/sillas neumáticas que se desinflan/inflan con rebote visual. 3) Interacciones de empuje entre personajes y ajuste dinámico de cámara vertical. · Por qué pega: El formato utiliza narrativa cómica visual directa y rivalidad de superestrellas sin necesidad de texto. Presenta un gancho fuerte en los primeros 2 segundos con movimiento físico exagerado, tensión por venganza y una resolución satisfactoria que fomenta alta retención y compartibilidad.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
    "referencia": "https://www.youtube.com/watch?v=w9Ugt5lDxHs"
-  },
-  {
-   "id": "arquitecto_IGbNZFkO48U",
-   "prioridad": 2,
-   "tipo": "ARQUITECTO",
-   "que": "Mecánica nueva vista por el arquitecto en un viral de 4,612,217 vistas (familia otros): CLUB_DUEL_COUNTER. Cómo es: 0-1s: Pantalla dividida con cabecera superior de dos clubes rivales (Real Madrid vs Barcelona) y contadores en 0-0. Suena beat enérgico. 1-3s: Aparece el primer recorte de jugador del Madrid a la izquierda con su insignia de hat-tricks (+X) y el marcador izquierdo suma con efecto sonoro punchy. 3-5s: Entra el rival de Barcelona por la derecha con su número y el marcador derecho sube. 5-8s: Ráfaga rápida alternada de leyendas de ambos clubes aumentando la tensión y alternando la delantera en el marcador. 8-10s: Cierre con las superestrellas máximas (Ronaldo vs Messi), el marcador total define a · Qué construir: Un script de renderizado ('render_duel_counter.py') que dibuje: 1) Cabecera superior con nombres/escudos de ambos clubes y dos contadores numéricos acumulativos que animan con interpolación de enteros. 2) Sistema de entrada alternada de recortes de jugadores (izquierda/derecha) con cartel de estadística individual (+N). 3) Sincronización de efectos de sonido (impacto de conteo) en cada aparición. 4) Fondo dinámico con temática de los clubes enfrentados. · Por qué pega: La rivalidad histórica Real Madrid vs Barcelona genera fanatismo y polarización inmediata en comentarios. El formato de conteo acumulativo genera retención total ('watch-time') porque el espectador necesita quedarse hasta el último segundo para ver qué equipo gana el duelo de hat-tricks.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
-   "referencia": "https://www.youtube.com/watch?v=IGbNZFkO48U"
   }
  ]
 }
