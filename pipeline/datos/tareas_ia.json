@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-21 17:11",
+ "fecha": "2026-12-21 18:52",
  "tareas": [
   {
    "id": "ceo_mecanicas_3011",
@@ -45,15 +45,22 @@
    "que": "Construir la mecánica de «Face Slice Pause Challenge»: mostrar tres delanteros de élite con una franja vacía en la cara y un recorte faltante oscilando a gran velocidad para que el usuario pause al alinear."
   },
   {
+   "id": "gemini-2026-12-21",
+   "prioridad": 2,
+   "tipo": "GERENTE",
+   "que": "Construir nuestra versión del formato ganador detectado en la investigación: Player Choice Battery Race (ruleta o carril donde el espectador debe pausar para que una superestrella como Ronaldo elija la batería dorada antes de la meta)."
+  },
+  {
    "id": "recambio-2026-12-21",
    "prioridad": 3,
    "tipo": "RECAMBIO",
-   "que": "Hay 1 formatos fuertes en rotación (celebridad) y se cansan balon. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
+   "que": "Hay 1 formatos fuertes en rotación (celebridad) y se cansan balon, split. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
    "fuertes": [
     "celebridad"
    ],
    "cansados": [
-    "balon"
+    "balon",
+    "split"
    ]
   },
   {
@@ -83,12 +90,6 @@
    "tipo": "ARQUITECTO",
    "que": "Mecánica nueva vista por el arquitecto en un viral de 8,077,146 vistas (familia meme): sillas_neumaticas_meme. Cómo es: 00:00-00:02: Haaland salta y desinfla/revienta su silla cilíndrica al caer. 00:03-00:04: Haaland reacciona con enojo al quedar abajo. 00:05-00:10: De la rabia, desinfla los cilindros de Yamal y Mbappé para empujarlos hacia abajo. 00:11-00:15: Haaland infla su propia silla neumática para volver a la cima y celebrar victorioso. · Qué construir: Un renderizador de animación 2D/3D basado en físicas y estados de personajes que gestione: 1) Avatares articulados de futbolistas (Haaland, Mbappé, Yamal) con cambio de expresiones faciales (neutral, enojado, victorioso). 2) Mecánica de cilindros/sillas neumáticas que se desinflan/inflan con rebote visual. 3) Interacciones de empuje entre personajes y ajuste dinámico de cámara vertical. · Por qué pega: El formato utiliza narrativa cómica visual directa y rivalidad de superestrellas sin necesidad de texto. Presenta un gancho fuerte en los primeros 2 segundos con movimiento físico exagerado, tensión por venganza y una resolución satisfactoria que fomenta alta retención y compartibilidad.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
    "referencia": "https://www.youtube.com/watch?v=w9Ugt5lDxHs"
-  },
-  {
-   "id": "gemini-2026-12-21",
-   "prioridad": 2,
-   "tipo": "GERENTE",
-   "que": "Construir nuestra versión del formato ganador detectado en la investigación: Player Choice Battery Race (ruleta o carril donde el espectador debe pausar para que una superestrella como Ronaldo elija la batería dorada antes de la meta)."
   }
  ]
 }
