@@ -315,6 +315,50 @@
     }
    ],
    "regla": "Speed up fast face-switch edits to keep engagement high"
+  },
+  {
+   "fecha": "2026-12-21",
+   "mejores": [
+    [
+     "s1219_01_sab19_1400_cinta",
+     24124
+    ],
+    [
+     "s1219_02_sab19_1630_cabezas",
+     31115
+    ]
+   ],
+   "peores": [
+    [
+     "s1216_01_mie16_1400_cinta",
+     804
+    ],
+    [
+     "s1215_04_mar15_2000_dressing",
+     1085
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Fondo y ambientación visual",
+     "en_los_buenos": "Escenario realista de estadio de fútbol con cielo y césped detallado",
+     "en_los_malos": "Fondo verde plano (pantalla verde) o presentación gráfica simple",
+     "perilla": "crudo"
+    },
+    {
+     "que": "Dinámica e interactividad del minijuego",
+     "en_los_buenos": "Juego ágil de encajar cuerpos/cabezas y ruleta giratoria de rostros",
+     "en_los_malos": "Animación estática/simple de un personaje o selección básica de accesorios",
+     "perilla": "rapidez"
+    },
+    {
+     "que": "Variedad de estrellas de fútbol",
+     "en_los_buenos": "Intercambio constante con múltiples futbolistas de élite (Messi, Vinicius, Mbappé, Haaland, Neymar)",
+     "en_los_malos": "Enfocado únicamente en 1 o 2 jugadores de forma repetitiva",
+     "perilla": "jugadores"
+    }
+   ],
+   "regla": "Priorizar la ambientación realista de estadios y dinámicas ágiles de rompecabezas/ruleta con múltiples figuras del fútbol."
   }
  ]
 }
