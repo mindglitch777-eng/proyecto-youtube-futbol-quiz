@@ -1,10 +1,10 @@
 {
  "fecha": "2026-12-21",
- "autor": "Parte automático (sin IA) · hallazgos del último turno del agente",
+ "autor": "Gerente Gemini (semanal, sin Claude)",
  "veredicto": {
-  "color": "green",
-  "titulo": "2080 de 1.000 suscriptores ✅ · 72 K vistas por día y +46.8 suscriptores por día (promedio de 3 días)",
-  "frase": "Todo anda solo. No tenés que hacer nada hoy."
+  "color": "amber",
+  "titulo": "Faltan vistas para los 10M",
+  "frase": "Tenemos 3.150.245 vistas en los últimos 90 días, lo que representa un 32% del objetivo. El ritmo actual es de 75.994 vistas por día, pero necesitamos 162.986 diarias para llegar antes del 1 de febrero."
  },
  "numeros_clave": [
   {
@@ -31,43 +31,35 @@
  "hallazgos": [
   {
    "tipo": "funciona",
-   "titulo": "CONVEYOR STOP y SPLIT FACE son los motores principales",
-   "dato": "CONVEYOR STOP tiene 6.321 vistas de mediana a 48h (33 videos); SPLIT FACE tiene 6.388 (9 videos)",
-   "por_que": "Son mecánicas simples con superestrellas que enganchan rápido a la audiencia a pausar en el momento justo.",
-   "confianza": "alta (33 y 9 videos)",
-   "accion": "El sistema mantendrá prioridad alta de producción en estos formatos."
+   "titulo": "Formato HEAD FIT",
+   "dato": "37 videos con 6.236 de mediana a 48h",
+   "por_que": "Es uno de los formatos más sólidos del canal con alta confianza y buen rendimiento sostenido.",
+   "confianza": "alta",
+   "accion": "Mantener en rotación diaria."
   },
   {
    "tipo": "funciona",
-   "titulo": "El formato 'celebridad' arrancó con muchísima fuerza",
-   "dato": "Mediana a 48h de 18.133 vistas",
-   "por_que": "Usar nombres gigantes con mecánicas de pausa rinde muy bien en los primeros intentos.",
-   "confianza": "baja (con solo 2 videos)",
-   "accion": "Probar 2 videos más esta semana para validar si sostiene el rendimiento con más datos."
+   "titulo": "Formato CONVEYOR STOP",
+   "dato": "40 videos con 5.893 de mediana a 48h",
+   "por_que": "Mantiene números estables y cumple con la retención esperada por el sistema.",
+   "confianza": "alta",
+   "accion": "Continuar publicando con normalidad."
   },
   {
    "tipo": "ojo",
-   "titulo": "Desgaste detectado en la mecánica SPLIT",
-   "dato": "Ratio de vistas de los últimos 4 videos vs los 4 anteriores cayó a 0.29",
-   "por_que": "La audiencia se satura si la misma plantilla se repite seguido sin variaciones visuales.",
-   "confianza": "alta (9 videos producidos)",
-   "accion": "El sistema bajará la frecuencia diaria de SPLIT e introducirá variantes dinámicas."
+   "titulo": "Formato celebridad",
+   "dato": "3 videos con 9.977 de mediana a 48h",
+   "por_que": "Rinde muy bien con las superestrellas, pero la muestra actual es chica y la confianza es baja.",
+   "confianza": "baja",
+   "accion": "Darle más lugar en la parrilla para validar su rendimiento."
   },
   {
    "tipo": "no",
-   "titulo": "Poda automática de formatos flojos: GOLES y RUEDA",
-   "dato": "GOLES podado tras registrar últimos videos de 819 a 4.129 vistas vs la mediana del canal (4.190)",
-   "por_que": "No alcanzaron la barra mínima de rendimiento sostenido a las 48 horas.",
-   "confianza": "alta (11 y 31 videos respectivamente)",
-   "accion": "Fueron retirados de la rotación diaria para no desperdiciar cupos de publicación."
-  },
-  {
-   "tipo": "ojo",
-   "titulo": "El canal está publicando 2,14 videos fuertes por día",
-   "dato": "2,14 videos fuertes diarios frente a la meta del canal de 3",
-   "por_que": "Faltan formatos nuevos validados de alto rendimiento en la plantilla activa.",
-   "confianza": "alta (medición de 7 días)",
-   "accion": "El ingeniero debe programar un formato nuevo urgente para sumar al mix diario."
+   "titulo": "Formato balon cansado",
+   "dato": "Rendimiento bajó a 0.4 en los últimos 4 vs los 4 anteriores",
+   "por_que": "El formato perdió fuerza y la audiencia ya no responde como al principio.",
+   "confianza": "alta",
+   "accion": "Reemplazar por nuevos formatos de superestrellas."
   }
  ],
  "reglas_matematicas": [
@@ -81,7 +73,7 @@
  "acciones": [
   {
    "quien": "Ingeniero (lunes)",
-   "que": "Construir la mecánica de «Face Slice Pause Challenge»: mostrar tres delanteros de élite con una franja vacía en la cara y un recorte faltante oscilando a gran velocidad para que el usuario pause al alinear."
+   "que": "Construir nuestra versión del formato ganador detectado en la investigación: Player Choice Battery Race (ruleta o carril donde el espectador debe pausar para que una superestrella como Ronaldo elija la batería dorada antes de la meta)."
   }
  ]
 }
