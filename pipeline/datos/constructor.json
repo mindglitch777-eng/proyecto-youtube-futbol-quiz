@@ -2,7 +2,8 @@
  "intentos": {
   "arquitecto_NwD8QIy8kNQ": 1,
   "arquitecto_IJVH3AvoHpg": 1,
-  "arquitecto_w9Ugt5lDxHs": 1
+  "arquitecto_w9Ugt5lDxHs": 1,
+  "arquitecto_IGbNZFkO48U": 1
  },
  "historial": [
   {
@@ -104,7 +105,44 @@
    "resultado": "propuesta para el CEO: POP CHAIR SHOWDOWN (75/100), no llegó a la vara de 70",
    "spec": "pop_chair",
    "cola": "hecha"
+  },
+  {
+   "fecha": "2026-12-21",
+   "tarea": "arquitecto_IGbNZFkO48U",
+   "referencia": "https://www.youtube.com/watch?v=IGbNZFkO48U",
+   "vueltas": [
+    {
+     "vuelta": 1,
+     "render": [
+      "el render falló: Traceback (most recent call last):\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/render_mecanica.py\", line 41, in <module>\n    main()\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/rende"
+     ]
+    },
+    {
+     "vuelta": 2,
+     "puntaje": 50,
+     "mecanica": 9,
+     "defectos": [
+      "Uso de recortes de rostros en lugar de videos dinámicos",
+      "Falta de dinamismo y transiciones potentes en los cambios de marcador"
+     ]
+    },
+    {
+     "vuelta": 3,
+     "fabrica": [
+      "la fábrica no la pudo producir: be-futbol-quiz/produccion/mecanicas/club_duel_count.py\", line 127, in render\n    return K.grabar(g, carpeta, dur, cuadro, eventos)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/mecanicas/kit.py\", line 174, in grabar\n    im = cuadro(f / FPS)\n         ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/mecanicas/club_duel_count.py\", line 98, in cuadro\n    curr_score_a = it[\"total_a\"]\n                   ~~^^^^^^^^^^^\nKeyError: 'total_a'\n"
+     ]
+    },
+    {
+     "vuelta": 4,
+     "fabrica": [
+      "la fábrica no la pudo producir: be-futbol-quiz/produccion/mecanicas/club_duel_count.py\", line 119, in render\n    return K.grabar(g, carpeta, dur, cuadro, eventos)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/mecanicas/kit.py\", line 174, in grabar\n    im = cuadro(f / FPS)\n         ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/mecanicas/club_duel_count.py\", line 94, in cuadro\n    curr_score_a = it[\"total_a\"]\n                   ~~^^^^^^^^^^^\nKeyError: 'total_a'\n"
+     ]
+    }
+   ],
+   "resultado": "propuesta para el CEO: CLUB DUEL COUNTER (50/100), no llegó a la vara de 70",
+   "spec": "club_duel_count",
+   "cola": "hecha"
   }
  ],
- "ultima_corrida": "2026-12-20"
+ "ultima_corrida": "2026-12-21"
 }
