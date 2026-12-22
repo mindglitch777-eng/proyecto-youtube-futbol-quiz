@@ -90,6 +90,13 @@
    "tipo": "ARQUITECTO",
    "que": "Mecánica nueva vista por el arquitecto en un viral de 8,077,146 vistas (familia meme): sillas_neumaticas_meme. Cómo es: 00:00-00:02: Haaland salta y desinfla/revienta su silla cilíndrica al caer. 00:03-00:04: Haaland reacciona con enojo al quedar abajo. 00:05-00:10: De la rabia, desinfla los cilindros de Yamal y Mbappé para empujarlos hacia abajo. 00:11-00:15: Haaland infla su propia silla neumática para volver a la cima y celebrar victorioso. · Qué construir: Un renderizador de animación 2D/3D basado en físicas y estados de personajes que gestione: 1) Avatares articulados de futbolistas (Haaland, Mbappé, Yamal) con cambio de expresiones faciales (neutral, enojado, victorioso). 2) Mecánica de cilindros/sillas neumáticas que se desinflan/inflan con rebote visual. 3) Interacciones de empuje entre personajes y ajuste dinámico de cámara vertical. · Por qué pega: El formato utiliza narrativa cómica visual directa y rivalidad de superestrellas sin necesidad de texto. Presenta un gancho fuerte en los primeros 2 segundos con movimiento físico exagerado, tensión por venganza y una resolución satisfactoria que fomenta alta retención y compartibilidad.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
    "referencia": "https://www.youtube.com/watch?v=w9Ugt5lDxHs"
+  },
+  {
+   "id": "arquitecto_iJab4DvTQq8",
+   "prioridad": 2,
+   "tipo": "ARQUITECTO",
+   "que": "Mecánica nueva vista por el arquitecto en un viral de 2,217,595 vistas (familia dress): dressing_transformation_story. Cómo es: 0-3s: Ronaldo y Speed/Neymar aparecen en estado cómico 'pobre' pidiendo ayuda con marcador/timer. 3-8s: Pasan atuendos a toda velocidad por la pantalla para encajar la vestimenta correcta a tiempo. 8-11s: Transformación final deslumbrante con baile de victoria, reacciones cómicas y efectos de sonido de meme. · Qué construir: Renderer multicapa (cabeza del jugador + cuerpo base con ropa cambiante + accesorios) que permita animación de estados (pobre -> transformado), sincronizado con cinta de selección de outfit y SFX de acierto/error. · Por qué pega: El formato de transformación progresiva con humor (pobre a rico) genera retención inmediata (gancho narrativo) combinado con la tensión de encajar la prenda correcta de sus ídolos.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
+   "referencia": "https://www.youtube.com/watch?v=iJab4DvTQq8"
   }
  ]
 }
