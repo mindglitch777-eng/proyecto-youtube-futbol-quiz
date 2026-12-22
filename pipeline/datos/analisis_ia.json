@@ -1,31 +1,31 @@
 {
- "fecha": "2026-12-21",
- "autor": "Gerente Gemini (semanal, sin Claude)",
+ "fecha": "2026-12-22",
+ "autor": "Parte automático (sin IA) · hallazgos del último turno del agente",
  "veredicto": {
-  "color": "amber",
-  "titulo": "Faltan vistas para los 10M",
-  "frase": "Tenemos 3.150.245 vistas en los últimos 90 días, lo que representa un 32% del objetivo. El ritmo actual es de 75.994 vistas por día, pero necesitamos 162.986 diarias para llegar antes del 1 de febrero."
+  "color": "red",
+  "titulo": "2090 de 1.000 suscriptores ✅ · 63 K vistas por día y +47.9 suscriptores por día (promedio de 3 días)",
+  "frase": "Algo necesita atención: el Ingeniero no anotó su turno de hoy en la bitácora (¿corrió? ¿pudo guardar?); Alarma abierta: #71 ALERTA del sistema: hay algo que revisar"
  },
  "numeros_clave": [
   {
    "label": "Suscriptores",
-   "valor": "2080 / 1.000",
+   "valor": "2090 / 1.000",
    "nota": "faltan 0"
   },
   {
    "label": "Vistas del canal por día",
-   "valor": "72 K",
+   "valor": "63 K",
    "nota": "promedio de 3 días"
   },
   {
    "label": "Videos de 10 K por día",
-   "valor": "2,86",
+   "valor": "2,43",
    "nota": "meta 3"
   },
   {
    "label": "Vistas de Shorts 90 días",
-   "valor": "3,15 M",
-   "nota": "13.1 semanas a 10 M"
+   "valor": "3,18 M",
+   "nota": "14.3 semanas a 10 M"
   }
  ],
  "hallazgos": [
