@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-22 14:34",
+ "fecha": "2026-12-22 14:57",
  "tareas": [
   {
    "id": "ceo_mecanicas_3011",
@@ -51,13 +51,6 @@
    "que": "Construir nuestra versión del formato ganador detectado en la investigación: Player Choice Battery Race (ruleta o carril donde el espectador debe pausar para que una superestrella como Ronaldo elija la batería dorada antes de la meta)."
   },
   {
-   "id": "arquitecto_iJab4DvTQq8",
-   "prioridad": 2,
-   "tipo": "ARQUITECTO",
-   "que": "Mecánica nueva vista por el arquitecto en un viral de 2,217,595 vistas (familia dress): dressing_transformation_story. Cómo es: 0-3s: Ronaldo y Speed/Neymar aparecen en estado cómico 'pobre' pidiendo ayuda con marcador/timer. 3-8s: Pasan atuendos a toda velocidad por la pantalla para encajar la vestimenta correcta a tiempo. 8-11s: Transformación final deslumbrante con baile de victoria, reacciones cómicas y efectos de sonido de meme. · Qué construir: Renderer multicapa (cabeza del jugador + cuerpo base con ropa cambiante + accesorios) que permita animación de estados (pobre -> transformado), sincronizado con cinta de selección de outfit y SFX de acierto/error. · Por qué pega: El formato de transformación progresiva con humor (pobre a rico) genera retención inmediata (gancho narrativo) combinado con la tensión de encajar la prenda correcta de sus ídolos.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
-   "referencia": "https://www.youtube.com/watch?v=iJab4DvTQq8"
-  },
-  {
    "id": "recambio-2026-12-22",
    "prioridad": 3,
    "tipo": "RECAMBIO",
@@ -69,6 +62,13 @@
     "balon",
     "split"
    ]
+  },
+  {
+   "id": "arquitecto_iJab4DvTQq8",
+   "prioridad": 2,
+   "tipo": "ARQUITECTO",
+   "que": "Mecánica nueva vista por el arquitecto en un viral de 2,217,595 vistas (familia dress): dressing_transformation_story. Cómo es: 0-3s: Ronaldo y Speed/Neymar aparecen en estado cómico 'pobre' pidiendo ayuda con marcador/timer. 3-8s: Pasan atuendos a toda velocidad por la pantalla para encajar la vestimenta correcta a tiempo. 8-11s: Transformación final deslumbrante con baile de victoria, reacciones cómicas y efectos de sonido de meme. · Qué construir: Renderer multicapa (cabeza del jugador + cuerpo base con ropa cambiante + accesorios) que permita animación de estados (pobre -> transformado), sincronizado con cinta de selección de outfit y SFX de acierto/error. · Por qué pega: El formato de transformación progresiva con humor (pobre a rico) genera retención inmediata (gancho narrativo) combinado con la tensión de encajar la prenda correcta de sus ídolos.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
+   "referencia": "https://www.youtube.com/watch?v=iJab4DvTQq8"
   },
   {
    "id": "arquitecto_IGbNZFkO48U",
