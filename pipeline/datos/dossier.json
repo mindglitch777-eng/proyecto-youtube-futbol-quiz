@@ -2,24 +2,24 @@
  "fecha": "2026-12-22",
  "canales_seguidos": 80,
  "canales_nuevos": 24,
- "revisados": 225,
- "fuera_de_serie": 586,
+ "revisados": 182,
+ "fuera_de_serie": 460,
  "interacciones": {
   "ninguna": {
-   "videos": 84,
-   "mediana": 1894792
+   "videos": 93,
+   "mediana": 1814280
   },
   "comentar": {
-   "videos": 45,
-   "mediana": 1565550
+   "videos": 46,
+   "mediana": 1571575
   },
   "elegir": {
-   "videos": 15,
-   "mediana": 3093253
+   "videos": 16,
+   "mediana": 3053979
   },
   "pausar": {
-   "videos": 14,
-   "mediana": 2631103
+   "videos": 15,
+   "mediana": 2355825
   },
   "adivinar": {
    "videos": 10,
@@ -280,6 +280,28 @@
    "idea_para_nosotros": "Hacer un quiz de ritmo rápido donde una superestrella seleccionada pasa por filtros distorsionados en bucle y el usuario debe pausar justo en el fotograma 100% real."
   },
   {
+   "id": "ml0IVvJcyeU",
+   "canal": "FaceMystro",
+   "subs": 2740,
+   "nuevo": true,
+   "vistas": 849729,
+   "ratio": 78.3,
+   "puntaje": 47.34,
+   "nombre_formato": "Outfit Choice Challenge",
+   "mecanica": "Aparecen dos futbolistas y se intercalan 4 conjuntos de ropa diferentes arriba de ellos de forma secuencial. El espectador debe pausar el video para elegir qué outfit le queda mejor a cada uno.",
+   "primer_segundo": "Se ve a Lamine Yamal y Cristiano Ronaldo sin ropa, y arriba flotando las opciones de un overol de mezclilla numeradas con romanos (I, II, III, IV).",
+   "por_que_engancha": "Combina la curiosidad estética con el juego de parar en el momento exacto para armar un outfit.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Lamine Yamal",
+    "Cristiano Ronaldo"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer un desafío de 'Vestir a tu ídolo para la alfombra roja' usando recortes dinámicos y agregando un contador rápido de la ruleta de ropa."
+  },
+  {
    "id": "JOqYjJ5dLII",
    "canal": "IQ Chellenge ",
    "subs": 1610,
@@ -344,100 +366,78 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer una carrera de 8 segundos donde los usuarios deban pausar justo cuando la cinta elija qué superestrella gana el Balón de Oro y cuál recibe una broma."
-  },
-  {
-   "id": "yV8sqPCSMAA",
-   "canal": "Vfx__priya",
-   "subs": 123000,
-   "nuevo": true,
-   "vistas": 11948840,
-   "ratio": 872.2,
-   "puntaje": 44.11,
-   "nombre_formato": "Item Glow Up Transformation",
-   "mecanica": "Objetos caen desde arriba hacia dos futbolistas y transforman su cuerpo en cada etapa (de sucios a limpios, de gordos a musculosos). El video muestra la evolución visual simultánea de ambos hasta el aspecto final con accesorios.",
-   "primer_segundo": "Se ve a Cristiano Ronaldo y Lamine Yamal sucios de barro mientras caen pastillas de jabón sobre sus cabezas.",
-   "por_que_engancha": "La satisfacción visual progresiva de ver transformaciones físicas extremas y cómicas mediante animación de objetos.",
-   "interaccion": "comentar",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Lamine Yamal"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 3,
-   "idea_para_nosotros": "Hacer caer objetos en movimiento rápido sobre dos superestrellas y pedir al usuario pausar en el milisegundo exacto donde el objeto perfecto completa el 'glow up' del jugador."
   }
  ],
  "sin_analizar": [
   {
-   "id": "fcS-2OHW-Mc",
-   "canal": "Manish Maitrey",
-   "vistas": 1025805,
-   "ratio": 618.0,
-   "titulo": "ronaldinho skills #ronaldinho #brasil#barcelona #football #trending#shorts #viral"
-  },
-  {
-   "id": "vX9XX5a4HM4",
-   "canal": "Nova5X",
-   "vistas": 2399161,
-   "ratio": 80.0,
-   "titulo": "CR7 vs Lamine Yamal Jersey Challenge ⚡👕 #shorts"
-  },
-  {
-   "id": "nKvxnCAY8Vk",
-   "canal": "Bro Did It Again ",
-   "vistas": 784833,
-   "ratio": 390.7,
-   "titulo": "#squidgame #spiderman #relatable #relatable #funny #shorts #reels #animation #kids"
-  },
-  {
    "id": "dFRppPL7Jo0",
    "canal": "Hidden Capital",
-   "vistas": 438490,
-   "ratio": 114.3,
+   "vistas": 440501,
+   "ratio": 106.0,
    "titulo": "Troleo Épico En El Yate: Lamine Trolea A Nico Williams Para Que Se Tire Al Mar #shorts #broma"
-  },
-  {
-   "id": "soyeOm1WW3Q",
-   "canal": "Hidden Capital",
-   "vistas": 363869,
-   "ratio": 94.8,
-   "titulo": "Bromazo Que Acaba Fatal En El Barça: Pedri Y Lamine Llenan Una Toalla De Espuma Y Le Cae A Flick"
   },
   {
    "id": "LwV_YCyj-dI",
    "canal": "Billionaire Battle",
-   "vistas": 2214558,
-   "ratio": 52.4,
+   "vistas": 2241075,
+   "ratio": 53.0,
    "titulo": "Messi vs Ronaldo vs Neymar vs Mbappe  Who Has the Best Goal Celebration?"
   },
   {
-   "id": "ikNEpTQuPss",
-   "canal": "SvancFC",
-   "vistas": 4859247,
-   "ratio": 131.4,
-   "titulo": "Why Are Arda Güler Memes So Wild?! 😭😱"
+   "id": "9YyMzQKuROk",
+   "canal": "Vfx__priya",
+   "vistas": 5316402,
+   "ratio": 38.2,
+   "titulo": "Ronaldo vs Lamine Yamal winer will? #viral #dressupchallenge"
   },
   {
-   "id": "ml0IVvJcyeU",
-   "canal": "FaceMystro",
-   "vistas": 766351,
-   "ratio": 70.6,
-   "titulo": "Ronaldo vs Lamine Yamal 🔥 4 Outfit Challenge! 😱⚽ #shorts #viral"
+   "id": "zFtURpPq0gY",
+   "canal": "DSJ",
+   "vistas": 3009703,
+   "ratio": 128.7,
+   "titulo": "Hit the football…⚽️🎯 #footballshorts #football #soccer #footballchallenge #challenge #shorts"
   },
   {
-   "id": "kN3hIkU200s",
-   "canal": "Bro Did It Again ",
-   "vistas": 556432,
-   "ratio": 277.0,
-   "titulo": "#funny #shorts #reels #relatable #roblox #duet #comedy #football #challenge"
+   "id": "tiIqH2MWPws",
+   "canal": "Roge_YT 🎄",
+   "vistas": 2362633,
+   "ratio": 88.8,
+   "titulo": "Mi amigo cuando se encuentra unos perros... 🐶🐶🐶 #memes #funny #perros #xd"
   },
   {
-   "id": "K8qNO36BAw8",
-   "canal": "IHJ Sports ",
-   "vistas": 862871,
-   "ratio": 221.1,
-   "titulo": "Funniest Cucurella Disrespect Moments 😂💀 #funny  #football"
+   "id": "fXLoFuDTXVA",
+   "canal": "TIFOO",
+   "vistas": 2309207,
+   "ratio": 83.2,
+   "titulo": "Yamal, Mbappé, Hakimi & Neymar Only ONE Played for 3 of These Clubs! 🤯⚽ #shorts"
+  },
+  {
+   "id": "sAvfDTcX0M8",
+   "canal": "Ronofx7",
+   "vistas": 1307323,
+   "ratio": 32.8,
+   "titulo": "India Top Scorers 💀🇮🇳🔥 || #shorts #football #indianfootball"
+  },
+  {
+   "id": "3BVojy36z6I",
+   "canal": "Roshi Yaps",
+   "vistas": 5484459,
+   "ratio": 23.5,
+   "titulo": "HALA MADRID 🔥🐐 Ronaldo, Neymar, Mbappé, Haaland, Bellingham, Arda Güler, Raphinha & Celine Dept"
+  },
+  {
+   "id": "za7huIupajI",
+   "canal": "MRAX USA ",
+   "vistas": 1661712,
+   "ratio": 81.9,
+   "titulo": "Should Ronaldo give up?#ronaldo #messi#freefire"
+  },
+  {
+   "id": "DqYDUabTIr0",
+   "canal": "Yizzy Ftbl",
+   "vistas": 25069890,
+   "ratio": 38.4,
+   "titulo": "Hala Madrid ft. Neymar, Bellingham, Haaland, Güler, Celine Dept, Ronaldo, Raphinha & Mbappé!"
   }
  ]
 }
