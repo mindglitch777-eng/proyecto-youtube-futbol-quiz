@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-22 22:32",
+ "fecha": "2026-12-23 00:41",
  "tareas": [
   {
    "id": "ceo_mecanicas_3011",
@@ -51,15 +51,16 @@
    "que": "Construir nuestra versión del formato ganador detectado en la investigación: Player Choice Battery Race (ruleta o carril donde el espectador debe pausar para que una superestrella como Ronaldo elija la batería dorada antes de la meta)."
   },
   {
-   "id": "recambio-2026-12-22",
+   "id": "recambio-2026-12-23",
    "prioridad": 3,
    "tipo": "RECAMBIO",
-   "que": "Hay 1 formatos fuertes en rotación (celebridad) y se cansan balon, split. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
+   "que": "Hay 1 formatos fuertes en rotación (celebridad) y se cansan balon, escape, split. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
    "fuertes": [
     "celebridad"
    ],
    "cansados": [
     "balon",
+    "escape",
     "split"
    ]
   },
