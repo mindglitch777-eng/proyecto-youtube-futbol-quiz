@@ -1,25 +1,25 @@
 {
- "fecha": "2026-12-22",
+ "fecha": "2026-12-23",
  "canales_seguidos": 80,
- "canales_nuevos": 24,
- "revisados": 182,
- "fuera_de_serie": 460,
+ "canales_nuevos": 27,
+ "revisados": 225,
+ "fuera_de_serie": 604,
  "interacciones": {
   "ninguna": {
-   "videos": 93,
-   "mediana": 1814280
+   "videos": 94,
+   "mediana": 1799329
   },
   "comentar": {
-   "videos": 46,
-   "mediana": 1571575
+   "videos": 44,
+   "mediana": 1594472
+  },
+  "pausar": {
+   "videos": 16,
+   "mediana": 2349644
   },
   "elegir": {
    "videos": 16,
    "mediana": 3053979
-  },
-  "pausar": {
-   "videos": 15,
-   "mediana": 2355825
   },
   "adivinar": {
    "videos": 10,
@@ -97,6 +97,31 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer un quiz rápido donde el usuario deba pausar para elegir al ganador de un cara a cara clásico entre Ronaldo y Messi según estadísticas o récords."
+  },
+  {
+   "id": "D6SSZ0fiFV8",
+   "canal": "Barely History",
+   "subs": 3600,
+   "nuevo": true,
+   "vistas": 1592184,
+   "ratio": 371.7,
+   "puntaje": 64.25,
+   "nombre_formato": "Messi vs Ronaldo Face Off",
+   "mecanica": "Un pueblo entero tiene caras de Messi hasta que aparece Cristiano Ronaldo para disparar un cañón y cambiar las caras. Al final se descubre que la cabra sigue siendo Messi.",
+   "primer_segundo": "Un personaje con la cara de Messi impreso y un número 10 en el pecho frente a una casa, con el texto 'In this town, everyone is Messi.'",
+   "por_que_engancha": "Genera tensión cómica al ver saturado todo con una misma figura icónica y luego romper el patrón con su máximo rival.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Messi",
+    "Ronaldo",
+    "Haaland",
+    "Mbappé",
+    "Neymar"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer un minijuego donde el usuario tenga que pausar justo cuando la ruleta de caras cambia entre Messi y Ronaldo para salvar el vecindario."
   },
   {
    "id": "oBgIx8xuT1U",
@@ -344,100 +369,78 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer girar camisetas de leyendas como Messi y CR7 alrededor de una silueta vacía y pedir al usuario que pause justo cuando coincida con la correcta."
-  },
-  {
-   "id": "FnY4QPlAqNo",
-   "canal": "Blobby Rush",
-   "subs": 1200,
-   "nuevo": true,
-   "vistas": 2355825,
-   "ratio": 72.1,
-   "puntaje": 46.45,
-   "nombre_formato": "Kiss or Save Run",
-   "mecanica": "Tres personajes avanzan acostados por una pista y deben elegir puertas o ítems para juntarse con parejas o evitar obstáculos. En cada nivel se cruzan con personajes animados o cómicos y se reordenan según sus elecciones.",
-   "primer_segundo": "Se ve a Messi, Spider-Man y Ronaldo acostados en una pista celeste en el cielo, con avatares de emojis y personajes al fondo.",
-   "por_que_engancha": "Genera curiosidad inmediata por ver quién se queda con quién y estimula el hábito de pausar para controlar el resultado.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Messi",
-    "Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer una carrera de 8 segundos donde los usuarios deban pausar justo cuando la cinta elija qué superestrella gana el Balón de Oro y cuál recibe una broma."
   }
  ],
  "sin_analizar": [
   {
-   "id": "dFRppPL7Jo0",
-   "canal": "Hidden Capital",
-   "vistas": 440501,
-   "ratio": 106.0,
-   "titulo": "Troleo Épico En El Yate: Lamine Trolea A Nico Williams Para Que Se Tire Al Mar #shorts #broma"
+   "id": "ytHrcdXs4oI",
+   "canal": "𝐀𝐌𝐀𝐃𝐟𝐭𝐛𝐥",
+   "vistas": 2114560,
+   "ratio": 669.9,
+   "titulo": "Real Madrid cooked Arsenal😮‍💨🔥 #realmadrid #arsenal #cooked #football #championsleague #shorts"
   },
   {
-   "id": "LwV_YCyj-dI",
-   "canal": "Billionaire Battle",
-   "vistas": 2241075,
-   "ratio": 53.0,
-   "titulo": "Messi vs Ronaldo vs Neymar vs Mbappe  Who Has the Best Goal Celebration?"
+   "id": "wdOCfsAVptY",
+   "canal": "JD Remix AI",
+   "vistas": 874830,
+   "ratio": 902.8,
+   "titulo": "Mbappé, Haaland & Yamal Eat Like Gentlemen! #mbappe #haaland #yamal #funny #shorts"
+  },
+  {
+   "id": "_qR0kW0l-lQ",
+   "canal": "Chroniclestier",
+   "vistas": 4931629,
+   "ratio": 90.2,
+   "titulo": "Michael Jackson X Mike Tyson X Cristiano Ronaldo X Lionel Messi in 2026! 👑🔥 #messi #football #edit"
   },
   {
    "id": "9YyMzQKuROk",
    "canal": "Vfx__priya",
-   "vistas": 5316402,
-   "ratio": 38.2,
+   "vistas": 12165336,
+   "ratio": 69.8,
    "titulo": "Ronaldo vs Lamine Yamal winer will? #viral #dressupchallenge"
   },
   {
-   "id": "zFtURpPq0gY",
-   "canal": "DSJ",
-   "vistas": 3009703,
-   "ratio": 128.7,
-   "titulo": "Hit the football…⚽️🎯 #footballshorts #football #soccer #footballchallenge #challenge #shorts"
+   "id": "ciAmTDUlCTU",
+   "canal": "Fpl Casual",
+   "vistas": 685341,
+   "ratio": 465.6,
+   "titulo": "Football Funny Xmas Presents 🎁 #football #footballmemes #xmasgiftideas #footballplayer l"
   },
   {
-   "id": "tiIqH2MWPws",
-   "canal": "Roge_YT 🎄",
-   "vistas": 2362633,
-   "ratio": 88.8,
-   "titulo": "Mi amigo cuando se encuentra unos perros... 🐶🐶🐶 #memes #funny #perros #xd"
+   "id": "CnIgiDjxyGo",
+   "canal": "Fpl Casual",
+   "vistas": 599657,
+   "ratio": 407.4,
+   "titulo": "Man Utd January Transfer Plan #football #footballmemes #manutd #footballplayer #footballfunny"
   },
   {
-   "id": "fXLoFuDTXVA",
-   "canal": "TIFOO",
-   "vistas": 2309207,
-   "ratio": 83.2,
-   "titulo": "Yamal, Mbappé, Hakimi & Neymar Only ONE Played for 3 of These Clubs! 🤯⚽ #shorts"
+   "id": "eNZ5Ze5a708",
+   "canal": "KixzyShortz",
+   "vistas": 2753354,
+   "ratio": 61.9,
+   "titulo": "Rakai And Ray Was Caught Looking At Ice Spice😭"
   },
   {
-   "id": "sAvfDTcX0M8",
-   "canal": "Ronofx7",
-   "vistas": 1307323,
-   "ratio": 32.8,
-   "titulo": "India Top Scorers 💀🇮🇳🔥 || #shorts #football #indianfootball"
+   "id": "k4UeB3J2oD0",
+   "canal": "Fpl Casual",
+   "vistas": 559803,
+   "ratio": 380.3,
+   "titulo": "Haaland Choose Madrid Or Barca? #football #footballmemes #barcelona #realmadrid #footballfunny"
   },
   {
-   "id": "3BVojy36z6I",
-   "canal": "Roshi Yaps",
-   "vistas": 5484459,
-   "ratio": 23.5,
-   "titulo": "HALA MADRID 🔥🐐 Ronaldo, Neymar, Mbappé, Haaland, Bellingham, Arda Güler, Raphinha & Celine Dept"
+   "id": "_OhYVU1J7mM",
+   "canal": "Chroniclestier",
+   "vistas": 3117340,
+   "ratio": 57.0,
+   "titulo": "Cristiano Ronaldo X JR X Michael Jackson X Diego Maradona 🤯🔥 #ronaldo #maradona"
   },
   {
-   "id": "za7huIupajI",
-   "canal": "MRAX USA ",
-   "vistas": 1661712,
-   "ratio": 81.9,
-   "titulo": "Should Ronaldo give up?#ronaldo #messi#freefire"
-  },
-  {
-   "id": "DqYDUabTIr0",
-   "canal": "Yizzy Ftbl",
-   "vistas": 25069890,
-   "ratio": 38.4,
-   "titulo": "Hala Madrid ft. Neymar, Bellingham, Haaland, Güler, Celine Dept, Ronaldo, Raphinha & Mbappé!"
+   "id": "dFRppPL7Jo0",
+   "canal": "Hidden Capital",
+   "vistas": 447938,
+   "ratio": 99.7,
+   "titulo": "Troleo Épico En El Yate: Lamine Trolea A Nico Williams Para Que Se Tire Al Mar #shorts #broma"
   }
  ]
 }
