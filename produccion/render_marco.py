@@ -72,7 +72,7 @@ def guion_nuevo(semilla=None, usados=None):
         if rnd.random() < 0.65:
             señ[rnd.randrange(n)] = rnd.choice(B.CELEBRIDADES)
         g = {"a": a, "b": b, "señuelos": señ, "marco": rnd.choice(list(MARCOS)),
-             "estadio": rnd.randrange(16), "t_señuelo": round(rnd.uniform(1.25, 1.55), 2), "bpm": rnd.choice([110, 118, 124]),
+             "estadio": rnd.choice([0, 6]), "t_señuelo": round(rnd.uniform(1.25, 1.55), 2), "bpm": rnd.choice([110, 118, 124]),
              "semilla": rnd.randrange(10 ** 6)}
         firma = "|".join([a, b, ",".join(señ), g["marco"]])
         if firma not in usados:

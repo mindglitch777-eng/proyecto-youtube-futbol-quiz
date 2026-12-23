@@ -23,7 +23,7 @@ ROOT = B.ROOT
 W, H, FPS = B.W, B.H, B.FPS
 USADOS = ROOT / "guiones/fitcelebs_usados.json"
 FONDOS = ROOT / "assets/fondos"
-ESTADIOS_LIMPIOS = [0, 1, 5, 6, 10]                 # los demás estadios tienen marca de agua de bancos de fotos
+ESTADIOS_LIMPIOS = [0, 6]                           # los demás estadios tienen marca de agua (ver FONDOS_LIMPIOS en fabrica.py)
 
 ESTRELLAS = ["cristiano_ronaldo", "lionel_messi", "lamine_yamal", "neymar"] * 2 + ["erling_haaland", "jude_bellingham"]   # sin Mbappé (0,32x)
 OTROS_CRACKS = ["cristiano_ronaldo", "lionel_messi", "lamine_yamal", "neymar", "erling_haaland", "jude_bellingham"]

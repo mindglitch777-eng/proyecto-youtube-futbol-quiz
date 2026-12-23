@@ -22,7 +22,7 @@ ROOT = B.ROOT
 W, H, FPS = B.W, B.H, B.FPS
 USADOS = ROOT / "guiones/quienpara_usados.json"
 FONDOS = ROOT / "assets/fondos"
-ESTADIOS_LIMPIOS = [0, 1, 5, 6, 10]                 # los demás estadios tienen marca de agua de bancos de fotos
+ESTADIOS_LIMPIOS = [0, 6]                           # los demás estadios tienen marca de agua (ver FONDOS_LIMPIOS en fabrica.py)
 
 ESTRELLAS = ["cristiano_ronaldo", "lionel_messi", "lamine_yamal", "neymar", "erling_haaland"]
 ARQUEROS = {"alisson_becker": ["alisson_becker_0", "alisson_becker_1", "alisson_becker_2", "alisson_becker_3"],
