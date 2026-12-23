@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-23 14:13",
+ "fecha": "2026-12-23 14:52",
  "tareas": [
   {
    "id": "ceo_mecanicas_3011",
@@ -51,13 +51,6 @@
    "que": "Construir nuestra versión del formato ganador detectado en la investigación: Player Choice Battery Race (ruleta o carril donde el espectador debe pausar para que una superestrella como Ronaldo elija la batería dorada antes de la meta)."
   },
   {
-   "id": "arquitecto_mnwJy-Tlyr8",
-   "prioridad": 2,
-   "tipo": "ARQUITECTO",
-   "que": "Mecánica nueva vista por el arquitecto en un viral de 9,476,482 vistas (familia otros): candy_pull_mystery. Cómo es: Second 0-3: Cutouts of Ronaldo and Messi stand behind mystery boxes with funny facial expressions. Second 3-6: Ronaldo pulls a long elastic candy string out of his box, revealing a giant sweet reward while his head cutout switches to a shocked face. Second 6-9: Messi pulls his string to reveal a surprise giant candy item, leading to a comedic head reaction. · Qué construir: Vector mystery box graphics, elastic bezier string drawing engine attached to cutout hands/heads, animated item reveal sprites, dynamic pull physics, and stretching sound FX. · Por qué pega: Combines the viral visual curiosity of mystery box string-pulling with high-profile football superstars, expressive facial cutouts, and satisfying physics animations.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
-   "referencia": "https://www.youtube.com/watch?v=mnwJy-Tlyr8"
-  },
-  {
    "id": "recambio-2026-12-23",
    "prioridad": 3,
    "tipo": "RECAMBIO",
@@ -70,6 +63,13 @@
     "escape",
     "split"
    ]
+  },
+  {
+   "id": "arquitecto_mnwJy-Tlyr8",
+   "prioridad": 2,
+   "tipo": "ARQUITECTO",
+   "que": "Mecánica nueva vista por el arquitecto en un viral de 9,476,482 vistas (familia otros): candy_pull_mystery. Cómo es: Second 0-3: Cutouts of Ronaldo and Messi stand behind mystery boxes with funny facial expressions. Second 3-6: Ronaldo pulls a long elastic candy string out of his box, revealing a giant sweet reward while his head cutout switches to a shocked face. Second 6-9: Messi pulls his string to reveal a surprise giant candy item, leading to a comedic head reaction. · Qué construir: Vector mystery box graphics, elastic bezier string drawing engine attached to cutout hands/heads, animated item reveal sprites, dynamic pull physics, and stretching sound FX. · Por qué pega: Combines the viral visual curiosity of mystery box string-pulling with high-profile football superstars, expressive facial cutouts, and satisfying physics animations.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
+   "referencia": "https://www.youtube.com/watch?v=mnwJy-Tlyr8"
   },
   {
    "id": "arquitecto_iJab4DvTQq8",
