@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-24",
+ "inicio": "2026-12-25",
  "grilla": [
   "14:00 cinta",
   "16:30 cabezas",
@@ -12,11 +12,10 @@
   "cabezas",
   "cinta",
   "slot",
-  "escape",
   "split",
   "celebridad",
-  "glowup",
-  "marco"
+  "fitcelebs",
+  "quienpara"
  ],
  "podadas": {
   "find": {
@@ -54,21 +53,26 @@
    "rinde": "prueba de 3: 1,246, 1,731, 1,603 vs canal 5,093",
    "videos": 3,
    "prueba": true
+  },
+  "escape": {
+   "fecha": "2026-12-23",
+   "rinde": "últimos 3: 2,074, 1,551, 2,636 vs canal 5,099",
+   "videos": 19
   }
  },
  "promovidas": {},
  "puntaje": {
   "goles": 84.8,
-  "cinta": 249.7,
-  "rueda": 316.3,
-  "split": 142.3,
+  "cinta": 250.3,
+  "rueda": 336.3,
+  "split": 145.8,
+  "cabezas": 298.8,
   "stop": 463.8,
-  "cabezas": 299.6,
-  "slot": 174.1,
+  "slot": 188.1,
   "dress": 271.5,
-  "escape": 178.9,
+  "escape": 174.8,
   "fitall": 152.5,
-  "celebridad": 261.4,
+  "celebridad": 230.8,
   "favorito": 136.2,
   "balon": 152.6,
   "circulo": 112.1,
@@ -81,36 +85,36 @@
  "motor": "cerebro",
  "slots": [
   {
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-25",
    "hora": "14:00",
    "tipo": "cinta",
    "serie_titulo": "Find Messi's real body 🛑🔥 Haaland or Ronaldo? #messi #haaland #ronaldo"
   },
   {
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-25",
    "hora": "16:30",
    "tipo": "cabezas",
    "serie_titulo": "This is almost impossible! Fit Neymar 🎯⚽ #neymar #messi #ronaldo"
   },
   {
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-25",
    "hora": "18:30",
    "tipo": "split"
   },
   {
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-25",
    "hora": "20:00",
-   "tipo": "glowup"
+   "tipo": "fitcelebs"
   },
   {
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-25",
    "hora": "21:30",
    "tipo": "celebridad"
   },
   {
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-25",
    "hora": "23:30",
-   "tipo": "marco"
+   "tipo": "celebridad"
   }
  ]
 }
