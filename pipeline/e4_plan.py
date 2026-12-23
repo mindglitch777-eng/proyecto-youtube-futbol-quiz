@@ -62,7 +62,7 @@ VARIANTES = {"cinta", "piernas", "slot"}
 FAMILIAS = {"rueda": "WHEEL", "piernas": "WHEEL", "cinta": "WHEEL",
             "cabezas": "CABEZAS", "slot": "CABEZAS", "fitall": "CABEZAS",
             "favorito": "ELEGI", "circulo": "ELEGI",
-            "balon": "MOMENTO", "siuu": "MOMENTO", "penal": "MOMENTO", "vs": "DUELO", "dress": "MOMENTO", "escape": "ESCAPE", "cano": "SKILL", "goles": "STATS", "split": "SPLIT", "dressing": "DRESSING", "vasos": "VASOS", "celebridad": "WHEEL", "glowup": "GLOWUP", "marco": "CABEZAS"}
+            "balon": "MOMENTO", "siuu": "MOMENTO", "penal": "MOMENTO", "vs": "DUELO", "dress": "MOMENTO", "escape": "ESCAPE", "cano": "SKILL", "goles": "STATS", "split": "SPLIT", "dressing": "DRESSING", "vasos": "VASOS", "celebridad": "WHEEL", "glowup": "GLOWUP", "marco": "CABEZAS", "fitcelebs": "CABEZAS", "quienpara": "ELEGI"}
 MAX_FAMILIA_DIA = 2
 # 15/11 (auditoría B1 + CEO: "arranquemos ya"): SEMANA DE VOLUMEN 16-22/11 (16 y 17 con extras): 8 videos por día. Los 2 lugares extra van SOLO a familias que ya dieron
 # videos de 10 K (WHEEL, CABEZAS, ELEGÍ). Se compara contra la semana de 6 (videos de 10 K por día y vistas por día).
@@ -112,14 +112,16 @@ def podar():
     pts, _ = puntajes()
     rend = {v["id"]: v for v in cargar("rendimiento.json", {}).get("videos", [])}
     hoy = datetime.now(timezone.utc).date()
-    por, canal = {}, []
+    por, canal, por_hora, hora_de = {}, [], {}, {}
     for x in sorted(cargar("publicados.json", []), key=lambda x: x["fecha"]):
         r = rend.get(x.get("video_id"))
         if not r or r.get("horas", 0) < 48 or r.get("vistas_48h") is None or x.get("reemplazado"):
             continue
         por.setdefault(x["tipo"], []).append(r["vistas_48h"])
+        hora_de.setdefault(x["tipo"], []).append((x.get("hora") or "")[:5])
         if (hoy - date.fromisoformat(x["fecha"])).days <= 14:
             canal.append(r["vistas_48h"])
+            por_hora.setdefault((x.get("hora") or "")[:5], []).append((x["tipo"], r["vistas_48h"]))
     med = st.median(canal) if canal else None
     if not med:
         guardar("poda.json", poda); return poda, pts
@@ -130,6 +132,22 @@ def podar():
             continue
         xs = por.get(k, [])
         n_ = v.get("prueba_videos")                                            # 10/12 CEO: "si en tres videos no consigue lo que necesitamos se va afuera"
+        if n_ and len(xs) >= n_ and not v.get("prueba_superada") and v.get("comparar") == "hora":
+            # 23/12 CEO ("una prueba inteligente que no me saque vistas"): cada video se mide contra la mediana de SU hora en los
+            # últimos 14 días (sin contar este formato). Pasa si la mediana de esas proporciones llega a 1: no pierde vistas
+            # contra lo que suele ir en ese lugar. Si no llega, sale sola.
+            props = []
+            for a, h in zip(xs[:n_], hora_de.get(k, [])[:n_]):
+                ref = [b for t_, b in por_hora.get(h, []) if t_ != k]
+                props.append(a / (st.median(ref) if len(ref) >= 3 else med))
+            pm = st.median(props)
+            txt = f"prueba de {n_} contra su hora: {', '.join(f'{a:,}' for a in xs[:n_])} = {pm:.2f}x"
+            if pm < 1 and k not in poda["podadas"]:
+                poda["podadas"][k] = dict(fecha=hoy.isoformat(), rinde=txt, videos=len(xs), prueba=True)
+                anotar(k, "afuera (prueba fallida)", txt)
+            elif pm >= 1:
+                poda.setdefault("pruebas_superadas", {})[k] = txt
+            continue
         if n_ and len(xs) >= n_ and not v.get("prueba_superada"):
             if st.median(xs[:n_]) < med and k not in poda["podadas"]:
                 poda["podadas"][k] = dict(fecha=hoy.isoformat(), rinde=f"prueba de {n_}: {', '.join(f'{a:,}' for a in xs[:n_])} vs canal {int(med):,}",
@@ -282,6 +300,8 @@ def main(inicio=None, dias=7):
             for t in ya + [t for t in fijos_dia if t not in ya]:               # B2: tope por familia (cuenta también los fijos del día)
                 fam_n[FAMILIAS.get(t, t)] = fam_n.get(FAMILIAS.get(t, t), 0) + 1
             del_dia |= {k for k in activas if fam_n.get(FAMILIAS.get(k, k), 0) >= MAX_FAMILIA_DIA}
+            grupos_hoy = {CONFIG["pruebas"].get(t, {}).get("grupo_dia") for t in ya} - {None}   # 23/12 CEO: "una plaza al día"
+            del_dia |= {k for k in activas if CONFIG["pruebas"].get(k, {}).get("grupo_dia") in grupos_hoy}
             flojos = {k for k in activas if FAMILIAS.get(k) not in VOLUMEN["familias"]} if tipo == "fuerte" else set()   # B1
             libres = [k for k in activas if k not in del_dia and k not in ola_fija
                       and not (k == "goles" and hora >= "23:00")                # 09/12: GOALS BY AGE nunca a la noche
@@ -290,6 +310,7 @@ def main(inicio=None, dias=7):
                    [k for k in libres if k not in flojos] or \
                    [k for k in libres if semana.get(k, 0) < tope[k]] or libres or \
                    [k for k in activas if k not in del_dia and k not in ola_fija] or activas   # 18/11: antes pasar un tope que repetir en el día
+            cand = [k for k in cand if CONFIG["pruebas"].get(k, {}).get("grupo_dia") not in grupos_hoy]   # el grupo nunca 2 veces en el día
             sin_goles = [k for k in cand if not (k == "goles" and hora >= "23:00")
                          and not (CONFIG["pruebas"][k].get("tope_duro") and semana.get(k, 0) >= tope[k])]
             cand = sin_goles or (["cabezas"] if "cabezas" in activas else cand)   # 09/12: los topes duros se respetan siempre; si no queda nada, HEAD FIT

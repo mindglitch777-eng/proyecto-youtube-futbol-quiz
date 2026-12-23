@@ -35,12 +35,12 @@ LOOKS = ["corona", "anteojos", "payaso", "cowboy", "cuernos", "aureola", "cadena
 DIAS = ["lun", "mar", "mie", "jue", "vie", "sab", "dom"]
 HORAS = {"stopA": "09:00", "find": "13:00", "look": "17:00", "noche": "21:00"}   # hora de Argentina
 FORMATO = {"stop": "STOP", "find": "FIND", "look": "¿CUÁL LOOK?", "cabeza": "CATCH THE RIGHT HEAD", "plinko": "PLINKO GOAT",
-           "hoyo": "BALL TO THE HOLE", "dress": "DRESS UP", "torre": "BALL TOWER", "rueda": "WHEEL STOP", "piernas": "LEGS WHEEL", "favorito": "STOP ON YOUR FAVORITE", "escape": "STOP TO ESCAPE", "goles": "GOALS BY AGE", "cinta": "CONVEYOR STOP", "vs": "VS STOP", "cano": "SKILL STOP", "anillos": "FACE SPIN", "split": "SPLIT FACE", "eras": "ERAS WHEEL", "dressing": "DRESSING CHALLENGE", "vasos": "TROPHY SHUFFLE", "glowup": "GLOW UP CHALLENGE", "marco": "PERFECT FIT PHOTO", "slot": "HEAD SLOT", "siuu": "SIUUU 67",
+           "hoyo": "BALL TO THE HOLE", "dress": "DRESS UP", "torre": "BALL TOWER", "rueda": "WHEEL STOP", "piernas": "LEGS WHEEL", "favorito": "STOP ON YOUR FAVORITE", "escape": "STOP TO ESCAPE", "goles": "GOALS BY AGE", "cinta": "CONVEYOR STOP", "vs": "VS STOP", "cano": "SKILL STOP", "anillos": "FACE SPIN", "split": "SPLIT FACE", "eras": "ERAS WHEEL", "dressing": "DRESSING CHALLENGE", "vasos": "TROPHY SHUFFLE", "glowup": "GLOW UP CHALLENGE", "marco": "PERFECT FIT PHOTO", "fitcelebs": "FIT ALL CELEBS", "quienpara": "WHO STOPS HIM", "slot": "HEAD SLOT", "siuu": "SIUUU 67",
            "penal": "PENALTY 100", "balon": "BALLON D'OR 100%", "cabezas": "HEAD FIT", "fitall": "FIT ALL", "pared": "WALL BALANCE",
            "circulo": "GOAT CIRCLE", "trayectoria": "GUESS BY CAREER", "tridente": "TRIDENT €150M",
            "q20fichaje": "HIDDEN TRANSFER", "q20costo": "WHO COST MORE", "q20balon": "BALLON D'OR PICKS"}
 SCRIPT = {"stop": "render_stop.py", "find": "render_find_v2.py", "look": "render_look.py", "cabeza": "render_cabeza.py",
-          "plinko": "render_plinko.py", "rueda": "render_rueda.py", "piernas": "render_piernas.py", "favorito": "render_favorito.py", "escape": "render_escape.py", "goles": "render_goles.py", "cinta": "render_cinta.py", "vs": "render_vs.py", "cano": "render_cano.py", "anillos": "render_anillos.py", "split": "render_split.py", "eras": "render_eras.py", "dressing": "render_dressing.py", "vasos": "render_vasos.py", "glowup": "render_glowup.py", "marco": "render_marco.py", "slot": "render_slot.py", "siuu": "render_siuu.py",
+          "plinko": "render_plinko.py", "rueda": "render_rueda.py", "piernas": "render_piernas.py", "favorito": "render_favorito.py", "escape": "render_escape.py", "goles": "render_goles.py", "cinta": "render_cinta.py", "vs": "render_vs.py", "cano": "render_cano.py", "anillos": "render_anillos.py", "split": "render_split.py", "eras": "render_eras.py", "dressing": "render_dressing.py", "vasos": "render_vasos.py", "glowup": "render_glowup.py", "marco": "render_marco.py", "fitcelebs": "render_fitcelebs.py", "quienpara": "render_quienpara.py", "slot": "render_slot.py", "siuu": "render_siuu.py",
           "penal": "render_penal.py", "balon": "render_balon.py", "cabezas": "render_cabezas.py", "fitall": "render_fitall.py",
           "pared": "render_pared.py", "circulo": "render_circulo.py", "trayectoria": "render_trayectoria.py",
           "tridente": "render_tridente.py", "q20fichaje": "render_q20.py", "q20costo": "render_q20.py", "q20balon": "render_q20.py",
@@ -935,6 +935,20 @@ def guion_marco(gid, rng, V, fecha):
     import render_marco as RM
     return _guion_replica(RM, "marco", gid, rng, V)
 
+
+def guion_fitcelebs(gid, rng, V, fecha):
+    """23/12 CEO ('muchos formatos virales de stop'): FIT ALL CELEBS. Anillo de cabezas (la del crack + Speed/MrBeast/Khaby)
+    sobre el cuerpo sin cabeza: pausar cuando la suya encaja. Copia 'Fit All IShowSpeed Stars' (6,3 M en 24 h)."""
+    import render_fitcelebs as RFC
+    return _guion_replica(RFC, "fitcelebs", gid, rng, V)
+
+
+def guion_quienpara(gid, rng, V, fecha):
+    """23/12 CEO: WHO STOPS HIM. 4 cartas de arquero (a veces una celebridad); se pausa para elegir y uno solo ataja.
+    Copia 'Who stops Neymar?' (8,2 M, el STOP más visto del mes en el radar)."""
+    import render_quienpara as RQP
+    return _guion_replica(RQP, "quienpara", gid, rng, V)
+
 def guion_torre(gid, rng, V, fecha):
     import cartas
     import render_torre as RT
@@ -1129,6 +1143,27 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             desc = ("Who wears it better? 👑 Comment the winner 👇\n" + " ".join(tag(n) for n in ns)
                     + " #football #dressingchallenge #shorts")
             fijado = f"{ns[0]} or {ns[1]}? Who has the better drip 💎👇"
+            fotos = []; nombres = ns
+        elif tipo in ("fitcelebs", "quienpara"):
+            import replicas_base as RB
+            g = (guion_fitcelebs if tipo == "fitcelebs" else guion_quienpara)(gid, rng, V, sl["fecha"])
+            n0 = RB.nombre(g["estrella"]).title()
+            if tipo == "fitcelebs":
+                otros = list(dict.fromkeys(RB.nombre(c["clave"]).title() for c in g["cabezas"] if c["clave"] != g["estrella"]))
+                ns = [n0] + otros[:2]
+                desc = (f"Pause when {n0}'s REAL head fits 🛑 Speed, MrBeast and Khaby took the others 😂\nHow many tries did it take you? 👇\n"
+                        + " ".join(tag(x) for x in ns) + " #fitchallenge #football #shorts")
+                fijado = f"Be honest: how many tries to fit {n0}? 👀 (1st try = 🐐)"
+            else:
+                import render_quienpara as RQP
+                ns = [n0] + [RQP.nombre_carta(c["clave"]).title() for c in g["cartas"]][:3]
+                desc = (f"Pause to pick the keeper who stops {n0} 🧤 Only one saves it!\nWho did you pick? Comment 👇\n"
+                        + " ".join(tag(x) for x in ns[:3]) + " #football #goalkeeper #shorts")
+                fijado = f"Which keeper did you pick to stop {n0}? 🧤👇"
+            titulo = g["titulo"]
+            for x in ns[:2]:
+                if len(titulo) + len(tag(x)) + 1 <= 100:
+                    titulo += " " + tag(x)
             fotos = []; nombres = ns
         elif tipo in ("glowup", "marco"):
             g = (guion_glowup if tipo == "glowup" else guion_marco)(gid, rng, V, sl["fecha"])
