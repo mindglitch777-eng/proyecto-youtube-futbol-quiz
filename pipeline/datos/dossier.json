@@ -1,29 +1,29 @@
 {
- "fecha": "2026-12-23",
+ "fecha": "2026-12-24",
  "canales_seguidos": 80,
- "canales_nuevos": 27,
- "revisados": 211,
- "fuera_de_serie": 558,
+ "canales_nuevos": 21,
+ "revisados": 220,
+ "fuera_de_serie": 577,
  "interacciones": {
   "ninguna": {
-   "videos": 100,
-   "mediana": 1830635
+   "videos": 98,
+   "mediana": 1734486
   },
   "comentar": {
-   "videos": 44,
-   "mediana": 1594472
-  },
-  "elegir": {
-   "videos": 18,
-   "mediana": 3749041
+   "videos": 39,
+   "mediana": 1342993
   },
   "pausar": {
-   "videos": 17,
-   "mediana": 2355825
+   "videos": 16,
+   "mediana": 2377267
+  },
+  "elegir": {
+   "videos": 14,
+   "mediana": 2963367
   },
   "adivinar": {
    "videos": 13,
-   "mediana": 2326401
+   "mediana": 1558664
   }
  },
  "ideas": [
@@ -48,31 +48,6 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Podríamos hacer una ruleta o carril donde el espectador deba pausar para que Ronaldo elija la batería dorada y gane superpoderes antes de llegar a la meta."
-  },
-  {
-   "id": "kOW5YAAM4iE",
-   "canal": "Game For USA🇺🇲",
-   "subs": 834,
-   "nuevo": true,
-   "vistas": 417767,
-   "ratio": 612.1,
-   "puntaje": 69.67,
-   "nombre_formato": "Spinning Head Body Fit",
-   "mecanica": "Una rueda con cabezas recortadas gira continuamente sobre un cuerpo de futbolista en posición vertical. Cuando la rueda se frena, la cabeza que queda abajo se une al cuerpo mostrando una X si no coincide o acertando si es la correcta.",
-   "primer_segundo": "Se observa una rueda de caras girando rápidamente sobre el cuerpo de Lionel Messi con la camiseta de Argentina.",
-   "por_que_engancha": "Genera curiosidad e impulso visual inmediato de esperar a ver si la cabeza encaja correctamente con el cuerpo.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Lionel Messi",
-    "Cristiano Ronaldo",
-    "Erling Haaland",
-    "Lamine Yamal",
-    "IShowSpeed"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer una rueda veloz de escudos o camisetas sobre el cuerpo de una superestrella donde el usuario tenga que pausar el video justo cuando pasa el equipamiento correcto de su selección."
   },
   {
    "id": "NUKsVkNZfSw",
@@ -146,6 +121,25 @@
    "idea_para_nosotros": "Poner a Messi y Ronaldo en una ruleta rápida de penales donde la audiencia deba pausar exactamente cuando la pelota cruza la línea de gol de su favorito."
   },
   {
+   "id": "Tn32FJ0LkgQ",
+   "canal": "Chigs ",
+   "subs": 1230,
+   "nuevo": true,
+   "vistas": 1365069,
+   "ratio": 1029.5,
+   "puntaje": 60.25,
+   "nombre_formato": "Glass Crest Pendulum Saw Challenge",
+   "mecanica": "Un péndulo con una sierra circular oscila golpeando alternadamente los escudos de cristal del Barcelona y Real Madrid. Con cada golpe se destruyen trozos de cristal y sube un porcentaje de daño hasta que uno llega al 100% y se rompe del todo.",
+   "primer_segundo": "Se ven los escudos de Barcelona y Real Madrid con la sierra pendular arriba y el texto 'WHICH BREAKS FIRST?'.",
+   "por_que_engancha": "Crea expectación y rivalidad entre hinchas por descubrir cuál de los dos escudos aguantará más tiempo sin destruirse.",
+   "interaccion": "adivinar",
+   "jugadores": [],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer una versión ultrarrápida de 8 segundos enfrentando a dos superestrellas (ej. Messi vs CR7), donde la sierra se mueve velozmente y el usuario debe pausar para cortar o salvar a su jugador preferido."
+  },
+  {
    "id": "UM_JE3MetCs",
    "canal": "foottrick",
    "subs": 3100,
@@ -167,28 +161,6 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 3,
    "idea_para_nosotros": "Hacer un selector rápido de épocas donde una ruleta de títulos de GTA gira y el usuario debe pausar exactamente para desbloquear la versión prime de Messi o Cristiano de ese año."
-  },
-  {
-   "id": "d4RqP-R4BIU",
-   "canal": "Vfx__priya",
-   "subs": 126000,
-   "nuevo": true,
-   "vistas": 6589541,
-   "ratio": 414.7,
-   "puntaje": 52.35,
-   "nombre_formato": "Player transformation challenge",
-   "mecanica": "Dos jugadores famosos van cambiando de ropa, accesorios y cuerpo en paralelo según los ítems que caen. Gana el que queda con mejor estilo al final.",
-   "primer_segundo": "Aparecen Cristiano Ronaldo y Lamine Yamal con los torsos manchados de barro mientras caen duchas de agua encima.",
-   "por_que_engancha": "Genera curiosidad inmediata por ver cómo evoluciona cada jugador y en qué aspecto terminan al transformarse.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Lamine Yamal"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer un versus de evolución donde los espectadores tengan que pausar justo cuando cae un elemento misterioso para adivinar el peinado o accesorio que les toca."
   },
   {
    "id": "FMhcNNC30uw",
@@ -236,6 +208,28 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer una ruleta rápida de camisetas donde aparezcan clones falsos y el espectador deba pausar para atrapar la camiseta oficial."
+  },
+  {
+   "id": "wYLZGhjCCeE",
+   "canal": "Chigs ",
+   "subs": 1230,
+   "nuevo": true,
+   "vistas": 502829,
+   "ratio": 379.2,
+   "puntaje": 51.58,
+   "nombre_formato": "Pendulum Saw Shield Break",
+   "mecanica": "Un péndulo con una sierra circular golpea alternadamente dos escudos de vidrio de Messi y Ronaldo. Cada impacto destruye un porcentaje del vidrio hasta que uno se rompe por completo.",
+   "primer_segundo": "Se ve el título 'WHICH BREAKS FIRST?' y la sierra impactando el escudo de cristal de Ronaldo.",
+   "por_que_engancha": "La rivalidad entre Messi y Ronaldo combinada con la destrucción progresiva genera suspenso en cada impacto.",
+   "interaccion": "adivinar",
+   "jugadores": [
+    "Messi",
+    "Ronaldo"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer una versión de 7-8 segundos donde una sierra oscila a toda velocidad y el usuario debe pausar en el momento exacto en que la sierra roza la carta de su ídolo para no destruirla."
   },
   {
    "id": "uxC5t6NRV98",
@@ -374,73 +368,73 @@
  ],
  "sin_analizar": [
   {
-   "id": "Z_VO7w46UkE",
-   "canal": "Legend X FC",
-   "vistas": 1807055,
-   "ratio": 1165.5,
-   "titulo": "OLD NAYMAR VS NEW NAYMAR 😦 #naymar #football #footballshorts"
+   "id": "sWf5cXlnESs",
+   "canal": "Chigs ",
+   "vistas": 275726,
+   "ratio": 207.9,
+   "titulo": "BMW vs Mercedes-Benz 🔥 Which Logo Will Break First? 👀 Pick Your Side! 🏆 #shorts #mercedes #bmw"
   },
   {
-   "id": "wdOCfsAVptY",
-   "canal": "JD Remix AI",
-   "vistas": 882330,
-   "ratio": 905.9,
-   "titulo": "Mbappé, Haaland & Yamal Eat Like Gentlemen! #mbappe #haaland #yamal #funny #shorts"
-  },
-  {
-   "id": "ciAmTDUlCTU",
+   "id": "TZFYUL9zbwc",
    "canal": "Fpl Casual",
-   "vistas": 746006,
-   "ratio": 491.4,
-   "titulo": "Football Funny Xmas Presents 🎁 #football #footballmemes #xmasgiftideas #footballplayer l"
-  },
-  {
-   "id": "k4UeB3J2oD0",
-   "canal": "Fpl Casual",
-   "vistas": 625427,
-   "ratio": 412.0,
-   "titulo": "Haaland Choose Madrid Or Barca? #football #footballmemes #barcelona #realmadrid #footballfunny"
-  },
-  {
-   "id": "eNZ5Ze5a708",
-   "canal": "KixzyShortz",
-   "vistas": 2757116,
-   "ratio": 60.9,
-   "titulo": "Rakai And Ray Was Caught Looking At Ice Spice😭"
-  },
-  {
-   "id": "oLB-7n11pU4",
-   "canal": "Fpl Casual",
-   "vistas": 530645,
-   "ratio": 349.6,
-   "titulo": "Sir Alex Ferguson Gets Angry #football #footballmemes #manutd #siralexferguson #footballplayers"
-  },
-  {
-   "id": "ikNEpTQuPss",
-   "canal": "SvancFC",
-   "vistas": 5197858,
-   "ratio": 138.5,
-   "titulo": "Why Are Arda Güler Memes So Wild?! 😭😱"
+   "vistas": 753140,
+   "ratio": 273.7,
+   "titulo": "Man Utd New Signings ✍️ #football #footballmemes #manutd #mancity #footballers #premierleague"
   },
   {
    "id": "tiIqH2MWPws",
    "canal": "Roge_YT 🎄",
-   "vistas": 3154296,
-   "ratio": 134.5,
+   "vistas": 3774162,
+   "ratio": 140.1,
    "titulo": "Mi amigo cuando se encuentra unos perros... 🐶🐶🐶 #memes #funny #perros #xd"
+  },
+  {
+   "id": "Up9CYcI8B0Y",
+   "canal": "Elara Jenson",
+   "vistas": 966874,
+   "ratio": 63.3,
+   "titulo": "if he ever cheats on me… 🙂🥋"
+  },
+  {
+   "id": "aUD-eBI-GO0",
+   "canal": "FootyLOL",
+   "vistas": 6433470,
+   "ratio": 37.7,
+   "titulo": "Mbappe Bought NEW Shoes… But Refused to Share! 😂👟 #haaland #mbappe #funny #comedy #shorts"
   },
   {
    "id": "kN_nmOuwjzA",
    "canal": "STRIKE FCC",
-   "vistas": 4915433,
-   "ratio": 38.7,
+   "vistas": 5033752,
+   "ratio": 39.6,
    "titulo": "Ronaldo Mindset🥶🔥| #shorts #football #fcmobile"
+  },
+  {
+   "id": "DXIXrP6r2fA",
+   "canal": "Elara Jenson",
+   "vistas": 910841,
+   "ratio": 59.6,
+   "titulo": "Yamal scores, I dance 💃 | Gown dance at a banquet"
+  },
+  {
+   "id": "ubUQzzp5ZTs",
+   "canal": "DANI4X Shorts VIDEOS 🤑",
+   "vistas": 3941403,
+   "ratio": 118.5,
+   "titulo": "#funny #comedy #kids #memes #mostfunny #lifeisbutadream #duet #ihavethisthingwithplants"
+  },
+  {
+   "id": "P_qG9EDACX0",
+   "canal": "Chroniclestier",
+   "vistas": 2393014,
+   "ratio": 43.7,
+   "titulo": "Lamine Yamal X Cristiano Ronaldo X Georgina X Critiano Ronaldo jr. #edit #celebrityevolution #cr7"
   },
   {
    "id": "fDeHVPL7cWY",
    "canal": "WHU_CREEEEE⚒️",
-   "vistas": 581535,
-   "ratio": 246.5,
+   "vistas": 636045,
+   "ratio": 219.3,
    "titulo": "West Ham's 25/26 Great Escape Run 😔💔⚒️ #football #westham #edits #bowen #london"
   }
  ]
