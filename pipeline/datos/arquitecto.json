@@ -21,7 +21,9 @@
   "0MtfP6xp4D8",
   "iJab4DvTQq8",
   "mnwJy-Tlyr8",
-  "yXYb87T7L7Y"
+  "yXYb87T7L7Y",
+  "vX9XX5a4HM4",
+  "gmdQeQjS7rE"
  ],
  "en_prueba": {},
  "historial": [
@@ -366,7 +368,51 @@
    "fecha": "2026-12-23",
    "referencia": "yXYb87T7L7Y",
    "resultado": "error: 'haaland'"
+  },
+  {
+   "fecha": "2026-12-24",
+   "referencia": "vX9XX5a4HM4",
+   "familia": "otros",
+   "vistas": 9131266,
+   "vueltas": [
+    {
+     "vuelta": 1,
+     "puntaje": 65,
+     "viral": 92,
+     "mecanica": 3,
+     "defectos": [
+      "Corte de piernas mal alineado con el cuerpo superior.",
+      "Falta de movimiento o animación en el personaje inferior."
+     ],
+     "veredicto": "Nuestro video parece un corta-pega básico de futbolistas frente al meme viral dinámico y divertido."
+    },
+    {
+     "vuelta": 2,
+     "puntaje": 65,
+     "viral": 92,
+     "mecanica": 3,
+     "defectos": [
+      "Uso de recortes de fotos estáticas de futbolistas con poca gracia.",
+      "Falta de narrativa o gancho humorístico en la progresión."
+     ],
+     "veredicto": "Nuestro corto se queda corto frente al meme viral porque carece de humor, transformaciones visuales y ritmo dinámico."
+    },
+    {
+     "vuelta": 3,
+     "problemas": [
+      "perilla no permitida en cabezas: t_encaje",
+      "perillas_aprender.t_encaje fuera de rango"
+     ]
+    }
+   ],
+   "resultado": "propuesta para el CEO: CR7 VS YAMAL JERSEY FIT (65/100), no llegó a la vara de 70",
+   "spec": "cr7_yamal_jersey_fit"
+  },
+  {
+   "fecha": "2026-12-24",
+   "referencia": "gmdQeQjS7rE",
+   "resultado": "error: 'utf-8' codec can't encode character '\\ud83d' in position 570: surrogates not allowed"
   }
  ],
- "ultima_corrida": "2026-12-23"
+ "ultima_corrida": "2026-12-24"
 }

@@ -435,6 +435,56 @@
     }
    ],
    "regla": "Always feature a variety of famous football players and engaging interactive challenges in the shorts to maximize viewer retention and engagement."
+  },
+  {
+   "fecha": "2026-12-24",
+   "mejores": [
+    [
+     "s1220_02_dom20_1630_cabezas",
+     22842
+    ],
+    [
+     "s1222_02_mar22_1630_cabezas",
+     25847
+    ]
+   ],
+   "peores": [
+    [
+     "s1223_04_mie23_2000_marco",
+     1103
+    ],
+    [
+     "s1219_04_sab19_2000_escape",
+     1370
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Duración de los clips",
+     "en_los_buenos": "Cortos y dinámicos",
+     "en_los_malos": "Más largos y estáticos",
+     "perilla": "dur"
+    },
+    {
+     "que": "Temática central",
+     "en_los_buenos": "Retos virales de fútbol populares",
+     "en_los_malos": "Adivinanzas o puzles menos atractivos",
+     "perilla": "titulo"
+    },
+    {
+     "que": "Edición y ritmo visual",
+     "en_los_buenos": "Cambios rápidos y efectos llamativos",
+     "en_los_malos": "Transiciones lentas y aburridas",
+     "perilla": "rapidez"
+    },
+    {
+     "que": "Interacción del espectador",
+     "en_los_buenos": "Involucra al usuario con elementos flotantes dinámicos",
+     "en_los_malos": "Poco estímulo visual interactivo",
+     "perilla": "vueltas"
+    }
+   ],
+   "regla": "Priorizar videos cortos con ediciones dinámicas y retos virales rápidos sobre puzles largos para maximizar las visualizaciones."
   }
  ]
 }
