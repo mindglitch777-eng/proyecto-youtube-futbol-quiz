@@ -202,19 +202,41 @@
    "antes": 1.0,
    "estado": "confirmada",
    "evaluacion": "canal 71,024/día antes → 75,871/día después (x1.07)"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "{n} vs {a} or {b} head slot 🎰🛑",
+   "valor": 2.0,
+   "motivo": "Excelente rendimiento sostenido con ratio de 2.26x en 6 videos medidos. Aumento el peso de 1.5 a 2.0.",
+   "fecha": "2026-12-24",
+   "origen": "gemini",
+   "base_vistas": 78025.33333333333,
+   "antes": 1.5,
+   "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "{a} vs {b} vs {c}: free your GOAT 🔑🛑",
+   "valor": 2.0,
+   "motivo": "Gran desempeño con ratio de 2.18x en 7 videos medidos. Subo el peso de 1.5 a 2.0.",
+   "fecha": "2026-12-24",
+   "origen": "gemini",
+   "base_vistas": 78025.33333333333,
+   "antes": 1.5,
+   "estado": "aplicada"
   }
  ],
  "ajustes": {
   "pesos_plantilla": {
    "99.9% WILL FAIL the FIT challenge 💀 {n} edition": 1.5,
    "{n} vs {a} or {b} stop challenge 🔥🛑": 2.0,
-   "{n} vs {a} or {b} head slot 🎰🛑": 1.5,
+   "{n} vs {a} or {b} head slot 🎰🛑": 2.0,
    "{n} head fit challenge 😱 Pause it!": 1.5,
    "Fit {n}'s head 🎰 Only 1% hit the jackpot": 0.5,
    "Stop the ball on your favorite player ⚽🛑 {a}, {b} or {c}?": 0.7,
    "Football Stop Challenge ⚽🛑 Only 1% can stop it 6️⃣7️⃣": 2.0,
    "Fit {n}'s head 🛑 Only 1% can": 0.5,
-   "{a} vs {b} vs {c}: free your GOAT 🔑🛑": 1.5,
+   "{a} vs {b} vs {c}: free your GOAT 🔑🛑": 2.0,
    "Stop the key to free {a} 🔑 Only 1% can": 0.5,
    "Football Stop Challenge ⚽🛑 Pause at the perfect moment": 1.5,
    "Football Stop Challenge ⚽🛑 Only 1% can stop {a} 6️⃣7️⃣": 0.5,
@@ -348,6 +370,14 @@
    "notas": [
     "confirmada peso_plantilla Who had more? {s} {y} 📊: canal 71,024/día antes → 75,871/día después (x1.07)",
     "Gemini: Chequeo diario al firme: el canal se mantiene estable y no hay acciones pendientes hoy por enfriamiento y prudencia.\nSeguimos midiendo de cerca los formatos para meter cambios finos solo cuando haga falta."
+   ]
+  },
+  {
+   "fecha": "2026-12-24",
+   "notas": [
+    "Gemini: Buenas jefe. Hoy metí dos ajustes conservadores subiendo al máximo (2.0) los pesos de dos plantillas de títulos que la vienen rompiendo por encima de 2x de ratio.\nSeguimos monitoreando las métricas de cerca para cuidar el canal sin arriesgar vistas.",
+    "APLICADA peso_plantilla {n} vs {a} or {b} head slot 🎰🛑 → 2.0 (Excelente rendimiento sostenido con ratio de 2.26x en 6 videos medidos. Aumento el peso de 1.5 a 2.0.)",
+    "APLICADA peso_plantilla {a} vs {b} vs {c}: free your GOAT 🔑🛑 → 2.0 (Gran desempeño con ratio de 2.18x en 7 videos medidos. Subo el peso de 1.5 a 2.0.)"
    ]
   }
  ]
