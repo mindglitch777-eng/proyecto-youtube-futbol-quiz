@@ -5,7 +5,8 @@
   "arquitecto_w9Ugt5lDxHs": 1,
   "arquitecto_IGbNZFkO48U": 1,
   "arquitecto_iJab4DvTQq8": 1,
-  "arquitecto_mnwJy-Tlyr8": 1
+  "arquitecto_mnwJy-Tlyr8": 1,
+  "arquitecto__27d_OaiUJs": 1
  },
  "historial": [
   {
@@ -200,7 +201,45 @@
    "resultado": "propuesta para el CEO: CANDY PULL MYSTERY (35/100), no llegó a la vara de 70",
    "spec": "candy_pull",
    "cola": "hecha"
+  },
+  {
+   "fecha": "2026-12-25",
+   "tarea": "arquitecto__27d_OaiUJs",
+   "referencia": "https://www.youtube.com/watch?v=_27d_OaiUJs",
+   "vueltas": [
+    {
+     "vuelta": 1,
+     "puntaje": 25,
+     "mecanica": 1,
+     "defectos": [
+      "Caracteres rotos (cuadros de interrogación/emojis corruptos) en los textos en pantalla ('DON'T MISS THE RUN! ', 'GOOOAAAAL! ')",
+      "Uso de recortes de fotos PNG estáticas con bordes crudos que restan seriedad y calidad",
+      "Ausencia total de narrativa o conflicto: solo es un timing bar mecánico sin tensión real"
+     ]
+    },
+    {
+     "vuelta": 2,
+     "fabrica": [
+      "la fábrica no la pudo producir: l last):\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/render_mecanica.py\", line 41, in <module>\n    main()\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/render_mecanica.py\", line 37, in main\n    m.render(g, ROOT / \"salida\" / g[\"id\"])\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/mecanicas/assist_goal.py\", line 32, in render\n    def_head = K.cabeza(g[\"defensor_clave\"], alto=210)\n                        ~^^^^^^^^^^^^^^^^^^\nKeyError: 'defensor_clave'\n"
+     ]
+    },
+    {
+     "vuelta": 3,
+     "fabrica": [
+      "la fábrica no la pudo producir: l last):\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/render_mecanica.py\", line 41, in <module>\n    main()\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/render_mecanica.py\", line 37, in main\n    m.render(g, ROOT / \"salida\" / g[\"id\"])\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/mecanicas/assist_goal.py\", line 32, in render\n    def_head = K.cabeza(g[\"defensor_clave\"], alto=210)\n                        ~^^^^^^^^^^^^^^^^^^\nKeyError: 'defensor_clave'\n"
+     ]
+    },
+    {
+     "vuelta": 4,
+     "fabrica": [
+      "la fábrica no la pudo producir: l last):\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/render_mecanica.py\", line 41, in <module>\n    main()\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/render_mecanica.py\", line 37, in main\n    m.render(g, ROOT / \"salida\" / g[\"id\"])\n  File \"/home/runner/work/proyecto-youtube-futbol-quiz/proyecto-youtube-futbol-quiz/produccion/mecanicas/assist_goal.py\", line 32, in render\n    def_head = K.cabeza(g[\"defensor_clave\"], alto=190)\n                        ~^^^^^^^^^^^^^^^^^^\nKeyError: 'defensor_clave'\n"
+     ]
+    }
+   ],
+   "resultado": "propuesta para el CEO: ASSIST THE GOAL (25/100), no llegó a la vara de 70",
+   "spec": "assist_goal",
+   "cola": "hecha"
   }
  ],
- "ultima_corrida": "2026-12-23"
+ "ultima_corrida": "2026-12-25"
 }
