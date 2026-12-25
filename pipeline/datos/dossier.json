@@ -1,29 +1,29 @@
 {
- "fecha": "2026-12-24",
+ "fecha": "2026-12-25",
  "canales_seguidos": 80,
- "canales_nuevos": 21,
- "revisados": 216,
- "fuera_de_serie": 531,
+ "canales_nuevos": 30,
+ "revisados": 233,
+ "fuera_de_serie": 572,
  "interacciones": {
   "ninguna": {
-   "videos": 101,
-   "mediana": 1784379
+   "videos": 102,
+   "mediana": 1734486
   },
   "comentar": {
-   "videos": 44,
-   "mediana": 1220217
+   "videos": 42,
+   "mediana": 1126837
   },
   "pausar": {
-   "videos": 17,
-   "mediana": 2355825
+   "videos": 19,
+   "mediana": 2398709
   },
   "elegir": {
-   "videos": 17,
-   "mediana": 2912029
+   "videos": 16,
+   "mediana": 2963367
   },
   "adivinar": {
-   "videos": 13,
-   "mediana": 1558664
+   "videos": 12,
+   "mediana": 1942532
   }
  },
  "ideas": [
@@ -72,6 +72,28 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer un quiz rápido donde el usuario deba pausar para elegir al ganador de un cara a cara clásico entre Ronaldo y Messi según estadísticas o récords."
+  },
+  {
+   "id": "DKfZ4qf_CRA",
+   "canal": "Comedian Star💫",
+   "subs": 3460,
+   "nuevo": true,
+   "vistas": 3317124,
+   "ratio": 417.6,
+   "puntaje": 65.52,
+   "nombre_formato": "Choose & Pause",
+   "mecanica": "Los personajes piden objetos para cruzar el abismo. El usuario debe parar en el momento exacto para elegir el mejor premio o camino.",
+   "primer_segundo": "Dos avatares enfrentados sobre pozos de lava con la pantalla partida.",
+   "por_que_engancha": "Genera curiosidad inmediata por ver quién elige la mejor opción y la necesidad de pausar para interactuar.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Ronaldo",
+    "Messi"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer un duelo de penales animado donde el usuario deba pausar justo en el ángulo perfecto para ganar la copa."
   },
   {
    "id": "841YO3488uY",
@@ -278,49 +300,26 @@
    "idea_para_nosotros": "Hacer una ruleta de habilidades donde el espectador deba pausar para elegir qué superestrella ejecuta la chilena ganadora."
   },
   {
-   "id": "jbgD-2zTFRI",
-   "canal": "Vfx__priya",
-   "subs": 141000,
+   "id": "VeIJE76abfU",
+   "canal": "Av Zorax 98",
+   "subs": 20100,
    "nuevo": true,
-   "vistas": 40864538,
-   "ratio": 1774.8,
-   "puntaje": 48.74,
-   "nombre_formato": "2D Body Transformation Challenge",
-   "mecanica": "Cristiano Ronaldo y Lamine Yamal sufren transformaciones físicas y de estilo al caerles distintos objetos animados en la cabeza. Pasan por estar sucios, engordar con hamburguesas, muscularse con pesas, quedar calvos con tijeras y ponerse accesorios.",
-   "primer_segundo": "Se ve a Ronaldo y Lamine Yamal cubiertos de barro bajo nubes de lluvia animadas.",
-   "por_que_engancha": "Genera curiosidad visual constante al mostrar cambios estéticos absurdos y rápidos en futbolistas superestrellas.",
-   "interaccion": "ninguna",
+   "vistas": 30735188,
+   "ratio": 289.2,
+   "puntaje": 49.22,
+   "nombre_formato": "dress-up challenge",
+   "mecanica": "Aparecen dos futbolistas con transformaciones de ropa, accesorios y efectos animados de memes en bucle rápido. El espectador observa los cambios locos sobre los cuerpos de las estrellas.",
+   "primer_segundo": "Dos futbolistas musculosos sin camiseta frente a un fondo verde con dos íconos de jabón rosado arriba.",
+   "por_que_engancha": "Combina la sorpresa del cambio visual rápido con íconos virales y humor absurdo sobre futbolistas famosos.",
+   "interaccion": "pausar",
    "jugadores": [
     "Cristiano Ronaldo",
-    "Lamine Yamal"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 3,
-   "idea_para_nosotros": "Hacer un juego de 'Pausa en el momento exacto' donde caen ítems a toda velocidad sobre dos futbolistas rivales y el espectador debe pausar para armar el 'Outfit/Físico Prime' de su jugador favorito."
-  },
-  {
-   "id": "oaenoCVl8YQ",
-   "canal": "SoccerXtraS",
-   "subs": 413,
-   "nuevo": true,
-   "vistas": 694490,
-   "ratio": 245.1,
-   "puntaje": 47.79,
-   "nombre_formato": "Find The Real Player Grid",
-   "mecanica": "Se muestra una grilla de 9 caras distorsionadas de un jugador famoso donde solo una es correcta. El espectador tiene pocos segundos para encontrar el número real antes de que la pantalla lo resalte.",
-   "primer_segundo": "Se ve el título 'FIND CRISTIANO RONALDO' y una grilla con 9 caras alteradas del jugador.",
-   "por_que_engancha": "Reta la percepción visual del usuario en formato trivia rápida generando el impulso inmediato de adivinar o pausar.",
-   "interaccion": "adivinar",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "Erling Haaland",
     "Lamine Yamal"
    ],
    "usa_clips_reales": false,
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer un quiz de ritmo rápido donde una superestrella seleccionada pasa por filtros distorsionados en bucle y el usuario debe pausar justo en el fotograma 100% real."
+   "idea_para_nosotros": "Hacer una ruleta rápida de camisetas icónicas donde el usuario deba pausar para elegir la próxima equipación legendaria de su ídolo."
   },
   {
    "id": "SvDnrMuMcow",
@@ -369,74 +368,74 @@
  ],
  "sin_analizar": [
   {
+   "id": "prRsAvoAIsk",
+   "canal": "Tanmay parmar masti",
+   "vistas": 832466,
+   "ratio": 1833.6,
+   "titulo": "Everyone had the exact same intrusive thought 💀 #shorts"
+  },
+  {
+   "id": "ajS90RECQUE",
+   "canal": "Munsif Khan",
+   "vistas": 524356,
+   "ratio": 231.2,
+   "titulo": "#funny #experiment #football #copper  #viral #memes #science #crushing #toys #hydraulicpress"
+  },
+  {
+   "id": "4jnIEj_fopQ",
+   "canal": "Comedian Star💫",
+   "vistas": 1219174,
+   "ratio": 153.5,
+   "titulo": "Helicopter in Kpop Demon Hunters. #shorts #animation #kpopdemonhunters"
+  },
+  {
+   "id": "gCI7ZjKQjFE",
+   "canal": "Brimo_Editz",
+   "vistas": 1333121,
+   "ratio": 565.8,
+   "titulo": "What a year.... | 2026 Meme Recap Edit"
+  },
+  {
+   "id": "3ttytcFoXAw",
+   "canal": "Cross all",
+   "vistas": 751823,
+   "ratio": 488.5,
+   "titulo": "Lose like Mbappe then win like Messi #football #edit"
+  },
+  {
    "id": "qkAD0sOkV94",
    "canal": "Literally Everything",
-   "vistas": 772733,
-   "ratio": 77.0,
+   "vistas": 906662,
+   "ratio": 90.0,
    "titulo": "Mbappe is SO Scary in French  #football #edit #mbappe #french #meme"
-  },
-  {
-   "id": "aUD-eBI-GO0",
-   "canal": "FootyLOL",
-   "vistas": 6433742,
-   "ratio": 37.7,
-   "titulo": "Mbappe Bought NEW Shoes… But Refused to Share! 😂👟 #haaland #mbappe #funny #comedy #shorts"
-  },
-  {
-   "id": "ubUQzzp5ZTs",
-   "canal": "DANI4X Shorts VIDEOS 🤑",
-   "vistas": 3988691,
-   "ratio": 119.3,
-   "titulo": "#funny #comedy #kids #memes #mostfunny #lifeisbutadream #duet #ihavethisthingwithplants"
-  },
-  {
-   "id": "HX0dresTSmg",
-   "canal": "ProBr099",
-   "vistas": 1913186,
-   "ratio": 146.3,
-   "titulo": "NFL Football Players With Sad Hidden Disabilities😢💔 #nfl #shorts #football"
-  },
-  {
-   "id": "YDo332mOKsE",
-   "canal": "Vlynto ",
-   "vistas": 1279455,
-   "ratio": 51.3,
-   "titulo": "GTA V New Kiss or Save Run Ronaldo vs Messi Funny Epic Challenge! #shorts"
   },
   {
    "id": "b8yLt8bzLDs",
    "canal": "Rex Football",
-   "vistas": 674181,
-   "ratio": 59.8,
+   "vistas": 685672,
+   "ratio": 76.4,
    "titulo": "Most Beautiful Footballer WAG Every Year 😍 #football #shorts"
   },
   {
-   "id": "oLB-7n11pU4",
-   "canal": "Fpl Casual",
-   "vistas": 590704,
-   "ratio": 211.3,
-   "titulo": "Sir Alex Ferguson Gets Angry #football #footballmemes #manutd #siralexferguson #footballplayers"
+   "id": "P2BepVKCm2o",
+   "canal": "Barely History",
+   "vistas": 401185,
+   "ratio": 89.7,
+   "titulo": "Everyone Here Is Ronaldo Or Messi... 🦀"
   },
   {
-   "id": "GghnLjbyHjc",
-   "canal": "Ro7 U Si10",
-   "vistas": 1451128,
-   "ratio": 45.1,
-   "titulo": "Ronaldo is always the one who loses out."
+   "id": "aUD-eBI-GO0",
+   "canal": "FootyLOL",
+   "vistas": 6434529,
+   "ratio": 37.6,
+   "titulo": "Mbappe Bought NEW Shoes… But Refused to Share! 😂👟 #haaland #mbappe #funny #comedy #shorts"
   },
   {
-   "id": "aUP4OKkdoU8",
-   "canal": "𝘽𝙇𝘼𝙄𝙎𝙀.𝙑𝙍𝙁𝙎",
-   "vistas": 1244334,
-   "ratio": 145.7,
-   "titulo": "Neymar first match for psg🔥💀 #football #neymar #edit #psg"
-  },
-  {
-   "id": "d3smNOFtLKE",
-   "canal": "Shadows Verse",
-   "vistas": 2407825,
-   "ratio": 38.0,
-   "titulo": "Should Ronaldo give up from Lava and Messi??"
+   "id": "hcXtqINTVMI",
+   "canal": "Rex Football",
+   "vistas": 622963,
+   "ratio": 69.4,
+   "titulo": "Most Handsome Footballer Every Year 😍 #football #shorts"
   }
  ]
 }
