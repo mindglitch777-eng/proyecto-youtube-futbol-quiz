@@ -38,6 +38,10 @@ import reglas  # noqa: E402
 from comun import CONFIG, RAIZ, cargar, guardar  # noqa: E402
 
 UMBRAL, UMBRAL_MECANICA, VUELTAS, REFS_POR_DIA = 70, 6, 3, 2
+# 25/12 (análisis de por qué en 2 semanas no pasó ningún formato): la vara pedía "sin defectos" y Gemini SIEMPRE anota alguno
+# (3 llegaron a 75/100 y quedaron como "no llegó a 70"). Ahora solo frenan los defectos GRAVES, y la nota mínima se calibra con
+# lo que saca NUESTRO mejor video contra el mismo viral (nuestro HEAD FIT de 20 K sacaría 20-35: el juez castigaba lo que rinde).
+UMBRAL_MINIMO, MARGEN_ANCLA = 55, 5
 ART = timezone(timedelta(hours=-3))
 
 
@@ -53,6 +57,54 @@ def ya_corrio(hoy=None):
 PERILLAS_EXTRA = {"crudo": [True, False], "tam": (0.8, 1.2), "rapidez": [1, 2]}
 FAMILIAS_NUESTRAS = {"wheel", "stop", "fit", "find", "quiz", "dress", "satisfying", "balance", "goat", "meme", "skills", "3d_ia",
                      "transformacion", "otros"}
+# 25/12: las referencias salen solo de familias que se pueden hacer con código. Del 13 al 25/12 el peso "canales chicos que pasan
+# el millón" elegía casi siempre meme / otros / skills (55, 26 y 27 contra 0-4 de stop, fit, find): sketches, partidos reales y
+# 3D, que no se pueden copiar con recortes. Resultado: notas de 20-50 y "misma mecánica" 1-3. Esas familias siguen en la
+# investigación diaria; el arquitecto ya no las usa de modelo.
+FAMILIAS_CODIGO = {"wheel", "stop", "fit", "find", "quiz", "dress", "satisfying", "balance", "goat", "transformacion"}
+
+
+def defectos_graves(c):
+    """Los defectos que frenan: los que el juez marcó como graves. Sin esa lista (respuesta vieja), todos cuentan como antes."""
+    c = c or {}
+    return c.get("defectos_graves") if "defectos_graves" in c else c.get("defectos")
+
+
+def umbral_efectivo(ancla=None):
+    """Nota mínima: la de nuestro mejor video contra el mismo viral + 5, entre 55 y 70. Sin ancla, 70 como antes."""
+    if not isinstance(ancla, (int, float)):
+        return UMBRAL
+    return max(UMBRAL_MINIMO, min(UMBRAL, int(ancla) + MARGEN_ANCLA))
+
+
+def pasa_vara(c, ancla=None):
+    c = c or {}
+    return ((c.get("puntaje_nuestro") or 0) >= umbral_efectivo(ancla) and (c.get("misma_mecanica") or 0) >= UMBRAL_MECANICA
+            and not defectos_graves(c))
+
+
+def por_que_no(c, ancla=None):
+    """Una frase con lo que le faltó (antes decía siempre "no llegó a la vara de 70", aunque tuviera 75)."""
+    c = c or {}
+    faltas = []
+    if (c.get("puntaje_nuestro") or 0) < umbral_efectivo(ancla):
+        faltas.append(f"nota {c.get('puntaje_nuestro')} < {umbral_efectivo(ancla)}")
+    if (c.get("misma_mecanica") or 0) < UMBRAL_MECANICA:
+        faltas.append(f"misma mecánica {c.get('misma_mecanica')}/10 < {UMBRAL_MECANICA}")
+    if defectos_graves(c):
+        faltas.append("defectos graves: " + "; ".join(str(x) for x in defectos_graves(c))[:160])
+    return ", ".join(faltas)
+
+
+def sin_sustitutos(o):
+    """Gemini a veces devuelve emojis partidos (\\ud83d sueltos) y el guardado se caía con 'surrogates not allowed' (24/12)."""
+    if isinstance(o, str):
+        return o.encode("utf-16", "surrogatepass").decode("utf-16", "replace")
+    if isinstance(o, list):
+        return [sin_sustitutos(x) for x in o]
+    if isinstance(o, dict):
+        return {sin_sustitutos(k): sin_sustitutos(v) for k, v in o.items()}
+    return o
 
 
 def _autonomo():
@@ -70,7 +122,7 @@ def referencias(n=REFS_POR_DIA, olas=None, ya=None):
     fam = (olas.get("7d") or {}).get("familias") or {}
     cand = []
     for nombre, f in fam.items():
-        if nombre not in FAMILIAS_NUESTRAS:
+        if nombre not in FAMILIAS_NUESTRAS or nombre not in FAMILIAS_CODIGO:
             continue
         peso = (f.get("canales_chicos_1M", 0) + 1) * (1.5 if (olas.get("estado") or {}).get(nombre, {}).get("estado") == "subiendo" else 1)
         for v in (f.get("top") or [])[:5]:
@@ -144,7 +196,22 @@ def validar_extra(spec):
 
 
 def _guardar_spec(spec):
-    (MF.DIR / f"{spec['id']}.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1) + "\n")
+    (MF.DIR / f"{spec['id']}.json").write_text(json.dumps(sin_sustitutos(spec), ensure_ascii=False, indent=1) + "\n")
+
+
+def quitar_perillas_ajenas(spec):
+    """25/12: Gemini pedía t_encaje en HEAD FIT (cabezas no la tiene) y se perdía la vuelta entera (4 veces del 16 al 24/12).
+    Ahora se quita la perilla que la base no tiene y se sigue. Devuelve las que se quitaron."""
+    rangos = reglas.cargar()["motor_formatos"]["bases"].get(spec.get("base"), {}).get("perillas", {})
+    if not rangos:
+        return []
+    quitadas = []
+    for campo in ("perillas", "perillas_aprender"):
+        d = spec.get(campo)
+        if isinstance(d, dict):
+            for k in [k for k in d if k not in rangos and k not in PERILLAS_EXTRA and k != "crudo"]:
+                d.pop(k); quitadas.append(k)
+    return quitadas
 
 
 def _limpiar(spec):
@@ -171,7 +238,7 @@ def pedir_mecanica(ref, r):
 
 
 # ------------------------------------------------------------------ 4-5. iterar con ojos y decidir si sale
-def trabajar(ref, llamar=None, render=None, comparar=None, mirar=None, lecciones=None):
+def trabajar(ref, llamar=None, render=None, comparar=None, mirar=None, lecciones=None, ancla=None):
     """Una referencia de punta a punta. Las funciones se pueden inyectar (pruebas). Devuelve el registro de lo que pasó."""
     llamar = llamar or ojos._llamar_defecto()
     mirar = mirar or (lambda u: ojos.mirar(u, "This is a VIRAL reference. Also describe its game mechanic second by second in 'por_que'."))
@@ -184,6 +251,13 @@ def trabajar(ref, llamar=None, render=None, comparar=None, mirar=None, lecciones
         reg["resultado"] = "sin Gemini"; return reg
     url = f"https://www.youtube.com/watch?v={ref['id']}"
     vista = mirar(url) or {}
+    nota_ancla = None
+    try:                                                                # 25/12: cuánto saca nuestro mejor video contra este viral
+        nota_ancla = (ancla or (lambda u: ojos.ancla(u, llamar=llamar)))(url)
+    except Exception as e:
+        print("arquitecto: sin ancla", e)
+    if nota_ancla is not None:
+        reg["ancla"] = nota_ancla; reg["vara"] = umbral_efectivo(nota_ancla)
     spec, difs, mejor = None, None, None
     for i in range(VUELTAS):
         r = llamar([{"text": _prompt_spec(ref, vista, lecciones, spec, difs)}])
@@ -198,6 +272,7 @@ def trabajar(ref, llamar=None, render=None, comparar=None, mirar=None, lecciones
         if spec and spec.get("id"):
             nueva["id"] = spec["id"]                                # misma spec en todas las vueltas
         nueva.update(estado="borrador", propuesta_por="arquitecto", referencia=url)
+        quitadas = quitar_perillas_ajenas(nueva)
         prob = MF.validar(nueva) + validar_extra(nueva)
         if prob:
             reg["vueltas"].append(dict(vuelta=i + 1, problemas=prob)); difs = [{"que": p} for p in prob]
@@ -212,23 +287,26 @@ def trabajar(ref, llamar=None, render=None, comparar=None, mirar=None, lecciones
             difs = [{"que": "the render failed", "arreglo": "use simpler pieces/knobs"}]; continue
         c = comparar(str(mp4), url) or {}
         reg["vueltas"].append(dict(vuelta=i + 1, puntaje=c.get("puntaje_nuestro"), viral=c.get("puntaje_viral"),
-                                   mecanica=c.get("misma_mecanica"), defectos=c.get("defectos"), veredicto=c.get("veredicto")))
+                                   mecanica=c.get("misma_mecanica"), defectos=c.get("defectos"), graves=defectos_graves(c),
+                                   veredicto=c.get("veredicto"), **({"perillas_quitadas": quitadas} if quitadas else {})))
         difs = c.get("diferencias")
         if c and (mejor is None or (c.get("puntaje_nuestro") or 0) > (mejor[0].get("puntaje_nuestro") or 0)):
             mejor = (c, dict(nueva))
-        if (c.get("puntaje_nuestro") or 0) >= UMBRAL and (c.get("misma_mecanica") or 0) >= UMBRAL_MECANICA and not c.get("defectos"):
+        if pasa_vara(c, nota_ancla):
             break
     if mejor:
         c, s = mejor
-        pasa = (c.get("puntaje_nuestro") or 0) >= UMBRAL and (c.get("misma_mecanica") or 0) >= UMBRAL_MECANICA and not c.get("defectos")
+        pasa = pasa_vara(c, nota_ancla)
         s["puntaje_ojos"] = c.get("puntaje_nuestro")
         if pasa and _autonomo() and not estado()["en_prueba"]:
             s["estado"] = "aprobada_por_ojos"; _guardar_spec(s); poner_en_prueba(s["id"])
             reg["resultado"] = f"SALE SOLO: {s['nombre']} ({c.get('puntaje_nuestro')}/100), prueba de 3 videos"
         else:
             s["estado"] = "propuesta"; _guardar_spec(s)
-            reg["resultado"] = (f"propuesta para el CEO: {s['nombre']} ({c.get('puntaje_nuestro')}/100)" +
-                                ("" if pasa else f", no llegó a la vara de {UMBRAL}") +
+            variante = {"cinta": "CONVEYOR", "cabezas": "HEAD FIT", "slot": "HEAD SLOT"}.get(s.get("base"))
+            reg["resultado"] = (f"propuesta para el CEO: {s['nombre']}" + (f" (variante de {variante}, no formato nuevo)" if variante else "") +
+                                f" ({c.get('puntaje_nuestro')}/100)" +
+                                ("" if pasa else f", no pasó ({por_que_no(c, nota_ancla)})") +
                                 (" · ya hay un formato automático en prueba" if pasa and estado()["en_prueba"] else ""))
         reg["spec"] = s["id"]
     elif spec and "resultado" not in reg:
@@ -276,6 +354,7 @@ def main(llamar=None):
             reg = trabajar(ref, llamar=llamar)
         except Exception as ex:
             reg = dict(fecha=date.today().isoformat(), referencia=ref.get("id"), resultado=f"error: {str(ex)[:200]}")
+        reg = sin_sustitutos(reg)
         regs.append(reg)
         e = estado(); e["trabajadas"] = (e["trabajadas"] + [ref["id"]])[-400:]; e["historial"] = (e["historial"] + [reg])[-100:]
         guardar("arquitecto.json", e)
@@ -290,7 +369,7 @@ def main(llamar=None):
                                                          f"{v.get('veredicto') or ''}" if "puntaje" in v else json.dumps(v, ensure_ascii=False)))
     d = RAIZ / "reports" / "arquitecto"
     d.mkdir(parents=True, exist_ok=True)
-    (d / f"{hoy_art().isoformat()}.md").write_text("\n".join(L) + "\n")
+    (d / f"{hoy_art().isoformat()}.md").write_text(sin_sustitutos("\n".join(L) + "\n"))
     return regs
 
 

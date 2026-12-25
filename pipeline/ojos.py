@@ -90,12 +90,38 @@ def comparar(nuestro, viral, contexto="", llamar=None):
         "editor. Answer JSON: {\"puntaje_nuestro\": 0-100, \"puntaje_viral\": 0-100, \"misma_mecanica\": 0-10 (does ours play the same "
         "game as the viral?), \"diferencias\": [up to 5 {\"que\": \"what the viral does that ours does not\", \"arreglo\": \"concrete change\", "
         "\"perilla\": one of [\"tam\",\"rapidez\",\"crudo\",\"dur\",\"vueltas\",\"titulo\",\"nueva_mecanica\",\"ninguna\"], \"valor\": \"...\"}], "
-        "\"defectos\": [visible defects in video 1], \"veredicto\": \"one sentence\"}")
+        "\"defectos\": [visible defects in video 1], \"defectos_graves\": [ONLY the defects in video 1 that look broken or make a viewer "
+        "swipe at once: broken or missing text glyphs, cut-off or wrong faces, black or frozen frames, a title that promises something "
+        "not shown; empty list if none], \"veredicto\": \"one sentence\"}")
     try:
         r = llamar([a, b, {"text": texto}])
     except Exception as e:
         print("ojos: no pude comparar", e, file=sys.stderr); return None
     return r if isinstance(r, dict) and "puntaje_nuestro" in r else None
+
+
+def ancla(viral, llamar=None):
+    """25/12: cuánto saca NUESTRO mejor video reciente (a 48 h) contra el mismo viral. Sirve de vara: un formato nuevo tiene que
+    salir al menos como lo que ya nos funciona, no como un viral de otro tipo. Se guarda en datos/ojos.json (una vez por viral)."""
+    viral_id = str(viral).rsplit("=", 1)[-1]
+    memo = cargar("ojos.json", {})
+    hechas = memo.get("anclas", {})
+    if viral_id in hechas:
+        return hechas[viral_id].get("puntaje")
+    desde = (date.today() - timedelta(days=14)).isoformat()
+    rend = [v for v in cargar("rendimiento.json", {}).get("videos", []) if v.get("vistas_48h") is not None
+            and v.get("horas", 0) >= 48 and v.get("publicado", "") >= desde]
+    if not rend:
+        return None
+    mejor = max(rend, key=lambda v: v["vistas_48h"])
+    c = comparar(mejor["id"], viral, llamar=llamar)
+    if not c:
+        return None
+    hechas[viral_id] = dict(puntaje=c.get("puntaje_nuestro"), video=mejor["id"], vistas_48h=mejor["vistas_48h"],
+                            fecha=date.today().isoformat())
+    memo["anclas"] = dict(list(hechas.items())[-60:])
+    guardar("ojos.json", memo)
+    return c.get("puntaje_nuestro")
 
 
 def lecciones_propias(dias=4, llamar=None):

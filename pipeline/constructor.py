@@ -249,7 +249,7 @@ def _limpiar_intento(base):
 
 
 # ------------------------------------------------------------------ un pedido de punta a punta
-def construir(tarea, llamar=None, render=None, muestra=None, comparar=None):
+def construir(tarea, llamar=None, render=None, muestra=None, comparar=None, ancla=None):
     """Las funciones se pueden inyectar (pruebas). Devuelve el registro de lo que pasó."""
     if llamar is None:
         llamar = A.ojos._llamar_defecto()
@@ -263,6 +263,14 @@ def construir(tarea, llamar=None, render=None, muestra=None, comparar=None):
     if not llamar:
         reg["resultado"] = "sin Gemini"; return reg
     codigo, problemas, base, mejor = None, None, None, None
+    nota_ancla = None
+    if tarea.get("referencia"):                                         # 25/12: vara calibrada con nuestro mejor video
+        try:
+            nota_ancla = (ancla or (lambda u: A.ojos.ancla(u, llamar=llamar)))(tarea["referencia"])
+        except Exception as e:
+            print("constructor: sin ancla", e)
+    if nota_ancla is not None:
+        reg["ancla"] = nota_ancla
     for i in range(VUELTAS):
         r = llamar(_prompt(tarea, codigo, problemas))
         if not isinstance(r, dict):
@@ -311,7 +319,7 @@ def construir(tarea, llamar=None, render=None, muestra=None, comparar=None):
         vuelta.update(puntaje=cmp.get("puntaje_nuestro"), mecanica=cmp.get("misma_mecanica"), defectos=cmp.get("defectos"))
         if mejor is None or (cmp.get("puntaje_nuestro") or 0) >= (mejor[0].get("puntaje_nuestro") or 0):
             mejor = (cmp, dict(spec), nuevo)
-        if _pasa(cmp):
+        if _pasa(cmp, nota_ancla):
             break
         problemas = [f"{d.get('que', '')} -> {d.get('arreglo', '')}" for d in (cmp.get("diferencias") or []) if isinstance(d, dict)][:8] or [
             "make it closer to the reference mechanic and more exciting"]
@@ -320,14 +328,14 @@ def construir(tarea, llamar=None, render=None, muestra=None, comparar=None):
         (MEC / f"{base}.py").write_text(cod)                            # queda la mejor versión, no la última
         registrar_base(base, constantes(cod), tarea["id"])
         s["puntaje_ojos"] = cmp.get("puntaje_nuestro")
-        if _pasa(cmp) and A._autonomo() and not A.estado()["en_prueba"]:
+        if _pasa(cmp, nota_ancla) and A._autonomo() and not A.estado()["en_prueba"]:
             s["estado"] = "aprobada_por_ojos"; A._guardar_spec(s); A.poner_en_prueba(s["id"])
             reg["resultado"] = f"SALE SOLO: {s['nombre']} ({cmp.get('puntaje_nuestro')}/100), prueba de 3 videos"
         else:
             s["estado"] = "propuesta"; A._guardar_spec(s)
             reg["resultado"] = (f"propuesta para el CEO: {s['nombre']} ({cmp.get('puntaje_nuestro')}/100)" +
-                                ("" if _pasa(cmp) else f", no llegó a la vara de {A.UMBRAL}") +
-                                (" · ya hay un formato automático en prueba" if _pasa(cmp) and A.estado()["en_prueba"] else ""))
+                                ("" if _pasa(cmp, nota_ancla) else f", no pasó ({A.por_que_no(cmp, nota_ancla)})") +
+                                (" · ya hay un formato automático en prueba" if _pasa(cmp, nota_ancla) and A.estado()["en_prueba"] else ""))
         reg["spec"] = s["id"]
     else:
         _limpiar_intento(base)
@@ -335,8 +343,9 @@ def construir(tarea, llamar=None, render=None, muestra=None, comparar=None):
     return reg
 
 
-def _pasa(c):
-    return (c.get("puntaje_nuestro") or 0) >= A.UMBRAL and (c.get("misma_mecanica") or 0) >= A.UMBRAL_MECANICA and not c.get("defectos")
+def _pasa(c, ancla=None):
+    """25/12: la misma vara que el arquitecto (solo frenan defectos graves; nota calibrada con nuestro mejor video)."""
+    return A.pasa_vara(c, ancla)
 
 
 def _muestra(sid, i):

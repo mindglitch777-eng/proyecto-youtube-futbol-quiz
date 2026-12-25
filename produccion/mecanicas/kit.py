@@ -128,9 +128,16 @@ def pelota(d=120, ang=0.0, skin="clasica"):
     return im.rotate(-ang, resample=Image.BICUBIC) if ang else im
 
 
+def sin_emojis(s):
+    """25/12: la fuente de los carteles no tiene emojis y salían cuadraditos (⊠) en ASSIST THE GOAL, POP CHAIR, GLOW UP y CANDY."""
+    import re
+    s = re.sub("[\U0001F000-\U0001FFFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D]", "", str(s))
+    return re.sub(r"\s{2,}", " ", s).strip()
+
+
 def texto(draw, xy, s, tam, color=(255, 255, 255), borde=10, borde_col=(20, 20, 30)):
     import render_plinko as P
-    P.texto(draw, xy, str(s), int(tam), tuple(color), int(borde), tuple(borde_col))
+    P.texto(draw, xy, sin_emojis(s), int(tam), tuple(color), int(borde), tuple(borde_col))
 
 
 def pegar(base, img, x, y, ang=0, escala=1.0):

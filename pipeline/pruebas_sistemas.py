@@ -993,13 +993,32 @@ def arquitecto_mecanica_nueva_va_a_la_cola_y_rangos():
             "meme": {"canales_chicos_1M": 20, "top": [{"id": "b", "vistas": 2_000_000, "subs": 3_000, "dur": 20},
                                                      {"id": "c", "vistas": 3_000_000, "subs": 3_000, "dur": 20}]},
             "musica": {"canales_chicos_1M": 50, "top": [{"id": "z", "vistas": 9_000_000, "subs": 10, "dur": 20}]}}}}, ya=["c"])
-        igual([x["id"] for x in r], ["b", "a"], "prioriza canales chicos, una por familia, sin repetir ni salir del nicho:")
+        igual([x["id"] for x in r], ["a"], "solo familias que se hacen con código (meme ya no), sin repetir ni salir del nicho:")
     finally:
         arq_restaurar(A, M); motor_restaurar(MP)
 
 
 
 # =====================================================================================================  15/12: LA COLA DE TAREAS
+@prueba
+def vara_calibrada_y_solo_defectos_graves():
+    import arquitecto as A
+    c = {"puntaje_nuestro": 75, "misma_mecanica": 9, "defectos": ["audio un poco abrupto"], "defectos_graves": []}
+    assert A.pasa_vara(c), "75 con un defecto menor pasa (antes quedaba como 'no llegó a 70')"
+    assert not A.pasa_vara(dict(c, defectos_graves=["texto con cuadraditos"])), "un defecto grave frena"
+    assert not A.pasa_vara({"puntaje_nuestro": 75, "misma_mecanica": 9, "defectos": ["x"]}), "respuesta vieja: todo defecto frena"
+    igual(A.umbral_efectivo(None), 70, "sin ancla:")
+    igual(A.umbral_efectivo(30), 55, "ancla baja, piso 55:")
+    igual(A.umbral_efectivo(58), 63, "ancla + 5:")
+    igual(A.umbral_efectivo(90), 70, "techo 70:")
+    assert A.pasa_vara({"puntaje_nuestro": 60, "misma_mecanica": 7, "defectos_graves": []}, ancla=50), "60 supera a nuestro mejor (50) + 5"
+    tiene([A.por_que_no({"puntaje_nuestro": 50, "misma_mecanica": 2, "defectos_graves": ["cara cortada"]})], "nota 50 < 70")
+    igual(A.sin_sustitutos({"t": "gol \ud83d"}), {"t": "gol \ufffd"}, "emoji partido no rompe el guardado:")
+    sp = {"base": "cabezas", "perillas": {"dur": 7.0, "t_encaje": 0.5}, "perillas_aprender": {"t_encaje": [0.4, 0.5], "tam": [1.0, 1.1]}}
+    igual(A.quitar_perillas_ajenas(sp), ["t_encaje", "t_encaje"], "quita la perilla que HEAD FIT no tiene:")
+    igual(sp["perillas"], {"dur": 7.0}, "queda lo válido:")
+
+
 @prueba
 def cola_el_despertador_conserva_los_pedidos_del_arquitecto():
     import despertador as D
@@ -1111,7 +1130,7 @@ def constructor_atiende_la_cola_de_punta_a_punta():
                 return {"decision": "construir", "id": "toque_final", "codigo": "import os\n" + codigo}   # 1.ª vuelta: el revisor la frena
             return {"decision": "construir", "id": "otro_id", "codigo": codigo}
         reg = C.construir(C.pendientes()[0], llamar=llamar2, render=lambda b, c: ("x.mp4", None), muestra=lambda sid, i: "m.mp4",
-                          comparar=lambda a, b: {"puntaje_nuestro": 82, "misma_mecanica": 8, "defectos": []})
+                          comparar=lambda a, b: {"puntaje_nuestro": 82, "misma_mecanica": 8, "defectos": []}, ancla=lambda u: None)
         assert reg["resultado"].startswith("SALE SOLO"), reg
         igual(reg["spec"], "toque_final", "el id queda fijo desde la primera vuelta:")
         assert "import os" in vueltas[1][0]["text"] and "FIX THESE PROBLEMS" in vueltas[1][0]["text"], "la 2.ª vuelta corrige lo que vio el revisor"
@@ -1125,7 +1144,7 @@ def constructor_atiende_la_cola_de_punta_a_punta():
         assert (C.MEC / "toque_final.py").exists()
         reg = C.construir(dict(id="arquitecto_ccc", tipo="ARQUITECTO", que="otra", referencia="https://www.youtube.com/watch?v=ccc"),
                           llamar=lambda p: {"decision": "construir", "id": "roto", "codigo": "import os"}, render=lambda b, c: 1 / 0,
-                          muestra=lambda sid, i: 1 / 0, comparar=lambda a, b: None)
+                          muestra=lambda sid, i: 1 / 0, comparar=lambda a, b: None, ancla=lambda u: None)
         assert reg["resultado"].startswith("ninguna versión"), reg
         igual(len(reg["vueltas"]), C.VUELTAS, "lo intenta 4 veces:")
         assert "roto" not in R.cargar(recargar=True)["motor_formatos"]["bases"] and not (C.MEC / "roto.py").exists(), "no deja restos"
