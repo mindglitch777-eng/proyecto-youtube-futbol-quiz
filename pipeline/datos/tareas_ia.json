@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-25 14:05",
+ "fecha": "2026-12-25 14:39",
  "tareas": [
   {
    "id": "ceo_mecanicas_3011",
@@ -51,24 +51,22 @@
    "que": "Construir nuestra versión del formato ganador detectado en la investigación: Player Choice Battery Race (ruleta o carril donde el espectador debe pausar para que una superestrella como Ronaldo elija la batería dorada antes de la meta)."
   },
   {
+   "id": "recambio-2026-12-25",
+   "prioridad": 3,
+   "tipo": "RECAMBIO",
+   "que": "Hay 0 formatos fuertes en rotación (ninguno) y se cansan balon, escape. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
+   "fuertes": [],
+   "cansados": [
+    "balon",
+    "escape"
+   ]
+  },
+  {
    "id": "arquitecto__27d_OaiUJs",
    "prioridad": 2,
    "tipo": "ARQUITECTO",
    "que": "Mecánica nueva vista por el arquitecto en un viral de 6,183,789 vistas (familia skills): arcade_assist_goal. Cómo es: 0.0s - 2.0s: Hook displays bold text 'ASSIST RONALDO'S 1,000th GOAL!' with CR7 making a forward run in the box and pointing for the pass. 2.0s - 5.0s: Ball is positioned at midfield; two elite defenders oscillate horizontally, opening and closing a tight passing window while a precision timing indicator sweeps across the gap. 5.0s - 6.8s: Perfect pass fires between the defenders (nutmeg sound FX), curving smoothly into Ronaldo's stride. 6.8s - 8.5s: Ronaldo strikes a thunderous top-corner volley, net ripples, 'GOAL #1000' milestone graphic explodes on screen followed by his iconic SIUUU celebr · Qué construir: Pitch view renderer with realistic grass texture and field markings. Moving defender cutouts oscillating horizontally on sinusoidal paths. Directional pass trajectory physics showing ball travel through defenders to Ronaldo's cutout. Goal net ripple animation, milestone particle burst ('1,000 GOALS' banner with confetti), and synthesized football sound effects (kick, nutmeg chime, net swish, SIU audio). · Por qué pega: Taps directly into the massive real-world anticipation surrounding Cristiano Ronaldo's 1,000th career goal. Second-person 'You Assist' framing induces high viewer agency, suspense, and comment engagement, while rapid arcade-style pacing ensures high completion and looping retention.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
    "referencia": "https://www.youtube.com/watch?v=_27d_OaiUJs"
-  },
-  {
-   "id": "recambio-2026-12-25",
-   "prioridad": 3,
-   "tipo": "RECAMBIO",
-   "que": "Hay 1 formatos fuertes en rotación (celebridad) y se cansan balon, escape. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
-   "fuertes": [
-    "celebridad"
-   ],
-   "cansados": [
-    "balon",
-    "escape"
-   ]
   },
   {
    "id": "arquitecto_mnwJy-Tlyr8",
