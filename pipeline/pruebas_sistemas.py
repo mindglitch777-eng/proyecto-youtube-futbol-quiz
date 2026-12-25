@@ -879,6 +879,10 @@ def ritmo_ventana_movil_y_regla_nueva():
     igual(r["para_20M_despues"]["ritmo_diario"], 222_222, "20 M / 90:")
     assert 100_000 < r["para_10M_antes_del_1_2"]["ritmo_diario"] < 130_000, r
     igual(ritmo.calcular([]), None, "sin datos:")
+    ri = ritmo.calcular_interesadas([dict(day=d["day"], engagedViews=35_000) for d in dias])
+    igual(ri["vistas_90d"], 3_150_000, "interesadas en 90 días:")
+    igual(ri["ritmo_diario"], 35_000, "ritmo de interesadas:")
+    igual(ritmo.calcular_interesadas([]), None, "sin interesadas:")
 
 
 @prueba

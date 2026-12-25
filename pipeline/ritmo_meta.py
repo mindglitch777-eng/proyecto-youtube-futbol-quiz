@@ -20,10 +20,10 @@ CAMBIO_REGLA = date(2027, 2, 1)
 META_VIEJA, META_NUEVA = 10_000_000, 20_000_000
 
 
-def calcular(por_dia=None, hoy=None):
+def calcular(por_dia=None, hoy=None, campo="views"):
     if por_dia is None:
         por_dia = (cargar("analytics.json", {}).get("canal") or {}).get("por_dia", [])
-    vistas = {d["day"]: int(d.get("views") or 0) for d in por_dia if d.get("day")}
+    vistas = {d["day"]: int(d.get(campo) or 0) for d in por_dia if d.get("day")}
     if not vistas:
         return None
     ultimo = max(date.fromisoformat(k) for k in vistas)
@@ -49,6 +49,18 @@ def calcular(por_dia=None, hoy=None):
                 nota="Ventana móvil de 90 días con las vistas por día del canal (todas las fuentes; los Shorts son ~95%).")
 
 
+def calcular_interesadas(por_dia_interesadas=None, hoy=None):
+    """25/12: el mismo cálculo con las VISTAS INTERESADAS (engagedViews), que es lo que YouTube cuenta para entrar al
+    Programa de Socios ("YPP eligibility ... will be based on Engaged Shorts views", support.google.com/youtube/answer/10059070).
+    None si todavía no hay datos (el pedido por día de engagedViews se suma a analytics.json el 25/12)."""
+    if por_dia_interesadas is None:
+        por_dia_interesadas = (cargar("analytics.json", {}).get("canal") or {}).get("por_dia_interesadas", [])
+    r = calcular(por_dia_interesadas, hoy, campo="engagedViews") if por_dia_interesadas else None
+    if r:
+        r["nota"] = "Vistas interesadas por día (lo que cuenta YouTube para monetizar Shorts)."
+    return r
+
+
 def texto(r):
     if not r:
         return "ritmo: sin datos de vistas por día"
@@ -59,4 +71,6 @@ def texto(r):
 
 
 if __name__ == "__main__":
-    print(texto(calcular()))
+    print("Vistas:", texto(calcular()))
+    ri = calcular_interesadas()
+    print("Vistas interesadas (las que cuentan para monetizar):", texto(ri) if ri else "todavía sin datos")

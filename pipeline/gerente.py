@@ -110,6 +110,9 @@ def main():
     try:                                                                       # 13/12 (hueco 5): ritmo REAL, ventana móvil de 90 días + regla del 1/2
         import ritmo_meta as ritmo
         monet["ritmo_real"] = ritmo.calcular(); monet["ritmo_real_texto"] = ritmo.texto(monet["ritmo_real"])
+        ri = ritmo.calcular_interesadas()                                      # 25/12: lo que cuenta YouTube (vistas interesadas)
+        if ri:
+            monet["ritmo_interesadas"] = ri; monet["ritmo_interesadas_texto"] = "Vistas interesadas: " + ritmo.texto(ri)
     except Exception as e:
         monet["ritmo_real_texto"] = f"ritmo: no se pudo medir ({e})"
     # ---- HISTORIA COMPLETA DEL CANAL (desde el primer video, con nuestros datos: no dependemos de nadie)

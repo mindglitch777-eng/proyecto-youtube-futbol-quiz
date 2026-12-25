@@ -83,6 +83,9 @@ def main():
         dispositivos=seguro("dispositivos", dimensions="deviceType", metrics="views"),
         suscripcion=seguro("suscripción", dimensions="subscribedStatus", metrics="views,averageViewPercentage"),
         por_dia=seguro("por día", dimensions="day", metrics="views,subscribersGained,averageViewPercentage", sort="day"),
+        # 25/12: YouTube cuenta para la monetización las "vistas interesadas" (engagedViews), no las "vistas" (que desde el
+        # 31/03/2025 suman cada reproducción y cada vuelta del loop). Pedido aparte: si falla, por_dia queda igual que antes.
+        por_dia_interesadas=seguro("vistas interesadas por día", dimensions="day", metrics="engagedViews", sort="day"),
     )
     formatos = {}
     for v in por_video:
@@ -90,7 +93,10 @@ def main():
             formatos.setdefault(v["tipo"], []).append(v)
     resumen = {k: dict(videos=len(x), mediana_pct_visto=round(st.median(y["averageViewPercentage"] for y in x), 1),
                        mediana_subs_cada_1000=round(st.median(y["subs_cada_1000"] for y in x), 2),
-                       mediana_vistas=round(st.median(y["views"] for y in x))) for k, x in formatos.items()}
+                       mediana_vistas=round(st.median(y["views"] for y in x)),
+                       mediana_interesadas=round(st.median(y.get("engagedViews") or 0 for y in x)),
+                       pct_interesadas=round(100 * sum(y.get("engagedViews") or 0 for y in x) / max(1, sum(y["views"] for y in x)), 1))
+               for k, x in formatos.items()}
     hoy = datetime.now(timezone(timedelta(hours=-3))).date().isoformat()
     guardar("analytics.json", dict(fecha=hoy, por_video=por_video, por_formato=resumen, curvas=curvas, canal=canal))
     hist = cargar("analytics_historia.json", {})
