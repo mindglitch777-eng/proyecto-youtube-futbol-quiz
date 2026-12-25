@@ -485,6 +485,50 @@
     }
    ],
    "regla": "Priorizar videos cortos con ediciones dinámicas y retos virales rápidos sobre puzles largos para maximizar las visualizaciones."
+  },
+  {
+   "fecha": "2026-12-25",
+   "mejores": [
+    [
+     "s1222_02_mar22_1630_cabezas",
+     22908
+    ],
+    [
+     "s1223_02_mie23_1630_cabezas",
+     26974
+    ]
+   ],
+   "peores": [
+    [
+     "s1219_04_sab19_2000_escape",
+     1239
+    ],
+    [
+     "s1224_04_jue24_2000_glowup",
+     1302
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Mecánica visual y dinamismo del juego",
+     "en_los_buenos": "Ruleta giratoria continua de cabezas de futbolistas sobre un cuerpo en movimiento",
+     "en_los_malos": "Puzzles estáticos (deslizar llave horizontalmente o secuencias de transformación por pasos)",
+     "perilla": "rapidez"
+    },
+    {
+     "que": "Movimiento de los personajes",
+     "en_los_buenos": "Futbolista corriendo activamente en la cancha durante toda la ruleta",
+     "en_los_malos": "Imágenes fijas o estáticas de jugadores en jaulas o retratos estáticos",
+     "perilla": "rapidez"
+    },
+    {
+     "que": "Sincronización rítmica y sonoridad",
+     "en_los_buenos": "Música rítmica festiva perfectamente sincronizada con los giros de la ruleta",
+     "en_los_malos": "Efectos de sonido planos de interfaz y ritmo de edición pausado",
+     "perilla": "ninguna"
+    }
+   ],
+   "regla": "Priorizar el formato de ruleta giratoria animada con acción continua frente a juegos o retos con plantillas estáticas."
   }
  ]
 }
