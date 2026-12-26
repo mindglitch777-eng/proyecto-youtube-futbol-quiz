@@ -1,29 +1,29 @@
 {
- "fecha": "2026-12-25",
+ "fecha": "2026-12-26",
  "canales_seguidos": 80,
- "canales_nuevos": 30,
- "revisados": 221,
- "fuera_de_serie": 537,
+ "canales_nuevos": 23,
+ "revisados": 223,
+ "fuera_de_serie": 511,
  "interacciones": {
   "ninguna": {
-   "videos": 110,
-   "mediana": 1540258
+   "videos": 97,
+   "mediana": 1528729
   },
   "comentar": {
-   "videos": 43,
-   "mediana": 1099694
+   "videos": 34,
+   "mediana": 1078270
   },
   "pausar": {
-   "videos": 19,
-   "mediana": 2398709
+   "videos": 21,
+   "mediana": 2355825
   },
   "elegir": {
-   "videos": 18,
-   "mediana": 2670671
+   "videos": 16,
+   "mediana": 2414364
   },
   "adivinar": {
-   "videos": 13,
-   "mediana": 2064730
+   "videos": 12,
+   "mediana": 2195565
   }
  },
  "ideas": [
@@ -167,6 +167,27 @@
    "idea_para_nosotros": "Poner a Messi y Ronaldo en una ruleta rápida de penales donde la audiencia deba pausar exactamente cuando la pelota cruza la línea de gol de su favorito."
   },
   {
+   "id": "ojco9HJ4Kmw",
+   "canal": "up32_biker",
+   "subs": 8930,
+   "nuevo": false,
+   "vistas": 355699,
+   "ratio": 280.7,
+   "puntaje": 61.21,
+   "nombre_formato": "Choose & Pause",
+   "mecanica": "Un personaje animado de Ronaldo se transforma según elija baterias verdes o rojas. El espectador debe pausar en el momento exacto para obtener el resultado deseado.",
+   "primer_segundo": "Aparece un personaje musculoso de Ronaldo frente a dos baterías de colores y texto dinámico en inglés.",
+   "por_que_engancha": "Genera el reflejo de control inmediato al poner un desafío de pausa exacta con caras exageradas de futbolistas.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Cristiano Ronaldo"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer que el usuario pause para elegir entre dos versiones animadas de Ronaldo o Messi enfrentando a un arquero robótico."
+  },
+  {
    "id": "Tn32FJ0LkgQ",
    "canal": "Chigs ",
    "subs": 1230,
@@ -186,27 +207,26 @@
    "idea_para_nosotros": "Hacer una versión ultrarrápida de 8 segundos enfrentando a dos superestrellas (ej. Messi vs CR7), donde la sierra se mueve velozmente y el usuario debe pausar para cortar o salvar a su jugador preferido."
   },
   {
-   "id": "UM_JE3MetCs",
-   "canal": "foottrick",
-   "subs": 3100,
-   "nuevo": true,
-   "vistas": 912025,
-   "ratio": 3239.9,
-   "puntaje": 52.66,
-   "nombre_formato": "Era Comparison vs Game Releases",
-   "mecanica": "Muestra fotos de Ronaldo, Messi y Neymar retrocediendo en el tiempo según las portadas de la saga GTA. En cada juego, las camisetas y aspectos de los jugadores cambian para reflejar el año de lanzamiento.",
-   "primer_segundo": "Se ve a Ronaldo (Al-Nassr), Messi (Inter Miami) y Neymar (Santos/actual) junto al logo de GTA VI.",
-   "por_que_engancha": "Combina nostalgia gamer y futbolera mostrando la evolución física y de clubes a lo largo de décadas.",
-   "interaccion": "comentar",
+   "id": "6MNT02L6NpQ",
+   "canal": "Casual Football",
+   "subs": 2930,
+   "nuevo": false,
+   "vistas": 1258133,
+   "ratio": 743.6,
+   "puntaje": 57.43,
+   "nombre_formato": "Ronaldo Goal Dilemma",
+   "mecanica": "El juez de línea decide si anula o valida el gol 1000 de Cristiano Ronaldo, cambiando el destino histórico del jugador.",
+   "primer_segundo": "Aparece el marcador 'RONALDO GOALS 993' y el juez de línea con cara seria sosteniendo la bandera.",
+   "por_que_engancha": "Genera tensión extrema al poner al espectador en una posición de poder sobre un momento histórico del fútbol mundial.",
+   "interaccion": "elegir",
    "jugadores": [
     "Cristiano Ronaldo",
-    "Lionel Messi",
-    "Neymar Jr"
+    "João Félix"
    ],
    "usa_clips_reales": false,
    "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 3,
-   "idea_para_nosotros": "Hacer un selector rápido de épocas donde una ruleta de títulos de GTA gira y el usuario debe pausar exactamente para desbloquear la versión prime de Messi o Cristiano de ese año."
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer un quiz interactivo donde el espectador deba frenar en el momento exacto para decidir si fue penal o fuera de juego en una jugada clave de Messi o Ronaldo."
   },
   {
    "id": "FMhcNNC30uw",
@@ -278,28 +298,6 @@
    "idea_para_nosotros": "Hacer una versión de 7-8 segundos donde una sierra oscila a toda velocidad y el usuario debe pausar en el momento exacto en que la sierra roza la carta de su ídolo para no destruirla."
   },
   {
-   "id": "uxC5t6NRV98",
-   "canal": "iStephan Clips",
-   "subs": 3370000,
-   "nuevo": false,
-   "vistas": 6663973,
-   "ratio": 107.2,
-   "puntaje": 50.75,
-   "nombre_formato": "Player vs Player Selection",
-   "mecanica": "Un jugador patea la pelota hacia el arco con una pirueta, y la pelota termina pasando entre defensas y arquero para entrar. Se enfrentan Ronaldo y Neymar en una dinámica de selección.",
-   "primer_segundo": "Se ve a un jugador pateando un córner con un balón rojo grande y superposiciones de jugadores con estadísticas.",
-   "por_que_engancha": "Genera expectativa y curiosidad visual al ver una jugada acrobática combinada con la selección de jugadores top.",
-   "interaccion": "elegir",
-   "jugadores": [
-    "Ronaldo",
-    "Neymar"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer una ruleta de habilidades donde el espectador deba pausar para elegir qué superestrella ejecuta la chilena ganadora."
-  },
-  {
    "id": "VeIJE76abfU",
    "canal": "Av Zorax 98",
    "subs": 20100,
@@ -369,74 +367,74 @@
  ],
  "sin_analizar": [
   {
-   "id": "XUIdr5P8rmI",
-   "canal": "Hidden Capital",
-   "vistas": 385043,
-   "ratio": 70.5,
-   "titulo": "La Liada Que Le Hizo Esta Señora A Lamine Yamal Antes Del Partido #shorts"
+   "id": "v-gvP6LG6IY",
+   "canal": "GatorHeist",
+   "vistas": 1860045,
+   "ratio": 278.8,
+   "titulo": "Rampage got the most diabolical TTS at dinner 😭"
   },
   {
-   "id": "qz2IwqfAhRI",
-   "canal": "KixzyShortz",
-   "vistas": 1895226,
-   "ratio": 41.8,
-   "titulo": "Kai, Ray & Tota Play the BLIND, DEAF & MUTE Challenge 😭💀"
+   "id": "h2dRe5R3P5E",
+   "canal": "GatorHeist",
+   "vistas": 515961,
+   "ratio": 77.3,
+   "titulo": "This punch left Ryan Garcia speechless 😳"
   },
   {
-   "id": "HUcvvgYqpGY",
-   "canal": "𝘽𝙇𝘼𝙄𝙎𝙀.𝙑𝙍𝙁𝙎",
-   "vistas": 1268408,
-   "ratio": 144.9,
-   "titulo": "Ronaldo’s revenge on Messi 🔥💀 #football #ronaldo #edit #revenge"
+   "id": "rM7q23olpZk",
+   "canal": "Bleed Function",
+   "vistas": 1820260,
+   "ratio": 46.7,
+   "titulo": "Ronaldo vs Lamine Yamal winer will? #viral​ #dressupchallenge​"
   },
   {
-   "id": "NP46YCOjLfs",
-   "canal": "FootyLOL",
-   "vistas": 5340549,
-   "ratio": 31.2,
-   "titulo": "Haaland & Mbappe CRAZY Ice Cream Battle! 🍦😂#haaland #mbappe #funny #shorts #football"
+   "id": "qkSRQrUVor8",
+   "canal": "GatorHeist",
+   "vistas": 454826,
+   "ratio": 68.2,
+   "titulo": "N3on's dinner guest had never eaten pork 😭"
   },
   {
-   "id": "GghnLjbyHjc",
-   "canal": "Ro7 U Si10",
-   "vistas": 1566655,
-   "ratio": 40.9,
-   "titulo": "Ronaldo is always the one who loses out."
-  },
-  {
-   "id": "5rexIg-ZSkE",
-   "canal": "LittiAE",
-   "vistas": 1218774,
-   "ratio": 43.6,
-   "titulo": "iShowSpeed Getting Better🔥 #shorts"
+   "id": "U2v-giGBk1g",
+   "canal": "Wrxzftbl",
+   "vistas": 615334,
+   "ratio": 213.5,
+   "titulo": "Old Vini Would Never Get Treated Like Ths🙁 #vinicius #mbappe #bellingham #realmadrid #footballshorts"
   },
   {
    "id": "bGYvrvq9pDo",
    "canal": "PrinceSnowy",
-   "vistas": 1292218,
-   "ratio": 131.6,
+   "vistas": 1478766,
+   "ratio": 149.1,
    "titulo": "Goofies ankles got took 💀 #roblox #horror #goofy #memes"
   },
   {
-   "id": "FImaMEH8_O8",
-   "canal": "Bleed Function",
-   "vistas": 1451334,
-   "ratio": 39.5,
-   "titulo": "Lamine Yamal vs Ronaldo Dressing Challenge 😱🔥#viral​​"
+   "id": "qz2IwqfAhRI",
+   "canal": "KixzyShortz",
+   "vistas": 1895658,
+   "ratio": 43.5,
+   "titulo": "Kai, Ray & Tota Play the BLIND, DEAF & MUTE Challenge 😭💀"
   },
   {
-   "id": "vQh1mFl2uJU",
-   "canal": "FutMystery7",
-   "vistas": 2998228,
-   "ratio": 91.7,
-   "titulo": "Best XI OAT ☠️🔥 #football #edit #messi #prime #ronaldo #trending #fyp #worldcup #Best #XI #neymar"
+   "id": "XUIdr5P8rmI",
+   "canal": "Hidden Capital",
+   "vistas": 500974,
+   "ratio": 60.9,
+   "titulo": "La Liada Que Le Hizo Esta Señora A Lamine Yamal Antes Del Partido #shorts"
   },
   {
-   "id": "0JTJwaWgnLo",
-   "canal": "MG TV",
-   "vistas": 900337,
-   "ratio": 136.1,
-   "titulo": "That one player🙂‍↕️ #ronaldo #comedy #footballedits #football #fifa #yt #explore #footballskills"
+   "id": "QVbFp_z4uU4",
+   "canal": "Casual Football",
+   "vistas": 391121,
+   "ratio": 231.2,
+   "titulo": "What If France Won the 2022 World Cup Final?"
+  },
+  {
+   "id": "GghnLjbyHjc",
+   "canal": "Ro7 U Si10",
+   "vistas": 1614600,
+   "ratio": 42.0,
+   "titulo": "Ronaldo is always the one who loses out."
   }
  ]
 }
