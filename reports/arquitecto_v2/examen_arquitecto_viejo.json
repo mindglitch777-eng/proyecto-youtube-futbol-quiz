@@ -1,0 +1,349 @@
+{
+ "fecha": "2026-12-26",
+ "que": "examen fijo sobre los 18 formatos reales del arquitecto viejo (16-25/12)",
+ "aprueban": 0,
+ "casos": {
+  "20_RONALDO_VS_SPEED_HEAD_STOP_variante_HEAD_FIT.mp4": {
+   "aprueba": false,
+   "nota": 89,
+   "criterios": {
+    "C": true,
+    "N": false,
+    "M": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.475,
+   "parecido_a": "cabezas",
+   "dur": 6.0,
+   "frac_mov": 1.0,
+   "area_mov": 0.196,
+   "area_1s": 0.197,
+   "motivo": "se parece a cabezas (0.475)"
+  },
+  "25_ASSIST_THE_GOAL.mp4": {
+   "aprueba": false,
+   "nota": 59,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "M": false,
+    "G": false,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.87,
+   "parecido_a": "slot",
+   "dur": 8.3,
+   "frac_mov": 0.646,
+   "area_mov": 0.047,
+   "area_1s": 0.04,
+   "motivo": "se mueve 65% del tiempo, zona 5%; primer segundo 4%"
+  },
+  "25_HAALAND_HEAD_FIT_variante_HEAD_FIT.mp4": {
+   "aprueba": false,
+   "nota": 90,
+   "criterios": {
+    "C": true,
+    "N": false,
+    "M": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.469,
+   "parecido_a": "cabezas",
+   "dur": 6.5,
+   "frac_mov": 1.0,
+   "area_mov": 0.199,
+   "area_1s": 0.2,
+   "motivo": "se parece a cabezas (0.469)"
+  },
+  "35_CANDY_PULL_MYSTERY.mp4": {
+   "aprueba": false,
+   "nota": 51,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "M": false,
+    "G": false,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.817,
+   "parecido_a": "cinta",
+   "dur": 7.7,
+   "frac_mov": 0.013,
+   "area_mov": 0.007,
+   "area_1s": 0.006,
+   "motivo": "se mueve 1% del tiempo, zona 1%; primer segundo 1%"
+  },
+  "35_MESSI_STOP_CHALLENGE_variante_HEAD_FIT.mp4": {
+   "aprueba": false,
+   "nota": 88,
+   "criterios": {
+    "C": true,
+    "N": false,
+    "M": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.462,
+   "parecido_a": "cabezas",
+   "dur": 7.5,
+   "frac_mov": 1.0,
+   "area_mov": 0.195,
+   "area_1s": 0.195,
+   "motivo": "se parece a cabezas (0.462)"
+  },
+  "45_RONALDO_VS_SPEED_STOP_variante_HEAD_FIT.mp4": {
+   "aprueba": false,
+   "nota": 89,
+   "criterios": {
+    "C": true,
+    "N": false,
+    "M": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.472,
+   "parecido_a": "cabezas",
+   "dur": 6.5,
+   "frac_mov": 1.0,
+   "area_mov": 0.198,
+   "area_1s": 0.198,
+   "motivo": "se parece a cabezas (0.472)"
+  },
+  "48_BLIND_BALL_TOUCH.mp4": {
+   "aprueba": false,
+   "nota": 49,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "M": false,
+    "G": false,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.76,
+   "parecido_a": "slot",
+   "dur": 7.7,
+   "frac_mov": 0.026,
+   "area_mov": 0.005,
+   "area_1s": 0.0,
+   "motivo": "se mueve 3% del tiempo, zona 0%; primer segundo 0%"
+  },
+  "50_CLUB_DUEL_COUNTER.mp4": {
+   "aprueba": false,
+   "nota": 51,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "M": false,
+    "G": false,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.918,
+   "parecido_a": "vasos",
+   "dur": 8.0,
+   "frac_mov": 0.253,
+   "area_mov": 0.017,
+   "area_1s": 0.005,
+   "motivo": "se mueve 25% del tiempo, zona 2%; primer segundo 0%"
+  },
+  "50_MESSI_VS_RONALDO_STOP_variante_HEAD_FIT.mp4": {
+   "aprueba": false,
+   "nota": 88,
+   "criterios": {
+    "C": true,
+    "N": false,
+    "M": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.461,
+   "parecido_a": "cabezas",
+   "dur": 7.5,
+   "frac_mov": 1.0,
+   "area_mov": 0.192,
+   "area_1s": 0.193,
+   "motivo": "se parece a cabezas (0.461)"
+  },
+  "50_RONALDO_VS_SPEED_DRESS_variante_CONVEYOR.mp4": {
+   "aprueba": false,
+   "nota": 63,
+   "criterios": {
+    "C": true,
+    "N": false,
+    "M": false,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.135,
+   "parecido_a": "celebridad",
+   "dur": 7.0,
+   "frac_mov": 0.797,
+   "area_mov": 0.152,
+   "area_1s": 0.153,
+   "motivo": "se parece a celebridad (0.135); se mueve 80% del tiempo, zona 15%"
+  },
+  "62_MUKBANG_TASTE_TEST.mp4": {
+   "aprueba": false,
+   "nota": 52,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "M": false,
+    "G": false,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.945,
+   "parecido_a": "vasos",
+   "dur": 10.5,
+   "frac_mov": 0.221,
+   "area_mov": 0.026,
+   "area_1s": 0.01,
+   "motivo": "se mueve 22% del tiempo, zona 3%; primer segundo 1%"
+  },
+  "65_CR7_VS_YAMAL_JERSEY_FIT_variante_CONVEYOR.mp4": {
+   "aprueba": false,
+   "nota": 72,
+   "criterios": {
+    "C": true,
+    "N": false,
+    "M": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.128,
+   "parecido_a": "celebridad",
+   "dur": 7.0,
+   "frac_mov": 1.0,
+   "area_mov": 0.17,
+   "area_1s": 0.172,
+   "motivo": "se parece a celebridad (0.128)"
+  },
+  "65_OUTFIT_GLOW_UP.mp4": {
+   "aprueba": false,
+   "nota": 69,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "M": false,
+    "G": false,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.874,
+   "parecido_a": "cinta",
+   "dur": 8.6,
+   "frac_mov": 0.847,
+   "area_mov": 0.121,
+   "area_1s": 0.048,
+   "motivo": "se mueve 85% del tiempo, zona 12%; primer segundo 5%"
+  },
+  "75_CHOCOLATE_COMBO_variante_HEAD_SLOT.mp4": {
+   "aprueba": false,
+   "nota": 53,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "M": false,
+    "G": false,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.625,
+   "parecido_a": "slot",
+   "dur": 7.5,
+   "frac_mov": 0.716,
+   "area_mov": 0.038,
+   "area_1s": 0.038,
+   "motivo": "se mueve 72% del tiempo, zona 4%; primer segundo 4%"
+  },
+  "75_MADRID_VS_BARCA_HAT_TRICK_variante_HEAD_FIT.mp4": {
+   "aprueba": false,
+   "nota": 88,
+   "criterios": {
+    "C": true,
+    "N": false,
+    "M": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.461,
+   "parecido_a": "cabezas",
+   "dur": 7.5,
+   "frac_mov": 1.0,
+   "area_mov": 0.192,
+   "area_1s": 0.193,
+   "motivo": "se parece a cabezas (0.461)"
+  },
+  "75_POP_CHAIR.mp4": {
+   "aprueba": false,
+   "nota": 50,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "M": false,
+    "G": false,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.648,
+   "parecido_a": "vasos",
+   "dur": 11.5,
+   "frac_mov": 0.36,
+   "area_mov": 0.06,
+   "area_1s": 0.017,
+   "motivo": "se mueve 36% del tiempo, zona 6%; primer segundo 2%"
+  },
+  "sin_nota_CONVEYOR_TORSO_FIT_variante_CONVEYOR.mp4": {
+   "aprueba": false,
+   "nota": 65,
+   "criterios": {
+    "C": true,
+    "N": false,
+    "M": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.065,
+   "parecido_a": "celebridad",
+   "dur": 6.5,
+   "frac_mov": 0.906,
+   "area_mov": 0.153,
+   "area_1s": 0.165,
+   "motivo": "se parece a celebridad (0.065)"
+  },
+  "sin_nota_MESSI_NEYMAR_BELT_FIT_variante_CONVEYOR.mp4": {
+   "aprueba": false,
+   "nota": 62,
+   "criterios": {
+    "C": true,
+    "N": false,
+    "M": false,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "distancia": 0.098,
+   "parecido_a": "celebridad",
+   "dur": 8.0,
+   "frac_mov": 0.848,
+   "area_mov": 0.147,
+   "area_1s": 0.145,
+   "motivo": "se parece a celebridad (0.098); se mueve 85% del tiempo, zona 15%"
+  }
+ }
+}

@@ -1177,6 +1177,50 @@ def constructor_kit_dibuja_de_verdad():
     assert (TMP / "kit_ejemplo" / "short_solo_efectos.mp4").exists(), "también la versión con solo efectos"
 
 
+# ------------------------------------------------------------------ arquitecto v2 + motor STOP (26/12)
+@prueba
+def arquitecto_v2_motor_stop_reglas():
+    import motor_stop as MS
+    base = dict(perillas=dict(dur=7, vueltas=2, n_piezas=6, t_encaje=0.5))
+    igual(MS.validar(dict(base, pieza="cabeza", objetivo="cuerpo_sin_cabeza", movimiento="caida")), [], "cabeza que cae sobre el cuerpo:")
+    tiene(MS.validar(dict(base, pieza="torso", objetivo="piernas", movimiento="rueda")), "rueda")
+    tiene(MS.validar(dict(base, pieza="cara", objetivo="grilla", movimiento="cinta")), "grilla")
+    tiene(MS.validar(dict(base, pieza="cabeza", objetivo="hueco_cara", movimiento="cinta")), "no encaja")
+    tiene(MS.validar(dict(pieza="cabeza", objetivo="marca", movimiento="giro", perillas=dict(dur=20))), "dur")
+    assert MS.es_existente(dict(pieza="torso", objetivo="piernas", movimiento="cinta")), "CINTA ya existe"
+    assert not MS.es_existente(dict(pieza="torso", objetivo="piernas", movimiento="caida")), "BODY DROP es nuevo"
+
+
+@prueba
+def arquitecto_v2_render_y_examen():
+    import motor_stop as MS
+    sys.path.insert(0, str(AQUI / "arquitecto_v2"))
+    import examen as EX
+    spec = dict(pieza="torso", objetivo="piernas", movimiento="caida", giros=["celebridad"],
+                perillas=dict(dur=6.0, vueltas=2, n_piezas=6, t_encaje=0.5))
+    mp4, info = MS.render(spec, TMP / "stop" / "body_drop.mp4", 3)
+    assert mp4.exists() and info["momentos"], info
+    igual(len(info["momentos"]), 2, "un encaje por vuelta:")
+    r = EX.examinar(mp4)
+    assert r["criterios"]["C"] and r["criterios"]["D"], r
+    assert r["criterios"]["N"], f"BODY DROP no se parece a ningún formato publicado: {r}"
+
+
+@prueba
+def arquitecto_v2_ideas_y_prueba_y_error():
+    sys.path.insert(0, str(AQUI / "arquitecto_v2"))
+    import arquitecto as A2
+    top = A2.ranking()
+    assert top and not top[0][0]["existe"], "lo primero del ranking no puede ser un formato que ya existe"
+    assert all(p["total"] <= 100 for p, _ in top)
+    s = A2.completar(dict(pieza="cabeza", objetivo="cuerpo_sin_cabeza", movimiento="caida", giros=["saltos"]))
+    igual(s["nombre"], "HEAD DROP", "nombre en pantalla:")
+    s2, cambios = A2.corregir(s, dict(criterios=dict(C=True, N=True, M=False, G=True, D=True)), 0, random.Random(1))
+    assert "saltos" not in s2["giros"] and cambios, "si no se mueve siempre, saca los saltos"
+    s3, cambios = A2.corregir(s2, dict(criterios=dict(C=True, N=False, M=True, G=True, D=True)), 1, random.Random(1))
+    assert s3["movimiento"] != "caida" and cambios, "si se parece a otro formato, cambia el movimiento"
+
+
 def main():
     filtro = sys.argv[1] if len(sys.argv) > 1 else ""
     fallas = 0
