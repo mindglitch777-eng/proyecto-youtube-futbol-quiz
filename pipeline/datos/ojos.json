@@ -529,6 +529,50 @@
     }
    ],
    "regla": "Priorizar el formato de ruleta giratoria animada con acción continua frente a juegos o retos con plantillas estáticas."
+  },
+  {
+   "fecha": "2026-12-26",
+   "mejores": [
+    [
+     "s1223_02_mie23_1630_cabezas",
+     24038
+    ],
+    [
+     "s1224_02_jue24_1630_cabezas",
+     27794
+    ]
+   ],
+   "peores": [
+    [
+     "s1223_04_mie23_2000_marco",
+     1590
+    ],
+    [
+     "s1225_06_vie25_2330_celebridad",
+     1634
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Mecánica de juego e interactividad visual",
+     "en_los_buenos": "Ruleta giratoria circular de caras que se detiene rápidamente al ritmo de una canción alegre y dinámica.",
+     "en_los_malos": "Juego de acertijo estático de siluetas o desfile horizontal lento de piezas recortadas.",
+     "perilla": "vueltas"
+    },
+    {
+     "que": "Ritmo y energía del audio",
+     "en_los_buenos": "Música acelerada con cambios de ritmo marcados que crean expectativa constante en cada parada de la cara.",
+     "en_los_malos": "Efectos de sonido pausados tipo 'tic-tac' con tonos infantiles y poco dinámicos.",
+     "perilla": "rapidez"
+    },
+    {
+     "que": "Composición y espacio en pantalla",
+     "en_los_buenos": "Jugador a cuerpo completo corriendo en el campo llenando el encuadre vertical sin marcos restrictivos.",
+     "en_los_malos": "Diseño dentro de un marco cuadrado con textos arriba o barras de desplazamiento superiores.",
+     "perilla": "tam"
+    }
+   ],
+   "regla": "Usar el formato de ruleta giratoria de caras a pantalla completa con música rítmica y rápida en lugar de acertijos de siluetas o deslizadores lentos."
   }
  ]
 }
