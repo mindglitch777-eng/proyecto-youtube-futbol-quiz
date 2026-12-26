@@ -1189,8 +1189,11 @@ def arquitecto_v2_render_y_examen():
 
 @prueba
 def arquitecto_v2_ideas_y_prueba_y_error():
+    import importlib.util
     sys.path.insert(0, str(AQUI / "arquitecto_v2"))
-    import arquitecto as A2
+    spec_mod = importlib.util.spec_from_file_location("arquitecto_v2_mod", AQUI / "arquitecto_v2" / "arquitecto.py")
+    A2 = importlib.util.module_from_spec(spec_mod)          # no confundir con pipeline/arquitecto.py (mismo nombre de archivo)
+    spec_mod.loader.exec_module(A2)
     top = A2.ranking()
     assert top and not top[0][0]["existe"], "lo primero del ranking no puede ser un formato que ya existe"
     assert all(p["total"] <= 100 for p, _ in top)
