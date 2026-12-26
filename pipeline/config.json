@@ -322,6 +322,78 @@
    "grupo_dia": "stop_nuevos",
    "estreno_hasta": "2026-12-31",
    "nota": "23/12 CEO: WHO STOPS HIM, 4 cartas de arquero (a veces una celebridad), se pausa para elegir y uno solo ataja (copia 'Who stops Neymar?', 8,2 M). Misma prueba inteligente que FIT ALL CELEBS: 3 videos, máximo 1 del grupo por día, contra la mediana de su hora."
+  },
+  "st_caida_cuerpo_cab_cele": {
+   "listo": true,
+   "max_semana": 3,
+   "tope_duro": true,
+   "prueba_videos": 3,
+   "comparar": "hora",
+   "grupo_dia": "arquitecto_v2",
+   "hora": "20:00",
+   "desde": "2027-01-01",
+   "estreno_hasta": "2027-01-07",
+   "nota": "26/12 CEO ('Sí, pasalo'): formato del arquitecto v2 (motor_stop.py), 1.º de 6. Prueba de 3 videos desde el 01/01, un formato nuevo por día en el lugar de prueba de las 20:00 (nunca en lugar de CINTA, SPLIT, HEAD FIT o celebridad), cada video contra la mediana de esa hora; si la mediana de las 3 proporciones queda bajo 1, sale sola."
+  },
+  "st_caida_pierna_tor": {
+   "listo": true,
+   "max_semana": 3,
+   "tope_duro": true,
+   "prueba_videos": 3,
+   "comparar": "hora",
+   "grupo_dia": "arquitecto_v2",
+   "hora": "20:00",
+   "desde": "2027-01-04",
+   "estreno_hasta": "2027-01-10",
+   "nota": "26/12 CEO ('Sí, pasalo'): formato del arquitecto v2 (motor_stop.py), 2.º de 6. Prueba de 3 videos desde el 04/01, un formato nuevo por día en el lugar de prueba de las 20:00 (nunca en lugar de CINTA, SPLIT, HEAD FIT o celebridad), cada video contra la mediana de esa hora; si la mediana de las 3 proporciones queda bajo 1, sale sola."
+  },
+  "st_caida_marca_cab_cele": {
+   "listo": true,
+   "max_semana": 3,
+   "tope_duro": true,
+   "prueba_videos": 3,
+   "comparar": "hora",
+   "grupo_dia": "arquitecto_v2",
+   "hora": "20:00",
+   "desde": "2027-01-07",
+   "estreno_hasta": "2027-01-13",
+   "nota": "26/12 CEO ('Sí, pasalo'): formato del arquitecto v2 (motor_stop.py), 3.º de 6. Prueba de 3 videos desde el 07/01, un formato nuevo por día en el lugar de prueba de las 20:00 (nunca en lugar de CINTA, SPLIT, HEAD FIT o celebridad), cada video contra la mediana de esa hora; si la mediana de las 3 proporciones queda bajo 1, sale sola."
+  },
+  "st_cinta_hueco__car_cele": {
+   "listo": true,
+   "max_semana": 3,
+   "tope_duro": true,
+   "prueba_videos": 3,
+   "comparar": "hora",
+   "grupo_dia": "arquitecto_v2",
+   "hora": "20:00",
+   "desde": "2027-01-10",
+   "estreno_hasta": "2027-01-16",
+   "nota": "26/12 CEO ('Sí, pasalo'): formato del arquitecto v2 (motor_stop.py), 4.º de 6. Prueba de 3 videos desde el 10/01, un formato nuevo por día en el lugar de prueba de las 20:00 (nunca en lugar de CINTA, SPLIT, HEAD FIT o celebridad), cada video contra la mediana de esa hora; si la mediana de las 3 proporciones queda bajo 1, sale sola."
+  },
+  "st_rueda_marca_cab_cele": {
+   "listo": true,
+   "max_semana": 3,
+   "tope_duro": true,
+   "prueba_videos": 3,
+   "comparar": "hora",
+   "grupo_dia": "arquitecto_v2",
+   "hora": "20:00",
+   "desde": "2027-01-13",
+   "estreno_hasta": "2027-01-19",
+   "nota": "26/12 CEO ('Sí, pasalo'): formato del arquitecto v2 (motor_stop.py), 5.º de 6. Prueba de 3 videos desde el 13/01, un formato nuevo por día en el lugar de prueba de las 20:00 (nunca en lugar de CINTA, SPLIT, HEAD FIT o celebridad), cada video contra la mediana de esa hora; si la mediana de las 3 proporciones queda bajo 1, sale sola."
+  },
+  "st_cinta_cuerpo_cab_cele": {
+   "listo": true,
+   "max_semana": 3,
+   "tope_duro": true,
+   "prueba_videos": 3,
+   "comparar": "hora",
+   "grupo_dia": "arquitecto_v2",
+   "hora": "20:00",
+   "desde": "2027-01-16",
+   "estreno_hasta": "2027-01-22",
+   "nota": "26/12 CEO ('Sí, pasalo'): formato del arquitecto v2 (motor_stop.py), 6.º de 6. Prueba de 3 videos desde el 16/01, un formato nuevo por día en el lugar de prueba de las 20:00 (nunca en lugar de CINTA, SPLIT, HEAD FIT o celebridad), cada video contra la mediana de esa hora; si la mediana de las 3 proporciones queda bajo 1, sale sola."
   }
  },
  "receta": {

@@ -1205,6 +1205,40 @@ def arquitecto_v2_ideas_y_prueba_y_error():
     assert s3["movimiento"] != "caida" and cambios, "si se parece a otro formato, cambia el movimiento"
 
 
+@prueba
+def arquitecto_v2_en_la_fabrica():
+    """26/12 CEO ("Sí, pasalo"): los formatos aprobados del arquitecto v2 los arma la fábrica y los dibuja render_stop2.py."""
+    sys.path.insert(0, str(AQUI.parent / "produccion"))
+    import fabrica as F
+    import subprocess
+    from variedad import Variedad
+    CONFIG_REAL = json.loads((AQUI / "config.json").read_text())
+    assert "st_caida_cuerpo_cab_cele" in F.STOP2, "HEAD DROP + CELEB está aprobado"
+    igual(F.SCRIPT["st_caida_cuerpo_cab_cele"], "render_stop2.py")
+    for k in F.STOP2:
+        assert k in CONFIG_REAL["pruebas"], f"{k} tiene su prueba en config.json"
+        pr = CONFIG_REAL["pruebas"][k]
+        igual((pr["prueba_videos"], pr["comparar"], pr["grupo_dia"], pr["hora"]), (3, "hora", "arquitecto_v2", "20:00"), f"{k}:")
+        assert pr["desde"] >= "2027-01-01", f"{k} arranca desde el 1/1"
+    V = Variedad.cargar()
+    V.contadores = dict(V.contadores)
+    g = F.guion_stop2("st_caida_cuerpo_cab_cele", "prueba_stop2", random.Random(5), V, "2027-01-01")
+    assert g["protagonista"] in __import__("motor_stop").SUPER and len(g["otros"]) == 2, g
+    assert "kylian_mbapp" not in g["otros_claves"], "Mbappé (0,32x) no va en el título"
+    ruta = TMP / "prueba_stop2.json"
+    g["id"] = "prueba_stop2_sist"
+    ruta.write_text(json.dumps(g, ensure_ascii=False))
+    r = subprocess.run([sys.executable, str(F.ROOT / "render_stop2.py"), str(ruta)], capture_output=True, text=True, cwd=F.ROOT)
+    assert r.returncode == 0, r.stderr[-600:]
+    out = F.ROOT / "salida" / "prueba_stop2_sist"
+    try:
+        assert (out / "short.mp4").exists() and (out / "short_solo_efectos.mp4").exists()
+        info = json.loads(r.stdout.strip().splitlines()[-1])
+        igual(info["protagonista"], g["protagonista"], "el protagonista del guion es el del video:")
+    finally:
+        shutil.rmtree(out, ignore_errors=True)
+
+
 def main():
     filtro = sys.argv[1] if len(sys.argv) > 1 else ""
     fallas = 0

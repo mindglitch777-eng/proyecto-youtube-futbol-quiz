@@ -498,11 +498,14 @@ class Escena:
         disponibles = [c for c in SUPER if c in tor and (self.objetivo not in ("cuerpo_sin_cabeza", "piernas") or c in cue)]
         if not disponibles:
             raise RuntimeError("no hay recortes para esta combinación")
+        protagonista = protagonista or spec.get("_protagonista")
         self.prota = protagonista if protagonista in disponibles else rng.choices(
             disponibles, weights=[PESO_PROTA.get(c, 0.5) ** 2 for c in disponibles])[0]
         otros = [c for c in tor if c != self.prota and c in NOMBRES and c not in CELEBS]
         rng.shuffle(otros)
         otros.sort(key=lambda c: c not in SUPER)                 # primero superestrellas (el título es "crack vs crack")
+        pedidos = [c for c in (spec.get("_otros") or []) if c in otros]   # los que nombra el título van seguro
+        otros = pedidos + [c for c in otros if c not in pedidos]
         self.decoys = otros[: self.n - 1]
         if "celebridad" in (spec.get("giros") or []):
             celeb = [c for c in CELEBS if c in tor]
@@ -855,7 +858,7 @@ def textos_gancho(spec, prota):
     return arriba.replace("{n}", n), g.get("insignia") or random.Random(prota).choice(["99% FAIL", "ONLY 1% CAN", "IMPOSSIBLE?"])
 
 
-def render(spec, salida, semilla=1):
+def render(spec, salida, semilla=1, solo_efectos=None):
     """Dibuja el formato y guarda el mp4 (con música propia). Devuelve (ruta, info)."""
     prob = validar(spec)
     if prob:
@@ -934,6 +937,23 @@ def render(spec, salida, semilla=1):
             w.writeframes((np.clip(audio, -1, 1) * 32000).astype(np.int16).tobytes())
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mudo), "-i", str(wav), "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
                         "-shortest", str(out)], check=True)
+        if solo_efectos:                                     # como los otros formatos: una copia sin música (para música de TikTok/YouTube)
+            n = int(dur * SR)
+            fx = np.zeros(n, np.float32)
+            for t, ef, vol in eventos:
+                s_ = efecto(ef) * vol
+                a = int(t * SR)
+                if 0 <= a < n:
+                    b = min(n, a + len(s_))
+                    fx[a:b] += s_[: b - a]
+            wav2 = Path(tmp) / "fx.wav"
+            with wave.open(str(wav2), "wb") as w:
+                w.setnchannels(1)
+                w.setsampwidth(2)
+                w.setframerate(SR)
+                w.writeframes((np.clip(np.tanh(fx * 1.2) * 0.85, -1, 1) * 32000).astype(np.int16).tobytes())
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mudo), "-i", str(wav2), "-c:v", "copy", "-c:a", "aac", "-b:a",
+                            "160k", "-shortest", str(solo_efectos)], check=True)
     info = dict(protagonista=prota, nombres=[nombre(c) for c in escenas[0].claves], momentos=[round(m, 2) for e in escenas for m in e.momentos()],
                 texto=arriba, insignia=insignia)
     return out, info

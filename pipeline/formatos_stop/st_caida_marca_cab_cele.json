@@ -1,0 +1,42 @@
+{
+ "pieza": "cabeza",
+ "objetivo": "marca",
+ "movimiento": "caida",
+ "giros": [
+  "celebridad"
+ ],
+ "nombre": "CATCH IN THE CIRCLE + CELEB",
+ "id": "st_caida_marca_cab_cele",
+ "titulos": [
+  "Stop {n} in the circle 🛑",
+  "Pause when {n} is inside 99% fail",
+  "{n} vs {a}: stop him in the circle ⚽"
+ ],
+ "perillas": {
+  "dur": 7.0,
+  "vueltas": 2,
+  "n_piezas": 6,
+  "t_encaje": 0.5
+ },
+ "motor": "motor_stop",
+ "propuesta_por": "arquitecto_v2",
+ "estado": "aprobada",
+ "aprobada": "2026-12-26 (CEO: 'Sí, pasalo')",
+ "robustez": [
+  {
+   "protagonista": "lionel_messi",
+   "aprueba": true,
+   "nota": 93
+  },
+  {
+   "protagonista": "lamine_yamal",
+   "aprueba": true,
+   "nota": 94
+  },
+  {
+   "protagonista": "cristiano_ronaldo",
+   "aprueba": true,
+   "nota": 92
+  }
+ ]
+}

@@ -300,6 +300,12 @@ def main(inicio=None, dias=7):
             for t in ya + [t for t in fijos_dia if t not in ya]:               # B2: tope por familia (cuenta también los fijos del día)
                 fam_n[FAMILIAS.get(t, t)] = fam_n.get(FAMILIAS.get(t, t), 0) + 1
             del_dia |= {k for k in activas if fam_n.get(FAMILIAS.get(k, k), 0) >= MAX_FAMILIA_DIA}
+            # 26/12 (arquitecto v2): una prueba puede tener fecha de arranque ("desde") y hora preferida ("hora"). La hora se respeta si
+            # ese día hay un lugar de prueba a esa hora; si no, puede ir en otro lugar de prueba.
+            horas_prueba_dia = {h_ for h_, t_, _ in grilla_dia if t_ == "prueba"}
+            del_dia |= {k for k in activas if (CONFIG["pruebas"].get(k, {}).get("desde") or "") > dia}
+            del_dia |= {k for k in activas if CONFIG["pruebas"].get(k, {}).get("hora") in horas_prueba_dia
+                        and CONFIG["pruebas"][k]["hora"] != hora}
             grupos_hoy = {CONFIG["pruebas"].get(t, {}).get("grupo_dia") for t in ya} - {None}   # 23/12 CEO: "una plaza al día"
             del_dia |= {k for k in activas if CONFIG["pruebas"].get(k, {}).get("grupo_dia") in grupos_hoy}
             flojos = {k for k in activas if FAMILIAS.get(k) not in VOLUMEN["familias"]} if tipo == "fuerte" else set()   # B1
@@ -309,7 +315,8 @@ def main(inicio=None, dias=7):
             cand = [k for k in libres if k not in flojos and semana.get(k, 0) < tope[k]] or \
                    [k for k in libres if k not in flojos] or \
                    [k for k in libres if semana.get(k, 0) < tope[k]] or libres or \
-                   [k for k in activas if k not in del_dia and k not in ola_fija] or activas   # 18/11: antes pasar un tope que repetir en el día
+                   [k for k in activas if k not in del_dia and k not in ola_fija] or \
+                   [k for k in activas if (CONFIG["pruebas"].get(k, {}).get("desde") or "") <= dia]   # 18/11: antes pasar un tope que repetir en el día
             cand = [k for k in cand if CONFIG["pruebas"].get(k, {}).get("grupo_dia") not in grupos_hoy]   # el grupo nunca 2 veces en el día
             sin_goles = [k for k in cand if not (k == "goles" and hora >= "23:00")
                          and not (CONFIG["pruebas"][k].get("tope_duro") and semana.get(k, 0) >= tope[k])]

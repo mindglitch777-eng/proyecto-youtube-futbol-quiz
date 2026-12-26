@@ -56,6 +56,10 @@ jobs:
         if: steps.hoy.outputs.corre == 'si'
         run: python3 pipeline/arquitecto.py
         continue-on-error: true
+      - name: Arquitecto v2 (inventa, construye y examina 1 formato de pausar; queda como propuesta)
+        if: steps.hoy.outputs.corre == 'si'
+        run: python3 pipeline/arquitecto_v2/arquitecto.py correr 1
+        continue-on-error: true
       - name: Perillas aprendidas (receta por video)
         if: steps.hoy.outputs.corre == 'si'
         run: cd pipeline && python3 receta.py aprender
@@ -74,6 +78,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python3 pipeline/guardar_avance.py "Arquitecto: formatos y lecciones" || true
-          git add pipeline/formatos reports/arquitecto 2>/dev/null; git commit -q -m "Arquitecto: specs y parte" || true
+          for d in pipeline/formatos reports/arquitecto pipeline/formatos_stop reports/arquitecto_v2 pipeline/datos/arquitecto_v2.json; do git add "$d" 2>/dev/null; done; git commit -q -m "Arquitecto: specs y parte" || true
           for i in 1 2 3 4; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 7; done
           gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/muestra_formato.yml/dispatches" -f ref="${GITHUB_REF_NAME}" || true   # muestras de lo que quedó como propuesta

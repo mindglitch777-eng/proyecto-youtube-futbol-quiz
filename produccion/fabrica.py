@@ -86,6 +86,18 @@ except Exception as _e:                                                       # 
 MOTOR_BASE = {k: s["base"] for k, s in SPECS.items()}
 for _k, _s in SPECS.items():
     FORMATO.setdefault(_k, _s["nombre"]); SCRIPT.setdefault(_k, SCRIPT[_s["base"]])
+# 26/12 CEO ("Sí, pasalo"): FORMATOS DEL ARQUITECTO v2 (pipeline/formatos_stop/*.json, dibujados por motor_stop.py). Cada uno es una
+# combinación nueva de piezas probadas (cabezas que caen, torso sobre piernas, cara en el hueco, aro). Solo los que tienen estado
+# "aprobada" (sí del CEO) entran; salen como prueba de 3 videos con su entrada en config.json → pruebas.
+STOP2 = {}
+for _p in sorted((ROOT.parent / "pipeline" / "formatos_stop").glob("*.json")):
+    try:
+        _s = json.loads(_p.read_text())
+        if _s.get("estado") == "aprobada":
+            STOP2[_s["id"]] = _s
+            FORMATO.setdefault(_s["id"], _s["nombre"]); SCRIPT.setdefault(_s["id"], "render_stop2.py")
+    except Exception as _e:
+        print("formato del arquitecto v2 ilegible:", _p.name, _e, file=sys.stderr)
 
 TIT_DRESS = ["Pause when it fits 😂 {a} & {b} drip challenge", "Dress them up 😎 Can you stop at the right time? {a} & {b}",
              "Make {a} and {b} DRIP 🥶 Pause it!", "{a} & {b} bald edition 😂 Pause to dress them", "Stop it when it fits 🛑😂 {a} vs {b}"]
@@ -949,6 +961,26 @@ def guion_quienpara(gid, rng, V, fecha):
     import render_quienpara as RQP
     return _guion_replica(RQP, "quienpara", gid, rng, V)
 
+def guion_stop2(tipo, gid, rng, V, fecha):
+    """26/12: guion de un formato del arquitecto v2. El protagonista sale con los pesos del canal (Yamal, Messi, Ronaldo primero;
+    Mbappé casi nunca) y nunca repite protagonista + semilla. Los dos cracks del título están seguro entre las piezas."""
+    import motor_stop as MS
+    spec = STOP2[tipo]
+    usadas = V.contadores.setdefault("stop2_firmas", [])
+    pesos = {c: MS.PESO_PROTA.get(c, 0.5) ** 2 for c in MS.SUPER}
+    for _ in range(50):
+        prota = rng.choices(list(pesos), weights=list(pesos.values()))[0]
+        semilla = rng.randrange(1, 10 ** 6)
+        if f"{tipo}|{prota}|{semilla}" not in usadas:
+            break
+    usadas.append(f"{tipo}|{prota}|{semilla}"); del usadas[:-600]
+    otros = [c for c in MS.SUPER if c != prota and c != "kylian_mbapp"]
+    rng.shuffle(otros)
+    return dict(id=gid, spec={k: v for k, v in spec.items() if k not in ("examen", "puntos", "muestra")}, protagonista=prota,
+                otros_claves=otros[:2], semilla=semilla, nombre=MS.nombre(prota).title(),
+                otros=[MS.nombre(c).title() for c in otros[:2]], musica="propia")
+
+
 def guion_torre(gid, rng, V, fecha):
     import cartas
     import render_torre as RT
@@ -1286,6 +1318,17 @@ def fabricar(slots, sem, rng, prefijo="s1", procesos=3, renderizar=True):
             desc = (f"Pause when the ball is in YOUR player's gold zone 👑 {a} or {b}? Who did you make win? Comment 👇\n"
                     + " ".join(tag(x) for x in (a, b)) + " #football #stopchallenge #shorts")
             fijado = ""; fotos = []; nombres = [a, b]
+        elif tipo in STOP2:                                                   # 26/12 arquitecto v2 (motor_stop.py)
+            g = guion_stop2(tipo, gid, rng, V, sl["fecha"])
+            n0, a, b = g["nombre"], g["otros"][0], g["otros"][1]
+            titulo = V.titulo(tipo, STOP2[tipo]["titulos"], rng).format(n=n0, a=a, b=b)
+            for x in (n0, a, b):
+                if len(titulo) + len(tag(x)) + 1 <= 100:
+                    titulo += " " + tag(x)
+            desc = (f"Pause at the EXACT moment {n0} fits 🛑 Only 1% get it first try. How many tries did it take you? 👇\n"
+                    + " ".join(tag(x) for x in (n0, a, b)) + " #football #soccer #stopchallenge #shorts")
+            fijado = f"Be honest: how many tries to stop {n0} in time? 👀 (1st try = 🐐)"
+            fotos = []; nombres = [n0, a, b]
         elif tipo in SPECS:                                                   # 09/12 sistema 4: formato por spec
             g, titulo, nombres, desc, fijado = MOTOR.construir(SPECS[tipo], gid, rng, V, sl["fecha"], sys.modules[__name__])
             for x in nombres:

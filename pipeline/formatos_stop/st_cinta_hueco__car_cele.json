@@ -1,0 +1,42 @@
+{
+ "pieza": "cara",
+ "objetivo": "hueco_cara",
+ "movimiento": "cinta",
+ "giros": [
+  "celebridad"
+ ],
+ "nombre": "FACE FIX + CELEB",
+ "id": "st_cinta_hueco__car_cele",
+ "titulos": [
+  "Fix {n}'s face 🛑",
+  "Pause when {n}'s face is perfect 99% fail",
+  "Only 1% can fix {n} ⚽"
+ ],
+ "perillas": {
+  "dur": 7.0,
+  "vueltas": 3,
+  "n_piezas": 6,
+  "t_encaje": 0.5
+ },
+ "motor": "motor_stop",
+ "propuesta_por": "arquitecto_v2",
+ "estado": "aprobada",
+ "aprobada": "2026-12-26 (CEO: 'Sí, pasalo')",
+ "robustez": [
+  {
+   "protagonista": "lionel_messi",
+   "aprueba": true,
+   "nota": 71
+  },
+  {
+   "protagonista": "lamine_yamal",
+   "aprueba": true,
+   "nota": 71
+  },
+  {
+   "protagonista": "cristiano_ronaldo",
+   "aprueba": false,
+   "nota": 70
+  }
+ ]
+}
