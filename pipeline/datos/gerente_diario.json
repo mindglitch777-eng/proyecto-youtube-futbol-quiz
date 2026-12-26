@@ -224,6 +224,28 @@
    "base_vistas": 78025.33333333333,
    "antes": 1.5,
    "estado": "aplicada"
+  },
+  {
+   "accion": "tope_semana",
+   "objetivo": "escape",
+   "valor": 3,
+   "motivo": "Rendimiento flojo con ratio 0.48x en 6 videos medidos; reduzco el tope semanal de 5 a 3.",
+   "fecha": "2026-12-26",
+   "origen": "gemini",
+   "base_vistas": 77926.66666666667,
+   "antes": 5,
+   "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "Can you stop on your GOAT? 🐐⚽ {a} or {b}?",
+   "valor": 1.5,
+   "motivo": "Buen desempeño sostenido con ratio 1.69x en 4 videos medidos; aumento su peso a 1.5.",
+   "fecha": "2026-12-26",
+   "origen": "gemini",
+   "base_vistas": 77926.66666666667,
+   "antes": 1.0,
+   "estado": "aplicada"
   }
  ],
  "ajustes": {
@@ -240,11 +262,12 @@
    "Stop the key to free {a} 🔑 Only 1% can": 0.5,
    "Football Stop Challenge ⚽🛑 Pause at the perfect moment": 1.5,
    "Football Stop Challenge ⚽🛑 Only 1% can stop {a} 6️⃣7️⃣": 0.5,
-   "Who had more? {s} {y} 📊": 1.5
+   "Who had more? {s} {y} 📊": 1.5,
+   "Can you stop on your GOAT? 🐐⚽ {a} or {b}?": 1.5
   },
   "topes": {
    "slot": 2,
-   "escape": 5
+   "escape": 3
   },
   "pausadas": []
  },
@@ -384,6 +407,14 @@
    "fecha": "2026-12-25",
    "notas": [
     "Gemini: Canal estable pero atentos a la bajada de vistas del 25. Hoy preferimos no tocar nada para dejar enfriar las últimas acciones y evaluar con calma."
+   ]
+  },
+  {
+   "fecha": "2026-12-26",
+   "notas": [
+    "Gemini: Reduje el tope semanal del formato 'escape' porque viene rindiendo solo 0.48x.\nAdemás, premié la plantilla del reto GOAT subiendo su peso a 1.5 tras alcanzar un ratio de 1.69x.",
+    "APLICADA tope_semana escape → 3 (Rendimiento flojo con ratio 0.48x en 6 videos medidos; reduzco el tope semanal de 5 a 3.)",
+    "APLICADA peso_plantilla Can you stop on your GOAT? 🐐⚽ {a} or {b}? → 1.5 (Buen desempeño sostenido con ratio 1.69x en 4 videos medidos; aumento su peso a 1.5.)"
    ]
   }
  ]
