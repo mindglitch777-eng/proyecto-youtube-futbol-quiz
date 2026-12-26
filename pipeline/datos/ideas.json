@@ -3540,7 +3540,7 @@
   "desde": "2026-11-28",
   "puntaje": 4.8,
   "senales": [],
-  "ola_canales": 2,
+  "ola_canales": 1,
   "ola_confirmada": false,
   "como": "Clips y jugadas destacadas de fútbol americano con fuertes impactos y recepciones."
  },
@@ -12107,7 +12107,7 @@
   "desde": "2026-12-24",
   "puntaje": 4.0,
   "senales": [],
-  "ola_canales": 1,
+  "ola_canales": 2,
   "ola_confirmada": false,
   "como": "Muestra momentos destacados, jugadas y celebraciones de una Copa del Mundo histórica."
  },
@@ -13491,10 +13491,10 @@
   "nombre": "Fan Reaction Counters",
   "estado": "idea",
   "desde": "2026-12-26",
-  "puntaje": 4.0,
+  "puntaje": 7.8,
   "senales": [],
-  "ola_canales": 1,
-  "ola_confirmada": false,
+  "ola_canales": 3,
+  "ola_confirmada": true,
   "como": "Secuencias que muestran hinchas con marcadores cambiantes y festejos de jugadores en la cancha."
  },
  "player_skill_interruption_skits": {
@@ -13906,5 +13906,575 @@
   "ola_canales": 1,
   "ola_confirmada": false,
   "como": "Personas imitando la postura de estrellas para patear tiros libres y fallando estrepitosamente."
+ },
+ "player_highlights_edits": {
+  "nombre": "player_highlights_edits",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 32.0,
+  "senales": [],
+  "ola_canales": 10,
+  "ola_confirmada": true,
+  "como": "Recopilaciones de jugadas, goles y regates de futbolistas editados con música."
+ },
+ "deepfake_comedy_skits": {
+  "nombre": "deepfake_comedy_skits",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 27.0,
+  "senales": [],
+  "ola_canales": 9,
+  "ola_confirmada": true,
+  "como": "Skits cómicos y bizarros usando deepfakes o animaciones de IA con futbolistas."
+ },
+ "celebrity_prank_skits": {
+  "nombre": "celebrity_prank_skits",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 16.8,
+  "senales": [],
+  "ola_canales": 6,
+  "ola_confirmada": true,
+  "como": "Skits de humor, bromas entre compañeros y situaciones cómicas en el vestuario o entrenamiento."
+ },
+ "runner_battery_races": {
+  "nombre": "runner_battery_races",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 56.4,
+  "senales": [],
+  "ola_canales": 6,
+  "ola_confirmada": true,
+  "como": "Carreras tipo runner donde los personajes eligen carriles de baterías u obstáculos para avanzar."
+ },
+ "dress_up_transformations": {
+  "nombre": "dress_up_transformations",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 36.0,
+  "senales": [],
+  "ola_canales": 5,
+  "ola_confirmada": true,
+  "como": "Personajes que se transforman progresivamente de su estado inicial sucio a equipados con objetos que caen."
+ },
+ "meme_comparisons": {
+  "nombre": "meme_comparisons",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 14.0,
+  "senales": [],
+  "ola_canales": 5,
+  "ola_confirmada": true,
+  "como": "Memes visuales y comparaciones humorísticas entre situaciones cotidianas y el fútbol."
+ },
+ "funny_soccer_bloopers": {
+  "nombre": "funny_soccer_bloopers",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 9.6,
+  "senales": [],
+  "ola_canales": 4,
+  "ola_confirmada": true,
+  "como": "Recopilaciones de momentos caóticos, graciosos e invasiones de campo en partidos."
+ },
+ "tiktok_filter_challenges": {
+  "nombre": "tiktok_filter_challenges",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 17.6,
+  "senales": [],
+  "ola_canales": 4,
+  "ola_confirmada": true,
+  "como": "Compilados o desafíos interactivos usando filtros virales en la pantalla."
+ },
+ "child_celebration_matches": {
+  "nombre": "child_celebration_matches",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 14.8,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Niños pateando a través de aros e imitando celebraciones icónicas."
+ },
+ "mystery_stick_challenges": {
+  "nombre": "mystery_stick_challenges",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 10.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Creadores compitiendo por elegir cajas o tubos con sorpresas de distinta longitud."
+ },
+ "gentleman_vs_messy_challenges": {
+  "nombre": "gentleman_vs_messy_challenges",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 5.2,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Contraste humorístico entre comportamientos sucios o salvajes y modales elegantes."
+ },
+ "puzzle_fitting_challenges": {
+  "nombre": "puzzle_fitting_challenges",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 20.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Desafíos de pausa en los que hay que encajar piezas rotativas o dorsales en siluetas."
+ },
+ "player_vs_player_choices": {
+  "nombre": "player_vs_player_choices",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 12.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Comparaciones directas entre dos jugadores usando cartas y enfrentamientos en cancha."
+ },
+ "free_kick_imitations": {
+  "nombre": "free_kick_imitations",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Imitaciones cómicas de posturas de estrellas para ejecutar tiros libres que terminan fallando."
+ },
+ "goal_controversies_edits": {
+  "nombre": "goal_controversies_edits",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Recopilaciones de polémicas arbitrales, jugadas dudosas y simulaciones en partidos."
+ },
+ "ai_mining_stories": {
+  "nombre": "ai_mining_stories",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 8.0,
+  "senales": [],
+  "ola_canales": 2,
+  "ola_confirmada": false,
+  "como": "Historias animadas en 3D donde Messi y Ronaldo cavan bajo tierra en busca de gemas."
+ },
+ "ballon_dor_surprises": {
+  "nombre": "ballon_dor_surprises",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 6.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Apertura de sobres de premios de gala con desenlaces humorísticos o inesperados."
+ },
+ "dilemma_goal_assists": {
+  "nombre": "dilemma_goal_assists",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 7.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Situaciones de juego donde el protagonista debe decidir entre patear al arco o asistir a una estrella."
+ },
+ "brain_hack_signatures": {
+  "nombre": "brain_hack_signatures",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Hinchas que logran conseguir autógrafos de futbolistas mediante trucos o picardía."
+ },
+ "first_person_obstacles": {
+  "nombre": "first_person_obstacles",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Recorridos en primera persona superando obstáculos o caminando sobre superficies inestables."
+ },
+ "top_meme_rankings": {
+  "nombre": "top_meme_rankings",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Rankings en cuenta regresiva de los momentos virales y memes de un jugador."
+ },
+ "choose_player_challenges": {
+  "nombre": "choose_player_challenges",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 10.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Minijuegos donde se patea al arco y la carta del jugador mejora o empeora según el resultado."
+ },
+ "soccer_parody_memes": {
+  "nombre": "soccer_parody_memes",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 3.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Parodias musicales y animaciones humorísticas sobre la crisis o rachas de equipos."
+ },
+ "animal_vs_ronaldo_memes": {
+  "nombre": "animal_vs_ronaldo_memes",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 6.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Comparaciones humorísticas de movimientos idénticos entre animales y Cristiano Ronaldo."
+ },
+ "cone_race_challenges": {
+  "nombre": "cone_race_challenges",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Carreras de velocidad de recolección de conos con diferentes estrategias."
+ },
+ "skill_pass_transition_loops": {
+  "nombre": "skill_pass_transition_loops",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Secuencias rítmicas rápidas de pases y acrobacias con transiciones dinámicas."
+ },
+ "impossible_goal_breakdowns": {
+  "nombre": "impossible_goal_breakdowns",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Explicación detallada de jugadas acrobáticas imposibles realizadas por superestrellas."
+ },
+ "interactive_projectors": {
+  "nombre": "interactive_projectors",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Uso de proyectores en el suelo para simular canchas y jugar partidos virtuales en casa."
+ },
+ "video_game_tutorials": {
+  "nombre": "video_game_tutorials",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Demostraciones de controles y botones para ejecutar jugadas especiales en videojuegos de fútbol."
+ },
+ "old_vs_new_choices": {
+  "nombre": "old_vs_new_choices",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 8.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Enfrentamientos virtuales entre la versión joven y actual de un mismo jugador."
+ },
+ "transformation_battles": {
+  "nombre": "transformation_battles",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 8.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Transformaciones mágicas de futbolistas sucios en modelos mediante elementos flotantes."
+ },
+ "guess_the_star_childhood": {
+  "nombre": "guess_the_star_childhood",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 6.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Desafíos visuales donde se muestran fotos de infancia para adivinar el jugador."
+ },
+ "messi_vs_ronaldo_lore": {
+  "nombre": "messi_vs_ronaldo_lore",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 10.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Animaciones fantásticas donde un universo entero gira en torno a la dualidad Messi-Ronaldo."
+ },
+ "glass_crest_saw_challenges": {
+  "nombre": "glass_crest_saw_challenges",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 8.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Péndulos con sierras circulares que destruyen progresivamente escudos de cristal de clubes."
+ },
+ "player_skill_matchups": {
+  "nombre": "player_skill_matchups",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Encuentros callejeros o desafíos cortos de habilidad con reacciones de personajes."
+ },
+ "amateur_celebration_skits": {
+  "nombre": "amateur_celebration_skits",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Jóvenes celebrando con trofeos y festejando de forma humorística en campos o calles."
+ },
+ "magic_trick_swaps": {
+  "nombre": "magic_trick_swaps",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Trucos de magia humorísticos donde objetos cotidianos se transforman en otra cosa."
+ },
+ "then_vs_now_comparisons": {
+  "nombre": "then_vs_now_comparisons",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Comparación de la evolución en el estilo de juego de un futbolista a lo largo de los años."
+ },
+ "mask_reveal_games": {
+  "nombre": "mask_reveal_games",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Retiro de máscaras a jugadores en el vestuario para revelar identidades sorpresa."
+ },
+ "anklebraker_meme_mixes": {
+  "nombre": "anklebraker_meme_mixes",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Compilados rápidos que mezclan gameplays de terror con memes virales de futbolistas."
+ },
+ "gk_era_comparisons": {
+  "nombre": "gk_era_comparisons",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Comparación visual entre la era moderna y la histórica de porteros usando cartas coleccionables."
+ },
+ "player_trivia_choices": {
+  "nombre": "player_trivia_choices",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 10.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Preguntas rápidas de opción binaria con personajes virtuales y respuestas en pantalla dividida."
+ },
+ "others_vs_robot_challenges": {
+  "nombre": "others_vs_robot_challenges",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Desafíos de remates al arco contra arqueros robóticos automatizados."
+ },
+ "celebrity_anthem_loops": {
+  "nombre": "celebrity_anthem_loops",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 3.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Secuencias rítmicas en bucle que repiten nombres o fotos de futbolistas famosos."
+ },
+ "santa_claus_wishlists": {
+  "nombre": "santa_claus_wishlists",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Skits navideños donde Santa Claus le pregunta a jugadores por deseos cómicos."
+ },
+ "commentator_breath_challenges": {
+  "nombre": "commentator_breath_challenges",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Comentaristas gritando frenéticamente mientras su nivel de aire se agota."
+ },
+ "progressive_build_animations": {
+  "nombre": "progressive_build_animations",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Animaciones 3D que explican paso a paso la construcción de canchas o reglas de fútbol."
+ },
+ "street_interviews_goat": {
+  "nombre": "street_interviews_goat",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 6.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Encuestas callejeras preguntando sobre la preferencia entre Messi y Ronaldo."
+ },
+ "ai_football_parody_edits": {
+  "nombre": "ai_football_parody_edits",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Ediciones generadas con IA que sitúan a futbolistas en barrios o mundos de videojuegos."
+ },
+ "engagement_battle_wars": {
+  "nombre": "engagement_battle_wars",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Guerras de ejércitos en redes donde las interacciones de los usuarios deciden el ganador."
+ },
+ "transfer_request_skits": {
+  "nombre": "transfer_request_skits",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Escenas humorísticas de negociaciones de fichajes entre entrenadores y directivos."
+ },
+ "ai_prompt_player_edits": {
+  "nombre": "ai_prompt_player_edits",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Modificación de la apariencia de futbolistas mediante prompts de IA en tiempo real."
+ },
+ "animated_football_skits": {
+  "nombre": "animated_football_skits",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Skits de misterio y traiciones en el vestuario con desenlaces épicos de jugadores."
+ },
+ "rich_vs_poor_checks": {
+  "nombre": "rich_vs_poor_checks",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 8.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Comparaciones de futbolistas frente a ítems de lujo mediante cuadrículas y tildes."
+ },
+ "choice_control_memes": {
+  "nombre": "choice_control_memes",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 4.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Skits de control remoto donde un jugador manipula las acciones del otro de forma graciosa."
+ },
+ "christmas_meme_edits": {
+  "nombre": "christmas_meme_edits",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 2.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Ediciones festivas y navideñas de Cristiano Ronaldo con villancicos de fondo."
+ },
+ "what_if_alternate_realities": {
+  "nombre": "what_if_alternate_realities",
+  "estado": "idea",
+  "desde": "2026-12-26",
+  "puntaje": 6.0,
+  "senales": [],
+  "ola_canales": 1,
+  "ola_confirmada": false,
+  "como": "Recreación de jugadas históricas alteradas para mostrar realidades paralelas."
  }
 }
