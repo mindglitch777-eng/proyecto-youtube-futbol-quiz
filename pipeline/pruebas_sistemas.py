@@ -818,7 +818,7 @@ def receta_varia_despues_dentro_de_rangos():
                 assert rec["tam"] <= 1.0, "split nunca más grande que la pantalla"
             assert g["tam"] == rec["tam"] and g["rapidez"] == rec["rapidez"], "la receta llega al guion"
         vistos.add(json.dumps(rec, sort_keys=True))
-    assert len(vistos) >= 6, f"explora poco: {len(vistos)} recetas distintas"
+    igual(vistos, {json.dumps({"crudo": False})}, "26/12 CEO: los 3 fijos siempre en estilo normal:")
 
 
 @prueba
@@ -840,7 +840,7 @@ def receta_aprende_la_que_gana():
     assert M["fijos"]["crudo"]["true"]["efecto"] > M["fijos"]["crudo"]["false"]["efecto"] + 0.3, M
     rng = random.Random(5)
     n = sum(RC.aplicar({}, "cinta", "2026-12-28", rng, M=M)["crudo"] for _ in range(200))
-    assert n > 160, f"la ganadora sale poco: {n}/200"
+    assert n == 0, f"26/12 CEO: el modo crudo no vuelve aunque el modelo lo prefiera ({n}/200)"
 
 
 @prueba

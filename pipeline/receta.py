@@ -36,7 +36,7 @@ from comun import CONFIG, cargar, guardar  # noqa: E402
 DESDE = "2026-12-23"                                  # primer día en que se varían perillas (después de la prueba del modo crudo)
 PRUEBA_CRUDO = ("2026-12-16", "2026-12-22")
 # Perillas de los 3 formatos fijos. "crudo" manda: si sale False, el resto queda en su valor neutro (no se usa en el render).
-BASE = {"crudo": [True, False], "rapidez": [2, 1], "tam": [1.0, 0.9, 1.1]}
+BASE = {"crudo": [False], "rapidez": [2, 1], "tam": [1.0, 0.9, 1.1]}   # 26/12 CEO: HEAD FIT, SPLIT y CONVEYOR vuelven al estilo normal (la prueba crudo no rindió); la receta ya no prende el modo crudo
 PERILLAS = {"cabezas": BASE, "cinta": BASE, "split": dict(BASE, tam=[1.0, 0.9])}   # split: la banda ya ocupa todo el ancho
 DEPENDEN_DE_CRUDO = {"rapidez", "tam"}
 PRIOR_K, RUIDO = 3.0, 0.8                              # prior: efecto 0 con el peso de 3 videos; ruido típico de log(vistas)
