@@ -1,0 +1,59 @@
+{
+ "pieza": "torso",
+ "objetivo": "piernas",
+ "movimiento": "caida",
+ "giros": [
+  "celebridad",
+  "rondas"
+ ],
+ "perillas": {
+  "dur": 8.5,
+  "vueltas": 3,
+  "n_piezas": 6,
+  "t_encaje": 0.35
+ },
+ "gancho": {
+  "texto": "Can you match {n}'s body?",
+  "insignia": "99% FAIL!"
+ },
+ "titulos": [
+  "Pause to dress {n} correctly!",
+  "Only 1% can match {n} with {a} or {b}",
+  "Fix {n}'s kit before time ends!"
+ ],
+ "origen": "gemini",
+ "por_que_pega": "Combines high engine score mechanics with falling torso drops and celebrity decoy surprises for fast dynamic engagement.",
+ "nombre": "BODY DROP + CELEB LEVELS",
+ "id": "st_caida_pierna_tor_cele_ron",
+ "motor": "motor_stop",
+ "propuesta_por": "arquitecto_v2",
+ "estado": "propuesta",
+ "examen": {
+  "aprueba": true,
+  "nota": 92,
+  "criterios": {
+   "C": true,
+   "N": true,
+   "M": true,
+   "G": true,
+   "D": true,
+   "L": true
+  },
+  "distancia": 0.693,
+  "parecido_a": "slot",
+  "dur": 8.5,
+  "frac_mov": 1.0,
+  "area_mov": 0.187,
+  "area_1s": 0.179,
+  "motivo": ""
+ },
+ "puntos": {
+  "potencial": 76.8,
+  "canal": 3.8,
+  "novedad": 100,
+  "total": 89.6,
+  "existe": null
+ },
+ "muestra": "produccion/salida/arquitecto_v2/st_caida_pierna_tor_cele_ron_836280_1.mp4",
+ "fecha": "2026-12-27"
+}
