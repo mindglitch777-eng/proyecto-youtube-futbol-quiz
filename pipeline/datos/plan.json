@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-28",
+ "inicio": "2026-12-29",
  "grilla": [
   "14:00 cinta",
   "16:30 cabezas",
@@ -15,8 +15,16 @@
   "split",
   "celebridad",
   "vasos",
+  "glowup",
+  "marco",
   "fitcelebs",
-  "quienpara"
+  "quienpara",
+  "st_caida_cuerpo_cab_cele",
+  "st_caida_pierna_tor",
+  "st_caida_marca_cab_cele",
+  "st_cinta_hueco__car_cele",
+  "st_rueda_marca_cab_cele",
+  "st_cinta_cuerpo_cab_cele"
  ],
  "podadas": {
   "find": {
@@ -65,52 +73,53 @@
  "puntaje": {
   "goles": 84.8,
   "cinta": 253.7,
-  "rueda": 352.2,
-  "split": 260.6,
-  "cabezas": 305.5,
-  "stop": 473.2,
-  "slot": 189.1,
+  "rueda": 352.1,
+  "split": 270.7,
+  "cabezas": 311.1,
+  "stop": 490.7,
+  "slot": 189.0,
   "dress": 271.6,
-  "celebridad": 233.1,
+  "celebridad": 265.0,
   "escape": 186.4,
   "fitall": 152.6,
-  "favorito": 136.3,
+  "favorito": 141.5,
   "balon": 152.6,
   "circulo": 128.6,
   "vs": 125.2,
+  "vasos": 88.0,
   "anillos": 88.6,
   "penal": 73.3,
-  "glowup": 72.4
+  "glowup": 71.9
  },
  "motor": "cerebro",
  "slots": [
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "hora": "14:00",
    "tipo": "cinta"
   },
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "hora": "16:30",
    "tipo": "cabezas"
   },
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "hora": "18:30",
    "tipo": "split"
   },
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "hora": "20:00",
-   "tipo": "fitcelebs"
+   "tipo": "quienpara"
   },
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "hora": "21:30",
    "tipo": "celebridad"
   },
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "hora": "23:30",
    "tipo": "vasos"
   }
