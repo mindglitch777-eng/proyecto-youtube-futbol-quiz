@@ -246,6 +246,28 @@
    "base_vistas": 77926.66666666667,
    "antes": 1.0,
    "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "Football Stop Challenge ⚽🛑 Can you stop {a} at 100%?",
+   "valor": 1.5,
+   "motivo": "Rendimiento positivo con ratio 1.66x en 3 videos medidos; se aumenta su peso de 1.0 a 1.5.",
+   "fecha": "2026-12-27",
+   "origen": "gemini",
+   "base_vistas": 72494.33333333333,
+   "antes": 1.0,
+   "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "Stop {n}'s body on the belt 🛑 {a} or {b}?",
+   "valor": 0.7,
+   "motivo": "Rendimiento por debajo de la media con ratio 0.72x en 5 videos medidos; se reduce su peso a 0.7.",
+   "fecha": "2026-12-27",
+   "origen": "gemini",
+   "base_vistas": 72494.33333333333,
+   "antes": 1.0,
+   "estado": "aplicada"
   }
  ],
  "ajustes": {
@@ -263,7 +285,9 @@
    "Football Stop Challenge ⚽🛑 Pause at the perfect moment": 1.5,
    "Football Stop Challenge ⚽🛑 Only 1% can stop {a} 6️⃣7️⃣": 0.5,
    "Who had more? {s} {y} 📊": 1.5,
-   "Can you stop on your GOAT? 🐐⚽ {a} or {b}?": 1.5
+   "Can you stop on your GOAT? 🐐⚽ {a} or {b}?": 1.5,
+   "Football Stop Challenge ⚽🛑 Can you stop {a} at 100%?": 1.5,
+   "Stop {n}'s body on the belt 🛑 {a} or {b}?": 0.7
   },
   "topes": {
    "slot": 2,
@@ -415,6 +439,14 @@
     "Gemini: Reduje el tope semanal del formato 'escape' porque viene rindiendo solo 0.48x.\nAdemás, premié la plantilla del reto GOAT subiendo su peso a 1.5 tras alcanzar un ratio de 1.69x.",
     "APLICADA tope_semana escape → 3 (Rendimiento flojo con ratio 0.48x en 6 videos medidos; reduzco el tope semanal de 5 a 3.)",
     "APLICADA peso_plantilla Can you stop on your GOAT? 🐐⚽ {a} or {b}? → 1.5 (Buen desempeño sostenido con ratio 1.69x en 4 videos medidos; aumento su peso a 1.5.)"
+   ]
+  },
+  {
+   "fecha": "2026-12-27",
+   "notas": [
+    "Gemini: Ajustamos pesos de plantillas según rendimiento medido: subimos a 1.5 una con ratio 1.66x y reducimos a 0.7 una de cinta con 0.72x.\nRespetamos el enfriamiento de formatos recientes para mantener una gestión conservadora.",
+    "APLICADA peso_plantilla Football Stop Challenge ⚽🛑 Can you stop {a} at 100%? → 1.5 (Rendimiento positivo con ratio 1.66x en 3 videos medidos; se aumenta su peso de 1.0 a 1.5.)",
+    "APLICADA peso_plantilla Stop {n}'s body on the belt 🛑 {a} or {b}? → 0.7 (Rendimiento por debajo de la media con ratio 0.72x en 5 videos medidos; se reduce su peso a 0.7.)"
    ]
   }
  ]
