@@ -1,0 +1,43 @@
+{
+ "probadas": [
+  "torso|piernas|caida|celebridad|rondas",
+  "torso|piernas|caida|celebridad|rondas"
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-27",
+   "firma": "torso|piernas|caida|celebridad|rondas",
+   "nombre": "BODY DROP + CELEB LEVELS",
+   "origen": "gemini",
+   "puntos": {
+    "potencial": 76.8,
+    "canal": 3.8,
+    "novedad": 100,
+    "total": 89.6,
+    "existe": null
+   },
+   "aprueba": true,
+   "nota": 92,
+   "vueltas": [
+    {
+     "intento": 1,
+     "nota": 92,
+     "aprueba": true,
+     "criterios": {
+      "C": true,
+      "N": true,
+      "M": true,
+      "G": true,
+      "D": true,
+      "L": true
+     },
+     "motivo": "",
+     "muestra": "produccion/salida/arquitecto_v2/st_caida_pierna_tor_cele_ron_836280_1.mp4",
+     "segundos": 64.0,
+     "protagonista": "lionel_messi"
+    }
+   ]
+  }
+ ],
+ "ultima_corrida": "2026-12-27"
+}
