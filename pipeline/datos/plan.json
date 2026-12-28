@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-29",
+ "inicio": "2026-12-30",
  "grilla": [
   "14:00 cinta",
   "16:30 cabezas",
@@ -15,10 +15,7 @@
   "split",
   "celebridad",
   "vasos",
-  "glowup",
-  "marco",
   "fitcelebs",
-  "quienpara",
   "st_caida_cuerpo_cab_cele",
   "st_caida_pierna_tor",
   "st_caida_marca_cab_cele",
@@ -67,59 +64,73 @@
    "fecha": "2026-12-23",
    "rinde": "últimos 3: 2,074, 1,551, 2,636 vs canal 5,099",
    "videos": 19
+  },
+  "glowup": {
+   "fecha": "2026-12-28",
+   "rinde": "prueba de 3 contra su hora: 3,078, 1,327, 1,441 = 0.98x",
+   "videos": 3,
+   "prueba": true
+  },
+  "marco": {
+   "fecha": "2026-12-28",
+   "rinde": "prueba de 3 contra su hora: 1,935, 1,196, 8,859 = 0.95x",
+   "videos": 3,
+   "prueba": true
   }
  },
  "promovidas": {},
  "puntaje": {
-  "goles": 84.8,
-  "cinta": 253.7,
-  "rueda": 352.1,
-  "split": 270.7,
-  "cabezas": 311.1,
+  "goles": 101.7,
+  "cinta": 255.1,
+  "rueda": 363.4,
+  "split": 234.6,
+  "cabezas": 335.7,
   "stop": 490.7,
-  "slot": 189.0,
+  "slot": 189.1,
   "dress": 271.6,
-  "celebridad": 265.0,
+  "celebridad": 268.9,
   "escape": 186.4,
   "fitall": 152.6,
-  "favorito": 141.5,
-  "balon": 152.6,
+  "favorito": 168.8,
+  "balon": 187.3,
   "circulo": 128.6,
+  "vasos": 89.4,
   "vs": 125.2,
-  "vasos": 88.0,
+  "marco": 82.0,
   "anillos": 88.6,
   "penal": 73.3,
-  "glowup": 71.9
+  "glowup": 72.9
  },
  "motor": "cerebro",
  "slots": [
   {
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "hora": "14:00",
    "tipo": "cinta"
   },
   {
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "hora": "16:30",
    "tipo": "cabezas"
   },
   {
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "hora": "18:30",
-   "tipo": "split"
+   "tipo": "split",
+   "serie_titulo": "Stop when the faces match! Yamal 🧩 🛑👀 #yamal"
   },
   {
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "hora": "20:00",
-   "tipo": "quienpara"
+   "tipo": "fitcelebs"
   },
   {
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "hora": "21:30",
    "tipo": "celebridad"
   },
   {
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "hora": "23:30",
    "tipo": "vasos"
   }

@@ -40,6 +40,18 @@
    "fecha": "2026-12-23",
    "rinde": "últimos 3: 2,074, 1,551, 2,636 vs canal 5,099",
    "videos": 19
+  },
+  "glowup": {
+   "fecha": "2026-12-28",
+   "rinde": "prueba de 3 contra su hora: 3,078, 1,327, 1,441 = 0.98x",
+   "videos": 3,
+   "prueba": true
+  },
+  "marco": {
+   "fecha": "2026-12-28",
+   "rinde": "prueba de 3 contra su hora: 1,935, 1,196, 8,859 = 0.95x",
+   "videos": 3,
+   "prueba": true
   }
  },
  "promovidas": {},
@@ -151,12 +163,24 @@
    "formato": "escape",
    "cambio": "podado",
    "motivo": "últimos 3: 2,074, 1,551, 2,636 vs canal 5,099"
+  },
+  {
+   "fecha": "2026-12-28",
+   "formato": "glowup",
+   "cambio": "afuera (prueba fallida)",
+   "motivo": "prueba de 3 contra su hora: 3,078, 1,327, 1,441 = 0.98x"
+  },
+  {
+   "fecha": "2026-12-28",
+   "formato": "marco",
+   "cambio": "afuera (prueba fallida)",
+   "motivo": "prueba de 3 contra su hora: 1,935, 1,196, 8,859 = 0.95x"
   }
  ],
- "mediana_canal": 5745,
+ "mediana_canal": 6097,
  "fijos_caidos": {},
  "pruebas_superadas": {
-  "vasos": "prueba de 3 contra su hora: 1,889, 2,164, 8,016 = 1.73x",
+  "vasos": "prueba de 3 contra su hora: 1,755, 1,952, 7,058 = 1.48x",
   "glowup": "prueba de 3 contra su hora: 3,358, 1,472, 1,712 = 1.37x",
   "marco": "prueba de 3 contra su hora: 2,113, 1,356, 10,414 = 1.36x"
  }
