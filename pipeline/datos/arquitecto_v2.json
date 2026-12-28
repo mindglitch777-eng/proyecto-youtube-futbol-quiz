@@ -1,7 +1,9 @@
 {
  "probadas": [
   "torso|piernas|caida|celebridad|rondas",
-  "torso|piernas|caida|celebridad|rondas"
+  "torso|piernas|caida|celebridad|rondas",
+  "cabeza|cuerpo_sin_cabeza|caida|celebridad",
+  "cabeza|cuerpo_sin_cabeza|caida|celebridad"
  ],
  "historial": [
   {
@@ -37,7 +39,41 @@
      "protagonista": "lionel_messi"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-28",
+   "firma": "cabeza|cuerpo_sin_cabeza|caida|celebridad",
+   "nombre": "HEAD DROP + CELEB",
+   "origen": "gemini",
+   "puntos": {
+    "potencial": 91.9,
+    "canal": 2.34,
+    "novedad": 100,
+    "total": 88.7,
+    "existe": null
+   },
+   "aprueba": true,
+   "nota": 100,
+   "vueltas": [
+    {
+     "intento": 1,
+     "nota": 100,
+     "aprueba": true,
+     "criterios": {
+      "C": true,
+      "N": true,
+      "M": true,
+      "G": true,
+      "D": true,
+      "L": true
+     },
+     "motivo": "",
+     "muestra": "produccion/salida/arquitecto_v2/st_caida_cuerpo_cab_cele_430892_1.mp4",
+     "segundos": 61.7,
+     "protagonista": "lamine_yamal"
+    }
+   ]
   }
  ],
- "ultima_corrida": "2026-12-27"
+ "ultima_corrida": "2026-12-28"
 }

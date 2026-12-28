@@ -617,6 +617,50 @@
     }
    ],
    "regla": "Priorizar formatos con edición dinámica en movimiento, alta densidad de futbolistas famosos y puzles visuales de emparejamiento."
+  },
+  {
+   "fecha": "2026-12-28",
+   "mejores": [
+    [
+     "s1225_03_vie25_1830_split",
+     26454
+    ],
+    [
+     "s1226_04_sab26_2000_quienpara",
+     26578
+    ]
+   ],
+   "peores": [
+    [
+     "s1223_04_mie23_2000_marco",
+     1196
+    ],
+    [
+     "s1222_06_mar22_2330_glowup",
+     1327
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Pregunta de reto explícita en cabecera con llamada a la acción interactiva",
+     "en_los_buenos": "Tienen un titular claro en letras amarillas ('WHO STOPS RONALDO?', 'WHO COMPLETES THE PHOTO?') con dinámicas de 'pausa para elegir' o adivinar la silueta",
+     "en_los_malos": "El video 3 no tiene ningún texto explicativo ni cabecera; el video 4 es una animación pasiva ('Glow Up Challenge') sin mecánica de juego o pausa",
+     "perilla": "titulo"
+    },
+    {
+     "que": "Inclusión de elementos meme/MrBeast como factor sorpresa y humor",
+     "en_los_buenos": "Ambos integran a MrBeast entre las opciones futbolísticas (como portero con media baja y como recorte erróneo)",
+     "en_los_malos": "Se limitan exclusivamente a futbolistas sin el crossover humorístico",
+     "perilla": "jugadores"
+    },
+    {
+     "que": "Estructura de minijuego con resolución de acierto/error (gamificación)",
+     "en_los_buenos": "Presentan un juego claro de azar o puzzle con verificación visual inmediata (GOAL/SAVED, marcas rojas de fallo y 'PERFECT FIT')",
+     "en_los_malos": "Uno son ojos cortados sin objetivo claro y el otro es una transformación cosmética predecible paso a paso",
+     "perilla": "ninguna"
+    }
+   ],
+   "regla": "Diseñar cada Short como un minijuego interactivo con pregunta clara en cabecera ('Who...?', 'Pause to...'), feedback visual de acierto/fallo y un toque de humor meme (ej. MrBeast)."
   }
  ]
 }
