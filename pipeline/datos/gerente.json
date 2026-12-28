@@ -1,16 +1,16 @@
 {
  "fecha": "2026-12-28",
- "hora": "17:57",
+ "hora": "20:24",
  "canal": {
-  "mediana_48h_semana": 5538,
-  "mediana_48h_semana_anterior": 5364,
+  "mediana_48h_semana": 5468,
+  "mediana_48h_semana_anterior": 5342,
   "videos_semana": 42,
   "pct_visto_semana": 180,
-  "cambio": "+3%"
+  "cambio": "+2%"
  },
  "monetizacion": {
   "suscriptores": 2590,
-  "vistas_shorts_90d": 3683378,
+  "vistas_shorts_90d": 3685459,
   "meta_completa": {
    "suscriptores": 1000,
    "vistas_90d": 10000000
@@ -20,8 +20,8 @@
    "vistas_90d": 3000000
   },
   "avance_vistas": "37%",
-  "ritmo_semanal": 510321,
-  "semanas_a_10M": 12.4,
+  "ritmo_semanal": 512371,
+  "semanas_a_10M": 12.3,
   "ritmo_real": {
    "ultimo_dia": "2026-12-26",
    "vistas_90d": 3566093,
@@ -76,7 +76,7 @@
   "meta": 14,
   "reserva": 20,
   "vigilancia": {
-   "hora": "2026-12-28T17:25-03:00",
+   "hora": "2026-12-28T18:28-03:00",
    "problemas": [
     "el Ingeniero no anotó su turno de hoy en la bitácora (¿corrió? ¿pudo guardar?)"
    ],
@@ -85,7 +85,7 @@
   }
  },
  "norte": {
-  "fuertes_por_dia": 2.0,
+  "fuertes_por_dia": 2.14,
   "dias": 7,
   "meta_fuertes": 3,
   "meta_vistas_dia": 110000,
@@ -93,148 +93,156 @@
    "2026-12-20": 1,
    "2026-12-21": 2,
    "2026-12-22": 2,
-   "2026-12-23": 3,
+   "2026-12-23": 2,
    "2026-12-24": 2,
    "2026-12-25": 3,
-   "2026-12-26": 1
+   "2026-12-26": 3
   },
-  "vistas_por_dia": 72514,
-  "subs_por_dia": 90.0
+  "vistas_por_dia": 72868,
+  "subs_por_dia": 87.1
  },
  "cerebro": {
-  "fecha": "2026-12-28T17:57-03:00",
-  "videos_medidos": 340,
+  "fecha": "2026-12-28T20:24-03:00",
+  "videos_medidos": 342,
   "formatos": {
+   "quienpara": {
+    "vistas_48h_esperadas": 6055,
+    "mediana_48h": 26652,
+    "videos": 1,
+    "peso_datos": 0.9,
+    "prob_mejor": 0.23,
+    "confianza": "baja"
+   },
    "cabezas": {
-    "vistas_48h_esperadas": 5986,
-    "mediana_48h": 5805,
+    "vistas_48h_esperadas": 5972,
+    "mediana_48h": 5800,
     "videos": 45,
     "peso_datos": 17.8,
-    "prob_mejor": 0.12,
+    "prob_mejor": 0.08,
     "confianza": "alta"
    },
    "cinta": {
-    "vistas_48h_esperadas": 5358,
-    "mediana_48h": 5270,
+    "vistas_48h_esperadas": 5346,
+    "mediana_48h": 5262,
     "videos": 47,
     "peso_datos": 18.7,
-    "prob_mejor": 0.05,
+    "prob_mejor": 0.03,
     "confianza": "alta"
    },
    "celebridad": {
-    "vistas_48h_esperadas": 5291,
-    "mediana_48h": 5767,
+    "vistas_48h_esperadas": 5283,
+    "mediana_48h": 5714,
     "videos": 11,
     "peso_datos": 7.5,
-    "prob_mejor": 0.09,
+    "prob_mejor": 0.07,
     "confianza": "alta"
    },
    "fitcelebs": {
-    "vistas_48h_esperadas": 4333,
-    "mediana_48h": 7301,
+    "vistas_48h_esperadas": 4402,
+    "mediana_48h": 7186,
     "videos": 1,
     "peso_datos": 0.9,
-    "prob_mejor": 0.13,
+    "prob_mejor": 0.09,
     "confianza": "baja"
    },
    "split": {
-    "vistas_48h_esperadas": 3389,
-    "mediana_48h": 2591,
-    "videos": 24,
-    "peso_datos": 13.1,
+    "vistas_48h_esperadas": 3712,
+    "mediana_48h": 2585,
+    "videos": 25,
+    "peso_datos": 14.0,
     "prob_mejor": 0.0,
     "confianza": "alta"
    },
    "vasos": {
-    "vistas_48h_esperadas": 2947,
-    "mediana_48h": 1877,
+    "vistas_48h_esperadas": 2976,
+    "mediana_48h": 1862,
     "videos": 3,
     "peso_datos": 2.2,
     "prob_mejor": 0.01,
     "confianza": "baja"
    },
    "slot": {
-    "vistas_48h_esperadas": 2927,
-    "mediana_48h": 2019,
+    "vistas_48h_esperadas": 2948,
+    "mediana_48h": 2016,
     "videos": 17,
     "peso_datos": 4.6,
     "prob_mejor": 0.0,
     "confianza": "media"
    },
    "ring": {
-    "vistas_48h_esperadas": 2860,
+    "vistas_48h_esperadas": 2943,
     "mediana_48h": 375,
     "videos": 1,
     "peso_datos": 0.0,
-    "prob_mejor": 0.05,
-    "confianza": "baja"
-   },
-   "marco": {
-    "vistas_48h_esperadas": 2857,
-    "mediana_48h": 1868,
-    "videos": 3,
-    "peso_datos": 2.3,
-    "prob_mejor": 0.01,
+    "prob_mejor": 0.04,
     "confianza": "baja"
    },
    "plinko": {
-    "vistas_48h_esperadas": 2836,
+    "vistas_48h_esperadas": 2919,
     "mediana_48h": 297,
     "videos": 1,
     "peso_datos": 0.1,
-    "prob_mejor": 0.05,
+    "prob_mejor": 0.04,
     "confianza": "baja"
    },
    "cabeza": {
-    "vistas_48h_esperadas": 2814,
+    "vistas_48h_esperadas": 2896,
     "mediana_48h": 310,
     "videos": 1,
     "peso_datos": 0.1,
     "prob_mejor": 0.04,
     "confianza": "baja"
    },
-   "tridente": {
-    "vistas_48h_esperadas": 2740,
-    "mediana_48h": 338,
-    "videos": 1,
-    "peso_datos": 0.1,
-    "prob_mejor": 0.04,
+   "marco": {
+    "vistas_48h_esperadas": 2880,
+    "mediana_48h": 1855,
+    "videos": 3,
+    "peso_datos": 2.3,
+    "prob_mejor": 0.01,
     "confianza": "baja"
    },
-   "otros": {
-    "vistas_48h_esperadas": 2719,
-    "mediana_48h": 396,
-    "videos": 2,
+   "tridente": {
+    "vistas_48h_esperadas": 2818,
+    "mediana_48h": 338,
+    "videos": 1,
     "peso_datos": 0.1,
     "prob_mejor": 0.03,
     "confianza": "baja"
    },
-   "carrera": {
-    "vistas_48h_esperadas": 2712,
-    "mediana_48h": 351,
+   "otros": {
+    "vistas_48h_esperadas": 2797,
+    "mediana_48h": 396,
     "videos": 2,
     "peso_datos": 0.1,
     "prob_mejor": 0.04,
     "confianza": "baja"
    },
-   "vs": {
-    "vistas_48h_esperadas": 2706,
-    "mediana_48h": 1907,
-    "videos": 3,
-    "peso_datos": 0.6,
+   "carrera": {
+    "vistas_48h_esperadas": 2790,
+    "mediana_48h": 351,
+    "videos": 2,
+    "peso_datos": 0.1,
     "prob_mejor": 0.03,
     "confianza": "baja"
    },
    "siuu": {
-    "vistas_48h_esperadas": 2705,
-    "mediana_48h": 281,
+    "vistas_48h_esperadas": 2782,
+    "mediana_48h": 280,
     "videos": 1,
     "peso_datos": 0.1,
     "prob_mejor": 0.03,
     "confianza": "baja"
    },
+   "vs": {
+    "vistas_48h_esperadas": 2767,
+    "mediana_48h": 1904,
+    "videos": 3,
+    "peso_datos": 0.6,
+    "prob_mejor": 0.02,
+    "confianza": "baja"
+   },
    "q20costo": {
-    "vistas_48h_esperadas": 2673,
+    "vistas_48h_esperadas": 2749,
     "mediana_48h": 271,
     "videos": 1,
     "peso_datos": 0.1,
@@ -242,87 +250,87 @@
     "confianza": "baja"
    },
    "trayectoria": {
-    "vistas_48h_esperadas": 2646,
-    "mediana_48h": 249,
+    "vistas_48h_esperadas": 2721,
+    "mediana_48h": 248,
     "videos": 1,
     "peso_datos": 0.1,
-    "prob_mejor": 0.04,
+    "prob_mejor": 0.02,
     "confianza": "baja"
    },
    "pared": {
-    "vistas_48h_esperadas": 2570,
+    "vistas_48h_esperadas": 2641,
     "mediana_48h": 471,
     "videos": 2,
     "peso_datos": 0.2,
     "prob_mejor": 0.03,
     "confianza": "baja"
    },
-   "escape": {
-    "vistas_48h_esperadas": 2562,
-    "mediana_48h": 2187,
-    "videos": 19,
-    "peso_datos": 7.4,
-    "prob_mejor": 0.0,
-    "confianza": "alta"
-   },
    "penal": {
-    "vistas_48h_esperadas": 2555,
-    "mediana_48h": 1432,
+    "vistas_48h_esperadas": 2622,
+    "mediana_48h": 1430,
+    "videos": 2,
+    "peso_datos": 0.3,
+    "prob_mejor": 0.03,
+    "confianza": "baja"
+   },
+   "piernas": {
+    "vistas_48h_esperadas": 2597,
+    "mediana_48h": 773,
     "videos": 2,
     "peso_datos": 0.3,
     "prob_mejor": 0.02,
     "confianza": "baja"
    },
-   "piernas": {
-    "vistas_48h_esperadas": 2531,
-    "mediana_48h": 774,
-    "videos": 2,
-    "peso_datos": 0.3,
-    "prob_mejor": 0.03,
-    "confianza": "baja"
+   "escape": {
+    "vistas_48h_esperadas": 2571,
+    "mediana_48h": 2182,
+    "videos": 19,
+    "peso_datos": 7.4,
+    "prob_mejor": 0.0,
+    "confianza": "alta"
    },
    "dress": {
-    "vistas_48h_esperadas": 2495,
-    "mediana_48h": 1415,
+    "vistas_48h_esperadas": 2557,
+    "mediana_48h": 1413,
     "videos": 3,
     "peso_datos": 0.4,
-    "prob_mejor": 0.03,
+    "prob_mejor": 0.02,
     "confianza": "baja"
    },
    "q20fichaje": {
-    "vistas_48h_esperadas": 2458,
+    "vistas_48h_esperadas": 2528,
     "mediana_48h": 39,
     "videos": 1,
     "peso_datos": 0.1,
-    "prob_mejor": 0.03,
+    "prob_mejor": 0.02,
     "confianza": "baja"
    },
    "find": {
-    "vistas_48h_esperadas": 2437,
-    "mediana_48h": 607,
+    "vistas_48h_esperadas": 2501,
+    "mediana_48h": 606,
     "videos": 4,
     "peso_datos": 0.3,
     "prob_mejor": 0.02,
     "confianza": "baja"
    },
    "favorito": {
-    "vistas_48h_esperadas": 2272,
-    "mediana_48h": 1719,
+    "vistas_48h_esperadas": 2300,
+    "mediana_48h": 1716,
     "videos": 14,
     "peso_datos": 2.5,
     "prob_mejor": 0.0,
     "confianza": "baja"
    },
    "glowup": {
-    "vistas_48h_esperadas": 2232,
-    "mediana_48h": 1361,
+    "vistas_48h_esperadas": 2252,
+    "mediana_48h": 1344,
     "videos": 3,
     "peso_datos": 2.3,
     "prob_mejor": 0.0,
     "confianza": "baja"
    },
    "q20balon": {
-    "vistas_48h_esperadas": 2094,
+    "vistas_48h_esperadas": 2147,
     "mediana_48h": 218,
     "videos": 3,
     "peso_datos": 0.3,
@@ -330,39 +338,39 @@
     "confianza": "baja"
    },
    "circulo": {
-    "vistas_48h_esperadas": 2060,
-    "mediana_48h": 776,
+    "vistas_48h_esperadas": 2103,
+    "mediana_48h": 775,
     "videos": 6,
     "peso_datos": 0.8,
-    "prob_mejor": 0.01,
+    "prob_mejor": 0.0,
+    "confianza": "baja"
+   },
+   "cano": {
+    "vistas_48h_esperadas": 1970,
+    "mediana_48h": 377,
+    "videos": 3,
+    "peso_datos": 0.6,
+    "prob_mejor": 0.0,
     "confianza": "baja"
    },
    "rueda": {
-    "vistas_48h_esperadas": 1942,
-    "mediana_48h": 1630,
+    "vistas_48h_esperadas": 1959,
+    "mediana_48h": 1627,
     "videos": 31,
     "peso_datos": 4.1,
     "prob_mejor": 0.0,
     "confianza": "media"
    },
-   "cano": {
-    "vistas_48h_esperadas": 1926,
-    "mediana_48h": 378,
-    "videos": 3,
-    "peso_datos": 0.6,
-    "prob_mejor": 0.01,
-    "confianza": "baja"
-   },
    "fitall": {
-    "vistas_48h_esperadas": 1912,
-    "mediana_48h": 552,
+    "vistas_48h_esperadas": 1949,
+    "mediana_48h": 551,
     "videos": 10,
     "peso_datos": 1.0,
     "prob_mejor": 0.0,
     "confianza": "baja"
    },
    "anillos": {
-    "vistas_48h_esperadas": 1890,
+    "vistas_48h_esperadas": 1928,
     "mediana_48h": 539,
     "videos": 4,
     "peso_datos": 0.9,
@@ -370,40 +378,40 @@
     "confianza": "baja"
    },
    "dressing": {
-    "vistas_48h_esperadas": 1663,
-    "mediana_48h": 718,
+    "vistas_48h_esperadas": 1688,
+    "mediana_48h": 716,
     "videos": 3,
     "peso_datos": 1.5,
     "prob_mejor": 0.0,
     "confianza": "baja"
    },
    "stop": {
-    "vistas_48h_esperadas": 1468,
-    "mediana_48h": 775,
+    "vistas_48h_esperadas": 1485,
+    "mediana_48h": 774,
     "videos": 38,
     "peso_datos": 3.0,
     "prob_mejor": 0.0,
     "confianza": "media"
    },
    "goles": {
-    "vistas_48h_esperadas": 1467,
-    "mediana_48h": 1355,
+    "vistas_48h_esperadas": 1482,
+    "mediana_48h": 1352,
     "videos": 11,
     "peso_datos": 3.2,
     "prob_mejor": 0.0,
     "confianza": "media"
    },
    "balon": {
-    "vistas_48h_esperadas": 1328,
-    "mediana_48h": 475,
+    "vistas_48h_esperadas": 1350,
+    "mediana_48h": 474,
     "videos": 11,
     "peso_datos": 1.6,
     "prob_mejor": 0.0,
     "confianza": "baja"
    },
    "eras": {
-    "vistas_48h_esperadas": 1201,
-    "mediana_48h": 1040,
+    "vistas_48h_esperadas": 1214,
+    "mediana_48h": 1037,
     "videos": 5,
     "peso_datos": 2.6,
     "prob_mejor": 0.0,
@@ -428,7 +436,7 @@
     "videos": 1
    },
    "13:00": {
-    "efecto": "-21%",
+    "efecto": "-22%",
     "videos": 27
    },
    "14:00": {
@@ -436,11 +444,11 @@
     "videos": 27
    },
    "15:00": {
-    "efecto": "-31%",
+    "efecto": "-32%",
     "videos": 21
    },
    "16:30": {
-    "efecto": "+31%",
+    "efecto": "+30%",
     "videos": 26
    },
    "17:00": {
@@ -448,19 +456,19 @@
     "videos": 25
    },
    "18:30": {
-    "efecto": "-6%",
-    "videos": 32
+    "efecto": "-4%",
+    "videos": 33
    },
    "20:00": {
-    "efecto": "-14%",
-    "videos": 44
+    "efecto": "-9%",
+    "videos": 45
    },
    "21:00": {
     "efecto": "+4%",
     "videos": 6
    },
    "21:30": {
-    "efecto": "-12%",
+    "efecto": "-13%",
     "videos": 43
    },
    "22:00": {
@@ -468,7 +476,7 @@
     "videos": 1
    },
    "22:15": {
-    "efecto": "-17%",
+    "efecto": "-18%",
     "videos": 8
    },
    "23:00": {
@@ -476,7 +484,7 @@
     "videos": 25
    },
    "23:30": {
-    "efecto": "-21%",
+    "efecto": "-22%",
     "videos": 24
    }
   },
@@ -485,13 +493,13 @@
    "ultimos_7_dias": {
     "celebridad": "18%",
     "cinta": "17%",
-    "cabezas": "17%",
     "split": "17%",
+    "cabezas": "17%",
     "vasos": "8%",
     "quienpara": "5%",
-    "fitcelebs": "5%",
     "glowup": "5%",
     "marco": "5%",
+    "fitcelebs": "5%",
     "slot": "3%"
    }
   },
@@ -534,20 +542,20 @@
    "inicio": "2026-11-11",
    "mediana_48h_inicial": 4423,
    "objetivo": "+25 % en 3 semanas con originalidad ≥75",
-   "mediana_48h_ultimos_7_dias": 5753
+   "mediana_48h_ultimos_7_dias": 5714
   }
  },
  "historia": {
   "anillos": {
    "videos": 4,
    "medidos": 4,
-   "mediana_48h": 528,
+   "mediana_48h": 527,
    "mejor": 6672,
    "primero": "2026-11-26",
    "ultimo": "2026-12-01",
    "peso_en_el_canal": 0.01,
    "por_semana": {
-    "2026-S48": 516,
+    "2026-S48": 515,
     "2026-S49": 539
    },
    "cansancio": null,
@@ -556,14 +564,14 @@
   "balon": {
    "videos": 11,
    "medidos": 11,
-   "mediana_48h": 475,
+   "mediana_48h": 474,
    "mejor": 17402,
    "primero": "2026-11-07",
    "ultimo": "2026-11-25",
    "peso_en_el_canal": 0.03,
    "por_semana": {
-    "2026-S45": 3438,
-    "2026-S46": 435,
+    "2026-S45": 3434,
+    "2026-S46": 434,
     "2026-S47": 794,
     "2026-S48": 255
    },
@@ -587,20 +595,20 @@
   "cabezas": {
    "videos": 47,
    "medidos": 45,
-   "mediana_48h": 5805,
-   "mejor": 31296,
+   "mediana_48h": 5800,
+   "mejor": 31297,
    "primero": "2026-11-06",
    "ultimo": "2026-12-28",
    "peso_en_el_canal": 0.13,
    "por_semana": {
-    "2026-S45": 5805,
-    "2026-S46": 1136,
-    "2026-S47": 669,
-    "2026-S48": 3479,
-    "2026-S49": 6825,
-    "2026-S50": 7159,
-    "2026-S51": 8008,
-    "2026-S52": 16030
+    "2026-S45": 5800,
+    "2026-S46": 1135,
+    "2026-S47": 668,
+    "2026-S48": 3473,
+    "2026-S49": 6810,
+    "2026-S50": 7142,
+    "2026-S51": 7974,
+    "2026-S52": 15885
    },
    "cansancio": 2.0,
    "cansado": false
@@ -608,7 +616,7 @@
   "cano": {
    "videos": 3,
    "medidos": 3,
-   "mediana_48h": 378,
+   "mediana_48h": 377,
    "mejor": 1895,
    "primero": "2026-11-22",
    "ultimo": "2026-11-26",
@@ -637,15 +645,15 @@
   "celebridad": {
    "videos": 13,
    "medidos": 11,
-   "mediana_48h": 5767,
-   "mejor": 22549,
+   "mediana_48h": 5714,
+   "mejor": 22550,
    "primero": "2026-12-11",
    "ultimo": "2026-12-28",
    "peso_en_el_canal": 0.04,
    "por_semana": {
-    "2026-S50": 5109,
-    "2026-S51": 4953,
-    "2026-S52": 5767
+    "2026-S50": 5093,
+    "2026-S51": 4932,
+    "2026-S52": 5714
    },
    "cansancio": 0.6,
    "cansado": false
@@ -653,34 +661,34 @@
   "cinta": {
    "videos": 49,
    "medidos": 47,
-   "mediana_48h": 5270,
+   "mediana_48h": 5262,
    "mejor": 37447,
    "primero": "2026-11-15",
    "ultimo": "2026-12-28",
    "peso_en_el_canal": 0.14,
    "por_semana": {
-    "2026-S46": 5106,
-    "2026-S47": 5016,
-    "2026-S48": 5152,
-    "2026-S49": 3371,
-    "2026-S50": 5569,
-    "2026-S51": 8984,
-    "2026-S52": 11623
+    "2026-S46": 5100,
+    "2026-S47": 5009,
+    "2026-S48": 5143,
+    "2026-S49": 3364,
+    "2026-S50": 5556,
+    "2026-S51": 8947,
+    "2026-S52": 11442
    },
-   "cansancio": 1.14,
+   "cansancio": 1.13,
    "cansado": false
   },
   "circulo": {
    "videos": 6,
    "medidos": 6,
-   "mediana_48h": 694,
+   "mediana_48h": 692,
    "mejor": 13946,
    "primero": "2026-11-11",
    "ultimo": "2026-11-20",
    "peso_en_el_canal": 0.02,
    "por_semana": {
-    "2026-S46": 1691,
-    "2026-S47": 611
+    "2026-S46": 1690,
+    "2026-S47": 610
    },
    "cansancio": null,
    "cansado": false
@@ -688,14 +696,14 @@
   "dress": {
    "videos": 3,
    "medidos": 3,
-   "mediana_48h": 1415,
+   "mediana_48h": 1413,
    "mejor": 23583,
    "primero": "2026-11-05",
    "ultimo": "2026-11-20",
    "peso_en_el_canal": 0.01,
    "por_semana": {
-    "2026-S45": 4547,
-    "2026-S47": 830
+    "2026-S45": 4543,
+    "2026-S47": 829
    },
    "cansancio": null,
    "cansado": false
@@ -703,14 +711,14 @@
   "dressing": {
    "videos": 3,
    "medidos": 3,
-   "mediana_48h": 718,
+   "mediana_48h": 716,
    "mejor": 2303,
    "primero": "2026-12-13",
    "ultimo": "2026-12-15",
    "peso_en_el_canal": 0.01,
    "por_semana": {
-    "2026-S50": 685,
-    "2026-S51": 796
+    "2026-S50": 682,
+    "2026-S51": 793
    },
    "cansancio": null,
    "cansado": false
@@ -718,14 +726,14 @@
   "eras": {
    "videos": 5,
    "medidos": 5,
-   "mediana_48h": 1040,
+   "mediana_48h": 1037,
    "mejor": 2948,
    "primero": "2026-12-12",
    "ultimo": "2026-12-17",
    "peso_en_el_canal": 0.01,
    "por_semana": {
-    "2026-S50": 1040,
-    "2026-S51": 876
+    "2026-S50": 1037,
+    "2026-S51": 872
    },
    "cansancio": null,
    "cansado": false
@@ -733,18 +741,18 @@
   "escape": {
    "videos": 19,
    "medidos": 19,
-   "mediana_48h": 2187,
+   "mediana_48h": 2182,
    "mejor": 22403,
    "primero": "2026-11-21",
    "ultimo": "2026-12-21",
    "peso_en_el_canal": 0.05,
    "por_semana": {
-    "2026-S47": 4959,
-    "2026-S48": 2821,
-    "2026-S49": 2159,
-    "2026-S50": 4164,
-    "2026-S51": 2762,
-    "2026-S52": 1453
+    "2026-S47": 4952,
+    "2026-S48": 2816,
+    "2026-S49": 2154,
+    "2026-S50": 4152,
+    "2026-S51": 2749,
+    "2026-S52": 1444
    },
    "cansancio": 0.29,
    "cansado": true
@@ -752,14 +760,14 @@
   "favorito": {
    "videos": 14,
    "medidos": 14,
-   "mediana_48h": 1629,
+   "mediana_48h": 1626,
    "mejor": 17466,
    "primero": "2026-11-16",
    "ultimo": "2026-11-29",
    "peso_en_el_canal": 0.04,
    "por_semana": {
-    "2026-S47": 1364,
-    "2026-S48": 1743
+    "2026-S47": 1363,
+    "2026-S48": 1740
    },
    "cansancio": 2.15,
    "cansado": false
@@ -774,7 +782,7 @@
    "peso_en_el_canal": 0.01,
    "por_semana": {
     "2026-S44": 377,
-    "2026-S46": 607
+    "2026-S46": 606
    },
    "cansancio": null,
    "cansado": false
@@ -782,28 +790,28 @@
   "fitall": {
    "videos": 10,
    "medidos": 10,
-   "mediana_48h": 508,
+   "mediana_48h": 506,
    "mejor": 21266,
    "primero": "2026-11-10",
    "ultimo": "2026-11-16",
    "peso_en_el_canal": 0.03,
    "por_semana": {
-    "2026-S46": 552,
+    "2026-S46": 551,
     "2026-S47": 320
    },
    "cansancio": 2.27,
    "cansado": false
   },
   "fitcelebs": {
-   "videos": 1,
+   "videos": 2,
    "medidos": 1,
-   "mediana_48h": 7301,
-   "mejor": 8814,
+   "mediana_48h": 7186,
+   "mejor": 8825,
    "primero": "2026-12-25",
-   "ultimo": "2026-12-25",
-   "peso_en_el_canal": 0.0,
+   "ultimo": "2026-12-28",
+   "peso_en_el_canal": 0.01,
    "por_semana": {
-    "2026-S52": 7301
+    "2026-S52": 7186
    },
    "cansancio": null,
    "cansado": false
@@ -811,13 +819,13 @@
   "glowup": {
    "videos": 3,
    "medidos": 3,
-   "mediana_48h": 1361,
-   "mejor": 5529,
+   "mediana_48h": 1344,
+   "mejor": 5530,
    "primero": "2026-12-21",
    "ultimo": "2026-12-24",
    "peso_en_el_canal": 0.01,
    "por_semana": {
-    "2026-S52": 1361
+    "2026-S52": 1344
    },
    "cansancio": null,
    "cansado": false
@@ -825,16 +833,16 @@
   "goles": {
    "videos": 11,
    "medidos": 11,
-   "mediana_48h": 1355,
+   "mediana_48h": 1352,
    "mejor": 51677,
    "primero": "2026-11-22",
    "ultimo": "2026-12-11",
    "peso_en_el_canal": 0.03,
    "por_semana": {
-    "2026-S47": 598,
-    "2026-S48": 8575,
-    "2026-S49": 1470,
-    "2026-S50": 978
+    "2026-S47": 597,
+    "2026-S48": 8562,
+    "2026-S49": 1466,
+    "2026-S50": 976
    },
    "cansancio": 0.67,
    "cansado": false
@@ -842,13 +850,13 @@
   "marco": {
    "videos": 3,
    "medidos": 3,
-   "mediana_48h": 1868,
-   "mejor": 11554,
+   "mediana_48h": 1855,
+   "mejor": 11555,
    "primero": "2026-12-22",
    "ultimo": "2026-12-25",
    "peso_en_el_canal": 0.01,
    "por_semana": {
-    "2026-S52": 1868
+    "2026-S52": 1855
    },
    "cansancio": null,
    "cansado": false
@@ -885,13 +893,13 @@
   "penal": {
    "videos": 2,
    "medidos": 2,
-   "mediana_48h": 924,
+   "mediana_48h": 922,
    "mejor": 6494,
    "primero": "2026-11-17",
    "ultimo": "2026-11-18",
    "peso_en_el_canal": 0.01,
    "por_semana": {
-    "2026-S47": 924
+    "2026-S47": 922
    },
    "cansancio": null,
    "cansado": false
@@ -899,13 +907,13 @@
   "piernas": {
    "videos": 2,
    "medidos": 2,
-   "mediana_48h": 710,
+   "mediana_48h": 709,
    "mejor": 3497,
    "primero": "2026-11-18",
    "ultimo": "2026-11-18",
    "peso_en_el_canal": 0.01,
    "por_semana": {
-    "2026-S47": 710
+    "2026-S47": 709
    },
    "cansancio": null,
    "cansado": false
@@ -968,13 +976,15 @@
   },
   "quienpara": {
    "videos": 2,
-   "medidos": 0,
-   "mediana_48h": null,
-   "mejor": 26761,
+   "medidos": 1,
+   "mediana_48h": 26652,
+   "mejor": 26762,
    "primero": "2026-12-26",
    "ultimo": "2026-12-27",
    "peso_en_el_canal": 0.01,
-   "por_semana": {},
+   "por_semana": {
+    "2026-S52": 26652
+   },
    "cansancio": null,
    "cansado": false
   },
@@ -995,17 +1005,17 @@
   "rueda": {
    "videos": 31,
    "medidos": 31,
-   "mediana_48h": 1630,
+   "mediana_48h": 1627,
    "mejor": 33622,
    "primero": "2026-11-02",
    "ultimo": "2026-12-01",
    "peso_en_el_canal": 0.09,
    "por_semana": {
-    "2026-S45": 4404,
-    "2026-S46": 1911,
-    "2026-S47": 1506,
-    "2026-S48": 1458,
-    "2026-S49": 1090
+    "2026-S45": 4400,
+    "2026-S46": 1909,
+    "2026-S47": 1504,
+    "2026-S48": 1455,
+    "2026-S49": 1088
    },
    "cansancio": 0.75,
    "cansado": false
@@ -1013,13 +1023,13 @@
   "siuu": {
    "videos": 1,
    "medidos": 1,
-   "mediana_48h": 281,
+   "mediana_48h": 280,
    "mejor": 1376,
    "primero": "2026-11-10",
    "ultimo": "2026-11-10",
    "peso_en_el_canal": 0.0,
    "por_semana": {
-    "2026-S46": 281
+    "2026-S46": 280
    },
    "cansancio": null,
    "cansado": false
@@ -1027,50 +1037,50 @@
   "slot": {
    "videos": 19,
    "medidos": 17,
-   "mediana_48h": 2019,
+   "mediana_48h": 2016,
    "mejor": 23988,
    "primero": "2026-11-15",
    "ultimo": "2026-12-28",
    "peso_en_el_canal": 0.05,
    "por_semana": {
-    "2026-S46": 1157,
-    "2026-S47": 3072,
-    "2026-S48": 3226,
-    "2026-S49": 1249,
-    "2026-S50": 6506,
-    "2026-S51": 6830
+    "2026-S46": 1156,
+    "2026-S47": 3068,
+    "2026-S48": 3221,
+    "2026-S49": 1246,
+    "2026-S50": 6485,
+    "2026-S51": 6795
    },
-   "cansancio": 5.34,
+   "cansancio": 5.33,
    "cansado": false
   },
   "split": {
-   "videos": 26,
-   "medidos": 24,
-   "mediana_48h": 2440,
+   "videos": 27,
+   "medidos": 25,
+   "mediana_48h": 2585,
    "mejor": 32169,
    "primero": "2026-12-06",
-   "ultimo": "2026-12-27",
-   "peso_en_el_canal": 0.07,
+   "ultimo": "2026-12-28",
+   "peso_en_el_canal": 0.08,
    "por_semana": {
-    "2026-S49": 8947,
-    "2026-S50": 1336,
-    "2026-S51": 2219,
-    "2026-S52": 5322
+    "2026-S49": 8927,
+    "2026-S50": 1331,
+    "2026-S51": 2207,
+    "2026-S52": 9984
    },
-   "cansancio": 4.49,
+   "cansancio": 2.7,
    "cansado": false
   },
   "stop": {
    "videos": 38,
    "medidos": 38,
-   "mediana_48h": 764,
+   "mediana_48h": 762,
    "mejor": 29959,
    "primero": "2026-10-30",
    "ultimo": "2026-11-15",
    "peso_en_el_canal": 0.11,
    "por_semana": {
-    "2026-S44": 4338,
-    "2026-S45": 887,
+    "2026-S44": 4334,
+    "2026-S45": 886,
     "2026-S46": 474
    },
    "cansancio": 0.95,
@@ -1079,13 +1089,13 @@
   "trayectoria": {
    "videos": 1,
    "medidos": 1,
-   "mediana_48h": 249,
+   "mediana_48h": 248,
    "mejor": 1180,
    "primero": "2026-11-13",
    "ultimo": "2026-11-13",
    "peso_en_el_canal": 0.0,
    "por_semana": {
-    "2026-S46": 249
+    "2026-S46": 248
    },
    "cansancio": null,
    "cansado": false
@@ -1107,14 +1117,14 @@
   "vasos": {
    "videos": 3,
    "medidos": 3,
-   "mediana_48h": 1877,
-   "mejor": 10360,
+   "mediana_48h": 1862,
+   "mejor": 10361,
    "primero": "2026-12-20",
    "ultimo": "2026-12-24",
    "peso_en_el_canal": 0.01,
    "por_semana": {
-    "2026-S51": 1704,
-    "2026-S52": 4293
+    "2026-S51": 1693,
+    "2026-S52": 4250
    },
    "cansancio": null,
    "cansado": false
@@ -1122,14 +1132,14 @@
   "vs": {
    "videos": 3,
    "medidos": 3,
-   "mediana_48h": 1907,
+   "mediana_48h": 1904,
    "mejor": 9546,
    "primero": "2026-11-21",
    "ultimo": "2026-11-29",
    "peso_en_el_canal": 0.01,
    "por_semana": {
-    "2026-S47": 1907,
-    "2026-S48": 1879
+    "2026-S47": 1904,
+    "2026-S48": 1876
    },
    "cansancio": null,
    "cansado": false
@@ -1150,11 +1160,11 @@
   "cabezas": {
    "videos": 20,
    "medidos": 18,
-   "mediana_48h": 9235,
-   "mejor": 31296,
+   "mediana_48h": 9190,
+   "mejor": 31297,
    "pct_visto": 190,
    "subs_cada_1000": 0.72,
-   "tendencia": "+89%",
+   "tendencia": "+88%",
    "vs_canal": "1.7x",
    "semaforo": "ESTRELLA",
    "confianza": "ALTA · ojo: un solo video muy por encima del resto (outlier)"
@@ -1162,11 +1172,11 @@
   "celebridad": {
    "videos": 11,
    "medidos": 9,
-   "mediana_48h": 5767,
-   "mejor": 22549,
+   "mediana_48h": 5714,
+   "mejor": 22550,
    "pct_visto": 178,
    "subs_cada_1000": 0.77,
-   "tendencia": "-5%",
+   "tendencia": "-6%",
    "vs_canal": "1.0x",
    "semaforo": "SANO",
    "confianza": "ALTA"
@@ -1174,11 +1184,11 @@
   "cinta": {
    "videos": 15,
    "medidos": 13,
-   "mediana_48h": 9724,
+   "mediana_48h": 9676,
    "mejor": 24261,
    "pct_visto": 182,
    "subs_cada_1000": 0.91,
-   "tendencia": "+18%",
+   "tendencia": "+16%",
    "vs_canal": "1.8x",
    "semaforo": "ESTRELLA",
    "confianza": "ALTA"
@@ -1186,7 +1196,7 @@
   "dressing": {
    "videos": 2,
    "medidos": 2,
-   "mediana_48h": 796,
+   "mediana_48h": 793,
    "mejor": 2303,
    "pct_visto": null,
    "subs_cada_1000": null,
@@ -1198,8 +1208,8 @@
   "eras": {
    "videos": 3,
    "medidos": 3,
-   "mediana_48h": 694,
-   "mejor": 2506,
+   "mediana_48h": 691,
+   "mejor": 2507,
    "pct_visto": null,
    "subs_cada_1000": null,
    "tendencia": null,
@@ -1210,7 +1220,7 @@
   "escape": {
    "videos": 5,
    "medidos": 5,
-   "mediana_48h": 1453,
+   "mediana_48h": 1444,
    "mejor": 22403,
    "pct_visto": 163,
    "subs_cada_1000": 0.69,
@@ -1220,10 +1230,10 @@
    "confianza": "MEDIA · ojo: un solo video muy por encima del resto (outlier)"
   },
   "fitcelebs": {
-   "videos": 1,
+   "videos": 2,
    "medidos": 1,
-   "mediana_48h": 7301,
-   "mejor": 8814,
+   "mediana_48h": 7186,
+   "mejor": 8825,
    "pct_visto": 147,
    "subs_cada_1000": 3.27,
    "tendencia": null,
@@ -1234,8 +1244,8 @@
   "glowup": {
    "videos": 3,
    "medidos": 3,
-   "mediana_48h": 1361,
-   "mejor": 5529,
+   "mediana_48h": 1344,
+   "mejor": 5530,
    "pct_visto": 114,
    "subs_cada_1000": 0.36,
    "tendencia": null,
@@ -1246,8 +1256,8 @@
   "marco": {
    "videos": 3,
    "medidos": 3,
-   "mediana_48h": 1868,
-   "mejor": 11554,
+   "mediana_48h": 1855,
+   "mejor": 11555,
    "pct_visto": 123,
    "subs_cada_1000": 0.36,
    "tendencia": null,
@@ -1257,20 +1267,20 @@
   },
   "quienpara": {
    "videos": 2,
-   "medidos": 0,
-   "mediana_48h": null,
-   "mejor": 26761,
+   "medidos": 1,
+   "mediana_48h": 26652,
+   "mejor": 26762,
    "pct_visto": 136,
    "subs_cada_1000": 0.0,
    "tendencia": null,
-   "vs_canal": "0.0x",
-   "semaforo": "SIN DATOS",
+   "vs_canal": "4.9x",
+   "semaforo": "ESTRELLA",
    "confianza": "BAJA: menos de 4 videos medidos, no decidir con esto"
   },
   "slot": {
    "videos": 3,
    "medidos": 1,
-   "mediana_48h": 6830,
+   "mediana_48h": 6795,
    "mejor": 15207,
    "pct_visto": 186,
    "subs_cada_1000": 0.39,
@@ -1280,22 +1290,22 @@
    "confianza": "BAJA: menos de 4 videos medidos, no decidir con esto"
   },
   "split": {
-   "videos": 15,
-   "medidos": 13,
-   "mediana_48h": 2290,
+   "videos": 16,
+   "medidos": 14,
+   "mediana_48h": 3731,
    "mejor": 29643,
    "pct_visto": 180,
    "subs_cada_1000": 0.68,
-   "tendencia": "+187%",
-   "vs_canal": "0.4x",
+   "tendencia": "+139%",
+   "vs_canal": "0.7x",
    "semaforo": "FLOJO",
    "confianza": "ALTA · ojo: un solo video muy por encima del resto (outlier)"
   },
   "vasos": {
    "videos": 3,
    "medidos": 3,
-   "mediana_48h": 1877,
-   "mejor": 10360,
+   "mediana_48h": 1862,
+   "mejor": 10361,
    "pct_visto": 112,
    "subs_cada_1000": 0.29,
    "tendencia": null,
@@ -1306,27 +1316,27 @@
  },
  "horas": {
   "14:00": {
-   "mediana": 8032,
+   "mediana": 8008,
    "videos": 20
   },
   "16:30": {
-   "mediana": 9872,
+   "mediana": 9834,
    "videos": 20
   },
   "18:30": {
-   "mediana": 2219,
-   "videos": 19
+   "mediana": 2243,
+   "videos": 20
   },
   "20:00": {
-   "mediana": 1977,
-   "videos": 19
+   "mediana": 2462,
+   "videos": 20
   },
   "21:30": {
-   "mediana": 5753,
+   "mediana": 5668,
    "videos": 19
   },
   "23:30": {
-   "mediana": 1453,
+   "mediana": 1444,
    "videos": 19
   }
  },
@@ -1338,8 +1348,8 @@
    "titulo": "Stop when the faces match! Yamal 🧩 🛑😱 #yamal",
    "vistas": 25887,
    "v48": null,
-   "horas": 23,
-   "vph": 1126,
+   "horas": 26,
+   "vph": 996,
    "pct": null,
    "subs1000": null,
    "id": "OT_eaPtMECI"
@@ -1349,10 +1359,10 @@
    "hora": "20:00",
    "tipo": "quienpara",
    "titulo": "Only one keeper stops Messi 😱 Who is it? #messi #courtois",
-   "vistas": 14456,
+   "vistas": 14526,
    "v48": null,
-   "horas": 22,
-   "vph": 657,
+   "horas": 24,
+   "vph": 605,
    "pct": null,
    "subs1000": null,
    "id": "Cx66-UF2UN4"
@@ -1362,10 +1372,10 @@
    "hora": "20:00",
    "tipo": "quienpara",
    "titulo": "Who stops Ronaldo? 🧤 Pause and pick your keeper #ronaldo #courtois",
-   "vistas": 26761,
-   "v48": null,
-   "horas": 46,
-   "vph": 582,
+   "vistas": 26762,
+   "v48": 26652,
+   "horas": 48,
+   "vph": 558,
    "pct": 135.86,
    "subs1000": 0.0,
    "id": "4dM2h4wrk2M"
@@ -1377,10 +1387,10 @@
    "hora": "23:30",
    "tipo": "celebridad",
    "titulo": "Haaland vs IShowSpeed or Neymar conveyor challenge 😱🛑 #haaland #ishows",
-   "vistas": 2794,
-   "v48": 2375,
-   "horas": 66,
-   "vph": 42,
+   "vistas": 2792,
+   "v48": 2331,
+   "horas": 69,
+   "vph": 40,
    "pct": null,
    "subs1000": null,
    "id": "P7KyqdqXqO8"
@@ -1390,10 +1400,10 @@
    "hora": "16:30",
    "tipo": "cabezas",
    "titulo": "This is almost impossible! Fit Mbappé 🛑😱 #mbappe #messi #ronaldo",
-   "vistas": 2694,
-   "v48": 2654,
-   "horas": 49,
-   "vph": 55,
+   "vistas": 2702,
+   "v48": 2599,
+   "horas": 52,
+   "vph": 52,
    "pct": null,
    "subs1000": null,
    "id": "2XAt3kkHKSo"
@@ -1405,8 +1415,8 @@
    "titulo": "Yamal vs MrBeast or Mbappé conveyor challenge 😱🛑 #yamal #mrbeast #mbap",
    "vistas": 2494,
    "v48": null,
-   "horas": 44,
-   "vph": 57,
+   "horas": 47,
+   "vph": 53,
    "pct": null,
    "subs1000": null,
    "id": "i7YdIvLw8eM"
@@ -1431,7 +1441,7 @@
   "alerta_problemas": [],
   "en_cola": 0,
   "etapas_con_error": {},
-  "olas_hace_h": 4,
+  "olas_hace_h": 7,
   "investigacion": "2026-12-27",
   "poda": {
    "podadas": {
@@ -1625,23 +1635,23 @@
  "parte": {
   "fecha": "2026-12-28",
   "autor": "máquina (sin IA)",
-  "titular": "2590 de 1.000 suscriptores ✅ · 73 K vistas por día y +90 suscriptores por día (promedio de 3 días)",
+  "titular": "2590 de 1.000 suscriptores ✅ · 73 K vistas por día y +87.1 suscriptores por día (promedio de 3 días)",
   "funciona": [
-   "SPLIT FACE del 27/12 18:30: 25.887 vistas en 23 h",
-   "QUIENPARA del 27/12 20:00: 14.456 vistas en 22 h",
-   "QUIENPARA del 26/12 20:00: 26.761 vistas en 46 h",
-   "Los más firmes (cerebro): HEAD FIT mediana 5.805 (45 videos) · CELEBRIDAD mediana 5.767 (11 videos)",
-   "Prueba VERSIÓN LIMPIA: gana LIMPIA · limpia 139 videos (x1.04 su formato, 178.8 % visto) vs normal 15 (x0.74, 157.6 %)",
-   "Prueba ESTILO (A v2 vs B copia de virales): gana B (copia de los virales) · A 13 videos (x0.8, 166.5 % visto) vs B 61 (x1.0, 182.6 %)",
+   "SPLIT FACE del 27/12 18:30: 25.887 vistas en 26 h",
+   "QUIENPARA del 27/12 20:00: 14.526 vistas en 24 h",
+   "QUIENPARA del 26/12 20:00: 26.762 vistas en 48 h",
+   "Los más firmes (cerebro): HEAD FIT mediana 5.800 (45 videos) · CELEBRIDAD mediana 5.714 (11 videos)",
+   "Prueba VERSIÓN LIMPIA: gana LIMPIA · limpia 140 videos (x1.06 su formato, 178.5 % visto) vs normal 15 (x0.74, 157.6 %)",
+   "Prueba ESTILO (A v2 vs B copia de virales): gana B (copia de los virales) · A 13 videos (x0.8, 166.5 % visto) vs B 62 (x1.0, 181.7 %)",
    "MODO SERIE: SPLIT FACE pegó (29.632 vistas. 5.1x el canal) → sale 1 por día hasta el 02/01 con el título «Stop when the faces match! Yamal 🧩 🛑👀 #yamal»",
    "MODO SERIE: QUIENPARA pegó (26.578 vistas. 4.6x el canal) → sale 1 por día hasta el 02/01 con el título «Who stops Ronaldo? 🧤 Pause and pick your keeper #ronaldo #co»"
   ],
   "no_funciona": [
    "BALLON D'OR 100% se cansa: sus últimos 4 rinden el 39 % de los 4 anteriores",
    "STOP TO ESCAPE se cansa: sus últimos 4 rinden el 29 % de los 4 anteriores",
-   "CELEBRIDAD del 25/12: 2.794 vistas en 66 h",
-   "HEAD FIT del 26/12: 2.694 vistas en 49 h",
-   "Videos de 10 K o más por día: 2,0 (meta 3)"
+   "CELEBRIDAD del 25/12: 2.792 vistas en 69 h",
+   "HEAD FIT del 26/12: 2.702 vistas en 52 h",
+   "Videos de 10 K o más por día: 2,14 (meta 3)"
   ],
   "hice": [
    "Poda automática: GLOWUP afuera (prueba fallida) (prueba de 3 contra su hora: 3,078, 1,327, 1,441 = 0.98x)",
@@ -1654,16 +1664,16 @@
  },
  "prueba_limpio": {
   "limpia": {
-   "videos": 139,
-   "relativo": 1.04,
-   "mediana_48h": 4319,
-   "pct_visto": 178.8,
+   "videos": 140,
+   "relativo": 1.06,
+   "mediana_48h": 4341,
+   "pct_visto": 178.5,
    "comentarios": 183
   },
   "normal": {
    "videos": 15,
    "relativo": 0.74,
-   "mediana_48h": 1719,
+   "mediana_48h": 1716,
    "pct_visto": 157.6,
    "comentarios": 8
   },
@@ -1672,15 +1682,15 @@
    "A": {
     "videos": 13,
     "relativo": 0.8,
-    "mediana_48h": 2187,
+    "mediana_48h": 2182,
     "pct_visto": 166.5,
     "comentarios": 20
    },
    "B": {
-    "videos": 61,
+    "videos": 62,
     "relativo": 1.0,
-    "mediana_48h": 3701,
-    "pct_visto": 182.6,
+    "mediana_48h": 3859,
+    "pct_visto": 181.7,
     "comentarios": 56
    },
    "veredicto": "gana B (copia de los virales)"
