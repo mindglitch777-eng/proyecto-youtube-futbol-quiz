@@ -1,54 +1,32 @@
 {
- "fecha": "2026-12-27",
+ "fecha": "2026-12-28",
  "canales_seguidos": 80,
- "canales_nuevos": 27,
- "revisados": 207,
- "fuera_de_serie": 469,
+ "canales_nuevos": 22,
+ "revisados": 215,
+ "fuera_de_serie": 499,
  "interacciones": {
   "ninguna": {
-   "videos": 98,
-   "mediana": 1425593
+   "videos": 89,
+   "mediana": 1434259
   },
   "comentar": {
-   "videos": 36,
-   "mediana": 1325522
+   "videos": 37,
+   "mediana": 1729869
   },
   "elegir": {
    "videos": 20,
    "mediana": 2265295
   },
   "pausar": {
-   "videos": 19,
-   "mediana": 2343464
+   "videos": 16,
+   "mediana": 2377267
   },
   "adivinar": {
-   "videos": 14,
-   "mediana": 2195565
+   "videos": 13,
+   "mediana": 2326401
   }
  },
  "ideas": [
-  {
-   "id": "fmY3fxAwj3I",
-   "canal": "LHxvanshislive🔥",
-   "subs": 101000,
-   "nuevo": false,
-   "vistas": 3398224,
-   "ratio": 1073.0,
-   "puntaje": 75.76,
-   "nombre_formato": "Player Choice Battery Race",
-   "mecanica": "Dos personajes compiten eligiendo carriles de carga de batería para avanzar hacia la meta. El jugador se ve obligado a pausar el video para elegir qué personaje ganará y salvará a la mujer.",
-   "primer_segundo": "Se ve a una pareja caminando en la cima de una pista, mientras abajo un personaje musculoso se debate entre dos carriles de batería con luces verde y roja.",
-   "por_que_engancha": "Genera alta retención e interacción porque obliga al usuario a pausar el video rápidamente para adivinar o elegir el resultado correcto.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Cristiano Ronaldo",
-    "IShowSpeed"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Podríamos hacer una ruleta o carril donde el espectador deba pausar para que Ronaldo elija la batería dorada y gane superpoderes antes de llegar a la meta."
-  },
   {
    "id": "yXYb87T7L7Y",
    "canal": " mrGaurav",
@@ -71,30 +49,6 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Crear un minijuego 2D animado donde el usuario elige a su estrella favorita para estirar una cinta de recompensas, teniendo que pausar en el instante exacto para quedarse con el trofeo legendario."
-  },
-  {
-   "id": "NUKsVkNZfSw",
-   "canal": "LHxvanshislive🔥",
-   "subs": 101000,
-   "nuevo": false,
-   "vistas": 1504155,
-   "ratio": 474.9,
-   "puntaje": 66.92,
-   "nombre_formato": "Player Trivia Choice",
-   "mecanica": "Cuatro personajes virtuales eligen entre dos opciones deslizantes en una pantalla dividida. El video avanza haciendo preguntas rápidas con imágenes de camisetas o rostros y muestra quién acierta o falla.",
-   "primer_segundo": "Se ve a los cuatro avatares en la parte inferior y una pregunta sobre el dorsal número 10 con dos opciones (camiseta 10 o cruz roja) arriba.",
-   "por_que_engancha": "Genera curiosidad inmediata y obliga al espectador a pausar en el momento justo para adivinar la respuesta correcta junto a los personajes.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Ronaldo",
-    "Neymar",
-    "Mbappé",
-    "Messi"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer un quiz rápido donde el usuario deba pausar para elegir al ganador de un cara a cara clásico entre Ronaldo y Messi según estadísticas o récords."
   },
   {
    "id": "DKfZ4qf_CRA",
@@ -187,28 +141,6 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer un minijuego donde el usuario tenga que pausar justo cuando la ruleta de caras cambia entre Messi y Ronaldo para salvar el vecindario."
-  },
-  {
-   "id": "oBgIx8xuT1U",
-   "canal": "LHxvanshislive🔥",
-   "subs": 102000,
-   "nuevo": false,
-   "vistas": 1063152,
-   "ratio": 335.2,
-   "puntaje": 63.13,
-   "nombre_formato": "GOAT Choice Challenge",
-   "mecanica": "Dos superestrellas compiten subiendo por una rampa hacia una muñeca gigante mientras reciben besos o ataques de personajes. El espectador debe elegir y pausar en el momento justo para ayudar a su favorito.",
-   "primer_segundo": "Se ve a Lionel Messi y Cristiano Ronaldo parados al pie de una rampa con una muñeca gigante arriba y labios flotando.",
-   "por_que_engancha": "Genera rivalidad directa entre dos leyendas del fútbol y fuerza la pausa interactiva.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Messi",
-    "Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Poner a Messi y Ronaldo en una ruleta rápida de penales donde la audiencia deba pausar exactamente cuando la pelota cruza la línea de gol de su favorito."
   },
   {
    "id": "ojco9HJ4Kmw",
@@ -362,78 +294,145 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Hacer una ruleta rápida de camisetas icónicas donde el usuario deba pausar para elegir la próxima equipación legendaria de su ídolo."
+  },
+  {
+   "id": "P2BepVKCm2o",
+   "canal": "Barely History",
+   "subs": 4140,
+   "nuevo": true,
+   "vistas": 407728,
+   "ratio": 90.9,
+   "puntaje": 48.96,
+   "nombre_formato": "Ronaldo vs Messi",
+   "mecanica": "El protagonista está dividido entre ser Ronaldo o Messi y tiene que lidiar con su familia y entorno divididos de la misma forma. Al final aparece Yamal para romper la dualidad y cambiar la dinámica de la ciudad.",
+   "primer_segundo": "Un personaje con la cara dividida entre Cristiano Ronaldo y Lionel Messi, con un texto que dice 'In this town, everyone is Ronaldo or Messi'.",
+   "por_que_engancha": "Genera curiosidad y participación al mezclar la rivalidad clásica de Ronaldo y Messi con una narrativa absurda de animación 3D de Roblox.",
+   "interaccion": "elegir",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Lionel Messi",
+    "Lamine Yamal"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer un minijuego donde el espectador tenga que pausar justo para elegir qué bando gana en un tira y afloja infinito entre fans de Ronaldo y Messi."
+  },
+  {
+   "id": "EEK0d8eUE8U",
+   "canal": "GymIQ Rush",
+   "subs": 13500,
+   "nuevo": false,
+   "vistas": 1327761,
+   "ratio": 1090.6,
+   "puntaje": 48.6,
+   "nombre_formato": "Choice Runner Challenge",
+   "mecanica": "Un personaje animado de Ronaldo avanza por una pista eligiendo entre caminos con dinero u objetos de entrenamiento. Al final de cada intento se enfrenta a Messi para determinar el ganador.",
+   "primer_segundo": "Se ve al personaje de Ronaldo en baja forma frente a dos puertas con opciones y signos de pregunta en la parte superior.",
+   "por_que_engancha": "Genera curiosidad por descubrir qué combinación de elecciones transformará al personaje para vencer al rival.",
+   "interaccion": "elegir",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Lionel Messi"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 4,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Crear una carrera 2D donde el usuario deba pausar el video en el frame exacto con el ítem correcto para darle superpoderes a Ronaldo antes de enfrentar a Messi."
+  },
+  {
+   "id": "SvDnrMuMcow",
+   "canal": "Nova5X",
+   "subs": 7250,
+   "nuevo": true,
+   "vistas": 2398709,
+   "ratio": 78.6,
+   "puntaje": 47.39,
+   "nombre_formato": "dressing challenge",
+   "mecanica": "Dos jugadores compiten eligiendo atuendos y accesorios aleatorios que caen. Gana el que queda mejor vestido según combinaciones locas.",
+   "primer_segundo": "Se ve a Cristiano y Neymar sin ropa y tres opciones de ropa numeradas arriba.",
+   "por_que_engancha": "Genera curiosidad y suspenso por ver cómo queda cada combinación graciosa.",
+   "interaccion": "pausar",
+   "jugadores": [
+    "Cristiano Ronaldo",
+    "Neymar Jr."
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 5,
+   "idea_para_nosotros": "Hacer un challenge donde el espectador deba pausar para vestir a Messi y Mbappé con los accesorios más ridículos posibles en 3 niveles."
   }
  ],
  "sin_analizar": [
   {
-   "id": "5i2kWZW6vdA",
-   "canal": "React Rush Official",
-   "vistas": 4710391,
-   "ratio": 80.6,
-   "titulo": "Harry Kane, Mbappé & Yamal Try This DISGUSTING Food Combination! #shorts #funny  #challenge"
+   "id": "XbI2Q2FJcMg",
+   "canal": "MemeZap",
+   "vistas": 5427713,
+   "ratio": 118.1,
+   "titulo": "LEGO Really Just Sold Us the Same Guy Twice 💀 #MCU #LEGO #avengers #doomsday #meme"
   },
   {
-   "id": "kFvnXGYiVNA",
-   "canal": "BrFx_Edits",
-   "vistas": 657834,
-   "ratio": 289.3,
-   "titulo": "154 Days Ago.... | #shorts #worldcup #yamal #spain #argentina #messi #2026 #fyp"
+   "id": "3nFa4zhi1GA",
+   "canal": "Bishwash 07",
+   "vistas": 651984,
+   "ratio": 609.9,
+   "titulo": "#challenge #funny #football #memes #food #ronaldovshaaland #movie #haaland #sidemen"
   },
   {
-   "id": "I1zg2n-jrM4",
-   "canal": "UR DOEBOŸ",
-   "vistas": 4053791,
-   "ratio": 140.2,
-   "titulo": "Roberto Carlos Free kick iQ 😅🥶 #football #shorts #efootball"
+   "id": "W7cTdVAl3mE",
+   "canal": "PitchRankFC",
+   "vistas": 1131344,
+   "ratio": 303.0,
+   "titulo": "How Roberto Carlos HUMILIATED Physics 🤯"
   },
   {
-   "id": "YncB8CnmwGw",
-   "canal": "TOP DESI",
-   "vistas": 2974129,
-   "ratio": 145.4,
-   "titulo": "Would you be able to do 40?😱⚽️ #football #footballskillschallenge #footballshorts #soccer #futbol"
+   "id": "gx2LqaJURrk",
+   "canal": "Bishwash 07",
+   "vistas": 391031,
+   "ratio": 365.8,
+   "titulo": "#funny #football #memes #challenge #soccer #lionelmessi #fútbol #curtas"
   },
   {
-   "id": "DM1_LJYbP30",
-   "canal": "Kaylorftbl",
-   "vistas": 4098933,
-   "ratio": 41.1,
-   "titulo": "Happy birthday Kylian Mbappe 🎂♥  #football #edit #viral"
+   "id": "UmVxT-4S7Ks",
+   "canal": "Football Unfiltered",
+   "vistas": 1203424,
+   "ratio": 222.2,
+   "titulo": "Some of the most crazy shots from Roberto Carlos 🚀 #Shorts"
   },
   {
-   "id": "l0EDNtRgA_o",
-   "canal": "#Foryou",
-   "vistas": 2230739,
-   "ratio": 47.6,
-   "titulo": "🔥 Lamine Yamal vs Cristiano Ronaldo – EPIC DRESSING CHALLENGE! ⚽👔#viral"
-  },
-  {
-   "id": "qz2IwqfAhRI",
-   "canal": "KixzyShortz",
-   "vistas": 1896079,
-   "ratio": 46.1,
-   "titulo": "Kai, Ray & Tota Play the BLIND, DEAF & MUTE Challenge 😭💀"
-  },
-  {
-   "id": "WqFLLsv-b0A",
-   "canal": "BusyZac Réaction. 🎵",
-   "vistas": 685796,
-   "ratio": 208.4,
-   "titulo": "CRISTIANO RONALDO IS NOT NORMAL! 🐐🔥 NO ONE CAN REPEAT HIS LEGACY! #football #cristianoronaldo"
-  },
-  {
-   "id": "WaJ64beYUUk",
-   "canal": "#Foryou",
-   "vistas": 2060313,
-   "ratio": 44.0,
-   "titulo": "🔥 Lamine Yamal vs Cristiano Ronaldo – EPIC DRESSING CHALLENGE! ⚽👔#viral"
+   "id": "i073qglrVWc",
+   "canal": "Ohalo",
+   "vistas": 743309,
+   "ratio": 71.7,
+   "titulo": "Ronaldinho lost everything. #football #shorts #edit"
   },
   {
    "id": "rjoyZ6AQCJA",
    "canal": "Top Hat Top Bins",
-   "vistas": 2205924,
-   "ratio": 128.7,
+   "vistas": 2417838,
+   "ratio": 157.4,
    "titulo": "Ronaldo Thought Nobody Saw That 😭 #ronaldo #football #shorts"
+  },
+  {
+   "id": "YncB8CnmwGw",
+   "canal": "TOP DESI",
+   "vistas": 3117849,
+   "ratio": 138.5,
+   "titulo": "Would you be able to do 40?😱⚽️ #football #footballskillschallenge #footballshorts #soccer #futbol"
+  },
+  {
+   "id": "l0EDNtRgA_o",
+   "canal": "#Foryou",
+   "vistas": 2237203,
+   "ratio": 47.1,
+   "titulo": "🔥 Lamine Yamal vs Cristiano Ronaldo – EPIC DRESSING CHALLENGE! ⚽👔#viral"
+  },
+  {
+   "id": "kFvnXGYiVNA",
+   "canal": "BrFx_Edits",
+   "vistas": 667121,
+   "ratio": 224.5,
+   "titulo": "154 Days Ago.... | #shorts #worldcup #yamal #spain #argentina #messi #2026 #fyp"
   }
  ]
 }
