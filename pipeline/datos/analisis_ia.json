@@ -1,10 +1,10 @@
 {
  "fecha": "2026-12-28",
- "autor": "Parte automático (sin IA) · hallazgos del último turno del agente",
+ "autor": "Gerente Gemini (semanal, sin Claude)",
  "veredicto": {
-  "color": "red",
-  "titulo": "2590 de 1.000 suscriptores ✅ · 73 K vistas por día y +90 suscriptores por día (promedio de 3 días)",
-  "frase": "Algo necesita atención: el Ingeniero no anotó su turno de hoy en la bitácora (¿corrió? ¿pudo guardar?); Alarma abierta: #96 ALERTA del sistema: hay algo que revisar"
+  "color": "amber",
+  "titulo": "3.683.378 vistas de Shorts en 90 días (37% de la meta)",
+  "frase": "Venimos creciendo a un ritmo diario de 76.801 vistas, pero necesitamos acelerar a 181.987 por día para llegar a los 10 millones antes del 1 de febrero. El sistema automático sigue podando formatos viejos y metiendo pruebas nuevas."
  },
  "numeros_clave": [
   {
@@ -31,35 +31,35 @@
  "hallazgos": [
   {
    "tipo": "funciona",
-   "titulo": "Formato HEAD FIT",
-   "dato": "37 videos con 6.236 de mediana a 48h",
-   "por_que": "Es uno de los formatos más sólidos del canal con alta confianza y buen rendimiento sostenido.",
+   "titulo": "SPLIT FACE",
+   "dato": "mediana de 2.591 vistas a 48h con 24 videos, y un pico reciente de 25.887 vistas",
+   "por_que": "Engancha muy bien con los retos de parar la imagen para hacer coincidir las caras de jugadores famosos como Yamal.",
    "confianza": "alta",
-   "accion": "Mantener en rotación diaria."
+   "accion": "Mantener en rotación activa como uno de los formatos principales."
   },
   {
    "tipo": "funciona",
-   "titulo": "Formato CONVEYOR STOP",
-   "dato": "40 videos con 5.893 de mediana a 48h",
-   "por_que": "Mantiene números estables y cumple con la retención esperada por el sistema.",
+   "titulo": "celebridad",
+   "dato": "mediana de 5.767 vistas a 48h con 11 videos",
+   "por_que": "Garantiza el interés del público al usar exclusivamente a las máximas estrellas del fútbol mundial.",
    "confianza": "alta",
-   "accion": "Continuar publicando con normalidad."
+   "accion": "Darle más lugar en la parrilla diaria de estrenos."
   },
   {
    "tipo": "ojo",
-   "titulo": "Formato celebridad",
-   "dato": "3 videos con 9.977 de mediana a 48h",
-   "por_que": "Rinde muy bien con las superestrellas, pero la muestra actual es chica y la confianza es baja.",
-   "confianza": "baja",
-   "accion": "Darle más lugar en la parrilla para validar su rendimiento."
+   "titulo": "Formatos cansados",
+   "dato": "balon y escape cayeron abruptamente (relación de 0.39 y 0.29 contra sus bloques anteriores)",
+   "por_que": "La novedad inicial se gastó y la audiencia ya no interactúa al mismo nivel con estas mecánicas.",
+   "confianza": "media",
+   "accion": "El sistema los sacó de rotación automática para dar espacio a ideas frescas."
   },
   {
    "tipo": "no",
-   "titulo": "Formato balon cansado",
-   "dato": "Rendimiento bajó a 0.4 en los últimos 4 vs los 4 anteriores",
-   "por_que": "El formato perdió fuerza y la audiencia ya no responde como al principio.",
-   "confianza": "alta",
-   "accion": "Reemplazar por nuevos formatos de superestrellas."
+   "titulo": "Pruebas fallidas recientes",
+   "dato": "glowup y marco con bajadas claras (0.98x y 0.95x frente a la mediana del canal)",
+   "por_que": "Los espectadores pasaron de largo sin detenerse a pausar en el segundo exacto.",
+   "confianza": "baja",
+   "accion": "Poda automática aplicada por el sistema en las últimas horas."
   }
  ],
  "reglas_matematicas": [
@@ -73,7 +73,7 @@
  "acciones": [
   {
    "quien": "Ingeniero (lunes)",
-   "que": "Construir nuestra versión del formato ganador detectado en la investigación: Player Choice Battery Race (ruleta o carril donde el espectador debe pausar para que una superestrella como Ronaldo elija la batería dorada antes de la meta)."
+   "que": "Construir nuestra versión del formato ganador detectado en la investigación: 'Pull Chain Mystery Challenge' adaptado con superestrellas de fútbol y pausa exacta."
   }
  ]
 }
