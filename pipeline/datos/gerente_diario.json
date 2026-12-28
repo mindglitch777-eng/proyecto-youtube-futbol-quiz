@@ -212,7 +212,8 @@
    "origen": "gemini",
    "base_vistas": 78025.33333333333,
    "antes": 1.5,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 78,025/día antes → 70,338/día después (x0.90)"
   },
   {
    "accion": "peso_plantilla",
@@ -223,7 +224,8 @@
    "origen": "gemini",
    "base_vistas": 78025.33333333333,
    "antes": 1.5,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 78,025/día antes → 70,338/día después (x0.90)"
   },
   {
    "accion": "tope_semana",
@@ -268,6 +270,28 @@
    "base_vistas": 72494.33333333333,
    "antes": 1.0,
    "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "Football Stop Challenge ⚽🛑 Pause at the perfect moment",
+   "valor": 2.0,
+   "motivo": "Rendimiento sostenido alto (ratio 1.99x con 4 videos medidos); subo el peso a 2.0.",
+   "fecha": "2026-12-28",
+   "origen": "gemini",
+   "base_vistas": 70338.0,
+   "antes": 1.5,
+   "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "Free {a}, {b} or {c}? 🔑 Stop the key in the lock",
+   "valor": 0.5,
+   "motivo": "Rendimiento por debajo del promedio (ratio 0.68x en 5 videos medidos); reduzco el peso a 0.5.",
+   "fecha": "2026-12-28",
+   "origen": "gemini",
+   "base_vistas": 70338.0,
+   "antes": 1.0,
+   "estado": "aplicada"
   }
  ],
  "ajustes": {
@@ -282,12 +306,13 @@
    "Fit {n}'s head 🛑 Only 1% can": 0.5,
    "{a} vs {b} vs {c}: free your GOAT 🔑🛑": 2.0,
    "Stop the key to free {a} 🔑 Only 1% can": 0.5,
-   "Football Stop Challenge ⚽🛑 Pause at the perfect moment": 1.5,
+   "Football Stop Challenge ⚽🛑 Pause at the perfect moment": 2.0,
    "Football Stop Challenge ⚽🛑 Only 1% can stop {a} 6️⃣7️⃣": 0.5,
    "Who had more? {s} {y} 📊": 1.5,
    "Can you stop on your GOAT? 🐐⚽ {a} or {b}?": 1.5,
    "Football Stop Challenge ⚽🛑 Can you stop {a} at 100%?": 1.5,
-   "Stop {n}'s body on the belt 🛑 {a} or {b}?": 0.7
+   "Stop {n}'s body on the belt 🛑 {a} or {b}?": 0.7,
+   "Free {a}, {b} or {c}? 🔑 Stop the key in the lock": 0.5
   },
   "topes": {
    "slot": 2,
@@ -447,6 +472,16 @@
     "Gemini: Ajustamos pesos de plantillas según rendimiento medido: subimos a 1.5 una con ratio 1.66x y reducimos a 0.7 una de cinta con 0.72x.\nRespetamos el enfriamiento de formatos recientes para mantener una gestión conservadora.",
     "APLICADA peso_plantilla Football Stop Challenge ⚽🛑 Can you stop {a} at 100%? → 1.5 (Rendimiento positivo con ratio 1.66x en 3 videos medidos; se aumenta su peso de 1.0 a 1.5.)",
     "APLICADA peso_plantilla Stop {n}'s body on the belt 🛑 {a} or {b}? → 0.7 (Rendimiento por debajo de la media con ratio 0.72x en 5 videos medidos; se reduce su peso a 0.7.)"
+   ]
+  },
+  {
+   "fecha": "2026-12-28",
+   "notas": [
+    "confirmada peso_plantilla {n} vs {a} or {b} head slot 🎰🛑: canal 78,025/día antes → 70,338/día después (x0.90)",
+    "confirmada peso_plantilla {a} vs {b} vs {c}: free your GOAT 🔑🛑: canal 78,025/día antes → 70,338/día después (x0.90)",
+    "Gemini: Ajusté pesos de títulos con suficiente respaldo medido para potenciar lo que funciona y recortar lo débil.\nNo toqué el formato escape por estar aún dentro del período de enfriamiento de 3 días.",
+    "APLICADA peso_plantilla Football Stop Challenge ⚽🛑 Pause at the perfect moment → 2.0 (Rendimiento sostenido alto (ratio 1.99x con 4 videos medidos); subo el peso a 2.0.)",
+    "APLICADA peso_plantilla Free {a}, {b} or {c}? 🔑 Stop the key in the lock → 0.5 (Rendimiento por debajo del promedio (ratio 0.68x en 5 videos medidos); reduzco el peso a 0.5.)"
    ]
   }
  ]
