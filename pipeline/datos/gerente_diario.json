@@ -292,6 +292,17 @@
    "base_vistas": 70338.0,
    "antes": 1.0,
    "estado": "aplicada"
+  },
+  {
+   "accion": "tope_semana",
+   "objetivo": "escape",
+   "valor": 2,
+   "motivo": "Rendimiento flojo con ratio 0.46x en 6 videos medidos; reduzco el tope semanal a 2.",
+   "fecha": "2026-12-29",
+   "origen": "gemini",
+   "base_vistas": 72480.66666666667,
+   "antes": 3,
+   "estado": "aplicada"
   }
  ],
  "ajustes": {
@@ -316,7 +327,7 @@
   },
   "topes": {
    "slot": 2,
-   "escape": 3
+   "escape": 2
   },
   "pausadas": []
  },
@@ -482,6 +493,13 @@
     "Gemini: Ajusté pesos de títulos con suficiente respaldo medido para potenciar lo que funciona y recortar lo débil.\nNo toqué el formato escape por estar aún dentro del período de enfriamiento de 3 días.",
     "APLICADA peso_plantilla Football Stop Challenge ⚽🛑 Pause at the perfect moment → 2.0 (Rendimiento sostenido alto (ratio 1.99x con 4 videos medidos); subo el peso a 2.0.)",
     "APLICADA peso_plantilla Free {a}, {b} or {c}? 🔑 Stop the key in the lock → 0.5 (Rendimiento por debajo del promedio (ratio 0.68x en 5 videos medidos); reduzco el peso a 0.5.)"
+   ]
+  },
+  {
+   "fecha": "2026-12-29",
+   "notas": [
+    "Gemini: Reduje el tope semanal del formato 'escape' a 2 por bajo rendimiento sostenido (0.46x en 6 videos).\nNo se aplicaron otros cambios hoy para mantener la estabilidad y medir el impacto de forma limpia.",
+    "APLICADA tope_semana escape → 2 (Rendimiento flojo con ratio 0.46x en 6 videos medidos; reduzco el tope semanal a 2.)"
    ]
   }
  ]
