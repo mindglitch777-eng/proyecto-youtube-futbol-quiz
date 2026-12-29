@@ -661,6 +661,56 @@
     }
    ],
    "regla": "Diseñar cada Short como un minijuego interactivo con pregunta clara en cabecera ('Who...?', 'Pause to...'), feedback visual de acierto/fallo y un toque de humor meme (ej. MrBeast)."
+  },
+  {
+   "fecha": "2026-12-29",
+   "mejores": [
+    [
+     "s1226_04_sab26_2000_quienpara",
+     24271
+    ],
+    [
+     "s1227_03_dom27_1830_split",
+     27083
+    ]
+   ],
+   "peores": [
+    [
+     "s1223_04_mie23_2000_marco",
+     1084
+    ],
+    [
+     "s1228_06_lun28_2330_vasos",
+     1146
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Duración de los videos",
+     "en_los_buenos": "Entre 8 y 9 segundos",
+     "en_los_malos": "Entre 6 y 10 segundos (más variados)",
+     "perilla": "dur"
+    },
+    {
+     "que": "Temática de los minijuegos",
+     "en_los_buenos": "Juegos de adivinanzas o seguimiento de futbolistas",
+     "en_los_malos": "Juegos de completar fotos o identificar rostros",
+     "perilla": "jugadores"
+    },
+    {
+     "que": "Uso de títulos en pantalla",
+     "en_los_buenos": "Preguntas directas y llamativas al inicio",
+     "en_los_malos": "Preguntas similares pero con menor enganche visual",
+     "perilla": "titulo"
+    },
+    {
+     "que": "Interacción del espectador",
+     "en_los_buenos": "Llamadas a la acción claras (pausar, comentar)",
+     "en_los_malos": "Llamadas a la acción genéricas o ausentes",
+     "perilla": "tam"
+    }
+   ],
+   "regla": "Priorizar videos de entre 8 y 9 segundos con minijuegos dinámicos de adivinanza de futbolistas y llamadas a la acción directas."
   }
  ]
 }
