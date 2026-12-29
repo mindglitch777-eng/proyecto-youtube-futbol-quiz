@@ -1,0 +1,58 @@
+{
+ "pieza": "torso",
+ "objetivo": "piernas",
+ "movimiento": "caida",
+ "giros": [
+  "celebridad"
+ ],
+ "perillas": {
+  "dur": 7.5,
+  "vueltas": 3,
+  "n_piezas": 5,
+  "t_encaje": 0.4
+ },
+ "gancho": {
+  "texto": "Match {n}'s missing body parts",
+  "insignia": "99% FAIL"
+ },
+ "titulos": [
+  "Can you fix {n} before time runs out?",
+  "Only legends match {n} correctly",
+  "Stop at the exact moment for {n}"
+ ],
+ "origen": "gemini",
+ "por_que_pega": "Combines high-scoring falling torso mechanics with celebrity decoy surprises to trigger immediate pause compulsion.",
+ "nombre": "BODY DROP + CELEB",
+ "id": "st_caida_pierna_tor_cele",
+ "motor": "motor_stop",
+ "propuesta_por": "arquitecto_v2",
+ "estado": "propuesta",
+ "examen": {
+  "aprueba": true,
+  "nota": 79,
+  "criterios": {
+   "C": true,
+   "N": true,
+   "M": true,
+   "G": true,
+   "D": true,
+   "L": true
+  },
+  "distancia": 0.651,
+  "parecido_a": "slot",
+  "dur": 7.5,
+  "frac_mov": 1.0,
+  "area_mov": 0.142,
+  "area_1s": 0.126,
+  "motivo": ""
+ },
+ "puntos": {
+  "potencial": 76.8,
+  "canal": 3.8,
+  "novedad": 100,
+  "total": 89.6,
+  "existe": null
+ },
+ "muestra": "produccion/salida/arquitecto_v2/st_caida_pierna_tor_cele_713485_1.mp4",
+ "fecha": "2026-12-29"
+}
