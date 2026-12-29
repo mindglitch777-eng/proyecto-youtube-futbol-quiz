@@ -52,6 +52,12 @@
    "rinde": "prueba de 3 contra su hora: 1,935, 1,196, 8,859 = 0.95x",
    "videos": 3,
    "prueba": true
+  },
+  "vasos": {
+   "fecha": "2026-12-29",
+   "rinde": "prueba de 3 contra su hora: 1,651, 1,803, 6,371 = 0.87x",
+   "videos": 3,
+   "prueba": true
   }
  },
  "promovidas": {},
@@ -175,10 +181,27 @@
    "formato": "marco",
    "cambio": "afuera (prueba fallida)",
    "motivo": "prueba de 3 contra su hora: 1,935, 1,196, 8,859 = 0.95x"
+  },
+  {
+   "fecha": "2026-12-29",
+   "formato": "vasos",
+   "cambio": "afuera (prueba fallida)",
+   "motivo": "prueba de 3 contra su hora: 1,651, 1,803, 6,371 = 0.87x"
+  },
+  {
+   "fecha": "2026-12-29",
+   "formato": "celebridad",
+   "cambio": "pierde su lugar fijo",
+   "motivo": "mediana de sus últimos 4: 2,889 vs canal 5,911"
   }
  ],
- "mediana_canal": 6097,
- "fijos_caidos": {},
+ "mediana_canal": 5911,
+ "fijos_caidos": {
+  "celebridad": {
+   "fecha": "2026-12-29",
+   "rinde": "mediana de sus últimos 4: 2,889 vs canal 5,911"
+  }
+ },
  "pruebas_superadas": {
   "vasos": "prueba de 3 contra su hora: 1,755, 1,952, 7,058 = 1.48x",
   "glowup": "prueba de 3 contra su hora: 3,358, 1,472, 1,712 = 1.37x",

@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-30",
+ "inicio": "2026-12-31",
  "grilla": [
   "14:00 cinta",
   "16:30 cabezas",
@@ -14,8 +14,6 @@
   "slot",
   "split",
   "celebridad",
-  "vasos",
-  "fitcelebs",
   "st_caida_cuerpo_cab_cele",
   "st_caida_pierna_tor",
   "st_caida_marca_cab_cele",
@@ -76,27 +74,35 @@
    "rinde": "prueba de 3 contra su hora: 1,935, 1,196, 8,859 = 0.95x",
    "videos": 3,
    "prueba": true
+  },
+  "vasos": {
+   "fecha": "2026-12-29",
+   "rinde": "prueba de 3 contra su hora: 1,651, 1,803, 6,371 = 0.87x",
+   "videos": 3,
+   "prueba": true
   }
  },
  "promovidas": {},
  "puntaje": {
-  "goles": 101.7,
-  "cinta": 255.1,
+  "goles": 134.9,
+  "cinta": 255.7,
   "rueda": 363.4,
-  "split": 234.6,
-  "cabezas": 335.7,
+  "split": 286.5,
+  "cabezas": 344.7,
   "stop": 490.7,
   "slot": 189.1,
   "dress": 271.6,
-  "celebridad": 268.9,
+  "celebridad": 251.1,
   "escape": 186.4,
   "fitall": 152.6,
   "favorito": 168.8,
   "balon": 187.3,
   "circulo": 128.6,
-  "vasos": 89.4,
+  "marco": 112.2,
+  "vasos": 90.0,
   "vs": 125.2,
-  "marco": 82.0,
+  "quienpara": 62.6,
+  "fitcelebs": 463.9,
   "anillos": 88.6,
   "penal": 73.3,
   "glowup": 72.9
@@ -104,35 +110,35 @@
  "motor": "cerebro",
  "slots": [
   {
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "hora": "14:00",
    "tipo": "cinta"
   },
   {
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "hora": "16:30",
    "tipo": "cabezas"
   },
   {
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "hora": "18:30",
    "tipo": "split",
    "serie_titulo": "Stop when the faces match! Yamal 🧩 🛑👀 #yamal"
   },
   {
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "hora": "20:00",
-   "tipo": "fitcelebs"
+   "tipo": "cabezas"
   },
   {
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "hora": "21:30",
-   "tipo": "celebridad"
+   "tipo": "cinta"
   },
   {
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "hora": "23:30",
-   "tipo": "vasos"
+   "tipo": "cinta"
   }
  ]
 }
