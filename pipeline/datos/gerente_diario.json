@@ -236,7 +236,8 @@
    "origen": "gemini",
    "base_vistas": 77926.66666666667,
    "antes": 5,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 77,926/día antes → 72,834/día después (x0.93)"
   },
   {
    "accion": "peso_plantilla",
@@ -247,7 +248,8 @@
    "origen": "gemini",
    "base_vistas": 77926.66666666667,
    "antes": 1.0,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 77,926/día antes → 72,834/día después (x0.93)"
   },
   {
    "accion": "peso_plantilla",
@@ -303,6 +305,17 @@
    "base_vistas": 72480.66666666667,
    "antes": 3,
    "estado": "aplicada"
+  },
+  {
+   "accion": "tope_semana",
+   "objetivo": "escape",
+   "valor": 1,
+   "motivo": "El formato escape rinde x0.44 con 6 videos medidos, bajamos su tope semanal al mínimo (1).",
+   "fecha": "2026-12-30",
+   "origen": "gemini",
+   "base_vistas": 72834.0,
+   "estado": "rechazada",
+   "rechazo": "escape se tocó hace menos de 3 días"
   }
  ],
  "ajustes": {
@@ -500,6 +513,15 @@
    "notas": [
     "Gemini: Reduje el tope semanal del formato 'escape' a 2 por bajo rendimiento sostenido (0.46x en 6 videos).\nNo se aplicaron otros cambios hoy para mantener la estabilidad y medir el impacto de forma limpia.",
     "APLICADA tope_semana escape → 2 (Rendimiento flojo con ratio 0.46x en 6 videos medidos; reduzco el tope semanal a 2.)"
+   ]
+  },
+  {
+   "fecha": "2026-12-30",
+   "notas": [
+    "confirmada tope_semana escape: canal 77,926/día antes → 72,834/día después (x0.93)",
+    "confirmada peso_plantilla Can you stop on your GOAT? 🐐⚽ {a} or {b}?: canal 77,926/día antes → 72,834/día después (x0.93)",
+    "Gemini: Che, jefe, ajusté el tope semanal de escape a 1 porque sigue flojo (ratio 0.44).\nSeguimos metiendo fichas a los títulos que rinden y cuidando el canal.",
+    "rechazada tope_semana escape: escape se tocó hace menos de 3 días"
    ]
   }
  ]
