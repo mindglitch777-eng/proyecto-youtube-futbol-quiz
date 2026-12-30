@@ -711,6 +711,44 @@
     }
    ],
    "regla": "Priorizar videos de entre 8 y 9 segundos con minijuegos dinámicos de adivinanza de futbolistas y llamadas a la acción directas."
+  },
+  {
+   "fecha": "2026-12-30",
+   "mejores": [
+    [
+     "s1228_01_lun28_1400_cinta",
+     22618
+    ],
+    [
+     "s1227_03_dom27_1830_split",
+     36145
+    ]
+   ],
+   "peores": [
+    [
+     "s1229_06_mar29_2330_vasos",
+     989
+    ],
+    [
+     "s1229_05_mar29_2130_celebridad",
+     1068
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Ritmo del juego y velocidad de cambio visual",
+     "en_los_buenos": "Transiciones rápidas y retos de reconocimiento facial instantáneo que mantienen la atención",
+     "en_los_malos": "Movimientos lentos y secuencias prolongadas como el juego de los vasos que aburren al espectador",
+     "perilla": "rapidez"
+    },
+    {
+     "que": "Mecánica del reto interactivo",
+     "en_los_buenos": "Juegos de encaje directo de caras o franjas con alto impacto visual",
+     "en_los_malos": "Formatos de rastreo con vasos opacos que ocultan a los personajes durante casi todo el video",
+     "perilla": "vueltas"
+    }
+   ],
+   "regla": "Priorizar retos visuales directos y de ritmo rápido frente a animaciones de seguimiento lento."
   }
  ]
 }

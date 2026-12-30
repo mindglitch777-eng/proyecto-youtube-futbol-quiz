@@ -5,7 +5,9 @@
   "cabeza|cuerpo_sin_cabeza|caida|celebridad",
   "cabeza|cuerpo_sin_cabeza|caida|celebridad",
   "torso|piernas|caida|celebridad",
-  "torso|piernas|caida|celebridad"
+  "torso|piernas|caida|celebridad",
+  "torso|piernas|caida",
+  "torso|piernas|caida"
  ],
  "historial": [
   {
@@ -109,7 +111,41 @@
      "protagonista": "cristiano_ronaldo"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-30",
+   "firma": "torso|piernas|caida",
+   "nombre": "BODY DROP",
+   "origen": "busqueda",
+   "puntos": {
+    "potencial": 76.8,
+    "canal": 3.04,
+    "novedad": 100,
+    "total": 89.6,
+    "existe": null
+   },
+   "aprueba": true,
+   "nota": 87,
+   "vueltas": [
+    {
+     "intento": 1,
+     "nota": 87,
+     "aprueba": true,
+     "criterios": {
+      "C": true,
+      "N": true,
+      "M": true,
+      "G": true,
+      "D": true,
+      "L": true
+     },
+     "motivo": "",
+     "muestra": "produccion/salida/arquitecto_v2/st_caida_pierna_tor_769563_1.mp4",
+     "segundos": 54.9,
+     "protagonista": "lamine_yamal"
+    }
+   ]
   }
  ],
- "ultima_corrida": "2026-12-29"
+ "ultima_corrida": "2026-12-30"
 }
