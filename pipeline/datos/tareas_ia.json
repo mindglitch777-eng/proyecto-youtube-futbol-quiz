@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-29 19:40",
+ "fecha": "2026-12-29 21:59",
  "tareas": [
   {
    "id": "ceo_mecanicas_3011",
@@ -60,8 +60,10 @@
    "id": "recambio-2026-12-29",
    "prioridad": 3,
    "tipo": "RECAMBIO",
-   "que": "Hay 0 formatos fuertes en rotación (ninguno) y se cansan balon, celebridad, escape. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
-   "fuertes": [],
+   "que": "Hay 1 formatos fuertes en rotación (quienpara) y se cansan balon, celebridad, escape. Construir un formato nuevo de la misma lógica (elegir entre superestrellas + parar justo), más difícil o con otra vuelta, como propuesta con muestra. Mirar primero el informe (reports/dossier/) por ideas.",
+   "fuertes": [
+    "quienpara"
+   ],
    "cansados": [
     "balon",
     "celebridad",
