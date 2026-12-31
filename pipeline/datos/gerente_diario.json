@@ -260,7 +260,8 @@
    "origen": "gemini",
    "base_vistas": 72494.33333333333,
    "antes": 1.0,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 72,494/día antes → 76,057/día después (x1.05)"
   },
   {
    "accion": "peso_plantilla",
@@ -271,7 +272,8 @@
    "origen": "gemini",
    "base_vistas": 72494.33333333333,
    "antes": 1.0,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 72,494/día antes → 76,057/día después (x1.05)"
   },
   {
    "accion": "peso_plantilla",
@@ -316,6 +318,39 @@
    "base_vistas": 72834.0,
    "estado": "rechazada",
    "rechazo": "escape se tocó hace menos de 3 días"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "Who had more? {s} {y} 📊",
+   "valor": 2.0,
+   "motivo": "Excelente rendimiento con ratio 2.32x en 4 videos medidos; aumento su peso de 1.5 a 2.0.",
+   "fecha": "2026-12-31",
+   "origen": "gemini",
+   "base_vistas": 76057.33333333333,
+   "antes": 1.5,
+   "estado": "aplicada"
+  },
+  {
+   "accion": "peso_plantilla",
+   "objetivo": "{n} head fit slot machine 😱🎰 {a} or {b}?",
+   "valor": 0.5,
+   "motivo": "Rendimiento flojo con ratio 0.41x en 3 videos medidos; reduzco el peso a 0.5.",
+   "fecha": "2026-12-31",
+   "origen": "gemini",
+   "base_vistas": 76057.33333333333,
+   "antes": 1.0,
+   "estado": "aplicada"
+  },
+  {
+   "accion": "tope_semana",
+   "objetivo": "vasos",
+   "valor": 5,
+   "motivo": "El formato vasos rinde 0.30x con 4 videos medidos; reduzco su tope semanal de 7 a 5.",
+   "fecha": "2026-12-31",
+   "origen": "gemini",
+   "base_vistas": 76057.33333333333,
+   "antes": 7,
+   "estado": "aplicada"
   }
  ],
  "ajustes": {
@@ -332,15 +367,17 @@
    "Stop the key to free {a} 🔑 Only 1% can": 0.5,
    "Football Stop Challenge ⚽🛑 Pause at the perfect moment": 2.0,
    "Football Stop Challenge ⚽🛑 Only 1% can stop {a} 6️⃣7️⃣": 0.5,
-   "Who had more? {s} {y} 📊": 1.5,
+   "Who had more? {s} {y} 📊": 2.0,
    "Can you stop on your GOAT? 🐐⚽ {a} or {b}?": 1.5,
    "Football Stop Challenge ⚽🛑 Can you stop {a} at 100%?": 1.5,
    "Stop {n}'s body on the belt 🛑 {a} or {b}?": 0.7,
-   "Free {a}, {b} or {c}? 🔑 Stop the key in the lock": 0.5
+   "Free {a}, {b} or {c}? 🔑 Stop the key in the lock": 0.5,
+   "{n} head fit slot machine 😱🎰 {a} or {b}?": 0.5
   },
   "topes": {
    "slot": 2,
-   "escape": 2
+   "escape": 2,
+   "vasos": 5
   },
   "pausadas": []
  },
@@ -522,6 +559,17 @@
     "confirmada peso_plantilla Can you stop on your GOAT? 🐐⚽ {a} or {b}?: canal 77,926/día antes → 72,834/día después (x0.93)",
     "Gemini: Che, jefe, ajusté el tope semanal de escape a 1 porque sigue flojo (ratio 0.44).\nSeguimos metiendo fichas a los títulos que rinden y cuidando el canal.",
     "rechazada tope_semana escape: escape se tocó hace menos de 3 días"
+   ]
+  },
+  {
+   "fecha": "2026-12-31",
+   "notas": [
+    "confirmada peso_plantilla Football Stop Challenge ⚽🛑 Can you stop {a} at 100%?: canal 72,494/día antes → 76,057/día después (x1.05)",
+    "confirmada peso_plantilla Stop {n}'s body on the belt 🛑 {a} or {b}?: canal 72,494/día antes → 76,057/día después (x1.05)",
+    "Gemini: Ajusté pesos en dos plantillas según su rendimiento medido y reduje el tope semanal de vasos por bajo desempeño.\nTodo con cambios chicos, reversibles y respaldados por datos.",
+    "APLICADA peso_plantilla Who had more? {s} {y} 📊 → 2.0 (Excelente rendimiento con ratio 2.32x en 4 videos medidos; aumento su peso de 1.5 a 2.0.)",
+    "APLICADA peso_plantilla {n} head fit slot machine 😱🎰 {a} or {b}? → 0.5 (Rendimiento flojo con ratio 0.41x en 3 videos medidos; reduzco el peso a 0.5.)",
+    "APLICADA tope_semana vasos → 5 (El formato vasos rinde 0.30x con 4 videos medidos; reduzco su tope semanal de 7 a 5.)"
    ]
   }
  ]
