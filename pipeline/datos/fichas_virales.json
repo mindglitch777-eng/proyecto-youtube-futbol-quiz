@@ -1,0 +1,1122 @@
+{
+ "hTeId9LdwZk": {
+  "duracion_s": 5.15,
+  "idea_en_una_frase": "Pausar el video cuando el número marque 2027 para descubrir qué idioma te tocará en el nuevo año.",
+  "por_que_se_entiende_en_1s": "El número gigante central cambiando rápido junto con la instrucción directa 'PAUSE on 2027'.",
+  "fondo": "Noche estrellada sobre silueta de ciudad iluminada. Colores principales: azul noche (#0B0E2F), violeta (#1F1B4E) y dorado (#FFCA28).",
+  "texto_arriba": {
+   "linea_1": {
+    "texto": "NEW YEAR CHALLENGE",
+    "posicion_y_pct": 14,
+    "color_hex": "#FFFFFF",
+    "borde": "caja semitransparente oscura",
+    "estilo": "sans-serif mayúsculas negrita",
+    "tamano_pct": 35,
+    "aparicion_s": 0.0
+   },
+   "linea_2": {
+    "texto": "PAUSE on 2027",
+    "posicion_y_pct": 19,
+    "color_hex": "#FFFFFF",
+    "borde": "sin borde",
+    "estilo": "sans-serif mayúsculas extra bold",
+    "tamano_pct": 70,
+    "aparicion_s": 0.0
+   },
+   "linea_3": {
+    "texto": "Which language will you get?",
+    "posicion_y_pct": 24,
+    "color_hex": "#FFFFFF",
+    "borde": "sin borde",
+    "estilo": "sans-serif regular",
+    "tamano_pct": 55,
+    "aparicion_s": 0.0
+   }
+  },
+  "elementos": [
+   {
+    "que": "Número gigante 2027 / 2077 con grúa",
+    "quien": "Gráficos vectoriales 2D",
+    "tipo": "dibujo",
+    "posicion": "50% 42%",
+    "tamano": "80%",
+    "cuando": "0.0s a 5.15s",
+    "movimiento": "El tercer dígito alterna velozmente entre '2' y '7' mientras el '7' derecho cuelga de un gancho de grúa."
+   },
+   {
+    "que": "Reloj digital de cuenta regresiva '23:59:59'",
+    "quien": "Elemento de interfaz 2D",
+    "tipo": "dibujo",
+    "posicion": "50% 55%",
+    "tamano": "45%",
+    "cuando": "0.0s a 5.15s",
+    "movimiento": "Estático en pantalla con leds rojos centelleantes."
+   },
+   {
+    "que": "Multitud de personajes animados con banderas de países",
+    "quien": "Ilustraciones 2D estilo cartoon",
+    "tipo": "caricatura",
+    "posicion": "50% 80%",
+    "tamano": "100%",
+    "cuando": "0.0s a 5.15s",
+    "movimiento": "Parpadeos y ligeros movimientos de respiración/animación secundaria."
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "t": "0.0-5.15 s",
+    "que_pasa": "Los dígitos centrales alternan rápidamente entre '2027' y '2077' a ritmo constante (~8 cambios por segundo). La música de jazz rápida suena en bucle."
+   }
+  ],
+  "opciones": {
+   "lista": [
+    "2027",
+    "2077"
+   ],
+   "cambios_por_segundo": 8
+  },
+  "momento_de_pausar": "Pausar en t exacto cuando aparezca '2027' (50% de probabilidad por cuadro al alternar con 2077).",
+  "final_y_loop": "Termina abruptamente en 5.15s y hace bucle perfecto.",
+  "sonido": {
+   "estilo_bpm": "Jazz alegre / Ragtime up-tempo, ~150 BPM",
+   "efectos": "Ninguno adicional",
+   "voces": "Ninguna"
+  },
+  "estilo_visual": "Ilustración vectorial 2D estilo cartoon cómic con delineado negro grueso, estética festiva nocturna, luces neón/foco sobre los números.",
+  "como_recrearlo": [
+   "1. Crear un lienzo de 1080x1920 px a 30 fps.",
+   "2. Renderizar fondo nocturno (#0B0E2F) con estrellas y siluetas de edificios en (#1F1B4E).",
+   "3. Dibujar la multitud de personajes en la parte inferior (y: 65% a 100%) con banderas en gorros.",
+   "4. Dibujar la estructura del marcador: base con leds '23:59:59' y dígitos gigantes '20_7'.",
+   "5. Crear animación del tercer dígito alternando entre '2' y '7' cada 3-4 frames (8 Hz).",
+   "6. Añadir el cable y gancho sosteniendo el último número '7' con focos amarillos.",
+   "7. Superponer los textos superiores con tipografía Sans-Bold blanca.",
+   "8. Añadir la pista musical de Ragtime/Jazz de 5 segundos y exportar en bucle."
+  ],
+  "variantes_seguras": [
+   "Pausa en 2027 para saber qué equipo ganará la Champions.",
+   "Pausa en el segundo exacto para descubrir tu nuevo fichaje de la temporada.",
+   "Pausa cuando el marcador diga 3-2 para acertar el resultado del Clásico.",
+   "Pausa en la camiseta con dorsal 10 para ver qué leyenda del fútbol te representa.",
+   "Pausa en el trofeo dorado para descubrir qué país ganará el próximo Mundial."
+  ]
+ },
+ "VeIJE76abfU": {
+  "duracion_s": 14.5,
+  "idea_en_una_frase": "Transformación cómica por etapas de IShowSpeed y Ronaldo mediante objetos flotantes.",
+  "por_que_se_entiende_en_1s": "Dos personajes famosos sobre fondo verde reciben objetos en la cabeza que cambian su cuerpo.",
+  "fondo": "Verde chroma liso (#00B140).",
+  "texto_arriba": [],
+  "elementos": [
+   {
+    "que": "Recortable IShowSpeed",
+    "quien": "IShowSpeed",
+    "tipo": "foto recortada",
+    "posicion": "25% 65%",
+    "tamano": "45%",
+    "cuando": "0.0-14.5s",
+    "movimiento": "Estático con sustitución de texturas"
+   },
+   {
+    "que": "Recortable Cristiano Ronaldo",
+    "quien": "Cristiano Ronaldo",
+    "tipo": "foto recortada",
+    "posicion": "75% 65%",
+    "tamano": "45%",
+    "cuando": "0.0-14.5s",
+    "movimiento": "Estático con sustitución de texturas"
+   },
+   {
+    "que": "Iconos flotantes (Jabón, Nube, Pizza, Tijeras, Cadena, Gafas, Peluca)",
+    "quien": "Items de transformación",
+    "tipo": "dibujo",
+    "posicion": "caen de y=10% a y=40%",
+    "tamano": "20%",
+    "cuando": "0.0-14.5s",
+    "movimiento": "Caída vertical hacia la cabeza de los personajes"
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "t": "0.0-1.5s",
+    "que_pasa": "Cae jabón; ambos cuerpos se llenan de espuma."
+   },
+   {
+    "t": "1.5-3.0s",
+    "que_pasa": "Cae nube de lluvia; limpia la espuma dejando cuerpos musculosos limpios."
+   },
+   {
+    "t": "3.0-5.5s",
+    "que_pasa": "Cae pizza; las cabezas se vuelven pizzas y sus cuerpos engordan."
+   },
+   {
+    "t": "5.5-7.5s",
+    "que_pasa": "Caen tijeras; recortan la cabeza de pizza dejando cabezas calvas sobre cuerpo gordo."
+   },
+   {
+    "t": "7.5-10.0s",
+    "que_pasa": "Caen cadenas de oro con el símbolo de dólar a los cuellos."
+   },
+   {
+    "t": "10.0-12.0s",
+    "que_pasa": "Caen gafas de sol oscuras sobre los ojos."
+   },
+   {
+    "t": "12.0-14.5s",
+    "que_pasa": "Cae peluca de picos completando el estilo 'thug life/gángster'."
+   }
+  ],
+  "opciones": [
+   "Jabón",
+   "Nube de lluvia",
+   "Pizza",
+   "Tijeras",
+   "Cadena de oro",
+   "Gafas de sol",
+   "Peluca"
+  ],
+  "final_y_loop": "Termina con la transformación completa y reinicia el bucle.",
+  "sonido": "Música reggaeton/dembow de fondo con efectos de sonido 'pop' al caer cada objeto.",
+  "estilo_visual": "Composición estilo meme con recortes fotográficos y elementos vectoriales en pantalla verde.",
+  "como_recrearlo": [
+   "1. Crear lienzo 1080x1920 con fondo verde #00B140 a 30fps.",
+   "2. Colocar los recortes de torso de Speed (izquierda) y Ronaldo (derecha).",
+   "3. Animar la caída del icono de jabón y cambiar el sprite del cuerpo a versión con espuma.",
+   "4. Animar la nube de lluvia y cambiar sprite a cuerpo limpio.",
+   "5. Animar la pizza cayendo, reemplazar cabeza por pizza y cuerpo por versión obesa.",
+   "6. Animar tijeras cayendo y reemplazar cabeza por versión calva.",
+   "7. Superponer sucesivamente cadena de oro, gafas de sol y peluca con interpolación vertical y sonido pop."
+  ],
+  "variantes_seguras": [
+   "Transformación Messi vs Ronaldo (camisetas y trofeos).",
+   "Transformación de futbolistas a superhéroes.",
+   "Evolución de peinados de futbolistas icónicos.",
+   "Transformación de jugadores en versión ancianos/bebés.",
+   "Transformación de equipaciones de clubes a lo largo de las décadas."
+  ]
+ },
+ "yXYb87T7L7Y": {
+  "duracion_s": 14.6,
+  "idea_en_una_frase": "Tres futbolistas (Mbappé, Neymar y Haaland) eligen tiras de dulces al azar desde agujeros y compiten por ver quién saca la más larga.",
+  "por_que_se_entiende_en_1s": "El formato clásico de juego de azar con 3 agujeros en una caja y personajes famosos compitiendo.",
+  "fondo": "Playa tropical soleada con arena blanca, palmeras, mar turquesa (#2BB5C8) y villa de lujo de fondo; mesa de cartón marrón (#C39B77) en primer plano inferior.",
+  "texto_arriba": "No hay texto superpuesto en pantalla, únicamente el logotipo de canal 'FootyLOL' en la esquina superior derecha (x=80%, y=5%, ancho=20%).",
+  "elementos": [
+   {
+    "que": "Mesa de cartón con 3 agujeros",
+    "quien": "caja de cartón marrón",
+    "tipo": "forma",
+    "posicion": "x=50% y=80%",
+    "tamano": "100%",
+    "cuando": "0.0-14.6s",
+    "movimiento": "estático en el tercio inferior"
+   },
+   {
+    "que": "Tiras de dulces rojos (Coca-Cola)",
+    "quien": "paquetes de golosinas",
+    "tipo": "objeto",
+    "posicion": "agujeros izquierdo (x=25%), centro (x=50%), derecho (x=80%)",
+    "tamano": "12% de ancho cada tira",
+    "cuando": "0.0-14.6s",
+    "movimiento": "se extraen verticalmente hacia arriba"
+   },
+   {
+    "que": "Kylian Mbappé con equipación de Francia",
+    "quien": "Kylian Mbappé (deepfake/AI)",
+    "tipo": "video/animación IA",
+    "posicion": "x=25% y=40%",
+    "tamano": "35%",
+    "cuando": "0.0-5.5s",
+    "movimiento": "corre hacia el agujero izquierdo, tira de la cinta y festeja"
+   },
+   {
+    "que": "Neymar Jr con camiseta de Brasil",
+    "quien": "Neymar Jr (deepfake/AI)",
+    "tipo": "video/animación IA",
+    "posicion": "x=75% y=40%",
+    "tamano": "35%",
+    "cuando": "0.0-5.5s",
+    "movimiento": "corre hacia el agujero derecho, tira de la cinta y ríe"
+   },
+   {
+    "que": "Erling Haaland con uniforme celeste de Manchester City",
+    "quien": "Erling Haaland (deepfake/AI)",
+    "tipo": "video/animación IA",
+    "posicion": "x=50% y=40%",
+    "tamano": "45%",
+    "cuando": "0.0-14.6s",
+    "movimiento": "queda rezagado, avanza al centro, jala la tira infinita con sorpresa"
+   },
+   {
+    "que": "Cámara de reacción",
+    "quien": "creador/streamer",
+    "tipo": "foto recortada",
+    "posicion": "x=80% y=88%",
+    "tamano": "30%",
+    "cuando": "0.0-14.6s",
+    "movimiento": "estático con microexpresiones faciales"
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "t": "0.0-1.5s",
+    "que_pasa": "Mbappé, Haaland y Neymar corren hacia la mesa; Haaland tropieza o queda atrás."
+   },
+   {
+    "t": "1.5-5.5s",
+    "que_pasa": "Mbappé y Neymar toman sus tiras de dulces y las levantan (~1-2 metros), celebrando su premio y saliendo de cuadro."
+   },
+   {
+    "t": "5.5-8.0s",
+    "que_pasa": "Haaland se acerca al único agujero restante con expresión dudosa."
+   },
+   {
+    "t": "8.0-14.6s",
+    "que_pasa": "Haaland comienza a sacar la tira central, que se multiplica en un enorme fajo continuo que llena sus manos con gesto asombrado."
+   }
+  ],
+  "opciones": "Agujero izquierdo: tira estándar (~1.5m). Agujero derecho: tira estándar (~1.5m). Agujero centro: fajo masivo infinito.",
+  "momento_de_pausar": "En t=11.5s cuando Haaland despliega la masa gigante de tiras rojas.",
+  "final_y_loop": "Corta de golpe mientras Haaland sigue sacando paquetes masivos; reinicia con la carrera hacia la mesa.",
+  "sonido": "Canción vocal dramática ralentizada/bass boosted estilo phonk/trap lento ('I can't breathe...'), sin efectos de sonido realistas.",
+  "estilo_visual": "Render de video generado por IA hiperrealista con iluminación solar intensa, colores vivos saturados y superposición de cámara de reacción en esquina.",
+  "como_recrearlo": "1. Renderizar fondo de playa tropical a 1080x1920 30fps. 2. Dibujar franja de cartón en y=1300 a 1920 con 3 agujeros elípticos oscuros. 3. Añadir sprites animados de futbolistas generados por IA (Mbappé izquierda, Haaland centro, Neymar derecha). 4. Animar tiras rojas de Coca-Cola subiendo en coordenadas y entre 1.5s y 5s para laterales. 5. Animar sprite central de Haaland tirando y generando un acumulador de tiras rojas entre 8s y 14s. 6. Superponer recorte de cara de reacción en (850, 1600). 7. Agregar logo 'FootyLOL' en esquina superior derecha. 8. Montar pista de audio ambiental dramática ralentizada.",
+  "variantes_seguras": [
+   "Messi, Cristiano Ronaldo y Bellingham abriendo cajas misteriosas de botas de fútbol.",
+   "Vinicius, Mbappé y Rodrygo eligiendo cuerdas con cartas FUT doradas/especiales.",
+   "Guardiolas, Klopp y Ancelotti tirando de cartas de trofeos de Champions.",
+   "Porteros (Courtois, Alisson, Martínez) sacando balones de oro o guantes gigantes.",
+   "Reto de 3 futbolistas con vasos volcados revelando coches de lujo en miniatura."
+  ]
+ },
+ "_ClwH9LwQk4": {
+  "duracion_s": 12.33,
+  "idea_en_una_frase": "Juego interactivo de pausar el video para vestir a dos clones idénticos de Cristiano Ronaldo calvo con collares, gafas y peinados coincidentes.",
+  "por_que_se_entiende_en_1s": "Se ve a Cristiano Ronaldo calvo repetido dos veces abajo con tres pasos numerados arriba donde caen accesorios secuenciales para encajar.",
+  "fondo": "Color sólido amarillo pastel claro (#FDFDA3).",
+  "texto_arriba": "1\n2\n3 con ticks verdes de confirmación conforme avanza cada fase; números verdes (#00FF00) con contorno negro en x: 10%, y: 10% a 25%.",
+  "elementos": [
+   {
+    "que": "Cristiano Ronaldo calvo izquierdo",
+    "quien": "Cristiano Ronaldo",
+    "tipo": "foto recortada",
+    "posicion": "25% x, 75% y",
+    "tamano": "55% del ancho",
+    "cuando": "0.00-12.33 s",
+    "movimiento": "Estático con camisa negra abierta"
+   },
+   {
+    "que": "Cristiano Ronaldo calvo derecho",
+    "quien": "Cristiano Ronaldo",
+    "tipo": "foto recortada",
+    "posicion": "75% x, 75% y",
+    "tamano": "55% del ancho",
+    "cuando": "0.00-12.33 s",
+    "movimiento": "Estático con chaqueta deportiva Adidas blanca"
+   },
+   {
+    "que": "Collares de oro cayendo",
+    "quien": "Cadenas cubanas doradas múltiples",
+    "tipo": "foto recortada",
+    "posicion": "25% y 75% x cayendo desde y: 0% hasta 80%",
+    "tamano": "45% del ancho cada una",
+    "cuando": "0.00-1.80 s",
+    "movimiento": "Caída vertical continua hasta asentarse en el pecho"
+   },
+   {
+    "que": "Gafas de sol negras",
+    "quien": "Wayfarer negras",
+    "tipo": "foto recortada",
+    "posicion": "x: 25% y 75%, cayendo de y: 15% a y: 64%",
+    "tamano": "25% del ancho cada una",
+    "cuando": "1.80-3.60 s",
+    "movimiento": "Desplazamiento vertical hacia los ojos de CR7"
+   },
+   {
+    "que": "Pelucas variadas en ciclo rápido",
+    "quien": "Varios estilos de peinado/pelucas",
+    "tipo": "foto recortada",
+    "posicion": "x: 25% y 75%, cayendo desde y: -10% hacia las cabezas",
+    "tamano": "45% del ancho",
+    "cuando": "3.60-12.33 s",
+    "movimiento": "Caída rápida en bucle vertical continuo"
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "t": "0.0-1.8 s",
+    "que_pasa": "Cadenas de oro caen y se colocan sobre ambos Ronaldo. Aparece tick verde en el 1."
+   },
+   {
+    "t": "1.8-3.6 s",
+    "que_pasa": "Gafas de sol negras caen y se colocan en los ojos. Aparece tick verde en el 2."
+   },
+   {
+    "t": "3.6-12.3 s",
+    "que_pasa": "Fase 3: Múltiples pelucas extravagantes caen consecutivamente en loop para que el usuario intente pausar en la correcta."
+   }
+  ],
+  "opciones": [
+   "Peluca afro castaña rizada con hueco facial",
+   "Peluca rosa neón larga lisa cubriendo media cara",
+   "Pelo anime puntiagudo azul celeste estilo Super Saiyan",
+   "Peluca rubia y pelirroja con trenzas vikingas largas",
+   "Pelo castaño corto peinado hacia arriba estilo mohicano",
+   "Peluca rubia voluminosa lisa"
+  ],
+  "momento_de_pausar": "Pausar en el paso 3 cuando el peinado normal de Cristiano Ronaldo encaje exactamente en la cabeza rapada.",
+  "final_y_loop": "Termina de forma abrupta mientras caen pelucas; diseñado para looping infinito.",
+  "sonido": "Música rítmica urbana/cumbia acelerada con percusión sincopada constante, efectos de silbido cómico al caer y sample de voces rítmicas sincrónicas.",
+  "estilo_visual": "Estilo meme pop saturado, fondo liso de alto contraste, recortes PNG con bordes duros sin difuminar, sin sombras realistas.",
+  "como_recrearlo": [
+   "1. Crear canvas vertical 1080x1920 con fondo amarillo #FDFDA3 a 30 fps.",
+   "2. Colocar los números 1, 2, 3 en verde neón con borde negro alineados verticalmente en x: 100px.",
+   "3. Renderizar las dos fotos recortadas de CR7 guiñando el ojo en la mitad inferior (x: 270 y x: 810, y: 1450).",
+   "4. Animar dos collares dorados idénticos bajando desde y: -200 hasta apoyarse en el cuello (t: 0 a 1.5s).",
+   "5. Poner tick verde en el '1' a los 1.5s.",
+   "6. Animar dos gafas de sol negras cayendo sobre los ojos (t: 1.8 a 3.2s) y colocar tick verde en el '2'.",
+   "7. Desde t: 3.6s, hacer caer pares de pelucas sincronizadas cada 1.2 segundos por el paso 3.",
+   "8. Mezclar pista de percusión latina cómica con efecto swoosh en cada caída.",
+   "9. Exportar a MP4 a 1080x1920."
+  ],
+  "variantes_seguras": [
+   "Hacer la misma dinámica con Lionel Messi y Neymar rapados.",
+   "Juego de completar equipaciones históricas de fútbol (camiseta, pantalón, botas).",
+   "Pausar para completar los trofeos que caen en las manos de los jugadores.",
+   "Vestir a Erling Haaland y Kylian Mbappé con trajes formales de gala de Balón de Oro.",
+   "Añadir barbas y bigotes icónicos que caen en ciclo rápido."
+  ]
+ },
+ "-na3vGiUtBM": {
+  "duracion_s": 9.25,
+  "idea_en_una_frase": "Compara y clasifica 4 atuendos digitales aplicados a Cristiano Ronaldo y Lamine Yamal.",
+  "por_que_se_entiende_en_1s": "Formato visual claro de versus (VS) con números 1 al 4 y ropa superpuesta sobre los jugadores.",
+  "fondo": "Fondo amarillo sólido (#FFD700) sin gradientes.",
+  "texto_arriba": [
+   {
+    "texto": "1\n2\n3\n4",
+    "posicion": "5% X, 10% Y",
+    "color": "#000000",
+    "outline": "Blanco",
+    "fuente": "Impact / Sans-Serif Bold",
+    "tamano_relativo": "8%",
+    "aparicion": "0.0s - 9.25s"
+   },
+   {
+    "texto": "VS",
+    "posicion": "50% X, 20% Y",
+    "color": "#FF0000",
+    "outline": "Negro",
+    "fuente": "Impact",
+    "tamano_relativo": "10%",
+    "aparicion": "0.0s - 9.25s"
+   }
+  ],
+  "elementos": [
+   {
+    "que": "Cuerpo muscular Cristiano Ronaldo",
+    "quien": "Cristiano Ronaldo",
+    "tipo": "foto recortada",
+    "posicion": "28% X, 65% Y",
+    "tamano": "45%",
+    "cuando": "0.0s - 9.25s",
+    "movimiento": "Estático"
+   },
+   {
+    "que": "Cuerpo muscular Lamine Yamal",
+    "quien": "Lamine Yamal",
+    "tipo": "foto recortada",
+    "posicion": "72% X, 65% Y",
+    "tamano": "45%",
+    "cuando": "0.0s - 9.25s",
+    "movimiento": "Estático"
+   },
+   {
+    "que": "Atuendo 1 (Conjunto negro formal / vestido negro)",
+    "quien": "Ropa recortada",
+    "tipo": "foto recortada",
+    "posicion": "Superpuesto en cuerpos",
+    "tamano": "45% cada uno",
+    "cuando": "0.0s - 1.8s",
+    "movimiento": "Cae verticalmente desde arriba hasta encajar en 0.5s."
+   },
+   {
+    "que": "Atuendo 2 (Conjunto deportivo rojo/blanco)",
+    "quien": "Ropa recortada",
+    "tipo": "foto recortada",
+    "posicion": "Superpuesto en cuerpos",
+    "tamano": "45% cada uno",
+    "cuando": "2.8s - 4.2s",
+    "movimiento": "Aparece de golpe sobre las figuras."
+   },
+   {
+    "que": "Atuendo 3 (Camiseta tirantes blanca + jeans desgastados)",
+    "quien": "Ropa recortada",
+    "tipo": "foto recortada",
+    "posicion": "Superpuesto en cuerpos",
+    "tamano": "45% cada uno",
+    "cuando": "5.0s - 6.5s",
+    "movimiento": "Sube desde la parte inferior hasta encajar."
+   },
+   {
+    "que": "Atuendo 4 (Chaquetas y pantalones cargo camuflados)",
+    "quien": "Ropa recortada",
+    "tipo": "foto recortada",
+    "posicion": "Superpuesto en cuerpos",
+    "tamano": "45% cada uno",
+    "cuando": "7.2s - 9.25s",
+    "movimiento": "Baja desde arriba hasta encajar."
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "t": "0.0 - 1.8s",
+    "que_pasa": "Atuendo 1 cae desde arriba sobre los cuerpos de Ronaldo y Yamal."
+   },
+   {
+    "t": "1.8 - 2.8s",
+    "que_pasa": "El atuendo 1 desaparece, mostrando solo los cuerpos en shorts."
+   },
+   {
+    "t": "2.8 - 4.2s",
+    "que_pasa": "Atuendo 2 (deportivo rojo/blanco) aparece y permanece visible."
+   },
+   {
+    "t": "4.2 - 5.0s",
+    "que_pasa": "Vuelven a quedar solo en shorts."
+   },
+   {
+    "t": "5.0 - 6.5s",
+    "que_pasa": "Atuendo 3 (camiseta blanca y jeans) sube desde la base y encaja."
+   },
+   {
+    "t": "6.5 - 7.2s",
+    "que_pasa": "Retorno breve a los cuerpos base."
+   },
+   {
+    "t": "7.2 - 9.25s",
+    "que_pasa": "Atuendo 4 (chaquetas y pants cargo) cae y cierra el video."
+   }
+  ],
+  "opciones": [
+   "Atuendo 1: Blazer negro / Vestido negro cut-out",
+   "Atuendo 2: Conjunto jersey rojo-blanco",
+   "Atuendo 3: Tank top blanco + Jeans con cadenas",
+   "Atuendo 4: Chaqueta urbana + Pantalón cargo"
+  ],
+  "momento_de_pausar": "Pausar en cualquiera de los 4 atuendos para elegir cuál es el mejor estilo.",
+  "final_y_loop": "Termina de forma abrupta con el atuendo 4 y reinicia en bucle infinito.",
+  "sonido": "Música reggaetón/urban beat a ~100 BPM sincronizada con los cambios de ropa.",
+  "estilo_visual": "Recortes PNG con sombras paralelas suaves sobre fondo amarillo brillante tipo collage rápido.",
+  "como_recrearlo": [
+   "1. Crear lienzo vertical 1080x1920 a 30 fps con fondo #FFD700.",
+   "2. Colocar texto '1 2 3 4' a la izquierda y 'VS' en el centro superior.",
+   "3. Posicionar imágenes recortadas de Ronaldo (izquierda) y Yamal (derecha).",
+   "4. Cargar los 4 pares de capas de ropa recortadas transparente.",
+   "5. Animar Atuendo 1 cayendo de Y=-500 a Y=center entre t=0.0s y t=0.5s.",
+   "6. Ocultar Atuendo 1 en t=1.8s; mostrar Atuendo 2 en t=2.8s.",
+   "7. Ocultar Atuendo 2 en t=4.2s; animar Atuendo 3 subiendo desde Y=2000 en t=5.0s.",
+   "8. Mostrar Atuendo 4 cayendo en t=7.2s.",
+   "9. Sincronizar el audio urbano de fondo y renderizar a MP4."
+  ],
+  "variantes_seguras": [
+   "Ronaldo vs Messi vistiendo trajes formales históricos.",
+   "Mbappé vs Vinicius Jr probándose camisas retro de fútbol.",
+   "Haaland vs Bellingham luciendo atuendos futuristas o cyberpunk.",
+   "Neymar vs Ronaldinho vistiendo estilos de distintas décadas (80s, 90s, 00s).",
+   "Comparativa de botines de fútbol animados sobre los pies de los jugadores."
+  ]
+ },
+ "F9e7Y3ABxz8": {
+  "duracion_s": 5,
+  "idea_en_una_frase": "Pausar el video en el momento exacto para conectar el cargador al teléfono al 1% de batería.",
+  "por_que_se_entiende_en_1s": "La ilustración de un teléfono triste con 1% de batería y el silueteado punteado del cargador transmiten al instante el juego de encajar la pieza.",
+  "fondo": "Fondo morado oscuro vectorial (#1A0B2E) con siluetas de edificios y multitudes en tonos azulados (#2A193E).",
+  "texto_arriba": [
+   {
+    "texto": "1% BATTERY",
+    "posicion_y": "16%",
+    "color": "#FFFFFF",
+    "fondo_etiqueta": "#FACC15",
+    "estilo": "Bold Sans-serif, mayúsculas",
+    "tamano_ancho": "25%",
+    "aparicion_s": "0.0s"
+   },
+   {
+    "texto": "Pause to charge",
+    "posicion_y": "21%",
+    "color": "#FFFFFF",
+    "estilo": "Extra Bold Sans-serif",
+    "tamano_ancho": "80%",
+    "aparicion_s": "0.0s"
+   },
+   {
+    "texto": "Who will text you first?",
+    "posicion_y": "26%",
+    "color": "#FACC15",
+    "estilo": "Bold Sans-serif",
+    "tamano_ancho": "60%",
+    "aparicion_s": "0.0s"
+   }
+  ],
+  "elementos": [
+   {
+    "que": "Personaje teléfono con 1% de batería",
+    "quien": "Teléfono inteligente cartoon",
+    "tipo": "caricatura",
+    "posicion": "50% 40%",
+    "tamano": "35%",
+    "cuando": "0-5s",
+    "movimiento": "Estático con leve animación facial de preocupación."
+   },
+   {
+    "que": "Silueta punteada de puerto de carga",
+    "quien": "Outline de conector Lightning/USB-C",
+    "tipo": "forma",
+    "posicion": "50% 55%",
+    "tamano": "12%",
+    "cuando": "0-5s",
+    "movimiento": "Fijo justo debajo del teléfono."
+   },
+   {
+    "que": "Conector de cable de carga móvil",
+    "quien": "Clavija de cargador con ícono de rayo",
+    "tipo": "caricatura",
+    "posicion": "Variable (cambia rápidamente a través de la pantalla)",
+    "tamano": "15%",
+    "cuando": "0-5s",
+    "movimiento": "Salta en posiciones aleatorias cada 0.2 segundos a lo largo del cable trazado."
+   },
+   {
+    "que": "Multitud de gente",
+    "quien": "Caras cartoon tristes/esperando",
+    "tipo": "caricatura",
+    "posicion": "50% 85%",
+    "tamano": "100%",
+    "cuando": "0-5s",
+    "movimiento": "Parpadeos y micro-movimientos estáticos."
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "t": "0.0-5.0 s",
+    "que_pasa": "El conector del cargador cambia de posición aproximadamente 5 veces por segundo alrededor de la pantalla mientras la multitud mira ansiosa. Solo en un instante coincidirá con la silueta punteada del teléfono."
+   }
+  ],
+  "opciones": [
+   "Posición 1: Abajo a la izquierda (30% x, 75% y)",
+   "Posición 2: Derecha media (80% x, 80% y)",
+   "Posición 3: Abajo al centro (50% x, 85% y)",
+   "Posición 4: Derecha arriba (80% x, 65% y)",
+   "Posición 5: Conexión exacta en el teléfono (50% x, 55% y)",
+   "Frecuencia de cambio: 5 posiciones por segundo (0.2s por marco de posición)."
+  ],
+  "momento_de_pausar": "Pausar exactamente cuando el conector de carga encaje perfectamente dentro de la silueta punteada debajo del teléfono.",
+  "final_y_loop": "El video finaliza a los 5 segundos y entra en un bucle continuo sin transiciones bruscas.",
+  "sonido": "Música alegre de bajo y guitarra funk de fondo a 115 BPM con ritmo constante.",
+  "estilo_visual": "Ilustración 2D vectorial limpia con líneas de contorno gruesas en negro, estética de videojuego casual y colores contrastados.",
+  "como_recrearlo": [
+   "1. Crear un lienzo de 1080x1920 con fondo violeta oscuro #1A0B2E.",
+   "2. Renderizar los textos de encabezado en la parte superior ('1% BATTERY', 'Pause to charge', 'Who will text you first?').",
+   "3. Dibujar la ilustración del teléfono en el centro (50% x, 40% y) con cara triste y pantalla en 1%.",
+   "4. Añadir la silueta punteada del conector directamente bajo el teléfono (50% x, 55% y).",
+   "5. Dibujar la multitud de personajes en el tercio inferior del lienzo.",
+   "6. Definir un array de posiciones para la clavija del cargador, incluyendo únicamente una coordenada que coincida exactamente con la silueta punteada.",
+   "7. Animar el cable trazando una curva bézier desde la clavija hasta el borde inferior derecho de la pantalla.",
+   "8. Cambiar la posición de la clavija cada 6 fotogramas (a 30 fps) de forma aleatoria.",
+   "9. Renderizar a 1080x1920 30fps durante 5 segundos y exportar en bucle."
+  ],
+  "variantes_seguras": [
+   "1. 'Engancha el penalti': Pausar para encajar el balón en la escuadra de la portería.",
+   "2. 'Pone la tarjeta roja': Encajar la tarjeta del árbitro en el bolsillo del jugador.",
+   "3. 'Lleva la copa': Pausar para encajar el trofeo en las manos del capitán.",
+   "4. 'Conecta el pase': Encajar el balón en la bota del delantero libre de marca.",
+   "5. 'Equipa la camiseta': Pausar para colocar el escudo oficial sobre la camiseta del equipo."
+  ]
+ },
+ "09n2ECw5byc": {
+  "duracion_s": 5,
+  "idea_en_una_frase": "Detén el video en el segundo exacto para encajar la cabeza correcta de Cristiano Ronaldo en su cuerpo.",
+  "por_que_se_entiende_en_1s": "Un cuerpo de futbolista sin cabeza con un anillo de cabezas de jugadores rotando alrededor.",
+  "fondo": "Estadio iluminado al atardecer con cielo naranja (#E07A41) y tonos azules (#234375).",
+  "texto_arriba": [],
+  "elementos": [
+   {
+    "que": "Cuerpo sin cabeza de futbolista",
+    "quien": "Cristiano Ronaldo (Camiseta roja Manchester United AIG)",
+    "tipo": "foto recortada",
+    "posicion": "50% 65% de la pantalla",
+    "tamano": "65% del ancho",
+    "cuando": "0.0s - 5.0s",
+    "movimiento": "Estático en el centro inferior"
+   },
+   {
+    "que": "Anillo rotatorio de cabezas de futbolistas",
+    "quien": "Ronaldo, Haaland, Mbappé, Bellingham, Palmer, Neymar, Leão, Vinícius Jr.",
+    "tipo": "foto recortada",
+    "posicion": "50% 30% de la pantalla (centro de rotación)",
+    "tamano": "75% del ancho en círculo",
+    "cuando": "0.0s - 5.0s",
+    "movimiento": "Rotación continua a 1.5 vueltas por segundo"
+   },
+   {
+    "que": "Cruz de error",
+    "quien": "Icono 'X' rojo",
+    "tipo": "icono",
+    "posicion": "50% 30% de la pantalla",
+    "tamano": "25% del ancho",
+    "cuando": "1.5s - 2.0s y 4.5s - 5.0s",
+    "movimiento": "Aparece fijo instantáneamente tras un intento fallido"
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "t": "0.0-1.0s",
+    "que_pasa": "Las cabezas giran rápidamente en círculo. En t=1.0s el giro se frena abruptamente mostrando una cabeza incorrecta sobre el cuerpo."
+   },
+   {
+    "t": "1.0-2.0s",
+    "que_pasa": "Aparece una 'X' roja grande indicando fallo junto a un sonido de error. El ciclo se reanuda a 2.0s."
+   },
+   {
+    "t": "2.0-4.0s",
+    "que_pasa": "La rueda vuelve a girar a alta velocidad (2 rotaciones/seg)."
+   },
+   {
+    "t": "4.0-5.0s",
+    "que_pasa": "Se detiene de nuevo en una cabeza errónea (Haaland), mostrando otra 'X' de fallo al terminar el vídeo."
+   }
+  ],
+  "opciones": [
+   "Cristiano Ronaldo",
+   "Erling Haaland",
+   "Kylian Mbappé",
+   "Jude Bellingham",
+   "Cole Palmer",
+   "Neymar Jr",
+   "Rafael Leão",
+   "Vinícius Jr"
+  ],
+  "momento_de_pausar": "Pausar exactamente cuando la cabeza de Cristiano Ronaldo esté en la posición inferior del círculo (alineada con el cuello).",
+  "final_y_loop": "Termina en fallo con la 'X' roja y enlaza perfectamente de vuelta al inicio.",
+  "sonido": "Música viral acelerada con pitido/zumbido de error ('buzzer') en 1.5s y 4.5s.",
+  "estilo_visual": "Estética meme de recortes PNG saturados, contraste alto, desenfoque ligero en fondo.",
+  "como_recrearlo": [
+   "1. Crear lienzo vertical 1080x1920 a 30 fps.",
+   "2. Colocar imagen de fondo del estadio (#E07A41 y #234375) desenfocada.",
+   "3. Superponer PNG del cuerpo de Ronaldo en (540, 1300).",
+   "4. Crear un array con 8 recortes PNG de cabezas colocados circularmente a radio R=280px.",
+   "5. En el bucle de renderizado, aplicar rotación circular alrededor del centro (540, 500) a 540 deg/s.",
+   "6. En t=1.0s y t=4.0s, pausar la rotación por 0.5s.",
+   "7. Renderizar imagen 'X' roja (#FF0000) en (540, 500) durante las pausas.",
+   "8. Sincronizar audio con efecto 'wrong buzzer' durante los fotogramas de la 'X'."
+  ],
+  "variantes_seguras": [
+   "Usar el cuerpo de Lionel Messi en el Barcelona con rivales históricos.",
+   "Usar el cuerpo de Mbappé en el Real Madrid con cabezas de leyendas.",
+   "Versión de entrenadores: cuerpo de Guardiola con cabezas de técnicos famosos.",
+   "Versión Balón de Oro: cuerpo con trofeo y cabezas de candidatos.",
+   "Versión Camisetas: cabeza fija de Ronaldo y rueda de camisetas de diferentes clubes."
+  ]
+ },
+ "YbNRNnITMmA": {
+  "duracion_s": 6,
+  "idea_en_una_frase": "Muestra regates de Neymar a porteros (Onana y Dibu Martínez) representados con cartas de FIFA/EA FC que cambian según la jugada.",
+  "por_que_se_entiende_en_1s": "Las cabezas superpuestas con nombres y las cartas de FIFA sobre el vídeo identifican al instante un meme futbolístico de habilidad.",
+  "fondo": {
+   "descripcion": "Pista exterior de fútbol sala con suelo azul/turquesa y fondo de árboles y red.",
+   "colores_hex": [
+    "#00BFFF",
+    "#1E90FF",
+    "#2E8B57"
+   ]
+  },
+  "texto_arriba": [
+   {
+    "texto": "BRA NEYMAR JR",
+    "posicion": "50% x, 22% y",
+    "color_hex": "#FFFFFF",
+    "delineado": "#000000",
+    "fuente": "Bold Sans-Serif",
+    "tamano_pct": 15,
+    "aparece": "0.0s - 6.0s"
+   },
+   {
+    "texto": "CMR ONANA",
+    "posicion": "68% x, 12% y",
+    "color_hex": "#FFFFFF",
+    "delineado": "#000000",
+    "fuente": "Bold Sans-Serif",
+    "tamano_pct": 15,
+    "aparece": "0.0s - 0.02s"
+   },
+   {
+    "texto": "ARG MARTINEZ",
+    "posicion": "65% x, 12% y",
+    "color_hex": "#FFFFFF",
+    "delineado": "#000000",
+    "fuente": "Bold Sans-Serif",
+    "tamano_pct": 15,
+    "aparece": "0.03s - 0.06s"
+   }
+  ],
+  "elementos": [
+   {
+    "que": "Cabeza recortada de Neymar Jr",
+    "quien": "Neymar Jr",
+    "tipo": "foto recortada",
+    "posicion": "Sigue la cabeza del jugador de amarillo",
+    "tamano_pct": 12,
+    "cuando": "0.0s - 6.0s",
+    "movimiento": "Tracking de movimiento sobre el jugador"
+   },
+   {
+    "que": "Cabeza recortada de Onana / Martinez",
+    "quien": "André Onana / Emiliano Martínez",
+    "tipo": "foto recortada",
+    "posicion": "Sigue la cabeza del portero",
+    "tamano_pct": 12,
+    "cuando": "0.0s - 6.0s",
+    "movimiento": "Tracking de movimiento sobre el portero"
+   },
+   {
+    "que": "Carta de EA FC / FIFA",
+    "quien": "Jugadores (Onana, Neymar, Martínez)",
+    "tipo": "foto recortada",
+    "posicion": "15% x, 80% y",
+    "tamano_pct": 30,
+    "cuando": "0.0s - 6.0s",
+    "movimiento": "Estático abajo a la izquierda, cambia según la jugada"
+   },
+   {
+    "que": "Emoji de corazón",
+    "quien": "Corazón roto / Corazón con vendaje",
+    "tipo": "emoji",
+    "posicion": "45% x, 80% y",
+    "tamano_pct": 10,
+    "cuando": "0.0s - 6.0s",
+    "movimiento": "Estático junto a la carta"
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "t": "0.0 - 0.01s",
+    "que_pasa": "Neymar regatea a Onana. Aparece carta GK Onana 119 con corazón roto."
+   },
+   {
+    "t": "0.01 - 0.02s",
+    "que_pasa": "Neymar marca gol tras dejar a Onana en el suelo. La carta cambia a LW Neymar Jr 121."
+   },
+   {
+    "t": "0.03 - 0.04s",
+    "que_pasa": "Segunda jugada: Neymar encara a Dibu Martínez. Aparece carta GK Martinez 119 con corazón curado."
+   },
+   {
+    "t": "0.05 - 0.06s",
+    "que_pasa": "Martínez gatea humillado mientras Neymar se gira. La carta del Dibu baja a Bronce 67."
+   }
+  ],
+  "opciones": {
+   "lista": [
+    "Onana 119 GK",
+    "Neymar Jr 121 LW",
+    "Martinez 119 GK",
+    "Martinez 67 GK (Bronce)"
+   ],
+   "cambios_por_segundo": 0.7
+  },
+  "momento_de_pausar": "Pausar en el cambio de carta para ver las valoraciones cómicas (ej. Dibu 67 de bronce).",
+  "final_y_loop": "Termina tras el regate al Dibu Martínez y reinicia en bucle continuo.",
+  "sonido": {
+   "estilo": "Funk brasileño / Trap melódico de ritmo rápido",
+   "efectos": [
+    "Sonido de golpe/transición en el cambio de jugada"
+   ],
+   "voz": "Voz cantando en portugués sobre la base musical"
+  },
+  "estilo_visual": "Edición estilo TikTok/Reels de fútbol: tracking facial simple, superposición de cartas de EA FC FUT y emojis de reacción.",
+  "como_recrearlo": [
+   "1. Cargar dos clips de regates en pista de fútbol sala a 1080x1920 (30fps).",
+   "2. Recortar e incorporar imágenes PNG de las cabezas de Neymar, Onana y Dibu Martínez.",
+   "3. Aplicar motion tracking a las cabezas sobre los cuerpos de los jugadores.",
+   "4. Añadir etiquetas de texto con bandera y nombre sobre las cabezas recortadas.",
+   "5. En t=0s, superponer la carta EA FC Onana 119 y el emoji de corazón roto abajo a la izquierda.",
+   "6. En t=1.5s, cambiar la carta a Neymar 121 tras el gol.",
+   "7. En t=2.5s, pasar al segundo clip y mostrar la carta de Martínez 119 con emoji de corazón.",
+   "8. En t=4.5s, sustituir por la carta de bronce Martínez 67.",
+   "9. Sincronizar el audio de funk brasileño con el ritmo de los regates."
+  ],
+  "variantes_seguras": [
+   "Messi regateando a defensores con cartas de valoración bajando al ser superados.",
+   "Cristiano Ronaldo ejecutando caños a porteros con cartas especiales cambiando a oro/bronce.",
+   "Mbappé ganando en velocidad a defensores con indicador de velocidad superpuesto.",
+   "Vinicius Jr haciendo filigranas con cambio de cartas y emojis de risa.",
+   "Jugadores de fútbol callejero comparados con cartas de leyendas del FIFA."
+  ]
+ },
+ "FMhcNNC30uw": {
+  "duracion_s": 12,
+  "idea_en_una_frase": "El espectador sigue instrucciones para intentar estornudar mediante una ilusión y compromiso de interacción.",
+  "por_que_se_entiende_en_1s": "Animaciones interactiva con jugadores de fútbol recortados y pegatinas de camisetas que se colocan en tiempo real.",
+  "fondo": "Fondo real de una repisa blanca (#EFEFEF) con cajas de consolas (PSP, Nintendo Switch) y cámara web.",
+  "texto_arriba": [
+   {
+    "texto": "Você ganhou!",
+    "posicion": "50% top, 50% left",
+    "color": "#33FF33",
+    "borde": "#000000",
+    "estilo": "Bold Sans-Serif",
+    "tamano_porcentaje": "15%",
+    "aparece_en": "11s"
+   }
+  ],
+  "elementos": [
+   {
+    "que": "Figura recortada Haaland de espalda en cuclillas",
+    "quien": "Erling Haaland",
+    "tipo": "foto recortada",
+    "posicion": "25% x, 20% y",
+    "tamano": "35%",
+    "cuando": "0-12s",
+    "movimiento": "Estático con superposición de camiseta"
+   },
+   {
+    "que": "Figura recortada Ronaldo de espalda en cuclillas",
+    "quien": "Cristiano Ronaldo",
+    "tipo": "foto recortada",
+    "posicion": "75% x, 20% y",
+    "tamano": "35%",
+    "cuando": "0-12s",
+    "movimiento": "Estático con superposición de camiseta"
+   },
+   {
+    "que": "Figura recortada Neymar Jr de espalda en cuclillas",
+    "quien": "Neymar Jr",
+    "tipo": "foto recortada",
+    "posicion": "25% x, 75% y",
+    "tamano": "35%",
+    "cuando": "0-12s",
+    "movimiento": "Estático con superposición de camiseta"
+   },
+   {
+    "que": "Figura recortada Mbappé de espalda en cuclillas",
+    "quien": "Kylian Mbappé",
+    "tipo": "foto recortada",
+    "posicion": "75% x, 75% y",
+    "tamano": "35%",
+    "cuando": "0-12s",
+    "movimiento": "Estático con superposición de camiseta"
+   },
+   {
+    "que": "Pegatina Camiseta Haaland 9",
+    "quien": "Erling Haaland Jersey",
+    "tipo": "dibujo",
+    "posicion": "Animada de centro a 25% x 20% y",
+    "tamano": "20%",
+    "cuando": "1-12s",
+    "movimiento": "Desplazamiento fluido hacia la espalda de Haaland"
+   },
+   {
+    "que": "Pegatina Camiseta Ronaldo 10",
+    "quien": "Ronaldo Jersey",
+    "tipo": "dibujo",
+    "posicion": "Animada de centro a 75% x 20% y",
+    "tamano": "20%",
+    "cuando": "3-12s",
+    "movimiento": "Desplazamiento fluido hacia la espalda de Ronaldo"
+   },
+   {
+    "que": "Pegatina Camiseta Neymar Jr 10",
+    "quien": "Neymar Jersey",
+    "tipo": "dibujo",
+    "posicion": "Animada de centro a 25% x 75% y",
+    "tamano": "20%",
+    "cuando": "5-12s",
+    "movimiento": "Desplazamiento fluido hacia la espalda de Neymar"
+   },
+   {
+    "que": "Pegatina Camiseta Mbappé 7",
+    "quien": "Mbappé Jersey",
+    "tipo": "dibujo",
+    "posicion": "Animada de centro a 75% x 75% y",
+    "tamano": "20%",
+    "cuando": "8-12s",
+    "movimiento": "Desplazamiento fluido hacia la espalda de Mbappé"
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "t": "0-1s",
+    "que_pasa": "Inicio con los 4 futbolistas sin camiseta terminada. Comienza voz narrativa."
+   },
+   {
+    "t": "1-3s",
+    "que_pasa": "Camiseta de Haaland vuela y se acopla a su espalda. Narrador pide mover la nariz."
+   },
+   {
+    "t": "3-5s",
+    "que_pasa": "Camiseta de Ronaldo vuela y se coloca en su lugar."
+   },
+   {
+    "t": "5-8s",
+    "que_pasa": "Camiseta de Neymar desciende y se acopla. Narrador pide like y suscripción."
+   },
+   {
+    "t": "8-11s",
+    "que_pasa": "Camiseta de Mbappé se posiciona. Narrador pide comentar dibujo preferido."
+   },
+   {
+    "t": "11-12s",
+    "que_pasa": "Aparece el texto 'Você ganhou!' al centro de la pantalla."
+   }
+  ],
+  "opciones": [
+   "Haaland #9",
+   "Ronaldo #10",
+   "Neymar Jr #10",
+   "Mbappé #7"
+  ],
+  "momento_de_pausar": "No requiere pausa obligatoria; el objetivo es seguir los pasos del reto en secuencia.",
+  "final_y_loop": "Termina con el mensaje de victoria y reinicia inmediatamente en bucle.",
+  "sonido": "Música instrumental ligera de fondo (BPM ~110). Voz femenina sintética en portugués dando instrucciones completas.",
+  "estilo_visual": "Montaje digital estilo sticker recortado sobre fondo real, alto contraste de colores primarios y estética informal de redes sociales.",
+  "como_recrearlo": [
+   "1. Crear un lienzo vertical de 1080x1920 a 30fps.",
+   "2. Colocar una imagen de fondo fija de una estantería con cajas de consolas.",
+   "3. Superponer 4 recortes PNG de futbolistas en cuclillas repartidos en 4 cuadrantes.",
+   "4. Crear animaciones de traducción para las pegatinas de camisetas desde el centro a cada cuadrante.",
+   "5. Programar la aparición de la pegatina Haaland al segundo 1.",
+   "6. Programar la aparición de la pegatina Ronaldo al segundo 3.",
+   "7. Programar la aparición de la pegatina Neymar al segundo 5.",
+   "8. Programar la aparición de la pegatina Mbappé al segundo 8.",
+   "9. Mostrar el texto de victoria 'Você ganhou!' animado al segundo 11.",
+   "10. Sincronizar la pista de audio con locución en portugués y música de fondo."
+  ],
+  "variantes_seguras": [
+   "Reto de estornudar usando personajes de anime y sus trajes.",
+   "Desafío de parpadear con leyendas históricas del fútbol (Pelé, Maradona, Zidane, Messi).",
+   "Reto de no mover la cabeza vistiendo a escuderías de Fórmula 1.",
+   "Reto de aguantar la respiración mientras se arman escudos de clubes europeos.",
+   "Desafío de concentración usando superhéroes y sus máscaras correspondientes."
+  ]
+ },
+ "fmY3fxAwj3I": {
+  "duracion_s": 18,
+  "idea_en_una_frase": "Elegir entre darle Like (batería verde) o Comentar (batería roja) para recargar el poder de Ronaldo y salvar a su esposa.",
+  "por_que_se_entiende_en_1s": "Formato clásico de juego runner 3D con puertas de batería verde (positiva) y roja (negativa).",
+  "fondo": "Pista hexagonal gris (#555555) flotando en un cielo azul con nubes blancas (#87CEEB).",
+  "texto_arriba": [
+   {
+    "texto": "LHXVANSHISLIVE 🔥",
+    "posicion_y_pct": 95,
+    "color_hex": "#FFFFFF",
+    "borde_hex": "#000000",
+    "fuente_estilo": "Bold Sans-serif",
+    "tamano_pct": 25,
+    "tiempo_aparicion": "00:00-00:18"
+   }
+  ],
+  "elementos": [
+   {
+    "que": "Ronaldo armadura dorada",
+    "quien": "Cristiano Ronaldo",
+    "tipo": "caricatura",
+    "posicion": "50% 75%",
+    "tamano": "35%",
+    "cuando": "00:00-00:01, 00:03-00:05, 00:11-00:13",
+    "movimiento": "Cambio directo de estado según la batería"
+   },
+   {
+    "que": "Ronaldo débil / sin poder",
+    "quien": "Cristiano Ronaldo",
+    "tipo": "caricatura",
+    "posicion": "50% 75%",
+    "tamano": "30%",
+    "cuando": "00:01-00:03, 00:06-00:10",
+    "movimiento": "Tiembla levemente al perder energía"
+   },
+   {
+    "que": "Ronaldo en llamas super saiyajin",
+    "quien": "Cristiano Ronaldo",
+    "tipo": "caricatura",
+    "posicion": "50% 75%",
+    "tamano": "40%",
+    "cuando": "00:14-00:18",
+    "movimiento": "Efecto de fuego animado a su alrededor"
+   },
+   {
+    "que": "Puertas de Batería Verde y Roja",
+    "quien": "Baterías de energía",
+    "tipo": "dibujo",
+    "posicion": "50% 40%",
+    "tamano": "60%",
+    "cuando": "00:00-00:18",
+    "movimiento": "Cambian de posición izquierda/derecha periódicamente"
+   },
+   {
+    "que": "Georgina y Speed atrapados",
+    "quien": "Georgina Rodríguez e IShowSpeed",
+    "tipo": "caricatura",
+    "posicion": "50% 15%",
+    "tamano": "30%",
+    "cuando": "00:00-00:18",
+    "movimiento": "Estáticos en la plataforma superior"
+   },
+   {
+    "que": "Overlay de decisión (Like vs Comentario)",
+    "quien": "Interfaz de voto",
+    "tipo": "forma",
+    "posicion": "50% 30%",
+    "tamano": "70%",
+    "cuando": "00:17-00:18",
+    "movimiento": "Aparece con animación pop-up"
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "t": "00:00-00:03",
+    "que_pasa": "Ronaldo fuerte pasa por la batería roja, pierde poder y se vuelve delgado."
+   },
+   {
+    "t": "00:03-00:06",
+    "que_pasa": "Ronaldo cambia de carril a la batería verde y recupera su armadura dorada."
+   },
+   {
+    "t": "00:06-00:11",
+    "que_pasa": "Pasa de nuevo por la batería roja, pierde su fuerza y pide ayuda."
+   },
+   {
+    "t": "00:11-00:14",
+    "que_pasa": "Recupera la armadura y entra en modo llamas súper cargado."
+   },
+   {
+    "t": "00:14-00:18",
+    "que_pasa": "El personaje duda en llamas y aparece el cartel interactivo para que el usuario elija."
+   }
+  ],
+  "opciones": [
+   "Batería Verde (Like / Me Gusta)",
+   "Batería Roja (Comentario)"
+  ],
+  "momento_de_pausar": "En el segundo 00:17 cuando aparece el recuadro con la mano indicando la elección entre Like o Comentario.",
+  "final_y_loop": "Termina con la pregunta interactiva y se repite en bucle infinito.",
+  "sonido": "Música de fondo animada estilo videojuego. Voces sintetizadas en inglés: 'Oh no, I have to save my wife!', 'Haha you'll never save her', 'My power is fading!', 'Shut up you weak little girl'. Efectos de sonido de choque y carga de energía.",
+  "estilo_visual": "Estilo 3D casual runner con caricaturas de cabezas grandes, colores saturados e iluminación brillante de neón.",
+  "como_recrearlo": [
+   "1. Crear fondo 3D con pista hexagonal y cielo azul nublado.",
+   "2. Renderizar los sprites de Ronaldo (Armadura, Débil, Fuegos) y Speed/Georgina.",
+   "3. Diseñar las dos puertas de batería (verde con rayo verde, roja con rayo blanco).",
+   "4. Programar el cambio de carril alternando las posiciones de las baterías.",
+   "5. Sincronizar las transformaciones del personaje según la batería cruzada.",
+   "6. Agregar las voces sintetizadas y efectos de sonido de recarga.",
+   "7. Insertar el overlay final de votación con el cursor haciendo clic."
+  ],
+  "variantes_seguras": [
+   "Messi recargando energía para salvar a Antonela.",
+   "Mbappé recargando velocidad para ganar la Champions.",
+   "Neymar recuperando salud de sus lesiones.",
+   "Haaland cargando potencia de tiro frente a un portero gigante.",
+   "Bellingham eligiendo botas de oro vs balón de oro."
+  ]
+ }
+}
