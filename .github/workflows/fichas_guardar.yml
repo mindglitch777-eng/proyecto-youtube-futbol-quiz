@@ -1,0 +1,21 @@
+name: Fichas de virales - guardar en la rama stop-elegir
+# 31/12: baja el artefacto de una corrida de "Fichas de virales" y lo deja como archivo en esta rama (solo la rama stop-elegir).
+on:
+  push:
+    branches: [stop-elegir]
+    paths: [pipeline/fichas_corrida.txt]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  guardar:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          gh run download "$(cat pipeline/fichas_corrida.txt)" -n fichas_virales -D pipeline/datos -R "$GITHUB_REPOSITORY"
+          git config user.name "fichas-bot"; git config user.email "fichas-bot@users.noreply.github.com"
+          git add -f pipeline/datos/fichas_virales.json
+          git commit -m "Fichas de virales (artefacto de la corrida $(cat pipeline/fichas_corrida.txt))" && git push
