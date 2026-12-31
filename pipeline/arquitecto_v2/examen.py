@@ -44,7 +44,7 @@ import numpy as np
 AQUI = Path(__file__).resolve().parent
 HUELLAS = AQUI / "huellas_publicados.json"
 W, H, FPS = 270, 480, 10
-DIST_NUEVO, FRAC_MOV, AREA_MOV, AREA_1S, DUR, AREA_MAX = 0.55, 0.90, 0.10, 0.10, (5.5, 12.0), 0.35
+DIST_NUEVO, FRAC_MOV, AREA_MOV, AREA_1S, DUR, AREA_MAX = 0.55, 0.90, 0.10, 0.10, (4.5, 12.0), 0.35   # 31/12: 4,5 s (la ola "Pause on" dura 5)
 QUIETO_MAX, PULSO_MIN, PICO_1S, UMBRAL_CAMBIO = 1.3, 0.55, 0.10, 0.002     # v3
 
 

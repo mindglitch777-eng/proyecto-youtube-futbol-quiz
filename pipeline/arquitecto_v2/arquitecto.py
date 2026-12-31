@@ -276,6 +276,30 @@ def corregir(spec, ex, intento, rng):
     return s, cambios
 
 
+# 31/12 CEO sobre las 12 muestras de "pausá para elegir": "se ven horribles, baratos y no se entienden; no viene de formatos virales
+# que ya funcionaron; cero creatividad". El examen de píxeles las aprobó (11 de 12): el movimiento y el gancho medidos no ven si un
+# video se ve barato, si un recorte es de otro jugador (pasó: "R9" con la cara de Cristiano) o si una cara tapa el puntaje.
+# Por eso, antes del examen, dos puertas que no se miden con píxeles y que esas 12 no pasaban:
+#   F  fuente: el formato copia un viral real de 1 M+ vistas con su ficha cuadro por cuadro (pipeline/datos/fichas_virales.json),
+#      o es una idea original que el CEO ya vio y aprobó ("aprobada_por_ceo"). Sin eso no se propone.
+#   V  recortes verificados a mano: solo los de RECORTES_VERIFICADOS (vistos uno por uno el 31/12). Nada del índice automático.
+FICHAS = RAIZ / "pipeline" / "datos" / "fichas_virales.json"
+RECORTES_VERIFICADOS = {"cuerpos/cristiano_ronaldo_1", "cuerpos/lionel_messi_2", "cuerpos/gianluigi_buffon_2"}
+
+
+def puertas(spec):
+    """Problemas que impiden proponer el formato aunque apruebe el examen de píxeles."""
+    p = []
+    fichas = json.loads(FICHAS.read_text()) if FICHAS.exists() else {}
+    fuente = spec.get("fuente_viral")
+    if not spec.get("aprobada_por_ceo") and not (fuente and fuente in fichas and "error" not in fichas[fuente]):
+        p.append("F: no copia un viral real con ficha ni es una idea que el CEO ya aprobó")
+    usados = set(spec.get("recortes") or [])
+    if es_elegir(spec) or not usados or not usados <= RECORTES_VERIFICADOS:
+        p.append("V: usa recortes que nadie revisó a mano")
+    return p
+
+
 def construir_y_examinar(spec, semilla=1, carpeta=MUESTRAS, rng=None):
     rng = rng or random.Random(semilla)
     s = completar(spec)
@@ -319,6 +343,8 @@ def correr(n=2, llamar=None, semilla=None):
         if f in vistos or f in ya or existe(s):
             continue
         vistos.add(f)
+        if es_elegir(s) and puertas(completar(s)):
+            continue                                         # 31/12: la familia ELEGIR sin fuente ni recortes revisados no se propone
         r = construir_y_examinar(s, semilla=rng.randrange(1, 10 ** 6), rng=rng)
         pts = puntuar(r["spec"], cat, ya)
         reg = dict(fecha=date.today().isoformat(), firma=firma(r["spec"]), nombre=r["spec"]["nombre"], origen=s.get("origen", "busqueda"),

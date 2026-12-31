@@ -1279,6 +1279,29 @@ def examen_v3_no_reprueba_who_stops_him():
     assert v3["criterios"]["R"] and v3["criterios"]["G"] and v3["criterios"]["L"], v3
 
 
+
+@prueba
+def stop_v2_copias_y_originales():
+    """31/12: las copias fieles (Pause on 2027, Pause to charge) y las ideas originales (HIGHEST SIUUU, GOAT HIGH FIVE). Guiones
+    con variación real y la puerta de calidad del arquitecto (fuente viral + recortes revisados) que frena a la familia ELEGIR."""
+    sys.path.insert(0, str(AQUI.parent / "produccion"))
+    import importlib.util
+    import render_choca as RC
+    import render_pausa as RP
+    import render_siuuu as RS
+    for gen in (RP.guion_2027, RP.guion_bateria, RS.guion, RC.guion):
+        assert gen(1) != gen(2), f"{gen.__module__}: dos semillas, dos guiones distintos"
+    g = RS.guion(5)
+    assert g["alturas"][g["rompe"]] > g["record"] and sum(a > g["record"] for a in g["alturas"]) == 1, "un solo salto rompe el récord"
+    c = RC.guion(5)
+    assert c["gaps"].count(0) == 1 and c["gaps"][0] != 0 and c["gaps"][-1] != 0 or c["toca"] not in (0,), c
+    sp = importlib.util.spec_from_file_location("a2_puertas", AQUI / "arquitecto_v2" / "arquitecto.py")
+    A = importlib.util.module_from_spec(sp)
+    sp.loader.exec_module(A)
+    assert A.puertas(A.completar(dict(opciones="defensores", selector="marco", prueba="regate", giros=[], motor="motor_elegir")))
+    assert not A.puertas(dict(aprobada_por_ceo=True, recortes=["cuerpos/cristiano_ronaldo_1"]))
+
+
 def main():
     filtro = sys.argv[1] if len(sys.argv) > 1 else ""
     fallas = 0
