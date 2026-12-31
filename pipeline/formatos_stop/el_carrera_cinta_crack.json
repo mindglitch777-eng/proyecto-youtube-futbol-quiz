@@ -1,0 +1,35 @@
+{
+ "opciones": "cracks",
+ "selector": "cinta",
+ "prueba": "carrera",
+ "giros": [],
+ "motor": "motor_elegir",
+ "perillas": {
+  "t_elige": 3.6
+ },
+ "nombre": "WHO WINS THE RACE LINE",
+ "id": "el_carrera_cinta_crack",
+ "titulos": [
+  "{n} vs 3 stars: who wins the race? 🛑",
+  "Pause on the fastest 🏃 Is it {n}?",
+  "Who wins the race? {n} 🛑 99% fail"
+ ],
+ "propuesta_por": "arquitecto_v2",
+ "estado": "propuesta",
+ "fecha": "2026-12-31",
+ "desde_propuesto": "2027-01-31",
+ "puntos": {
+  "potencial": 40.9,
+  "canal": 5.34,
+  "novedad": 100,
+  "total": 73.4,
+  "existe": false
+ },
+ "examen": {
+  "nota": 94,
+  "aprueba": true,
+  "version": 3
+ },
+ "muestra": "futbol/muestras-stop-nuevos/94_WHO_WINS_THE_RACE_LINE.mp4",
+ "nota_ceo": "Espera el sí del CEO. Al pasar: estado aprobada + entrada en config.json pruebas (3 videos, 20:00, comparar hora)."
+}

@@ -1,0 +1,232 @@
+{
+ "fecha": "2026-12-31",
+ "resumen": {
+  "casos": 12,
+  "aprueban": 11,
+  "nota_media": 86.9,
+  "C": 12,
+  "N": 11,
+  "R": 12,
+  "G": 12,
+  "D": 12,
+  "L": 12
+ },
+ "casos": [
+  {
+   "caso": 1,
+   "idea": "PICK YOUR PACK LINE",
+   "firma": "elegir|sobres|cinta|sobre",
+   "aprueba": true,
+   "nota": 86,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "R": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "intentos": 1,
+   "muestra": "produccion/salida/arquitecto_v2/banco_elegir/el_sobre_cinta_sobre_300_1.mp4",
+   "motivo": ""
+  },
+  {
+   "caso": 2,
+   "idea": "PICK YOUR PACK SPIN",
+   "firma": "elegir|sobres|ruleta|sobre",
+   "aprueba": true,
+   "nota": 89,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "R": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "intentos": 1,
+   "muestra": "produccion/salida/arquitecto_v2/banco_elegir/el_sobre_ruleta_sobre_301_1.mp4",
+   "motivo": ""
+  },
+  {
+   "caso": 3,
+   "idea": "PICK YOUR PACK",
+   "firma": "elegir|sobres|marco|sobre",
+   "aprueba": true,
+   "nota": 87,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "R": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "intentos": 1,
+   "muestra": "produccion/salida/arquitecto_v2/banco_elegir/el_sobre_marco_sobre_302_1.mp4",
+   "motivo": ""
+  },
+  {
+   "caso": 4,
+   "idea": "PICK YOUR PACK LIGHT",
+   "firma": "elegir|sobres|luz|sobre",
+   "aprueba": true,
+   "nota": 91,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "R": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "intentos": 1,
+   "muestra": "produccion/salida/arquitecto_v2/banco_elegir/el_sobre_luz_sobre_303_1.mp4",
+   "motivo": ""
+  },
+  {
+   "caso": 5,
+   "idea": "WHO WINS THE RACE LINE",
+   "firma": "elegir|cracks|cinta|carrera",
+   "aprueba": true,
+   "nota": 92,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "R": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "intentos": 1,
+   "muestra": "produccion/salida/arquitecto_v2/banco_elegir/el_carrera_cinta_crack_304_1.mp4",
+   "motivo": ""
+  },
+  {
+   "caso": 6,
+   "idea": "WHO WINS THE RACE SPIN",
+   "firma": "elegir|cracks|ruleta|carrera",
+   "aprueba": false,
+   "nota": 92,
+   "criterios": {
+    "C": true,
+    "N": false,
+    "R": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "intentos": 2,
+   "muestra": "produccion/salida/arquitecto_v2/banco_elegir/el_carrera_cinta_crack_305_2.mp4",
+   "motivo": "se parece a quienpara (0.532)"
+  },
+  {
+   "caso": 7,
+   "idea": "WHO WINS THE RACE LINE",
+   "firma": "elegir|cracks|cinta|carrera",
+   "aprueba": true,
+   "nota": 93,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "R": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "intentos": 2,
+   "muestra": "produccion/salida/arquitecto_v2/banco_elegir/el_carrera_cinta_crack_306_2.mp4",
+   "motivo": ""
+  },
+  {
+   "caso": 8,
+   "idea": "WHO SCORES LINE",
+   "firma": "elegir|cracks|cinta|tiro",
+   "aprueba": true,
+   "nota": 77,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "R": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "intentos": 1,
+   "muestra": "produccion/salida/arquitecto_v2/banco_elegir/el_tiro_cinta_crack_307_1.mp4",
+   "motivo": ""
+  },
+  {
+   "caso": 9,
+   "idea": "WHO WINS THE RACE LIGHT",
+   "firma": "elegir|cracks|luz|carrera",
+   "aprueba": true,
+   "nota": 93,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "R": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "intentos": 1,
+   "muestra": "produccion/salida/arquitecto_v2/banco_elegir/el_carrera_luz_crack_308_1.mp4",
+   "motivo": ""
+  },
+  {
+   "caso": 10,
+   "idea": "WHO STOPS HIM LINE",
+   "firma": "elegir|arqueros|cinta|penal",
+   "aprueba": true,
+   "nota": 80,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "R": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "intentos": 1,
+   "muestra": "produccion/salida/arquitecto_v2/banco_elegir/el_penal_cinta_arque_309_1.mp4",
+   "motivo": ""
+  },
+  {
+   "caso": 11,
+   "idea": "WHO SCORES SPIN",
+   "firma": "elegir|cracks|ruleta|tiro",
+   "aprueba": true,
+   "nota": 81,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "R": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "intentos": 1,
+   "muestra": "produccion/salida/arquitecto_v2/banco_elegir/el_tiro_ruleta_crack_310_1.mp4",
+   "motivo": ""
+  },
+  {
+   "caso": 12,
+   "idea": "WHO STOPS HIS SKILLS LINE",
+   "firma": "elegir|defensores|cinta|regate",
+   "aprueba": true,
+   "nota": 82,
+   "criterios": {
+    "C": true,
+    "N": true,
+    "R": true,
+    "G": true,
+    "D": true,
+    "L": true
+   },
+   "intentos": 1,
+   "muestra": "produccion/salida/arquitecto_v2/banco_elegir/el_regate_cinta_defen_311_1.mp4",
+   "motivo": ""
+  }
+ ]
+}

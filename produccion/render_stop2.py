@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Render de los formatos del ARQUITECTO v2 (26/12) para la fábrica: lee el guion (con la spec adentro) y dibuja con motor_stop.py.
+Render de los formatos del ARQUITECTO v2 (26/12) para la fábrica: lee el guion (con la spec adentro) y dibuja con motor_stop.py
+(o con motor_elegir.py si la spec dice "motor": "motor_elegir", la familia "pausá para elegir" del 31/12).
 Deja salida/<id>/short.mp4 y salida/<id>/short_solo_efectos.mp4, como los otros formatos.
 
 Prueba y error también acá: cada video pasa el examen fijo (pipeline/arquitecto_v2/examen.py). Si no aprueba (por ejemplo, con un
@@ -13,6 +14,7 @@ import shutil
 import sys
 from pathlib import Path
 
+import motor_elegir as ME
 import motor_stop as MS
 
 ROOT = Path(__file__).resolve().parent
@@ -33,7 +35,8 @@ if __name__ == "__main__":
     for k in range(3):
         sem = int(g.get("semilla", 1)) + k * 7919
         v, fx = out / f"_intento{k}.mp4", out / f"_intento{k}_fx.mp4"
-        _, info = MS.render(spec, v, sem, solo_efectos=fx)
+        motor = ME if spec.get("motor") == "motor_elegir" else MS
+        _, info = motor.render(spec, v, sem, solo_efectos=fx)
         nota = EX.examinar(v) if EX else {"aprueba": True, "nota": 0}
         if mejor is None or nota.get("nota", 0) > mejor[2].get("nota", 0):
             mejor = (v, fx, nota, info)

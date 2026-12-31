@@ -144,6 +144,65 @@ def canal(spec, cat=None):
     return round(r, 2)
 
 
+# ================================================================================================ familia ELEGIR (31/12)
+# "Pausá para elegir y mirá qué pasa" (motor_elegir.py). En el mercado son los virales de interacción "elegir" y los de pausar
+# donde se elige (Who stops Neymar 8,2 M, Player Choice Battery Race 3,4 M, Choose & Pause 3,3 M); en el canal, WHO STOPS HIM.
+REGLAS_PRUEBA = {
+    "penal": r"arquero|portero|penal|atajar|ataj|keeper",
+    "regate": r"gambet|regate|dribbl|defensor|esquiva",
+    "tiro": r"\bpatea|dispara|\btiros?\b|remate|qui[eé]n (hizo|meti[oó]) m[aá]s goles",
+    "carrera": r"\bcarreras?\b|\brace\b|carriles?|bater[ií]a|velocidad",
+    "sobre": r"\bsobres?\b|\bpacks?\b|caja|cofre|misteri|recompensa|premio",
+}
+SELECTOR_MERCADO = {"marco": r"marco|recuadro|resalta|señala", "ruleta": r"ruleta|rueda|gira", "cinta": r"desliza|cinta|pasan|desfilan",
+                    "luz": r"luz|foco|ilumina"}
+
+
+def potencial_elegir(spec, cat=None):
+    """0-100, como potencial(): vistas (escala log) de los virales de elegir/pausar que se parecen a esta prueba y selector."""
+    cat = cat or cargar()
+    tot = 0.0
+    for v in cat["virales"]:
+        if v.get("interaccion") not in ("elegir", "pausar"):
+            continue
+        txt = " ".join(str(v.get(k) or "") for k in ("mecanica", "nombre", "primer_segundo", "titulo"))
+        m = 0.7 * bool(re.search(REGLAS_PRUEBA[spec["prueba"]], txt, re.I)) + 0.3 * bool(
+            re.search(SELECTOR_MERCADO[spec["selector"]], txt, re.I))
+        if m < 0.3:
+            continue
+        peso = math.log10(max(10, v["vistas"])) - 5
+        peso *= 1.5 if v.get("interaccion") == "pausar" else 1.2
+        peso *= 1.2 if (v.get("subs") or 0) < 50000 else 1.0
+        tot += max(0, peso) * m * m
+    return round(100 * (1 - math.exp(-tot / 15)), 1)
+
+
+_CANAL_HOY = {}
+
+
+def _canal_hoy():
+    if not _CANAL_HOY:
+        try:
+            _CANAL_HOY.update(rendimiento_canal()["por_formato"])
+        except Exception:
+            pass
+    return _CANAL_HOY
+
+
+def canal_elegir(spec, cat=None):
+    """Lo de la familia en NUESTRO canal: WHO STOPS HIM (quienpara). Lo que no es exactamente eso se descuenta 20 % (no está probado)."""
+    cat = cat or cargar()
+    pf = (cat.get("canal") or {}).get("por_formato") or {}
+    if "quienpara" not in pf:                   # el catálogo fijo es del 26/12 (WHO STOPS HIM todavía sin 3 videos): datos de hoy
+        pf = _canal_hoy()
+    r = (pf.get("quienpara") or {}).get("ratio", 1.0)
+    if (spec["opciones"], spec["selector"], spec["prueba"]) != ("arqueros", "marco", "penal"):
+        r *= 0.8
+    if "celebridad" in (spec.get("giros") or []):
+        r *= 1.25
+    return round(r, 2)
+
+
 if __name__ == "__main__":
     virales, canal = construir()
     print(len(virales), "virales hechos con código ·", sum(v["interaccion"] == "pausar" for v in virales), "de pausar")

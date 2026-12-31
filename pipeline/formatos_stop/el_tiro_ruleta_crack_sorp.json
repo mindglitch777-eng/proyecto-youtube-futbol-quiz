@@ -1,0 +1,37 @@
+{
+ "opciones": "cracks",
+ "selector": "ruleta",
+ "prueba": "tiro",
+ "giros": [
+  "sorpresa"
+ ],
+ "motor": "motor_elegir",
+ "perillas": {
+  "t_elige": 3.6
+ },
+ "nombre": "WHO SCORES SPIN UPSET",
+ "id": "el_tiro_ruleta_crack_sorp",
+ "titulos": [
+  "Can {n} beat the keeper? 🛑 Pause and pick who scores",
+  "Only one scores 😱 Is it {n}?",
+  "{n} or the others? Pick who scores 🛑"
+ ],
+ "propuesta_por": "arquitecto_v2",
+ "estado": "propuesta",
+ "fecha": "2026-12-31",
+ "desde_propuesto": "2027-02-03",
+ "puntos": {
+  "potencial": 26.3,
+  "canal": 5.34,
+  "novedad": 100,
+  "total": 66.8,
+  "existe": false
+ },
+ "examen": {
+  "nota": 81,
+  "aprueba": true,
+  "version": 3
+ },
+ "muestra": "futbol/muestras-stop-nuevos/81_WHO_SCORES_SPIN_UPSET.mp4",
+ "nota_ceo": "Espera el sí del CEO. Al pasar: estado aprobada + entrada en config.json pruebas (3 videos, 20:00, comparar hora)."
+}

@@ -1,0 +1,35 @@
+{
+ "opciones": "defensores",
+ "selector": "marco",
+ "prueba": "regate",
+ "giros": [],
+ "motor": "motor_elegir",
+ "perillas": {
+  "t_elige": 3.6
+ },
+ "nombre": "WHO STOPS HIS SKILLS",
+ "id": "el_regate_marco_defen",
+ "titulos": [
+  "Who stops {n}'s skills? 🛑 Pause and pick",
+  "Only one defender stops {n} 😱",
+  "{n} vs 4 defenders: pick one 🛑"
+ ],
+ "propuesta_por": "arquitecto_v2",
+ "estado": "propuesta",
+ "fecha": "2026-12-31",
+ "desde_propuesto": "2027-01-19",
+ "puntos": {
+  "potencial": 19.1,
+  "canal": 5.34,
+  "novedad": 100,
+  "total": 63.6,
+  "existe": false
+ },
+ "examen": {
+  "nota": 81,
+  "aprueba": true,
+  "version": 3
+ },
+ "muestra": "futbol/muestras-stop-nuevos/81_WHO_STOPS_HIS_SKILLS.mp4",
+ "nota_ceo": "Espera el sí del CEO. Al pasar: estado aprobada + entrada en config.json pruebas (3 videos, 20:00, comparar hora)."
+}

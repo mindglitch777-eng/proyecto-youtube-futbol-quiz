@@ -1,0 +1,35 @@
+{
+ "opciones": "sobres",
+ "selector": "ruleta",
+ "prueba": "sobre",
+ "giros": [],
+ "motor": "motor_elegir",
+ "perillas": {
+  "t_elige": 3.6
+ },
+ "nombre": "PICK YOUR PACK SPIN",
+ "id": "el_sobre_ruleta_sobre",
+ "titulos": [
+  "Find the {n} walkout 🛑 Pause and pick a pack",
+  "One pack is {n} 😱 Pause and pick",
+  "Pick a pack 🛑 99% miss {n}"
+ ],
+ "propuesta_por": "arquitecto_v2",
+ "estado": "propuesta",
+ "fecha": "2026-12-31",
+ "desde_propuesto": "2027-01-25",
+ "puntos": {
+  "potencial": 95.8,
+  "canal": 5.34,
+  "novedad": 100,
+  "total": 98.1,
+  "existe": false
+ },
+ "examen": {
+  "nota": 88,
+  "aprueba": true,
+  "version": 3
+ },
+ "muestra": "futbol/muestras-stop-nuevos/88_PICK_YOUR_PACK_SPIN.mp4",
+ "nota_ceo": "Espera el sí del CEO. Al pasar: estado aprobada + entrada en config.json pruebas (3 videos, 20:00, comparar hora)."
+}

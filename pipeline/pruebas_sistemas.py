@@ -1239,6 +1239,46 @@ def arquitecto_v2_en_la_fabrica():
         shutil.rmtree(out, ignore_errors=True)
 
 
+@prueba
+def motor_elegir_reglas_y_render():
+    """31/12: la familia "pausá para elegir" (la de WHO STOPS HIM). Reglas, combinaciones y un video real que pasa el examen v3."""
+    sys.path.insert(0, str(AQUI.parent / "produccion"))
+    import motor_elegir as ME
+    sys.path.insert(0, str(AQUI / "arquitecto_v2"))
+    import examen as EX
+    tiene(ME.validar(dict(opciones="sobres", selector="marco", prueba="penal")), "penal no va con sobres")
+    tiene(ME.validar(dict(opciones="arqueros", selector="flecha", prueba="penal")), "selector desconocido")
+    tiene(ME.validar(dict(opciones="sobres", selector="marco", prueba="sobre", giros=["sorpresa"])), "walkout")
+    assert ME.es_existente(dict(opciones="arqueros", selector="marco", prueba="penal")), "WHO STOPS HIM ya existe"
+    assert len(ME.todas_las_combinaciones()) >= 60
+    g1 = ME.guion(dict(opciones="defensores", selector="ruleta", prueba="regate", giros=[]), 11)
+    g2 = ME.guion(dict(opciones="defensores", selector="ruleta", prueba="regate", giros=[]), 12)
+    assert g1["firma"] != g2["firma"], "dos semillas, dos videos distintos"
+    igual(g1["orden"][-1], g1["ganador"], "el que gana se revela al final:")
+    g3 = ME.guion(dict(opciones="cracks", selector="cinta", prueba="carrera", giros=[], _protagonista="lamine_yamal"), 3)
+    assert "lamine_yamal" in [c["clave"] for c in g3["cartas"]], "en la carrera corre el protagonista del título"
+    mp4, info = ME.render(dict(opciones="defensores", selector="marco", prueba="regate", giros=["celebridad"]), TMP / "elegir.mp4", 5,
+                          solo_efectos=TMP / "elegir_fx.mp4")
+    assert mp4.exists() and (TMP / "elegir_fx.mp4").exists() and info["ganador"], info
+    r = EX.examinar(mp4)
+    assert r["criterios"]["C"] and r["criterios"]["R"] and r["criterios"]["G"] and r["criterios"]["D"], r
+
+
+@prueba
+def examen_v3_no_reprueba_who_stops_him():
+    """31/12: el examen v2 reprobaba a WHO STOPS HIM (el mejor formato del canal, 7,2x y 4,8x su hora) por "no moverse todo el
+    tiempo". El v3 mide ritmo (nunca quieto más de 1,3 s) y gancho del primer segundo, y lo aprueba."""
+    sys.path.insert(0, str(AQUI.parent / "produccion"))
+    sys.path.insert(0, str(AQUI / "arquitecto_v2"))
+    import examen as EX
+    import render_quienpara as RQP
+    g = RQP.guion_nuevo(7, usados=set())
+    mp4 = RQP.render(g, TMP / "quienpara.mp4")
+    v2, v3 = EX.examinar_v2(mp4, excluir_formato="quienpara"), EX.examinar(mp4, excluir_formato="quienpara")
+    assert not v2["criterios"]["M"], "el v2 lo reprobaba por movimiento"
+    assert v3["criterios"]["R"] and v3["criterios"]["G"] and v3["criterios"]["L"], v3
+
+
 def main():
     filtro = sys.argv[1] if len(sys.argv) > 1 else ""
     fallas = 0

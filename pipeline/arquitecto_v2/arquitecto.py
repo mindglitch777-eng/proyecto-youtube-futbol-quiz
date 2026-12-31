@@ -34,6 +34,7 @@ sys.path.insert(0, str(AQUI))
 sys.path.insert(0, str(RAIZ / "produccion"))
 import catalogo as CAT  # noqa: E402
 import examen as EX  # noqa: E402
+import motor_elegir as ME  # noqa: E402
 import motor_stop as MS  # noqa: E402
 
 SPECS = RAIZ / "pipeline" / "formatos_stop"
@@ -78,8 +79,27 @@ def guardar_estado(e):
     ESTADO.write_text(json.dumps(e, ensure_ascii=False, indent=1) + "\n")
 
 
+NOMBRE_ELEGIR = {"penal": "WHO STOPS HIM", "regate": "WHO STOPS HIS SKILLS", "tiro": "WHO SCORES", "carrera": "WHO WINS THE RACE",
+                 "sobre": "PICK YOUR PACK"}
+SELECTOR_EN_PANTALLA = {"marco": "", "ruleta": "SPIN", "cinta": "LINE", "luz": "LIGHT"}
+
+
+def es_elegir(spec):
+    return spec.get("motor") == "motor_elegir" or "prueba" in spec
+
+
 def firma(spec):
+    if es_elegir(spec):
+        return "|".join(["elegir", spec["opciones"], spec["selector"], spec["prueba"]] + sorted(spec.get("giros") or []))
     return "|".join([spec["pieza"], spec["objetivo"], spec["movimiento"]] + sorted(spec.get("giros") or []))
+
+
+def existe(spec):
+    return ME.es_existente(spec) if es_elegir(spec) else MS.es_existente(spec)
+
+
+def render(spec, mp4, semilla):
+    return (ME if es_elegir(spec) else MS).render(spec, mp4, semilla)
 
 
 # ================================================================================================ ideas
@@ -94,18 +114,21 @@ def todas_las_combinaciones():
                              perillas=dict(dur=9.5 if "rondas" in giros else 7.0, vueltas=2, n_piezas=6, t_encaje=0.5))
                     if not MS.validar(s):
                         out.append(s)
+    for s in ME.todas_las_combinaciones():              # 31/12: la familia "pausá para elegir" (la de WHO STOPS HIM)
+        out.append(dict(s, motor="motor_elegir", perillas=dict(t_elige=3.6)))
     return out
 
 
 def puntuar(spec, cat=None, ya=None):
     cat = cat or CAT.cargar()
-    pot = CAT.potencial(spec, cat)
-    can = CAT.canal(spec, cat)
-    existe = MS.es_existente(spec)
+    el = es_elegir(spec)
+    pot = CAT.potencial_elegir(spec, cat) if el else CAT.potencial(spec, cat)
+    can = CAT.canal_elegir(spec, cat) if el else CAT.canal(spec, cat)
+    existe = bool(ME.es_existente(spec)) if el else MS.es_existente(spec)
     ya = ya or set()
     nov = 0 if existe else (40 if firma(spec) in ya else 100)
     # movimientos que el canal nunca usó suman un poco (novedad real para la audiencia)
-    if spec["movimiento"] in ("rebote", "pendulo", "giro", "tamano", "caida", "orbita"):
+    if not el and spec["movimiento"] in ("rebote", "pendulo", "giro", "tamano", "caida", "orbita"):
         nov = min(100, nov + 10) if nov else 0
     total = 0.45 * pot + 0.35 * min(100, can / 3 * 100) + 0.20 * nov
     if existe:
@@ -123,6 +146,20 @@ def ranking(cat=None, ya=None):
 def completar(spec):
     """De combinación a spec del formato: id, nombre, títulos y perillas razonables."""
     s = json.loads(json.dumps(spec))
+    if es_elegir(s):
+        nom = NOMBRE_ELEGIR[s["prueba"]]
+        if SELECTOR_EN_PANTALLA[s["selector"]]:
+            nom += " " + SELECTOR_EN_PANTALLA[s["selector"]]
+        if s["opciones"] == "celebridades":
+            nom += " CELEBS"
+        nom += {"celebridad": " + CELEB", "sorpresa": " UPSET"}.get((s.get("giros") or [""])[0], "")
+        s.setdefault("nombre", nom)
+        s.setdefault("id", re.sub(r"[^a-z0-9_]", "", ("el_" + "_".join([s["prueba"], s["selector"], s["opciones"][:5]] +
+                                                                       [g[:4] for g in s.get("giros", [])])).lower())[:30])
+        s.setdefault("titulos", ME.TITULOS[s["prueba"]])
+        s.setdefault("perillas", {}).setdefault("t_elige", 3.6)
+        s.update(motor="motor_elegir", propuesta_por="arquitecto_v2")
+        return s
     nom = NOMBRE_EN_PANTALLA.get((s["objetivo"], s["movimiento"]), f"{s['objetivo']} {s['movimiento']}".upper())
     if "celebridad" in s.get("giros", []):
         nom += " + CELEB"
@@ -201,6 +238,22 @@ def corregir(spec, ex, intento, rng):
     p = s["perillas"]
     c = ex.get("criterios", {})
     cambios = []
+    if es_elegir(s):
+        if not c.get("R", True) or not c.get("N", True):
+            otros = [x for x in ("ruleta", "cinta", "luz", "marco") if x != s["selector"]
+                     and not ME.validar(dict(s, selector=x)) and not ME.es_existente(dict(s, selector=x))]
+            if otros:
+                s["selector"] = rng.choice(otros)
+                cambios.append(f"otra forma de elegir ({s['selector']})")
+                s.pop("id", None); s.pop("nombre", None)
+                s = completar(s)
+        if not c.get("D", True):
+            p["t_elige"] = 3.0
+            cambios.append("elige más rápido (3 s)")
+        if not c.get("G", True):
+            p["t_elige"] = max(2.8, float(p.get("t_elige", 3.6)) - 0.4)
+            cambios.append("arranque más rápido")
+        return s, cambios
     if not c.get("M", True):
         if "saltos" in s.get("giros", []):
             s["giros"].remove("saltos"); cambios.append("sin saltos (se mueve todo el tiempo)")
@@ -232,12 +285,12 @@ def construir_y_examinar(spec, semilla=1, carpeta=MUESTRAS, rng=None):
         mp4 = carpeta / f"{s['id']}_{semilla}_{k + 1}.mp4"
         t = time.time()
         try:
-            _, info = MS.render(s, mp4, semilla + k)
+            _, info = render(s, mp4, semilla + k)
             ex = EX.examinar(mp4)
         except Exception as e:
             info, ex = {}, dict(aprueba=False, nota=0, criterios=dict(C=False), motivo=f"no se construyó: {str(e)[:160]}")
         v = dict(intento=k + 1, nota=ex.get("nota"), aprueba=ex.get("aprueba"), criterios=ex.get("criterios"), motivo=ex.get("motivo"),
-                 muestra=str(mp4.relative_to(RAIZ)) if mp4.exists() else None, segundos=round(time.time() - t, 1),
+                 muestra=(str(mp4.relative_to(RAIZ)) if mp4.is_relative_to(RAIZ) else str(mp4)) if mp4.exists() else None, segundos=round(time.time() - t, 1),
                  protagonista=info.get("protagonista"))
         vueltas.append(v)
         if mejor is None or (ex.get("nota") or 0) > (mejor[1].get("nota") or 0):
@@ -263,7 +316,7 @@ def correr(n=2, llamar=None, semilla=None):
     vistos, hechos, regs = set(), [], []
     for s in cand:
         f = firma(s)
-        if f in vistos or f in ya or MS.es_existente(s):
+        if f in vistos or f in ya or existe(s):
             continue
         vistos.add(f)
         r = construir_y_examinar(s, semilla=rng.randrange(1, 10 ** 6), rng=rng)
@@ -321,7 +374,7 @@ def idea_para(ref, cat, ya):
     """La mejor combinación inspirada en ese viral: comparte lo más posible con él, pero tiene que ser nueva para el canal."""
     mejores = []
     for p, s in ranking(cat, ya):
-        if p["existe"] or firma(s) in ya:
+        if p["existe"] or firma(s) in ya or es_elegir(s):
             continue
         cerca = (s["movimiento"] == ref["movimiento"]) * 2 + (s["objetivo"] == ref["objetivo"]) * 2 + (s["pieza"] == ref["pieza"])
         mejores.append((cerca, p["total"], s))
@@ -347,7 +400,34 @@ def banco(salida=None):
         print(json.dumps(res[-1], ensure_ascii=False))
     resumen = dict(casos=len(res), aprueban=sum(bool(x.get("aprueba")) for x in res),
                    nota_media=round(sum(x.get("nota") or 0 for x in res) / max(1, len(res)), 1),
-                   **{k: sum(bool((x.get("criterios") or {}).get(k)) for x in res) for k in "CNMGDL"})
+                   **{k: sum(bool((x.get("criterios") or {}).get(k)) for x in res) for k in "CNMRGDL"})
+    out = dict(fecha=date.today().isoformat(), resumen=resumen, casos=res)
+    if salida:
+        Path(salida).write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
+    return out
+
+
+def banco_elegir(salida=None, n=12):
+    """31/12: examen fijo de la familia ELEGIR. Una idea por cada par (prueba, selector), las de más puntaje, sin repetir la que ya
+    existe (WHO STOPS HIM). Mismo examen v3 que el resto."""
+    cat = CAT.cargar()
+    vistos, casos = set(), []
+    for p, s in ranking(cat):
+        if not es_elegir(s) or p["existe"] or (s["prueba"], s["selector"]) in vistos:
+            continue
+        vistos.add((s["prueba"], s["selector"]))
+        casos.append(s)
+    casos = casos[:n]
+    res = []
+    for i, s in enumerate(casos):
+        r = construir_y_examinar(s, semilla=300 + i, carpeta=MUESTRAS / "banco_elegir")
+        res.append(dict(caso=i + 1, idea=r["spec"]["nombre"], firma=firma(r["spec"]), aprueba=r["aprueba"], nota=r["examen"].get("nota"),
+                        criterios=r["examen"].get("criterios"), intentos=len(r["vueltas"]), muestra=r["vueltas"][-1]["muestra"],
+                        motivo=r["examen"].get("motivo")))
+        print(json.dumps(res[-1], ensure_ascii=False))
+    resumen = dict(casos=len(res), aprueban=sum(bool(x.get("aprueba")) for x in res),
+                   nota_media=round(sum(x.get("nota") or 0 for x in res) / max(1, len(res)), 1),
+                   **{k: sum(bool((x.get("criterios") or {}).get(k)) for x in res) for k in "CNRGDL"})
     out = dict(fecha=date.today().isoformat(), resumen=resumen, casos=res)
     if salida:
         Path(salida).write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
@@ -359,6 +439,8 @@ if __name__ == "__main__":
     if cmd == "ideas":
         for p, s in ranking()[:25]:
             print(p["total"], firma(s), p)
+    elif cmd == "banco_elegir":
+        print(json.dumps(banco_elegir(sys.argv[2] if len(sys.argv) > 2 else None)["resumen"], ensure_ascii=False))
     elif cmd == "banco":
         print(json.dumps(banco(sys.argv[2] if len(sys.argv) > 2 else None)["resumen"], ensure_ascii=False))
     else:

@@ -1,0 +1,37 @@
+{
+ "opciones": "defensores",
+ "selector": "ruleta",
+ "prueba": "regate",
+ "giros": [
+  "celebridad"
+ ],
+ "motor": "motor_elegir",
+ "perillas": {
+  "t_elige": 3.6
+ },
+ "nombre": "WHO STOPS HIS SKILLS SPIN + CELEB",
+ "id": "el_regate_ruleta_defen_cele",
+ "titulos": [
+  "Who stops {n}'s skills? 🛑 Pause and pick",
+  "Only one defender stops {n} 😱",
+  "{n} vs 4 defenders: pick one 🛑"
+ ],
+ "propuesta_por": "arquitecto_v2",
+ "estado": "propuesta",
+ "fecha": "2026-12-31",
+ "desde_propuesto": "2027-01-28",
+ "puntos": {
+  "potencial": 21.9,
+  "canal": 6.67,
+  "novedad": 100,
+  "total": 64.9,
+  "existe": false
+ },
+ "examen": {
+  "nota": 87,
+  "aprueba": true,
+  "version": 3
+ },
+ "muestra": "futbol/muestras-stop-nuevos/87_WHO_STOPS_HIS_SKILLS_SPIN_CELEB.mp4",
+ "nota_ceo": "Espera el sí del CEO. Al pasar: estado aprobada + entrada en config.json pruebas (3 videos, 20:00, comparar hora)."
+}

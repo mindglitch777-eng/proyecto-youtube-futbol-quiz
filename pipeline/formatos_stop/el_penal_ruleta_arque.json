@@ -1,0 +1,35 @@
+{
+ "opciones": "arqueros",
+ "selector": "ruleta",
+ "prueba": "penal",
+ "giros": [],
+ "motor": "motor_elegir",
+ "perillas": {
+  "t_elige": 3.6
+ },
+ "nombre": "WHO STOPS HIM SPIN",
+ "id": "el_penal_ruleta_arque",
+ "titulos": [
+  "Who stops {n}? 🧤 Pause and pick your keeper",
+  "Only one keeper stops {n} 😱 Who is it?",
+  "Pick the keeper who stops {n} 🛑🧤"
+ ],
+ "propuesta_por": "arquitecto_v2",
+ "estado": "propuesta",
+ "fecha": "2026-12-31",
+ "desde_propuesto": "2027-01-22",
+ "puntos": {
+  "potencial": 22.2,
+  "canal": 5.34,
+  "novedad": 100,
+  "total": 65.0,
+  "existe": false
+ },
+ "examen": {
+  "nota": 82,
+  "aprueba": true,
+  "version": 3
+ },
+ "muestra": "futbol/muestras-stop-nuevos/82_WHO_STOPS_HIM_SPIN.mp4",
+ "nota_ceo": "Espera el sí del CEO. Al pasar: estado aprobada + entrada en config.json pruebas (3 videos, 20:00, comparar hora)."
+}

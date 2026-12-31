@@ -17,6 +17,20 @@ Criterios (todos con número):
                            no sabe adónde mirar: pasó con la "lluvia" de torsos el 26/12, que aprobaba los otros 5 criterios)
 Aprueba si cumple los seis. La nota (0-100) suma los criterios y premia más movimiento y más novedad.
 
+VERSIÓN 3 (31/12), la que usa examinar(): el examen de arriba (v2, queda como examinar_v2) se calibró cuando WHO STOPS HIM todavía no
+tenía vistas y lo puso entre "lo que no rindió". Con datos reales del 26 al 28/12 es el MEJOR formato del canal (18,6 K y 12,5 K a
+las 48 h en el lugar de las 20:00, mediana de esa hora 2,6 K: 7,2x y 4,8x) y el v2 le ponía 41 y 33 (reprobado por M: "se mueve
+10 % del tiempo"). Medido sobre 54 videos publicados del 20 al 28/12: el movimiento continuo no predice las vistas; lo que separa a
+los que fracasaron (GLOW UP, ESCAPE, FOTO PERFECTA) es que en el primer segundo no pasa nada grande y que se quedan quietos.
+Criterios v3 (todos con número):
+  C  se construyó
+  N  nuevo de verdad          igual que v2 (distancia >= 0,55)
+  R  ritmo                    nunca queda quieto más de 1,3 s seguidos y algo cambia en >= 55 % de los cuadros
+                              (cubre el "salta el marco" de WHO STOPS HIM y el movimiento continuo de CINTA / HEAD FIT)
+  G  gancho del 1er segundo   en algún cuadro del primer segundo cambia >= 10 % de la pantalla (algo grande entra o se mueve)
+  D  duración                 entre 5,5 y 12 s
+  L  limpio                   igual que v2 (la zona que se mueve <= 35 %)
+
     python3 pipeline/arquitecto_v2/examen.py huellas video1.mp4 ...   # guarda las huellas de los formatos publicados
     python3 pipeline/arquitecto_v2/examen.py video1.mp4 ...           # examina
 """
@@ -31,6 +45,7 @@ AQUI = Path(__file__).resolve().parent
 HUELLAS = AQUI / "huellas_publicados.json"
 W, H, FPS = 270, 480, 10
 DIST_NUEVO, FRAC_MOV, AREA_MOV, AREA_1S, DUR, AREA_MAX = 0.55, 0.90, 0.10, 0.10, (5.5, 12.0), 0.35
+QUIETO_MAX, PULSO_MIN, PICO_1S, UMBRAL_CAMBIO = 1.3, 0.55, 0.10, 0.002     # v3
 
 
 def cuadros(p):
@@ -54,8 +69,14 @@ def medir(p):
     mapa = mask.mean(0).reshape(16, H // 16, 9, W // 9).mean((1, 3)).ravel()
     color = f32.mean(0)[:, :268].reshape(8, H // 8, 4, 67, 3).mean((1, 3)).ravel() / 255
     huella = np.concatenate([mapa / (np.linalg.norm(mapa) + 1e-6), color * 0.15])
+    cambia = area > UMBRAL_CAMBIO
+    quieto = mx = 0
+    for c in cambia:
+        quieto = 0 if c else quieto + 1
+        mx = max(mx, quieto)
     return dict(dur=round(n / FPS, 2), frac_mov=round(float((mov > 2.5).mean()), 3), area_mov=round(float(area.mean()), 3),
-                area_1s=round(float(area[:FPS].mean()), 3), huella=[round(float(x), 4) for x in huella])
+                area_1s=round(float(area[:FPS].mean()), 3), pico_1s=round(float(area[:FPS].max()), 3),
+                quieto=round(mx / FPS, 2), pulso=round(float(cambia.mean()), 3), huella=[round(float(x), 4) for x in huella])
 
 
 def cargar_huellas():
@@ -72,6 +93,31 @@ def distancia(h, huellas=None):
 
 
 def examinar(p, huellas=None, excluir_formato=None):
+    """Examen v3 (31/12). Ver el encabezado."""
+    if not p or not Path(p).exists():
+        return dict(aprueba=False, nota=0, criterios=dict(C=False), motivo="no se construyó", version=3)
+    m = medir(p)
+    if not m:
+        return dict(aprueba=False, nota=0, criterios=dict(C=False), motivo="video vacío", version=3)
+    hs = cargar_huellas() if huellas is None else huellas
+    if excluir_formato:
+        hs = {k: v for k, v in hs.items() if v["formato"] != excluir_formato}
+    dist, cerca = distancia(m["huella"], hs)
+    cr = dict(C=True, N=dist >= DIST_NUEVO, R=m["quieto"] <= QUIETO_MAX and m["pulso"] >= PULSO_MIN, G=m["pico_1s"] >= PICO_1S,
+              D=DUR[0] <= m["dur"] <= DUR[1], L=m["area_mov"] <= AREA_MAX)
+    nota = (10 * cr["C"] + 25 * min(1, dist / 0.8) + 20 * min(1, m["pulso"] / 0.9) + 20 * min(1, m["pico_1s"] / 0.2)
+            + 10 * max(0.0, 1 - m["quieto"] / 1.5) + 15 * cr["D"]) - (30 if not cr["L"] else 0)
+    nota = max(0, nota)
+    faltas = [dict(N=f"se parece a {cerca} ({dist})", R=f"queda quieto {m['quieto']} s, cambia en {m['pulso']:.0%} de los cuadros",
+                   G=f"en el primer segundo cambia como mucho {m['pico_1s']:.0%} de la pantalla", D=f"dura {m['dur']} s",
+                   L=f"demasiado amontonado (se mueve {m['area_mov']:.0%} de la pantalla)").get(k) for k, ok in cr.items() if not ok]
+    return dict(aprueba=all(cr.values()), nota=round(nota), criterios=cr, distancia=dist, parecido_a=cerca, version=3,
+                **{k: m[k] for k in ("dur", "frac_mov", "area_mov", "area_1s", "pico_1s", "quieto", "pulso")},
+                motivo="; ".join(x for x in faltas if x))
+
+
+def examinar_v2(p, huellas=None, excluir_formato=None):
+    """Examen v2 (26/12), queda para comparar. Reprobaba a WHO STOPS HIM, el mejor formato del canal."""
     if not p or not Path(p).exists():
         return dict(aprueba=False, nota=0, criterios=dict(C=False), motivo="no se construyó")
     m = medir(p)
