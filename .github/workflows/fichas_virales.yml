@@ -1,0 +1,23 @@
+name: Fichas de virales (solo lectura, rama stop-elegir)
+# 31/12: Gemini mira los virales STOP que vamos a copiar fiel y deja una ficha cuadro por cuadro como artefacto. No publica nada.
+on:
+  push:
+    branches: [stop-elegir]
+    paths: [pipeline/fichas_virales_ids.txt, pipeline/fichas_virales.py, .github/workflows/fichas_virales.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fichas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests
+      - run: python3 pipeline/fichas_virales.py
+      - uses: actions/upload-artifact@v4
+        with: {name: fichas_virales, path: pipeline/datos/fichas_virales.json}
