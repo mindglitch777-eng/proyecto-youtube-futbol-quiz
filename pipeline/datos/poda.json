@@ -199,10 +199,21 @@
    "formato": "celebridad",
    "cambio": "recupera su lugar fijo",
    "motivo": "último: 6,726 vs canal 5,906"
+  },
+  {
+   "fecha": "2026-12-31",
+   "formato": "celebridad",
+   "cambio": "pierde su lugar fijo",
+   "motivo": "mediana de sus últimos 4: 2,344 vs canal 5,637"
   }
  ],
- "mediana_canal": 5906,
- "fijos_caidos": {},
+ "mediana_canal": 5637,
+ "fijos_caidos": {
+  "celebridad": {
+   "fecha": "2026-12-31",
+   "rinde": "mediana de sus últimos 4: 2,344 vs canal 5,637"
+  }
+ },
  "pruebas_superadas": {
   "vasos": "prueba de 3 contra su hora: 1,755, 1,952, 7,058 = 1.48x",
   "glowup": "prueba de 3 contra su hora: 3,358, 1,472, 1,712 = 1.37x",
