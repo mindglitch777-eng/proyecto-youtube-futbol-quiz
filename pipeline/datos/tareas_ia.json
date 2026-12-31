@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-31 12:20",
+ "fecha": "2026-12-31 14:34",
  "tareas": [
   {
    "id": "ceo_mecanicas_3011",
@@ -55,6 +55,20 @@
    "prioridad": 2,
    "tipo": "GERENTE",
    "que": "Construir nuestra versión del formato ganador detectado en la investigación: 'Pull Chain Mystery Challenge' adaptado con superestrellas de fútbol y pausa exacta."
+  },
+  {
+   "id": "arquitecto_b-Kf1yP816s",
+   "prioridad": 2,
+   "tipo": "ARQUITECTO",
+   "que": "Mecánica nueva vista por el arquitecto en un viral de 21,393,361 vistas (familia otros): makeover_transformation. Cómo es: 00:00 Soap animation scrubs off a mud overlay layer from player cutout. 00:02 Shower water drops rinse off foam. 00:04 Dumbbell icons bounce while torso expands with muscle outline. 00:06 Scissors animate trimming hairline. 00:08 Gold chain drops onto neck layer. 00:10 Sunglasses slide onto face. 00:12 Stylish hair overlay drops to complete full glowup look. · Qué construir: A step-by-step visual makeover renderer that applies timed sequence overlays (dirty/wash textures, muscle scale animations, floating item drops) over player cutouts synced to dynamic sound effects and rhythmic beat drops. · Por qué pega: High-satisfaction ASMR transformation visual progression combined with ultra-popular superstars (Yamal vs Ronaldo) drives extreme retention, replayability, and visual dynamic score.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
+   "referencia": "https://www.youtube.com/watch?v=b-Kf1yP816s"
+  },
+  {
+   "id": "arquitecto_ENek3x-osyE",
+   "prioridad": 2,
+   "tipo": "ARQUITECTO",
+   "que": "Mecánica nueva vista por el arquitecto en un viral de 4,676,129 vistas (familia skills): goal_line_dilemma. Cómo es: 0.0s - 2.5s: Ronaldo strikes a shot, and the ball slowly rolls across the green pitch towards an empty goal line for his historic 1,000th goal while Ronaldo cutout celebrates in the background. 2.5s - 5.0s: An approaching player cutout (IShowSpeed / Nani / Messi) slides at high speed across the screen toward the ball with dilemma banners flashing: 'TOUCH (OFFSIDE!) ❌ vs LEAVE IT (GOAL!) 🐐'. 5.0s - 7.0s: Fast humorous visual gag showing referee whistle blowing and a dotted offside laser beam cutting across the screen. 7.0s - 8.5s: The ball slows down right on the white chalk line creating high- · Qué construir: Renderer in render_mecanica.py that draws a 2.5D green football pitch with animated goal frame and chalk line; programmatic ball physics that decelerates on the goal line; keyframed sliding cutout movement for the approaching challenger (IShowSpeed, Messi, Nani) and Ronaldo celebrator; dynamic vector overlays for offside line, red warning flash, and interactive choice UI; procedural whistle and kick sound effects. · Por qué pega: Capitalizes on the viral narrative of Cristiano Ronaldo's race to 1,000 goals and the legendary Nani 2010 disallowed goal meme. The interactive tap-or-leave dilemma triggers intense fan debate in the comments, while the cliffhanger finish on the line maximizes rewatch loop rate.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
+   "referencia": "https://www.youtube.com/watch?v=ENek3x-osyE"
   },
   {
    "id": "recambio-2026-12-31",
@@ -118,20 +132,6 @@
    "tipo": "ARQUITECTO",
    "que": "Mecánica nueva vista por el arquitecto en un viral de 8,077,146 vistas (familia meme): sillas_neumaticas_meme. Cómo es: 00:00-00:02: Haaland salta y desinfla/revienta su silla cilíndrica al caer. 00:03-00:04: Haaland reacciona con enojo al quedar abajo. 00:05-00:10: De la rabia, desinfla los cilindros de Yamal y Mbappé para empujarlos hacia abajo. 00:11-00:15: Haaland infla su propia silla neumática para volver a la cima y celebrar victorioso. · Qué construir: Un renderizador de animación 2D/3D basado en físicas y estados de personajes que gestione: 1) Avatares articulados de futbolistas (Haaland, Mbappé, Yamal) con cambio de expresiones faciales (neutral, enojado, victorioso). 2) Mecánica de cilindros/sillas neumáticas que se desinflan/inflan con rebote visual. 3) Interacciones de empuje entre personajes y ajuste dinámico de cámara vertical. · Por qué pega: El formato utiliza narrativa cómica visual directa y rivalidad de superestrellas sin necesidad de texto. Presenta un gancho fuerte en los primeros 2 segundos con movimiento físico exagerado, tensión por venganza y una resolución satisfactoria que fomenta alta retención y compartibilidad.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
    "referencia": "https://www.youtube.com/watch?v=w9Ugt5lDxHs"
-  },
-  {
-   "id": "arquitecto_b-Kf1yP816s",
-   "prioridad": 2,
-   "tipo": "ARQUITECTO",
-   "que": "Mecánica nueva vista por el arquitecto en un viral de 21,393,361 vistas (familia otros): makeover_transformation. Cómo es: 00:00 Soap animation scrubs off a mud overlay layer from player cutout. 00:02 Shower water drops rinse off foam. 00:04 Dumbbell icons bounce while torso expands with muscle outline. 00:06 Scissors animate trimming hairline. 00:08 Gold chain drops onto neck layer. 00:10 Sunglasses slide onto face. 00:12 Stylish hair overlay drops to complete full glowup look. · Qué construir: A step-by-step visual makeover renderer that applies timed sequence overlays (dirty/wash textures, muscle scale animations, floating item drops) over player cutouts synced to dynamic sound effects and rhythmic beat drops. · Por qué pega: High-satisfaction ASMR transformation visual progression combined with ultra-popular superstars (Yamal vs Ronaldo) drives extreme retention, replayability, and visual dynamic score.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
-   "referencia": "https://www.youtube.com/watch?v=b-Kf1yP816s"
-  },
-  {
-   "id": "arquitecto_ENek3x-osyE",
-   "prioridad": 2,
-   "tipo": "ARQUITECTO",
-   "que": "Mecánica nueva vista por el arquitecto en un viral de 4,676,129 vistas (familia skills): goal_line_dilemma. Cómo es: 0.0s - 2.5s: Ronaldo strikes a shot, and the ball slowly rolls across the green pitch towards an empty goal line for his historic 1,000th goal while Ronaldo cutout celebrates in the background. 2.5s - 5.0s: An approaching player cutout (IShowSpeed / Nani / Messi) slides at high speed across the screen toward the ball with dilemma banners flashing: 'TOUCH (OFFSIDE!) ❌ vs LEAVE IT (GOAL!) 🐐'. 5.0s - 7.0s: Fast humorous visual gag showing referee whistle blowing and a dotted offside laser beam cutting across the screen. 7.0s - 8.5s: The ball slows down right on the white chalk line creating high- · Qué construir: Renderer in render_mecanica.py that draws a 2.5D green football pitch with animated goal frame and chalk line; programmatic ball physics that decelerates on the goal line; keyframed sliding cutout movement for the approaching challenger (IShowSpeed, Messi, Nani) and Ronaldo celebrator; dynamic vector overlays for offside line, red warning flash, and interactive choice UI; procedural whistle and kick sound effects. · Por qué pega: Capitalizes on the viral narrative of Cristiano Ronaldo's race to 1,000 goals and the legendary Nani 2010 disallowed goal meme. The interactive tap-or-leave dilemma triggers intense fan debate in the comments, while the cliffhanger finish on the line maximizes rewatch loop rate.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
-   "referencia": "https://www.youtube.com/watch?v=ENek3x-osyE"
   }
  ]
 }
