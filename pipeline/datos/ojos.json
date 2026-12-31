@@ -749,6 +749,50 @@
     }
    ],
    "regla": "Priorizar retos visuales directos y de ritmo rápido frente a animaciones de seguimiento lento."
+  },
+  {
+   "fecha": "2026-12-31",
+   "mejores": [
+    [
+     "s1228_01_lun28_1400_cinta",
+     19556
+    ],
+    [
+     "s1227_03_dom27_1830_split",
+     30726
+    ]
+   ],
+   "peores": [
+    [
+     "s1230_06_mie30_2330_vasos",
+     6
+    ],
+    [
+     "s1229_06_mar29_2330_vasos",
+     1089
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Mecánica y tipo de juego visual",
+     "en_los_buenos": "Puzzles de encajar y combinar mitades de rostros y partes del cuerpo en movimiento",
+     "en_los_malos": "Juego tradicional de trile / adivinar en qué copa está escondido el jugador",
+     "perilla": "ninguna"
+    },
+    {
+     "que": "Textos y rótulos en pantalla",
+     "en_los_buenos": "Sin ningún texto en pantalla, centrando la atención directamente en la imagen",
+     "en_los_malos": "Llevan encabezados grandes con preguntas ('WHERE'S RONALDO?') y retos de texto",
+     "perilla": "titulo"
+    },
+    {
+     "que": "Dinámica y ritmo visual",
+     "en_los_buenos": "Transiciones y cambios de imagen muy rápidos y dinámicos que incitan a pausar",
+     "en_los_malos": "Animaciones repetitivas de copas desplazándose a velocidad constante",
+     "perilla": "rapidez"
+    }
+   ],
+   "regla": "Priorizar el formato de puzzle visual rápido para combinar rostros o cuerpos por encima del juego de adivinar copas."
   }
  ]
 }

@@ -7,7 +7,9 @@
   "torso|piernas|caida|celebridad",
   "torso|piernas|caida|celebridad",
   "torso|piernas|caida",
-  "torso|piernas|caida"
+  "torso|piernas|caida",
+  "torso|piernas|caida|celebridad|saltos",
+  "torso|piernas|caida|celebridad"
  ],
  "historial": [
   {
@@ -145,7 +147,61 @@
      "protagonista": "lamine_yamal"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-31",
+   "firma": "torso|piernas|caida|celebridad",
+   "nombre": "BODY DROP + CELEB",
+   "origen": "gemini",
+   "puntos": {
+    "potencial": 76.8,
+    "canal": 3.8,
+    "novedad": 50,
+    "total": 79.6,
+    "existe": null
+   },
+   "aprueba": true,
+   "nota": 85,
+   "vueltas": [
+    {
+     "intento": 1,
+     "nota": 74,
+     "aprueba": false,
+     "criterios": {
+      "C": true,
+      "N": true,
+      "M": false,
+      "G": true,
+      "D": true,
+      "L": true
+     },
+     "motivo": "se mueve 84% del tiempo, zona 12%",
+     "muestra": "produccion/salida/arquitecto_v2/st_caida_pierna_tor_cele_sal_838232_1.mp4",
+     "segundos": 65.6,
+     "protagonista": "cristiano_ronaldo",
+     "arreglo": [
+      "sin saltos (se mueve todo el tiempo)"
+     ]
+    },
+    {
+     "intento": 2,
+     "nota": 85,
+     "aprueba": true,
+     "criterios": {
+      "C": true,
+      "N": true,
+      "M": true,
+      "G": true,
+      "D": true,
+      "L": true
+     },
+     "motivo": "",
+     "muestra": "produccion/salida/arquitecto_v2/st_caida_pierna_tor_cele_sal_838232_2.mp4",
+     "segundos": 67.5,
+     "protagonista": "cristiano_ronaldo"
+    }
+   ]
   }
  ],
- "ultima_corrida": "2026-12-30"
+ "ultima_corrida": "2026-12-31"
 }
