@@ -1,0 +1,58 @@
+{
+ "pieza": "torso",
+ "objetivo": "piernas",
+ "movimiento": "caida",
+ "giros": [
+  "celebridad"
+ ],
+ "perillas": {
+  "dur": 7.5,
+  "vueltas": 3,
+  "n_piezas": 6,
+  "t_encaje": 0.35
+ },
+ "gancho": {
+  "texto": "Drop {n} at the right body!",
+  "insignia": "99% FAIL"
+ },
+ "titulos": [
+  "Can You Drop {n} Correctly? ⚡",
+  "Only 1% Drop {n} Right! 😱",
+  "Stop {n} Before Speed Hits! 😂"
+ ],
+ "origen": "gemini",
+ "por_que_pega": "Combines our highest scored combo (89.6 pts) with viral 4.16x celebrity decoy hooks in a high-speed drop mechanic that forces repeated pause attempts.",
+ "nombre": "BODY DROP + CELEB",
+ "id": "st_caida_pierna_tor_cele_sal",
+ "motor": "motor_stop",
+ "propuesta_por": "arquitecto_v2",
+ "estado": "propuesta",
+ "examen": {
+  "aprueba": true,
+  "nota": 85,
+  "criterios": {
+   "C": true,
+   "N": true,
+   "M": true,
+   "G": true,
+   "D": true,
+   "L": true
+  },
+  "distancia": 0.74,
+  "parecido_a": "slot",
+  "dur": 7.5,
+  "frac_mov": 1.0,
+  "area_mov": 0.147,
+  "area_1s": 0.149,
+  "motivo": ""
+ },
+ "puntos": {
+  "potencial": 76.8,
+  "canal": 3.8,
+  "novedad": 50,
+  "total": 79.6,
+  "existe": null
+ },
+ "muestra": "produccion/salida/arquitecto_v2/st_caida_pierna_tor_cele_sal_838232_2.mp4",
+ "fecha": "2026-12-31"
+}
