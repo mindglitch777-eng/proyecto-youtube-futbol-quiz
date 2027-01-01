@@ -9,7 +9,9 @@
   "torso|piernas|caida",
   "torso|piernas|caida",
   "torso|piernas|caida|celebridad|saltos",
-  "torso|piernas|caida|celebridad"
+  "torso|piernas|caida|celebridad",
+  "cara|hueco_cara|cinta|celebridad|rondas",
+  "cara|hueco_cara|cinta|celebridad|rondas"
  ],
  "historial": [
   {
@@ -201,7 +203,41 @@
      "protagonista": "cristiano_ronaldo"
     }
    ]
+  },
+  {
+   "fecha": "2027-01-01",
+   "firma": "cara|hueco_cara|cinta|celebridad|rondas",
+   "nombre": "FACE FIX + CELEB LEVELS",
+   "origen": "gemini",
+   "puntos": {
+    "potencial": 31.6,
+    "canal": 1.25,
+    "novedad": 100,
+    "total": 48.8,
+    "existe": null
+   },
+   "aprueba": true,
+   "nota": 73,
+   "vueltas": [
+    {
+     "intento": 1,
+     "nota": 73,
+     "aprueba": true,
+     "criterios": {
+      "C": true,
+      "N": true,
+      "M": true,
+      "G": true,
+      "D": true,
+      "L": true
+     },
+     "motivo": "",
+     "muestra": "produccion/salida/arquitecto_v2/st_cinta_hueco__car_cele_ron_875903_1.mp4",
+     "segundos": 16.8,
+     "protagonista": "lamine_yamal"
+    }
+   ]
   }
  ],
- "ultima_corrida": "2026-12-31"
+ "ultima_corrida": "2027-01-01"
 }
