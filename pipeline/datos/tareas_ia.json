@@ -1,5 +1,5 @@
 {
- "fecha": "2027-01-01 15:01",
+ "fecha": "2027-01-01 15:50",
  "tareas": [
   {
    "id": "ceo_mecanicas_3011",
@@ -57,13 +57,6 @@
    "que": "Construir nuestra versión del formato ganador detectado en la investigación: 'Pull Chain Mystery Challenge' adaptado con superestrellas de fútbol y pausa exacta."
   },
   {
-   "id": "arquitecto_ENek3x-osyE",
-   "prioridad": 2,
-   "tipo": "ARQUITECTO",
-   "que": "Mecánica nueva vista por el arquitecto en un viral de 4,676,129 vistas (familia skills): goal_line_dilemma. Cómo es: 0.0s - 2.5s: Ronaldo strikes a shot, and the ball slowly rolls across the green pitch towards an empty goal line for his historic 1,000th goal while Ronaldo cutout celebrates in the background. 2.5s - 5.0s: An approaching player cutout (IShowSpeed / Nani / Messi) slides at high speed across the screen toward the ball with dilemma banners flashing: 'TOUCH (OFFSIDE!) ❌ vs LEAVE IT (GOAL!) 🐐'. 5.0s - 7.0s: Fast humorous visual gag showing referee whistle blowing and a dotted offside laser beam cutting across the screen. 7.0s - 8.5s: The ball slows down right on the white chalk line creating high- · Qué construir: Renderer in render_mecanica.py that draws a 2.5D green football pitch with animated goal frame and chalk line; programmatic ball physics that decelerates on the goal line; keyframed sliding cutout movement for the approaching challenger (IShowSpeed, Messi, Nani) and Ronaldo celebrator; dynamic vector overlays for offside line, red warning flash, and interactive choice UI; procedural whistle and kick sound effects. · Por qué pega: Capitalizes on the viral narrative of Cristiano Ronaldo's race to 1,000 goals and the legendary Nani 2010 disallowed goal meme. The interactive tap-or-leave dilemma triggers intense fan debate in the comments, while the cliffhanger finish on the line maximizes rewatch loop rate.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
-   "referencia": "https://www.youtube.com/watch?v=ENek3x-osyE"
-  },
-  {
    "id": "recambio-2027-01-01",
    "prioridad": 3,
    "tipo": "RECAMBIO",
@@ -76,6 +69,13 @@
     "cabezas",
     "escape"
    ]
+  },
+  {
+   "id": "arquitecto_ENek3x-osyE",
+   "prioridad": 2,
+   "tipo": "ARQUITECTO",
+   "que": "Mecánica nueva vista por el arquitecto en un viral de 4,676,129 vistas (familia skills): goal_line_dilemma. Cómo es: 0.0s - 2.5s: Ronaldo strikes a shot, and the ball slowly rolls across the green pitch towards an empty goal line for his historic 1,000th goal while Ronaldo cutout celebrates in the background. 2.5s - 5.0s: An approaching player cutout (IShowSpeed / Nani / Messi) slides at high speed across the screen toward the ball with dilemma banners flashing: 'TOUCH (OFFSIDE!) ❌ vs LEAVE IT (GOAL!) 🐐'. 5.0s - 7.0s: Fast humorous visual gag showing referee whistle blowing and a dotted offside laser beam cutting across the screen. 7.0s - 8.5s: The ball slows down right on the white chalk line creating high- · Qué construir: Renderer in render_mecanica.py that draws a 2.5D green football pitch with animated goal frame and chalk line; programmatic ball physics that decelerates on the goal line; keyframed sliding cutout movement for the approaching challenger (IShowSpeed, Messi, Nani) and Ronaldo celebrator; dynamic vector overlays for offside line, red warning flash, and interactive choice UI; procedural whistle and kick sound effects. · Por qué pega: Capitalizes on the viral narrative of Cristiano Ronaldo's race to 1,000 goals and the legendary Nani 2010 disallowed goal meme. The interactive tap-or-leave dilemma triggers intense fan debate in the comments, while the cliffhanger finish on the line maximizes rewatch loop rate.. Construir el render como base nueva del motor de formatos (reglas.json → motor_formatos.bases) para que el arquitecto pueda iterarla solo.",
+   "referencia": "https://www.youtube.com/watch?v=ENek3x-osyE"
   },
   {
    "id": "arquitecto_b-Kf1yP816s",
