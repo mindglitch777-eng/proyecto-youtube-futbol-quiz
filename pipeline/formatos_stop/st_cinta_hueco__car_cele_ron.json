@@ -1,0 +1,59 @@
+{
+ "pieza": "cara",
+ "objetivo": "hueco_cara",
+ "movimiento": "cinta",
+ "giros": [
+  "celebridad",
+  "rondas"
+ ],
+ "perillas": {
+  "dur": 8.0,
+  "vueltas": 3,
+  "n_piezas": 6,
+  "t_encaje": 0.3
+ },
+ "gancho": {
+  "texto": "Slide {n}'s face into place!",
+  "insignia": "IMPOSSIBLE PAUSE"
+ },
+ "titulos": [
+  "Fix {n}'s Face In Time!",
+  "Pause {n} On The Slice {a}!",
+  "Slide {n} Before {b} Disappears!"
+ ],
+ "origen": "gemini",
+ "por_que_pega": "Directly ports the 6.2M viral face slice mechanic into a dynamic horizontal conveyor belt that forces instant pause tries.",
+ "nombre": "FACE FIX + CELEB LEVELS",
+ "id": "st_cinta_hueco__car_cele_ron",
+ "motor": "motor_stop",
+ "propuesta_por": "arquitecto_v2",
+ "estado": "propuesta",
+ "examen": {
+  "aprueba": true,
+  "nota": 73,
+  "criterios": {
+   "C": true,
+   "N": true,
+   "M": true,
+   "G": true,
+   "D": true,
+   "L": true
+  },
+  "distancia": 0.595,
+  "parecido_a": "celebridad",
+  "dur": 8.0,
+  "frac_mov": 1.0,
+  "area_mov": 0.128,
+  "area_1s": 0.11,
+  "motivo": ""
+ },
+ "puntos": {
+  "potencial": 31.6,
+  "canal": 1.25,
+  "novedad": 100,
+  "total": 48.8,
+  "existe": null
+ },
+ "muestra": "produccion/salida/arquitecto_v2/st_cinta_hueco__car_cele_ron_875903_1.mp4",
+ "fecha": "2027-01-01"
+}
