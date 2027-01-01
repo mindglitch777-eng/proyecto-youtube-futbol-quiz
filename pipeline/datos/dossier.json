@@ -1,29 +1,29 @@
 {
- "fecha": "2026-12-31",
+ "fecha": "2027-01-01",
  "canales_seguidos": 80,
- "canales_nuevos": 28,
- "revisados": 191,
- "fuera_de_serie": 449,
+ "canales_nuevos": 20,
+ "revisados": 204,
+ "fuera_de_serie": 470,
  "interacciones": {
   "ninguna": {
-   "videos": 82,
-   "mediana": 1419821
+   "videos": 79,
+   "mediana": 1424372
   },
   "comentar": {
-   "videos": 53,
-   "mediana": 1419533
+   "videos": 51,
+   "mediana": 1903142
   },
   "adivinar": {
-   "videos": 18,
-   "mediana": 1490389
+   "videos": 17,
+   "mediana": 1749392
   },
   "elegir": {
-   "videos": 17,
-   "mediana": 1339459
+   "videos": 12,
+   "mediana": 1333610
   },
   "pausar": {
-   "videos": 12,
-   "mediana": 3194303
+   "videos": 11,
+   "mediana": 3317124
   }
  },
  "ideas": [
@@ -71,30 +71,6 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer un duelo de penales animado donde el usuario deba pausar justo en el ángulo perfecto para ganar la copa."
-  },
-  {
-   "id": "841YO3488uY",
-   "canal": "Game Studio1",
-   "subs": 1770,
-   "nuevo": false,
-   "vistas": 550468,
-   "ratio": 391.1,
-   "puntaje": 64.81,
-   "nombre_formato": "Jersey Puzzle Challenge",
-   "mecanica": "Piezas de rompecabezas con números flotan sobre cuatro futbolistas ilustrados de espalda. Se busca encajar el dorsal correcto en la camiseta correspondiente de cada superestrella antes de que termine el tiempo.",
-   "primer_segundo": "Se observan las figuras ilustradas de Mbappé, Messi, Ronaldo y Neymar Jr con espacio para una pieza de rompecabezas con el número 10.",
-   "por_que_engancha": "Genera tensión visual al intentar verificar si el número coincide con la camiseta del jugador antes de que la pieza encaje.",
-   "interaccion": "pausar",
-   "jugadores": [
-    "Kylian Mbappé",
-    "Lionel Messi",
-    "Cristiano Ronaldo",
-    "Neymar Jr"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 5,
-   "idea_para_nosotros": "Hacer un mini juego animado en 2D donde los números de camiseta (7, 10, 9) caen a alta velocidad y el usuario debe pausar en el frame exacto donde el dorsal correcto encaja en su futbolista favorito."
   },
   {
    "id": "_W8Qx5q5Rgg",
@@ -158,25 +134,6 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Hacer un quiz similar pero mostrando solo detalles de los botines de leyendas (CR7, Messi, Neymar, etc.) y que la gente deba parar en el botín exacto de su jugador favorito."
-  },
-  {
-   "id": "Tn32FJ0LkgQ",
-   "canal": "Chigs ",
-   "subs": 1230,
-   "nuevo": true,
-   "vistas": 1365069,
-   "ratio": 1029.5,
-   "puntaje": 60.25,
-   "nombre_formato": "Glass Crest Pendulum Saw Challenge",
-   "mecanica": "Un péndulo con una sierra circular oscila golpeando alternadamente los escudos de cristal del Barcelona y Real Madrid. Con cada golpe se destruyen trozos de cristal y sube un porcentaje de daño hasta que uno llega al 100% y se rompe del todo.",
-   "primer_segundo": "Se ven los escudos de Barcelona y Real Madrid con la sierra pendular arriba y el texto 'WHICH BREAKS FIRST?'.",
-   "por_que_engancha": "Crea expectación y rivalidad entre hinchas por descubrir cuál de los dos escudos aguantará más tiempo sin destruirse.",
-   "interaccion": "adivinar",
-   "jugadores": [],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer una versión ultrarrápida de 8 segundos enfrentando a dos superestrellas (ej. Messi vs CR7), donde la sierra se mueve velozmente y el usuario debe pausar para cortar o salvar a su jugador preferido."
   },
   {
    "id": "BhMgcdWHJC4",
@@ -246,28 +203,6 @@
    "idea_para_nosotros": "Mostrar una cuadrícula de caras que cambian a gran velocidad y retar al usuario a pausar justo cuando todas las caras coincidan o cuando aparezca el jugador legendario oculto."
   },
   {
-   "id": "wYLZGhjCCeE",
-   "canal": "Chigs ",
-   "subs": 1230,
-   "nuevo": true,
-   "vistas": 502829,
-   "ratio": 379.2,
-   "puntaje": 51.58,
-   "nombre_formato": "Pendulum Saw Shield Break",
-   "mecanica": "Un péndulo con una sierra circular golpea alternadamente dos escudos de vidrio de Messi y Ronaldo. Cada impacto destruye un porcentaje del vidrio hasta que uno se rompe por completo.",
-   "primer_segundo": "Se ve el título 'WHICH BREAKS FIRST?' y la sierra impactando el escudo de cristal de Ronaldo.",
-   "por_que_engancha": "La rivalidad entre Messi y Ronaldo combinada con la destrucción progresiva genera suspenso en cada impacto.",
-   "interaccion": "adivinar",
-   "jugadores": [
-    "Messi",
-    "Ronaldo"
-   ],
-   "usa_clips_reales": false,
-   "replicable_con_codigo": 5,
-   "encaja_con_nuestra_logica": 4,
-   "idea_para_nosotros": "Hacer una versión de 7-8 segundos donde una sierra oscila a toda velocidad y el usuario debe pausar en el momento exacto en que la sierra roza la carta de su ídolo para no destruirla."
-  },
-  {
    "id": "09n2ECw5byc",
    "canal": "Wild Quest ",
    "subs": 31200,
@@ -294,6 +229,28 @@
    "replicable_con_codigo": 5,
    "encaja_con_nuestra_logica": 5,
    "idea_para_nosotros": "Podemos hacer un reto donde el usuario deba pausar para encajar el trofeo del Balón de Oro en las manos de la superestrella correcta mientras giran diferentes trofeos e íconos alrededor."
+  },
+  {
+   "id": "9uP_fF2F4l4",
+   "canal": "Bub Lee",
+   "subs": 95600,
+   "nuevo": false,
+   "vistas": 2929630,
+   "ratio": 306.9,
+   "puntaje": 49.74,
+   "nombre_formato": "Celebrity Mistake",
+   "mecanica": "Un hombre se apresura al ver a una persona nadando en la piscina pensando que es una chica atractiva. Al llegar y salir a la superficie, descubre que en realidad es otro futbolista.",
+   "primer_segundo": "Un joven mirando sorprendido la pantalla con el texto 'Mbappé thought it was a beautiful girl 😂' y abajo a Mbappé afeitándose.",
+   "por_que_engancha": "Genera curiosidad y expectativa sobre la identidad de la persona en la piscina mediante un giro cómico inesperado al final.",
+   "interaccion": "adivinar",
+   "jugadores": [
+    "Kylian Mbappé",
+    "Erling Haaland"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer un quiz rápido donde el espectador deba pausar para adivinar cuál estrella de fútbol se esconde tras una silueta o transformación cómica."
   },
   {
    "id": "VeIJE76abfU",
@@ -361,78 +318,126 @@
    "replicable_con_codigo": 4,
    "encaja_con_nuestra_logica": 4,
    "idea_para_nosotros": "Crear una carrera 2D donde el usuario deba pausar el video en el frame exacto con el ítem correcto para darle superpoderes a Ronaldo antes de enfrentar a Messi."
+  },
+  {
+   "id": "F9nmu3aikY4",
+   "canal": "IdeasInMotion",
+   "subs": 2580,
+   "nuevo": false,
+   "vistas": 590751,
+   "ratio": 257.8,
+   "puntaje": 48.23,
+   "nombre_formato": "GOAT Stair Climb Race",
+   "mecanica": "Messi y Ronaldo compiten subiendo escalones que representan goles, con edades y estadísticas clave. Gana quien llega primero a la cima.",
+   "primer_segundo": "Se ve a Ronaldo escalando con un globo de 30 y un contador de goles grande en azul.",
+   "por_que_engancha": "Genera debate constante sobre el eterno dilema de quién es el mejor mediante una carrera visual atractiva y competitiva.",
+   "interaccion": "adivinar",
+   "jugadores": [
+    "Messi",
+    "Ronaldo"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Podríamos hacer una carrera vertical de goles por año donde el espectador deba pausar para adivinar quién anota el próximo gol decisivo."
+  },
+  {
+   "id": "9HilUh23zPU",
+   "canal": "Velox 90",
+   "subs": 386,
+   "nuevo": true,
+   "vistas": 521791,
+   "ratio": 203.0,
+   "puntaje": 46.15,
+   "nombre_formato": "Elevator Retirement",
+   "mecanica": "Un grupo de futbolistas legendarios sale de un ascensor en orden cronológico de retiro según el año mostrado arriba. Al final quedan solo dos jugadores históricos compitiendo por ser el último en salir.",
+   "primer_segundo": "Un ascensor con varios futbolistas caricaturizados y el número 2005 arriba.",
+   "por_que_engancha": "Genera nostalgia y debate sobre quiénes son los últimos dos gigantes en actividad de una era dorada.",
+   "interaccion": "adivinar",
+   "jugadores": [
+    "R9 Ronaldo",
+    "Henry",
+    "Kaká",
+    "Zlatan",
+    "Cristiano Ronaldo",
+    "Messi"
+   ],
+   "usa_clips_reales": false,
+   "replicable_con_codigo": 5,
+   "encaja_con_nuestra_logica": 4,
+   "idea_para_nosotros": "Hacer una ruleta giratoria donde los espectadores deban pausar justo en el momento en que se cruzan las siluetas de Messi y Cristiano para adivinar quién se retira último."
   }
  ],
  "sin_analizar": [
   {
-   "id": "sZPrUujT7Uw",
-   "canal": "DROPING",
-   "vistas": 4150045,
-   "ratio": 30.6,
-   "titulo": "Yamal vs Ronaldo Batlle yamal viner #yamal #ronaldo #football"
+   "id": "SaWxzlDvlbA",
+   "canal": "Bernard",
+   "vistas": 518582,
+   "ratio": 430.4,
+   "titulo": "SUBSCRIBE                                   Mbappé vs Konsa 🥶☠️ #mbappe #football #cold #edit #anime"
+  },
+  {
+   "id": "Y-gziiNjqds",
+   "canal": "Bernard",
+   "vistas": 514306,
+   "ratio": 426.8,
+   "titulo": "Subscribe     #school"
+  },
+  {
+   "id": "9SItP-v8gUk",
+   "canal": "Dankruptsoul ",
+   "vistas": 1497738,
+   "ratio": 231.9,
+   "titulo": "Roblox games in real life 😭🤣"
+  },
+  {
+   "id": "DISo6uFNd_o",
+   "canal": "TekzoFTBL",
+   "vistas": 300118,
+   "ratio": 102.6,
+   "titulo": "Other Players Trying To Score Rabona Vs Him🤯🥶"
+  },
+  {
+   "id": "N6WJWqzFZRE",
+   "canal": "Sunny Khan CR7",
+   "vistas": 2027774,
+   "ratio": 168.5,
+   "titulo": "Outclass Goal CR7🐐☠️ #football #cristianoronaldo #cr7 #shorts #reels"
   },
   {
    "id": "ZWaaaYAVKxI",
    "canal": "Cold_Amp",
-   "vistas": 1546291,
-   "ratio": 115.7,
+   "vistas": 1894245,
+   "ratio": 140.3,
    "titulo": "Ronaldo with his dog ☠️🔥 #football #edit #messi #barcelonafootball #ronaldo #goat #dogs"
   },
   {
    "id": "kRBMrjsyVbQ",
    "canal": "TGRS X",
-   "vistas": 2634358,
-   "ratio": 33.5,
+   "vistas": 2834843,
+   "ratio": 36.6,
    "titulo": "Purple vs Yellow? 😭😂#shortvideo #football #viral #shorts"
   },
   {
-   "id": "t4Jsukug0yE",
-   "canal": "TrendYBallX",
-   "vistas": 1317017,
-   "ratio": 37.3,
-   "titulo": "CristianoRonaldo vs Yamal 👕 Dressin Challenge! ⚽ Who Wins? 😱"
+   "id": "MQCjES3YNgM",
+   "canal": "UR DOEBOŸ",
+   "vistas": 5388933,
+   "ratio": 86.9,
+   "titulo": "Manchester City Crazy Advertisement 🥶 #football #shorts #efootball"
   },
   {
-   "id": "wHSFH27j_Ec",
-   "canal": "Izuk",
-   "vistas": 9210866,
-   "ratio": 59.4,
-   "titulo": "Proof we are getting old #shorts #meme"
-  },
-  {
-   "id": "qSS1tWC8SRo",
-   "canal": "KICK FC",
-   "vistas": 1393032,
-   "ratio": 35.1,
-   "titulo": "Ronaldo x Pele x Maradona x Ronaldinho x Zidane skills #football #ronaldo #pele #maradona"
+   "id": "x9HMY9xxNX4",
+   "canal": "RUSH AE",
+   "vistas": 6213469,
+   "ratio": 74.3,
+   "titulo": "Football Players Getting Cooked | Humiliated Skills 😂"
   },
   {
    "id": "qkAD0sOkV94",
    "canal": "Literally Everything",
-   "vistas": 1628206,
-   "ratio": 96.3,
+   "vistas": 1735584,
+   "ratio": 102.1,
    "titulo": "Mbappe is SO Scary in French  #football #edit #mbappe #french #meme"
-  },
-  {
-   "id": "dP-ZwhTzEZI",
-   "canal": "Wild Quest ",
-   "vistas": 1900148,
-   "ratio": 30.5,
-   "titulo": "Only 1% can fit the Lamine Yamal!!#shorts"
-  },
-  {
-   "id": "xvLnS400zbA",
-   "canal": "Fc insider",
-   "vistas": 1470759,
-   "ratio": 87.4,
-   "titulo": "CAN THESE GKS STOP THESE STRIKERS? 😭 #fcmobile #football #shorts"
-  },
-  {
-   "id": "-MgLvMrMNvE",
-   "canal": "Footy Memes Team",
-   "vistas": 7659743,
-   "ratio": 21.3,
-   "titulo": "Man Utd fans dream vs reality 😭  #footballmemes #premierleague #arsenal"
   }
  ]
 }
