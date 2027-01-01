@@ -1,100 +1,132 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2027-01-01",
  "veredicto": "SIN DATOS SUFICIENTES (falta la quincena anterior completa)",
  "cambio_vistas": null,
  "quincena": {
-  "vistas_dia": 78784,
-  "subs_dia": 35.7,
-  "dias": 9.0
+  "vistas_dia": 74261,
+  "subs_dia": 83.8,
+  "dias": 8.8
  },
  "anterior": null,
- "fuertes_por_dia": 1.38,
- "fuertes_por_dia_anterior": 0.29,
- "semanas_a_10M": 13.2,
+ "fuertes_por_dia": 1.08,
+ "fuertes_por_dia_anterior": 0.07,
+ "semanas_a_10M": 11.6,
  "dias_a_1000_subs": 0,
  "ranking": [
   [
-   "celebridad",
-   10746,
-   2
+   "quienpara",
+   10066,
+   3
   ],
   [
    "cabezas",
-   10621,
-   10
+   9737,
+   15
   ],
   [
    "cinta",
-   8312,
-   20
-  ],
-  [
-   "split",
-   5801,
-   11
+   8243,
+   13
   ],
   [
    "slot",
-   4535,
-   6
+   4842,
+   3
+  ],
+  [
+   "fitcelebs",
+   4745,
+   2
+  ],
+  [
+   "celebridad",
+   4172,
+   12
+  ],
+  [
+   "split",
+   4070,
+   12
+  ],
+  [
+   "marco",
+   1483,
+   3
+  ],
+  [
+   "vasos",
+   1446,
+   5
   ],
   [
    "escape",
-   3067,
-   10
+   1165,
+   3
   ],
   [
-   "eras",
-   2373,
-   2
+   "glowup",
+   982,
+   3
   ]
  ],
  "cambios": [
   {
-   "fecha": "2026-12-04",
-   "formato": "slot",
-   "cambio": "deja de ser promovido",
-   "motivo": "mediana de sus últimos 4: 3,519 vs canal 3,851"
+   "fecha": "2026-12-18",
+   "formato": "dressing",
+   "cambio": "afuera (prueba fallida)",
+   "motivo": "prueba de 3: 1,246, 1,731, 1,603 vs canal 5,093"
   },
   {
-   "fecha": "2026-12-05",
-   "formato": "slot",
+   "fecha": "2026-12-23",
+   "formato": "escape",
    "cambio": "podado",
-   "motivo": "últimos 3: 1,182, 1,984, 2,731 vs canal 4,266"
+   "motivo": "últimos 3: 2,074, 1,551, 2,636 vs canal 5,099"
   },
   {
-   "fecha": "2026-12-05",
-   "formato": "goles",
-   "cambio": "promovido",
-   "motivo": "mediana 13,127 vs canal 4,266"
+   "fecha": "2026-12-28",
+   "formato": "glowup",
+   "cambio": "afuera (prueba fallida)",
+   "motivo": "prueba de 3 contra su hora: 3,078, 1,327, 1,441 = 0.98x"
   },
   {
-   "fecha": "2026-12-07",
-   "formato": "slot",
-   "cambio": "vuelve",
-   "motivo": "tiene un video de 12,081 entre sus últimos 4 (protegido)"
+   "fecha": "2026-12-28",
+   "formato": "marco",
+   "cambio": "afuera (prueba fallida)",
+   "motivo": "prueba de 3 contra su hora: 1,935, 1,196, 8,859 = 0.95x"
   },
   {
-   "fecha": "2026-12-08",
-   "formato": "rueda",
-   "cambio": "podado",
-   "motivo": "últimos 3: 4,349, 1,221, 3,138 vs canal 4,731"
+   "fecha": "2026-12-29",
+   "formato": "vasos",
+   "cambio": "afuera (prueba fallida)",
+   "motivo": "prueba de 3 contra su hora: 1,651, 1,803, 6,371 = 0.87x"
   },
   {
-   "fecha": "2026-12-08",
-   "formato": "goles",
-   "cambio": "deja de ser promovido",
-   "motivo": "mediana de sus últimos 4: 3,852 vs canal 4,731"
+   "fecha": "2026-12-29",
+   "formato": "celebridad",
+   "cambio": "pierde su lugar fijo",
+   "motivo": "mediana de sus últimos 4: 2,889 vs canal 5,911"
   },
   {
-   "fecha": "2026-12-09",
-   "formato": "goles",
-   "cambio": "podado",
-   "motivo": "últimos 3: 819, 2,132, 4,129 vs canal 4,190"
+   "fecha": "2026-12-30",
+   "formato": "celebridad",
+   "cambio": "recupera su lugar fijo",
+   "motivo": "último: 6,726 vs canal 5,906"
+  },
+  {
+   "fecha": "2026-12-31",
+   "formato": "celebridad",
+   "cambio": "pierde su lugar fijo",
+   "motivo": "mediana de sus últimos 4: 2,344 vs canal 5,637"
+  },
+  {
+   "fecha": "2027-01-01",
+   "formato": "celebridad",
+   "cambio": "recupera su lugar fijo",
+   "motivo": "último: 7,712 vs canal 5,013"
   }
  ],
  "recomendaciones": [
   "Pocos videos de 10 K por día: el Ingeniero tiene que traer formatos nuevos de las familias que pegan (WHEEL, CABEZAS) y el Gerente darles estreno.",
-  "Darle más lugar a celebridad (mediana 10,746 a 48 h) y vigilar a eras (2,373)."
+  "Darle más lugar a quienpara (mediana 10,066 a 48 h) y vigilar a glowup (982)."
  ]
 }
