@@ -284,7 +284,8 @@
    "origen": "gemini",
    "base_vistas": 70338.0,
    "antes": 1.5,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 70,338/día antes → 69,441/día después (x0.99)"
   },
   {
    "accion": "peso_plantilla",
@@ -295,7 +296,8 @@
    "origen": "gemini",
    "base_vistas": 70338.0,
    "antes": 1.0,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 70,338/día antes → 69,441/día después (x0.99)"
   },
   {
    "accion": "tope_semana",
@@ -351,6 +353,17 @@
    "base_vistas": 76057.33333333333,
    "antes": 7,
    "estado": "aplicada"
+  },
+  {
+   "accion": "tope_semana",
+   "objetivo": "vasos",
+   "valor": 4,
+   "motivo": "El formato vasos rinde x0.29 con 5 videos medidos; bajamos el tope semanal a 4.",
+   "fecha": "2027-01-01",
+   "origen": "gemini",
+   "base_vistas": 69441.66666666667,
+   "estado": "rechazada",
+   "rechazo": "vasos se tocó hace menos de 3 días"
   }
  ],
  "ajustes": {
@@ -570,6 +583,15 @@
     "APLICADA peso_plantilla Who had more? {s} {y} 📊 → 2.0 (Excelente rendimiento con ratio 2.32x en 4 videos medidos; aumento su peso de 1.5 a 2.0.)",
     "APLICADA peso_plantilla {n} head fit slot machine 😱🎰 {a} or {b}? → 0.5 (Rendimiento flojo con ratio 0.41x en 3 videos medidos; reduzco el peso a 0.5.)",
     "APLICADA tope_semana vasos → 5 (El formato vasos rinde 0.30x con 4 videos medidos; reduzco su tope semanal de 7 a 5.)"
+   ]
+  },
+  {
+   "fecha": "2027-01-01",
+   "notas": [
+    "confirmada peso_plantilla Football Stop Challenge ⚽🛑 Pause at the perfect moment: canal 70,338/día antes → 69,441/día después (x0.99)",
+    "confirmada peso_plantilla Free {a}, {b} or {c}? 🔑 Stop the key in the lock: canal 70,338/día antes → 69,441/día después (x0.99)",
+    "Gemini: Che, jefe: ajustamos el tope de vasos a 4 porque sigue flojo en vistas. \nSeguimos de cerca el rendimiento diario sin hacer lío.",
+    "rechazada tope_semana vasos: vasos se tocó hace menos de 3 días"
    ]
   }
  ]
