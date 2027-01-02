@@ -308,7 +308,8 @@
    "origen": "gemini",
    "base_vistas": 72480.66666666667,
    "antes": 3,
-   "estado": "aplicada"
+   "estado": "confirmada",
+   "evaluacion": "canal 72,480/día antes → 73,243/día después (x1.01)"
   },
   {
    "accion": "tope_semana",
@@ -362,6 +363,17 @@
    "fecha": "2027-01-01",
    "origen": "gemini",
    "base_vistas": 69441.66666666667,
+   "estado": "rechazada",
+   "rechazo": "vasos se tocó hace menos de 3 días"
+  },
+  {
+   "accion": "pausar_prueba",
+   "objetivo": "vasos",
+   "valor": 0,
+   "motivo": "Formato con ratio de 0.30x en 6 videos medidos, por debajo del umbral de 0.5x, se procede a pausar.",
+   "fecha": "2027-01-02",
+   "origen": "gemini",
+   "base_vistas": 73243.33333333333,
    "estado": "rechazada",
    "rechazo": "vasos se tocó hace menos de 3 días"
   }
@@ -592,6 +604,14 @@
     "confirmada peso_plantilla Free {a}, {b} or {c}? 🔑 Stop the key in the lock: canal 70,338/día antes → 69,441/día después (x0.99)",
     "Gemini: Che, jefe: ajustamos el tope de vasos a 4 porque sigue flojo en vistas. \nSeguimos de cerca el rendimiento diario sin hacer lío.",
     "rechazada tope_semana vasos: vasos se tocó hace menos de 3 días"
+   ]
+  },
+  {
+   "fecha": "2027-01-02",
+   "notas": [
+    "confirmada tope_semana escape: canal 72,480/día antes → 73,243/día después (x1.01)",
+    "Gemini: Che jefe, pausé la prueba 'vasos' porque se pinchó mal con 0.30x en 6 videos.\nSeguimos midiendo el resto de los formatos de cerca para mantener arriba las vistas.",
+    "rechazada pausar_prueba vasos: vasos se tocó hace menos de 3 días"
    ]
   }
  ]
