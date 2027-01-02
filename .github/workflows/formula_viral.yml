@@ -12,7 +12,7 @@ jobs:
   datos:
     if: github.ref == 'refs/heads/formula-viral'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 100
     env:
       YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -26,7 +26,10 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -q requests
       - run: python3 pipeline/formula_viral.py $(cat pipeline/formula_viral/partes.txt 2>/dev/null)
+        timeout-minutes: 75
+        continue-on-error: true
       - name: Guardar en la rama formula-viral
+        if: always()
         run: |
           git config user.name "formula-viral-bot"; git config user.email "formula-viral-bot@users.noreply.github.com"
           git add -f pipeline/datos/formula_viral.json
