@@ -1,0 +1,56 @@
+{
+ "pieza": "torso",
+ "objetivo": "piernas",
+ "movimiento": "caida",
+ "giros": [],
+ "perillas": {
+  "dur": 8.0,
+  "vueltas": 3,
+  "n_piezas": 5,
+  "t_encaje": 0.4
+ },
+ "gancho": {
+  "texto": "BUILD {n} CORRECTLY",
+  "insignia": "99% FAIL"
+ },
+ "titulos": [
+  "Can you build {n} correctly?",
+  "Stop when {n} matches perfectly!",
+  "Only 1% build {n} right!"
+ ],
+ "origen": "gemini",
+ "por_que_pega": "Combines vertical falling chaos with body assembly, forcing precise timing to match the superstar's torso.",
+ "nombre": "BODY DROP",
+ "id": "st_caida_pierna_tor_salt",
+ "motor": "motor_stop",
+ "propuesta_por": "arquitecto_v2",
+ "estado": "propuesta",
+ "examen": {
+  "aprueba": true,
+  "nota": 87,
+  "criterios": {
+   "C": true,
+   "N": true,
+   "M": true,
+   "G": true,
+   "D": true,
+   "L": true
+  },
+  "distancia": 0.67,
+  "parecido_a": "slot",
+  "dur": 8.0,
+  "frac_mov": 1.0,
+  "area_mov": 0.163,
+  "area_1s": 0.163,
+  "motivo": ""
+ },
+ "puntos": {
+  "potencial": 76.8,
+  "canal": 3.04,
+  "novedad": 50,
+  "total": 79.6,
+  "existe": null
+ },
+ "muestra": "produccion/salida/arquitecto_v2/st_caida_pierna_tor_salt_243191_2.mp4",
+ "fecha": "2027-01-02"
+}
