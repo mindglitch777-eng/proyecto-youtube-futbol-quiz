@@ -54,14 +54,12 @@ def propio():
     tok = token_canal()
     if not tok:
         return {"error": "sin permiso del canal"}
-    videos, start = [], 1
-    while start < 2000:
-        filas = reporte(tok, dimensions="video", sort="-views", maxResults=200, startIndex=start,
-                        metrics="views,engagedViews,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained")
-        videos += filas
-        if len(filas) < 200:
-            break
-        start += 200
+    pub = json.loads((AQUI / "datos" / "publicados.json").read_text())
+    todos = list(dict.fromkeys(p["video_id"] for p in pub if p.get("video_id")))
+    videos = []
+    for i in range(0, len(todos), 150):                                   # el reporte por video acepta un filtro con lista de ids
+        videos += reporte(tok, dimensions="video", filters="video==" + ",".join(todos[i:i + 150]), maxResults=200,
+                          metrics="views,engagedViews,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained")
     print("propio: videos", len(videos), flush=True)
     con = [v for v in videos if v["views"] >= 3000]
     for v in con:
@@ -131,13 +129,15 @@ would, and explain precisely why people STAY instead of swiping away, and why th
   shapes, text, synthesized sound; no real footage, no AI video)."""
 
 
-def anatomia():
+def anatomia(previo=None):
     llamar = ojos._llamar_defecto()
     if not llamar:
         return {"error": "falta GEMINI_API_KEY"}
-    out = {}
+    out = {k: v for k, v in (previo or {}).items() if isinstance(v, dict) and "error" not in v}   # solo rehace los que fallaron
     for grupo, nombre in (("viral", "ids_virales.txt"), ("propio", "ids_propios.txt")):
         for vid in ids(nombre):
+            if vid in out:
+                continue
             try:
                 r = llamar([ojos.parte(vid), {"text": ANATOMIA}])
             except Exception as e:
@@ -153,7 +153,7 @@ if __name__ == "__main__":
     out = json.loads(SALIDA.read_text()) if SALIDA.exists() else {}
     for p in partes:
         try:
-            out[p] = globals()[p]()
+            out[p] = globals()[p](out.get(p)) if p == "anatomia" else globals()[p]()
         except Exception as e:
             out[p] = {"error": f"{type(e).__name__}: {str(e)[:300]}"}
             print("falló", p, e, flush=True)
