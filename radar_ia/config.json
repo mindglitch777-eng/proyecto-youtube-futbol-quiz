@@ -3,8 +3,8 @@
  "dias": 10,
  "vistas_minimas": 20000,
  "veces_minimas": 5,
- "videos_por_corrida": 8,
- "modelos": ["gemini-3.8-flash", "gemini-flash-latest", "gemini-3.6-flash", "gemini-3.5-flash"],
+ "videos_por_corrida": 4,
+ "modelos": ["gemini-3.5-flash", "gemini-3.8-flash", "gemini-flash-latest", "gemini-3.5-flash-lite"],
  "moldes": {
   "feo_real": "Le piden algo a la IA, sale feo, y mejora paso a paso hasta parecer real",
   "celular": "Una situación incómoda con el celular o una app, y el botón o truco que la resuelve",

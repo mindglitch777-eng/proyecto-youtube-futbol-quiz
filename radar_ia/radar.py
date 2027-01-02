@@ -35,7 +35,7 @@ def pedir(url, cuerpo=None, cab=None):
                                {"Content-Type": "application/json", **(cab or {})})
     for i in range(3):
         try:
-            with urllib.request.urlopen(r, timeout=150) as x:
+            with urllib.request.urlopen(r, timeout=120) as x:
                 return json.load(x)
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 503) and i < 2:
@@ -106,7 +106,8 @@ def buscar(cfg, ahora):
         me_gusta = int(v["statistics"].get("likeCount", 0))
         r.append({"id": v["id"], "red": "youtube", "link": "https://www.youtube.com/shorts/" + v["id"], "cuenta": v["snippet"]["channelTitle"],
                   "titulo": v["snippet"]["title"], "fecha": v["snippet"]["publishedAt"][:10], "vistas": vistas(v), "normal": round(n),
-                  "veces": round(vistas(v) / max(n, 1), 1), "seg": segundos(v["contentDetails"]["duration"]),
+                  "veces": round(vistas(v) / max(n, 100), 1)  # un canal casi vacío inflaría el número
+                  , "seg": segundos(v["contentDetails"]["duration"]),
                   "dudoso": me_gusta < 0.003 * vistas(v), "visto": ahora.strftime("%Y-%m-%d")})
     return r
 
@@ -132,7 +133,7 @@ def consigna(moldes):
 
 
 def desarmar(link, cfg):
-    cuerpo = {"contents": [{"parts": [{"file_data": {"file_uri": link}, "video_metadata": {"fps": 2}}, {"text": consigna(cfg["moldes"])}]}],
+    cuerpo = {"contents": [{"parts": [{"file_data": {"file_uri": link}, "video_metadata": {"fps": 1}}, {"text": consigna(cfg["moldes"])}]}],
               "generationConfig": {"responseMimeType": "application/json", "responseSchema": ESQUEMA}}
     falla = None
     for m in cfg["modelos"]:
@@ -292,7 +293,7 @@ def main(solo_informe=False):
                     print("Visto:", a["link"], flush=True)
                 except RuntimeError as e:
                     avisos.append(str(e))
-            with ThreadPoolExecutor(4) as grupo:
+            with ThreadPoolExecutor(2) as grupo:
                 list(grupo.map(mirar, faltan[:cfg["videos_por_corrida"]]))
         else:
             avisos.append("falta el secreto GEMINI_API_KEY: no miré videos.")
