@@ -1,5 +1,5 @@
 {
- "inicio": "2027-01-03",
+ "inicio": "2027-01-04",
  "grilla": [
   "14:00 cinta",
   "16:30 cabezas",
@@ -14,6 +14,7 @@
   "slot",
   "split",
   "celebridad",
+  "fitcelebs",
   "quienpara",
   "st_caida_cuerpo_cab_cele",
   "st_caida_pierna_tor",
@@ -86,24 +87,24 @@
  "promovidas": {},
  "puntaje": {
   "goles": 134.9,
-  "split": 307.0,
+  "split": 312.1,
   "cinta": 272.1,
-  "rueda": 388.1,
-  "cabezas": 350.5,
+  "rueda": 392.3,
+  "cabezas": 353.6,
   "stop": 504.4,
-  "quienpara": 115.3,
-  "slot": 185.6,
-  "dress": 271.6,
-  "celebridad": 249.7,
+  "quienpara": 115.4,
+  "slot": 191.4,
+  "dress": 271.7,
+  "celebridad": 232.1,
   "escape": 186.4,
   "fitall": 152.6,
   "favorito": 168.8,
   "balon": 187.4,
+  "fitcelebs": 528.8,
   "circulo": 128.6,
-  "marco": 112.8,
+  "marco": 111.5,
   "vasos": 90.4,
-  "vs": 125.2,
-  "fitcelebs": 517.4,
+  "vs": 170.5,
   "anillos": 88.6,
   "penal": 73.3,
   "glowup": 73.0
@@ -111,36 +112,35 @@
  "motor": "cerebro",
  "slots": [
   {
-   "fecha": "2027-01-03",
+   "fecha": "2027-01-04",
    "hora": "14:00",
    "tipo": "cinta"
   },
   {
-   "fecha": "2027-01-03",
+   "fecha": "2027-01-04",
    "hora": "16:30",
    "tipo": "cabezas"
   },
   {
-   "fecha": "2027-01-03",
+   "fecha": "2027-01-04",
    "hora": "18:30",
    "tipo": "split",
    "serie_titulo": "Stop when the faces match! Yamal 🧩 🛑😱 #yamal"
   },
   {
-   "fecha": "2027-01-03",
+   "fecha": "2027-01-04",
    "hora": "20:00",
-   "tipo": "quienpara",
-   "serie_titulo": "Who stops Ronaldo? 🧤 Pause and pick your keeper #ronaldo #courtois"
+   "tipo": "st_caida_pierna_tor"
   },
   {
-   "fecha": "2027-01-03",
+   "fecha": "2027-01-04",
    "hora": "21:30",
    "tipo": "celebridad"
   },
   {
-   "fecha": "2027-01-03",
+   "fecha": "2027-01-04",
    "hora": "23:30",
-   "tipo": "slot"
+   "tipo": "fitcelebs"
   }
  ]
 }
