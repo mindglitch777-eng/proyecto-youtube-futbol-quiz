@@ -1,0 +1,22 @@
+{
+ "busquedas": ["claude ia", "claude code español", "trucos chatgpt", "preguntale a chatgpt", "inteligencia artificial truco", "ia hizo esto", "gemini ia fotos", "comandos chatgpt fotos", "le pedí a la ia", "ia en el celular", "ia argentina", "ia vs programador", "ia da miedo", "herramientas ia gratis"],
+ "dias": 10,
+ "vistas_minimas": 20000,
+ "veces_minimas": 5,
+ "videos_por_corrida": 8,
+ "modelos": ["gemini-3.8-flash", "gemini-flash-latest", "gemini-3.6-flash", "gemini-3.5-flash"],
+ "moldes": {
+  "feo_real": "Le piden algo a la IA, sale feo, y mejora paso a paso hasta parecer real",
+  "celular": "Una situación incómoda con el celular o una app, y el botón o truco que la resuelve",
+  "pregunta": "Preguntas o pedidos para copiarle a la IA, cada uno más incómodo o útil que el anterior",
+  "foto": "Una palabra o código que transforma una foto",
+  "mal_bien": "Algo que la gente hace mal, marcado, y cómo queda arreglado",
+  "hacelo_vos": "Algo concreto que la IA te arma o te resuelve hoy, mostrado paso a paso o en lista",
+  "hallazgo": "Una historia o dato real que sorprende, con tensión hasta el final",
+  "mato_a": "La IA mata o reemplaza a una herramienta o un oficio",
+  "duelo": "Dos IA, o una persona contra una IA, compiten",
+  "humor": "Sketch, personaje o punto de vista gracioso",
+  "acusacion": "Le dice a la persona que usa mal la IA, sin mostrar un resultado al principio",
+  "otro": "No entra en ninguno"
+ }
+}
