@@ -10,6 +10,7 @@ Corre en GitHub Actions, sin Claude.
 """
 import json, math, os, re, statistics, sys, time, urllib.error, urllib.parse, urllib.request
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -34,7 +35,7 @@ def pedir(url, cuerpo=None, cab=None):
                                {"Content-Type": "application/json", **(cab or {})})
     for i in range(3):
         try:
-            with urllib.request.urlopen(r, timeout=240) as x:
+            with urllib.request.urlopen(r, timeout=150) as x:
                 return json.load(x)
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 503) and i < 2:
@@ -45,6 +46,8 @@ def pedir(url, cuerpo=None, cab=None):
             except Exception:
                 motivo = ""
             raise RuntimeError(f"{url.split('?')[0]} respondió {e.code}. {motivo}") from None
+        except OSError as e:  # corte de red o sin respuesta a tiempo
+            raise RuntimeError(f"{url.split('?')[0]} no contestó: {type(e).__name__}.") from None
 
 
 def yt(metodo, **p):
@@ -277,14 +280,20 @@ def main(solo_informe=False):
         # YouTube no deja guardar sus números más de 30 días sin refrescarlos
         tope = (ahora - timedelta(days=29)).strftime("%Y-%m-%d")
         afuera = {k: a for k, a in afuera.items() if a["red"] != "youtube" or a["visto"] >= tope}
+        guardar("afuera.json", sorted(afuera.values(), key=lambda a: -a["veces"]))  # si Gemini falla, la búsqueda ya quedó
+        print(sum(a["red"] == "youtube" for a in afuera.values()), "videos de YouTube en la lista", flush=True)
         if os.environ.get("GEMINI_API_KEY"):
             faltan = sorted((a for a in afuera.values() if a["red"] == "youtube" and "analisis" not in a), key=lambda a: -a["veces"])
-            for a in faltan[:cfg["videos_por_corrida"]]:
+
+            def mirar(a):
                 try:
                     a["analisis"] = desarmar(a["link"], cfg)
                     a["molde"] = a["analisis"]["molde"]
+                    print("Visto:", a["link"], flush=True)
                 except RuntimeError as e:
                     avisos.append(str(e))
+            with ThreadPoolExecutor(4) as grupo:
+                list(grupo.map(mirar, faltan[:cfg["videos_por_corrida"]]))
         else:
             avisos.append("falta el secreto GEMINI_API_KEY: no miré videos.")
         if os.environ.get("COMPOSIO_API_KEY"):
