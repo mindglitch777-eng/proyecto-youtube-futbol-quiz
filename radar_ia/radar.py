@@ -106,8 +106,8 @@ def buscar(cfg, ahora):
         me_gusta = int(v["statistics"].get("likeCount", 0))
         r.append({"id": v["id"], "red": "youtube", "link": "https://www.youtube.com/shorts/" + v["id"], "cuenta": v["snippet"]["channelTitle"],
                   "titulo": v["snippet"]["title"], "fecha": v["snippet"]["publishedAt"][:10], "vistas": vistas(v), "normal": round(n),
-                  "veces": round(vistas(v) / max(n, 100), 1)  # un canal casi vacío inflaría el número
-                  , "seg": segundos(v["contentDetails"]["duration"]),
+                  "veces": round(vistas(v) / max(n, 100), 1),  # un canal casi vacío inflaría el número
+                  "seg": segundos(v["contentDetails"]["duration"]),
                   "dudoso": me_gusta < 0.003 * vistas(v), "visto": ahora.strftime("%Y-%m-%d")})
     return r
 

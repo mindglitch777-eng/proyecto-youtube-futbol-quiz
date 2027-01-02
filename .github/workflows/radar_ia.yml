@@ -1,6 +1,8 @@
 name: Radar IA (videos de IA en español)
 # Lo usa el proyecto de videos de IA. No toca la fábrica ni los canales: solo escribe en radar_ia/.
 on:
+  schedule:
+    - cron: "23 7 * * *" # 04:23 de Argentina: usa lo que sobró de la cuota del día, que se renueva a las 05:00
   push:
     branches: [claude/project-thread-arb5dd]
     paths: [radar_ia/orden.json]
