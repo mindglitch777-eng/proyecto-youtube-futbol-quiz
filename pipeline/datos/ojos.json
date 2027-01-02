@@ -831,6 +831,44 @@
     }
    ],
    "regla": "Utilizar mecánicas de encaje y alineación de rostros en movimiento rápido en lugar de dinámicas lentas y repetitivas de ocultar caras bajo vasos o trofeos."
+  },
+  {
+   "fecha": "2027-01-02",
+   "mejores": [
+    [
+     "s1231_02_jue31_1630_cabezas",
+     25598
+    ],
+    [
+     "s1230_04_mie30_2000_fitcelebs",
+     40160
+    ]
+   ],
+   "peores": [
+    [
+     "s1230_06_mie30_2330_vasos",
+     97
+    ],
+    [
+     "s1229_06_mar29_2330_vasos",
+     894
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Game type and visual mechanics",
+     "en_los_buenos": "Direct interactive challenges (fitting heads, interactive guessing)",
+     "en_los_malos": "Cup shuffle game with hidden reveals",
+     "perilla": "titulo"
+    },
+    {
+     "que": "Target player focus",
+     "en_los_buenos": "Lionel Messi and Neymar Jr.",
+     "en_los_malos": "Cristiano Ronaldo and Erling Haaland",
+     "perilla": "jugadores"
+    }
+   ],
+   "regla": "Focus on interactive head-fitting games featuring popular stars like Messi and Neymar to maximize viewer engagement."
   }
  ]
 }

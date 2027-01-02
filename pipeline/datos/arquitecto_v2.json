@@ -11,7 +11,9 @@
   "torso|piernas|caida|celebridad|saltos",
   "torso|piernas|caida|celebridad",
   "cara|hueco_cara|cinta|celebridad|rondas",
-  "cara|hueco_cara|cinta|celebridad|rondas"
+  "cara|hueco_cara|cinta|celebridad|rondas",
+  "torso|piernas|caida|saltos",
+  "torso|piernas|caida"
  ],
  "historial": [
   {
@@ -237,7 +239,61 @@
      "protagonista": "lamine_yamal"
     }
    ]
+  },
+  {
+   "fecha": "2027-01-02",
+   "firma": "torso|piernas|caida",
+   "nombre": "BODY DROP",
+   "origen": "gemini",
+   "puntos": {
+    "potencial": 76.8,
+    "canal": 3.04,
+    "novedad": 50,
+    "total": 79.6,
+    "existe": null
+   },
+   "aprueba": true,
+   "nota": 87,
+   "vueltas": [
+    {
+     "intento": 1,
+     "nota": 80,
+     "aprueba": false,
+     "criterios": {
+      "C": true,
+      "N": true,
+      "M": false,
+      "G": true,
+      "D": true,
+      "L": true
+     },
+     "motivo": "se mueve 80% del tiempo, zona 15%",
+     "muestra": "produccion/salida/arquitecto_v2/st_caida_pierna_tor_salt_243191_1.mp4",
+     "segundos": 49.9,
+     "protagonista": "cristiano_ronaldo",
+     "arreglo": [
+      "sin saltos (se mueve todo el tiempo)"
+     ]
+    },
+    {
+     "intento": 2,
+     "nota": 87,
+     "aprueba": true,
+     "criterios": {
+      "C": true,
+      "N": true,
+      "M": true,
+      "G": true,
+      "D": true,
+      "L": true
+     },
+     "motivo": "",
+     "muestra": "produccion/salida/arquitecto_v2/st_caida_pierna_tor_salt_243191_2.mp4",
+     "segundos": 44.6,
+     "protagonista": "lionel_messi"
+    }
+   ]
   }
  ],
- "ultima_corrida": "2027-01-01"
+ "ultima_corrida": "2027-01-02"
 }
